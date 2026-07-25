@@ -2,11 +2,11 @@
 """
 Content Queue Manager — Handles the content lifecycle:
 
-    Draft → Pending Approval → Approved → Published
+    Draft → Pending Approval → Queued for Posting → Published
 
 Supports:
     - Adding new drafts from the content generator
-    - Status transitions with validation
+    - Status transitions with validation (inline button callbacks)
     - Calendar view for scheduling
     - Loading / saving to a persistent JSON file
 """
@@ -32,10 +32,11 @@ CALENDAR_FILE = "data/content_calendar.json"
 
 VALID_TRANSITIONS = {
     "draft": ["pending_approval", "archived"],
-    "pending_approval": ["approved", "draft", "archived"],
-    "approved": ["scheduled", "published", "pending_approval", "archived"],
+    "pending_approval": ["queued_for_posting", "draft", "rejected", "archived"],
+    "queued_for_posting": ["published", "pending_approval", "archived"],
     "scheduled": ["published", "pending_approval", "archived"],
     "published": ["archived"],
+    "rejected": ["draft", "pending_approval", "archived"],
     "archived": [],
 }
 
@@ -181,7 +182,7 @@ def transition_status(
     Transition a content record's status through the lifecycle.
 
     Valid flow:
-        draft → pending_approval → approved → scheduled → published
+        draft → pending_approval → queued_for_posting → published
 
     Args:
         record_id: The content record ID.
@@ -291,6 +292,54 @@ def get_stats() -> dict:
         "by_platform": by_platform,
         "by_type": by_type,
     }
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Approval Bot Helpers
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+def get_record_by_id(record_id: str) -> Optional[ContentRecord]:
+    """Fetch a single content record by ID."""
+    records = get_records(limit=9999)
+    for r in records:
+        if r.id == record_id:
+            return r
+    return None
+
+
+def update_record_body(record_id: str, new_body: str) -> Optional[ContentRecord]:
+    """
+    Update the body text of a content record (used by the Edit function).
+
+    Resets status to draft so the updated version can be re-reviewed.
+    """
+    calendar = load_calendar()
+    records = [ContentRecord(**r) for r in calendar["records"]]
+
+    target = None
+    for r in records:
+        if r.id == record_id:
+            target = r
+            break
+
+    if target is None:
+        logger.warning(f"Cannot edit — record {record_id} not found")
+        return None
+
+    old_body = target.post_body
+    target.post_body = new_body
+    target.updated_at = time.time()
+    target.metadata["char_count"] = len(new_body)
+    target.metadata["word_count"] = len(new_body.split())
+
+    # Reset to draft so it goes through review again
+    if target.status in ("queued_for_posting", "rejected", "pending_approval"):
+        target.status = "draft"
+
+    save_calendar(records)
+    logger.info(f"Updated body for {record_id} ({len(old_body)} -> {len(new_body)} chars, reset to draft)")
+    return target
 
 
 # ═══════════════════════════════════════════════════════════════════════════════

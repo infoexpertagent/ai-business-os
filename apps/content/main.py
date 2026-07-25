@@ -29,11 +29,13 @@ from apps.content.generator import (
 )
 from apps.content.queue_manager import (
     add_drafts,
+    transition_status,
     get_stats,
     get_pending_approval,
 )
 from apps.shared.logger import app_logger
 from apps.shared.telegram import TelegramNotifier
+from apps.shared.approval_bot import dispatch_pending_for_approval
 
 logger = app_logger.bind(module="content")
 
@@ -130,14 +132,15 @@ class ContentAgent:
             f"{self.name} initialized (telegram={enable_telegram}, dry_run={dry_run})"
         )
 
-    def run_once(self, queue_path: str = QUEUE_FILE) -> int:
+    async def run_once(self, queue_path: str = QUEUE_FILE) -> int:
         """
         Execute one full content generation cycle.
 
         1. Load items from the research content queue.
         2. Generate content drafts using prompt templates + LLM.
-        3. Add drafts to the content calendar.
-        4. Send summary to Telegram (optional).
+        3. Add drafts to content calendar → pending_approval.
+        4. Dispatch Telegram approval requests with inline buttons.
+        5. Send summary to Telegram.
 
         Returns:
             Number of drafts generated.
@@ -169,17 +172,24 @@ class ContentAgent:
                 dispatch_summary(self.notifier, [], len(items))
             return 0
 
-        # Step 3: Save drafts to file
+        # Step 3-4: Save, add to calendar, move to pending_approval
         if not self.dry_run:
             save_drafts(drafts, DRAFTS_FILE)
 
-            # Step 4: Add to content calendar
             added = add_drafts(drafts)
-            logger.info(f"Added {len(added)} drafts to content calendar")
+            for rec in added:
+                transition_status(rec.id, "pending_approval", note="Ready for review")
+            logger.info(f"Added {len(added)} drafts to content calendar (pending approval)")
+
+            # Step 5: Dispatch Telegram approval requests with inline buttons
+            if self.notifier:
+                sent = await dispatch_pending_for_approval(app=None)
+                if sent > 0:
+                    logger.info(f"Dispatched {sent} items for Telegram approval")
         else:
             logger.info(f"[DRY RUN] Would save {len(drafts)} drafts and add {len(drafts)} to calendar")
 
-        # Step 5: Send Telegram summary
+        # Step 6: Send Telegram summary
         if self.notifier and not self.dry_run:
             dispatch_summary(self.notifier, drafts, len(items))
 
@@ -190,7 +200,7 @@ class ContentAgent:
         """Continuously run generation cycles (daemon mode)."""
         logger.info(f"Starting {self.name} in daemon mode")
         while True:
-            self.run_once()
+            await self.run_once()
             logger.info(f"{self.name} sleeping 12 hours until next cycle...")
             await asyncio.sleep(12 * 3600)
 
@@ -230,7 +240,7 @@ async def main():
         dry_run=args.dry_run,
     )
     try:
-        agent.run_once(queue_path=args.queue)
+        await agent.run_once(queue_path=args.queue)
     except KeyboardInterrupt:
         logger.info("Received interrupt signal")
         agent.stop()
