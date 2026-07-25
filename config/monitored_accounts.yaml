@@ -1,0 +1,150 @@
+# Monitored Accounts Configuration
+# Lists of founder accounts and competitors to monitor on X (Twitter).
+
+# ── Founder Accounts ─────────────────────────────────────────────────────────
+# Key founders/influencers in the AI/startup space.
+founders:
+  - handle: samaltman
+    name: Sam Altman
+    category: founder
+    tags: [openai, ai, leadership]
+    priority: high
+  - handle: elonmusk
+    name: Elon Musk
+    category: founder
+    tags: [tesla, spacex, ai, xai]
+    priority: high
+  - handle: nivekh
+    name: Naveen Rao
+    category: founder
+    tags: [ai, ml, biotech]
+    priority: medium
+  - handle: aileenteaches
+    name: Aileen Lee
+    category: investor
+    tags: [vc, startups, funding]
+    priority: medium
+  - handle: paulg
+    name: Paul Graham
+    category: founder
+    tags: [startups, yc, essay]
+    priority: high
+  - handle: garrytan
+    name: Garry Tan
+    category: investor
+    tags: [yc, startups, design]
+    priority: medium
+  - handle: pmarca
+    name: Marc Andreessen
+    category: investor
+    tags: [vc, crypto, ai, tech]
+    priority: high
+  - handle: jack
+    name: Jack Dorsey
+    category: founder
+    tags: [block, bluesky, fintech]
+    priority: medium
+  - handle: naval
+    name: Naval Ravikant
+    category: founder
+    tags: [startups, philosophy, investing]
+    priority: medium
+
+# ── Competitor Accounts ────────────────────────────────────────────────────────
+# Companies or competitor product accounts.
+competitors:
+  - handle: openai
+    name: OpenAI
+    category: competitor
+    tags: [ai, llm, gpt, research]
+    priority: high
+  - handle: AnthropicAI
+    name: Anthropic
+    category: competitor
+    tags: [ai, llm, claude, safety]
+    priority: high
+  - handle: GoogleDeepMind
+    name: Google DeepMind
+    category: competitor
+    tags: [ai, research, agi]
+    priority: high
+  - handle: MetaAI
+    name: Meta AI
+    category: competitor
+    tags: [ai, research, open-source]
+    priority: high
+  - handle: StabilityAI
+    name: Stability AI
+    category: competitor
+    tags: [ai, image, open-source]
+    priority: medium
+  - handle: PerplexityAI
+    name: Perplexity AI
+    category: competitor
+    tags: [ai, search, llm]
+    priority: medium
+  - handle: MistralAI
+    name: Mistral AI
+    category: competitor
+    tags: [ai, llm, open-source, europe]
+    priority: medium
+  - handle: Cohere
+    name: Cohere
+    category: competitor
+    tags: [ai, llm, enterprise]
+    priority: medium
+  - handle: huggingface
+    name: Hugging Face
+    category: competitor
+    tags: [ai, open-source, ml, platform]
+    priority: high
+  - handle: Replit
+    name: Replit
+    category: competitor
+    tags: [devtools, coding, ai]
+    priority: medium
+
+# ── Keyword Watchlist ──────────────────────────────────────────────────────────
+# When any of these appear in monitored tweets, priority boosts.
+keyword_watchlist:
+  strategic:
+    - "acquire"
+    - "acquisition"
+    - "merger"
+    - "ipo"
+    - "fundraising"
+    - "raise"
+    - "partnership"
+    - "collaboration"
+    - "hiring"
+    - "layoff"
+    - "restructure"
+  product:
+    - "launch"
+    - "release"
+    - "ship"
+    - "announce"
+    - "beta"
+    - "preview"
+    - "new model"
+    - "api"
+    - "open source"
+  sentiment:
+    - "concern"
+    - "risk"
+    - "pivot"
+    - "shutdown"
+    - "sunset"
+    - "deprecate"
+    - "revenue"
+    - "growth"
+    - "record"
+    - "milestone"
+
+# ── Alert Thresholds ──────────────────────────────────────────────────────────
+alert_thresholds:
+  viral_engagement_rate: 10.0       # engagements / followers * 100 → alerts above this
+  sentiment_shift_delta: 0.3        # absolute change in avg sentiment triggers alert
+  min_strategic_keyword_weight: 1   # number of strategic keywords to flag as high priority
+  max_alerts_per_run: 10
+  tweet_limit_per_account: 20       # recent tweets to fetch per account
