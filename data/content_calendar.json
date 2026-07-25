@@ -1,0 +1,70 @@
+{
+  "last_updated": 1784992332.2489002,
+  "last_updated_iso": "2026-07-25T15:12:12Z",
+  "total_records": 3,
+  "records": [
+    {
+      "id": "45f2607122465ec6",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities**\n\nOpenAI has launched GPT-5, featuring unprecedented reasoning abilities, multimodal understanding, and a 10x improvement in factual accuracy over previous models. Early benchmarks show it outperforms competitors on complex math and coding tasks, while being more cost-efficient per token. The API pricing remains competitive.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/gpt5",
+      "status": "published",
+      "source_item_title": "OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities",
+      "source_item_url": "https://example.com/gpt5",
+      "source_item_category": "ai",
+      "metadata": {
+        "char_count": 533,
+        "word_count": 69,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1784992332.247521,
+      "updated_at": 1784992332.248887,
+      "published_at": 1784992332.248887,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "97e3db5f91e4faed",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Startup Raises M Series C to Build AI-Powered Developer Tools**\n\nA stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language models. They report 50% reduction in development cycles for early customers.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/devtools",
+      "status": "draft",
+      "source_item_title": "Startup Raises M Series C to Build AI-Powered Developer Tools",
+      "source_item_url": "https://example.com/devtools",
+      "source_item_category": "business",
+      "metadata": {
+        "char_count": 486,
+        "word_count": 71,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1784992332.247523,
+      "updated_at": 1784992332.247523,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": ""
+    },
+    {
+      "id": "f0d01c89146aa3f7",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**The Rise of AI Agents: How Autonomous Systems Are Changing SaaS**\n\nAI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human intervention. Industry analysts predict AI agents will be integrated into 80% of SaaS products by 2028.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/ai-agents",
+      "status": "draft",
+      "source_item_title": "The Rise of AI Agents: How Autonomous Systems Are Changing SaaS",
+      "source_item_url": "https://example.com/ai-agents",
+      "source_item_category": "tech",
+      "metadata": {
+        "char_count": 511,
+        "word_count": 72,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1784992332.2475252,
+      "updated_at": 1784992332.2475252,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": ""
+    }
+  ]
+}
