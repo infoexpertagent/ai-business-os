@@ -1,0 +1,111 @@
+# Research Sources Configuration
+# Customize this file to control which sources the Research Engine fetches and scores.
+
+# ── RSS Feeds ────────────────────────────────────────────────────────────────
+# Add or remove RSS feed URLs. The fetcher pulls the top N items from each.
+rss_feeds:
+  # Tech & AI News
+  - url: https://feeds.feedburner.com/TechCrunch/
+    category: tech
+    max_items: 10
+  - url: https://www.theverge.com/rss/index.xml
+    category: tech
+    max_items: 10
+  - url: https://www.wired.com/feed/rss
+    category: tech
+    max_items: 10
+  - url: https://feeds.arstechnica.com/arstechnica/index
+    category: tech
+    max_items: 10
+  - url: https://hnrss.org/frontpage
+    category: tech
+    max_items: 15
+
+  # Business & Startups
+  - url: https://feeds.feedburner.com/entrepreneur/latest
+    category: business
+    max_items: 10
+  - url: https://www.fastcompany.com/.rss/full
+    category: business
+    max_items: 10
+
+  # AI / Machine Learning
+  - url: https://news.google.com/rss/search?q=artificial+intelligence+startup&hl=en-US&gl=US&ceid=US:en
+    category: ai
+    max_items: 10
+  - url: https://www.reddit.com/r/MachineLearning/.rss
+    category: ai
+    max_items: 15
+
+# ── Subreddits ────────────────────────────────────────────────────────────────
+# Public subreddits fetched via the JSON API (no auth required for top/hot).
+subreddits:
+  - name: artificial
+    category: ai
+    post_limit: 15
+  - name: startups
+    category: business
+    post_limit: 15
+  - name: technology
+    category: tech
+    post_limit: 15
+  - name: MachineLearning
+    category: ai
+    post_limit: 10
+  - name: sideproject
+    category: business
+    post_limit: 10
+  - name: entrepreneur
+    category: business
+    post_limit: 10
+  - name: SaaS
+    category: business
+    post_limit: 10
+
+# ── Keyword Triggers ──────────────────────────────────────────────────────────
+# Items matching these keywords get a relevance score bonus.
+# Categories help group related terms.
+keyword_triggers:
+  high_priority:
+    - "artificial intelligence"
+    - "machine learning"
+    - "LLM"
+    - "GPT"
+    - "fundraising"
+    - "acquisition"
+    - "IPO"
+    - "regulation"
+    - "breakthrough"
+
+  medium_priority:
+    - "startup"
+    - "SaaS"
+    - "venture capital"
+    - "series [a-z]"
+    - "valuation"
+    - "growth"
+    - "revenue"
+    - "automation"
+    - "cloud"
+    - "API"
+    - "open source"
+
+  low_priority:
+    - "product launch"
+    - "partnership"
+    - "expansion"
+    - "hiring"
+    - "remote work"
+    - "pivot"
+    - "rebrand"
+    - "patent"
+
+# ── Scoring Weights ───────────────────────────────────────────────────────────
+# Composite score = (relevance * relevance_weight) + (virality * virality_weight)
+#                    + (authority * authority_weight)
+scoring:
+  relevance_weight: 0.40
+  virality_weight: 0.30
+  authority_weight: 0.30
+  min_score_to_queue: 0.50
+  max_items_per_run: 20

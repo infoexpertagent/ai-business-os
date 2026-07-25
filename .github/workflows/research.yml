@@ -1,0 +1,64 @@
+name: Research Engine — Daily Fetch & Score
+
+"on":
+  schedule:
+    # Run every day at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: 'Dry run (log only, no Telegram)'
+        required: false
+        default: false
+        type: boolean
+      log-level:
+        description: 'Log level'
+        required: true
+        default: 'info'
+        type: choice
+        options:
+          - debug
+          - info
+          - warning
+          - error
+
+env:
+  PYTHON_VERSION: '3.9'
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v4
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run research pipeline
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LOG_LEVEL: ${{ inputs.log-level || 'info' }}
+        run: |
+          if [ "${{ inputs.dry-run }}" = "true" ]; then
+            python -m apps.research.main --dry-run
+          else
+            python -m apps.research.main
+          fi
+
+      - name: Upload content queue as artifact
+        uses: actions/upload-artifact@v3
+        with:
+          name: content-queue
+          path: data/content_queue.json
+          retention-days: 7

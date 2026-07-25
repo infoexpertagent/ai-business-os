@@ -15,6 +15,9 @@ def setup_logger(name: str = "ai_business_os", level: str = "INFO"):
     # Remove default logger
     logger.remove()
 
+    # Convert level to uppercase for loguru compatibility
+    level = level.upper()
+
     # Add console logger with custom format
     logger.add(
         sys.stdout,

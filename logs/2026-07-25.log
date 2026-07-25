@@ -1,0 +1,22 @@
+2026-07-25 18:23:48 | INFO     | __main__:<module>:10 - Health check started
+2026-07-25 18:23:48 | INFO     | __main__:<module>:15 - Telegram import successful
+2026-07-25 18:23:48 | ERROR    | __main__:<module>:23 - OpenAI import failed: cannot import name 'is_union' from 'pydantic.typing' (/Users/syedsammar/Library/Python/3.9/lib/python/site-packages/pydantic/typing.py)
+2026-07-25 18:23:48 | ERROR    | __main__:<module>:29 - Tweepy import failed: No module named 'tweepy'
+2026-07-25 18:23:48 | INFO     | __main__:<module>:31 - Health check completed
+2026-07-25 18:24:05 | INFO     | __main__:<module>:7 - Testing required packages...
+2026-07-25 18:24:05 | INFO     | __main__:<module>:22 - telegram import successful
+2026-07-25 18:24:05 | INFO     | __main__:<module>:22 - requests import successful
+2026-07-25 18:24:07 | INFO     | __main__:<module>:22 - pyyaml import successful
+2026-07-25 18:24:07 | INFO     | __main__:<module>:22 - python-dotenv import successful
+2026-07-25 18:24:07 | INFO     | __main__:<module>:22 - pydantic import successful
+2026-07-25 18:24:07 | INFO     | __main__:<module>:22 - loguru import successful
+2026-07-25 18:24:07 | INFO     | __main__:<module>:27 - All required packages installed successfully
+2026-07-25 18:28:02 | INFO     | __main__:<module>:10 - Health check started
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - telegram import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - requests import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - pyyaml import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - python-dotenv import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - pydantic import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - loguru import successful
+2026-07-25 18:28:02 | INFO     | __main__:<module>:32 - All required packages installed successfully
+2026-07-25 18:28:02 | INFO     | __main__:<module>:36 - Health check completed
