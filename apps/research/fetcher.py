@@ -10,6 +10,8 @@ Supported sources:
 import asyncio
 import time
 from dataclasses import dataclass, field, asdict
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from typing import List, Optional
 from xml.etree import ElementTree
 
@@ -19,6 +21,64 @@ import yaml
 from apps.shared.logger import app_logger
 
 logger = app_logger.bind(module="research.fetcher")
+
+# Minimum publication date: items older than this are discarded as stale.
+# Real-time tech developments should reflect 2025+ content.
+MIN_PUB_DATE = datetime(2025, 1, 1, tzinfo=timezone.utc)
+
+
+# ── Freshness Filter ────────────────────────────────────────────────────────────
+
+
+def _is_fresh(item: ResearchItem) -> bool:
+    """
+    Check whether a ResearchItem was published after MIN_PUB_DATE.
+
+    Handles multiple date formats:
+      - Unix timestamps (used by Reddit JSON endpoints).
+      - RFC 2822 strings (most RSS feeds).
+      - ISO 8601 strings (some RSS / Atom feeds).
+
+    Items with no parseable date are *kept* (fail open) rather than silently
+    discarded, so a temporary date-parsing issue never drops legitimate items.
+    """
+    if not item.published:
+        return True  # no date metadata — keep the item
+
+    dt = None
+
+    if item.source.startswith("reddit:"):
+        # Reddit JSON uses Unix timestamps
+        try:
+            ts = float(item.published)
+            dt = datetime.fromtimestamp(ts, tz=timezone.utc)
+        except (ValueError, OSError):
+            pass
+
+    # Try RFC 2822 (most RSS feeds)
+    if dt is None:
+        try:
+            dt = parsedate_to_datetime(item.published)
+        except (ValueError, TypeError):
+            pass
+
+    # Try ISO 8601
+    if dt is None:
+        try:
+            dt = datetime.fromisoformat(
+                item.published.replace("Z", "+00:00")
+            )
+        except (ValueError, AttributeError):
+            pass
+
+    if dt is None:
+        return True  # can't parse — keep the item
+
+    # Ensure timezone-aware for fair comparison
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+
+    return dt >= MIN_PUB_DATE
 
 # ── Data structures ───────────────────────────────────────────────────────────
 
@@ -178,7 +238,12 @@ def fetch_subreddit_hot(subreddit: str, category: str, limit: int = 15) -> List[
 
 
 async def fetch_all(cfg: dict) -> List[ResearchItem]:
-    """Fetch items from all configured sources and return a flat list."""
+    """Fetch items from all configured sources and return a flat list.
+
+    Applies a freshness filter (:func:`_is_fresh`) to discard items published
+    before ``MIN_PUB_DATE`` so that top research items reflect real-time tech
+    developments rather than archived articles.
+    """
     all_items: List[ResearchItem] = []
     logger.info("Starting fetch from all sources…")
 
@@ -188,7 +253,15 @@ async def fetch_all(cfg: dict) -> List[ResearchItem]:
         category = feed_cfg.get("category", "general")
         max_items = feed_cfg.get("max_items", 10)
         items = await asyncio.to_thread(fetch_rss_feed, url, category, max_items)
-        all_items.extend(items)
+        # Freshness filter
+        fresh = [it for it in items if _is_fresh(it)]
+        stale = len(items) - len(fresh)
+        if stale:
+            logger.info(
+                f"Filtered out {stale} stale item(s) from RSS feed {url} "
+                f"(published before {MIN_PUB_DATE.date()})"
+            )
+        all_items.extend(fresh)
 
     # 2. Subreddits
     for sub_cfg in cfg.get("subreddits", []):
@@ -196,9 +269,20 @@ async def fetch_all(cfg: dict) -> List[ResearchItem]:
         category = sub_cfg.get("category", "general")
         limit = sub_cfg.get("post_limit", 15)
         items = await asyncio.to_thread(fetch_subreddit_hot, name, category, limit)
-        all_items.extend(items)
+        # Freshness filter
+        fresh = [it for it in items if _is_fresh(it)]
+        stale = len(items) - len(fresh)
+        if stale:
+            logger.info(
+                f"Filtered out {stale} stale item(s) from r/{name} "
+                f"(published before {MIN_PUB_DATE.date()})"
+            )
+        all_items.extend(fresh)
 
-    logger.info(f"Fetched {len(all_items)} total items from all sources")
+    logger.info(
+        f"Fetched {len(all_items)} total items from all sources "
+        f"(after freshness filtering)"
+    )
     return all_items
 
 

@@ -605,8 +605,11 @@ _STATUS_EMOJI = {
 def _build_approval_preview(record) -> str:
     """Build an HTML-formatted content preview for Telegram approval cards."""
     body = record.post_body
-    truncated = len(body) > 300
-    display = body[:300] + "…" if truncated else body
+    # Telegram supports up to ~4096 chars per message; reserve ~500 for the
+    # surrounding metadata so we can safely show the full body in most cases.
+    MAX_BODY_DISPLAY = 3500
+    truncated = len(body) > MAX_BODY_DISPLAY
+    display = body[:MAX_BODY_DISPLAY] + "…" if truncated else body
 
     emoji = _STATUS_EMOJI.get(record.status, "📌")
     label = record.status.replace("_", " ").title()
@@ -621,7 +624,10 @@ def _build_approval_preview(record) -> str:
         f"<code>{display}</code>",
     ]
     if truncated:
-        lines.append("<i>… (content truncated)</i>")
+        lines.append(
+            "<i>… (content exceeds Telegram display limit — "
+            "view full record in the content calendar)</i>"
+        )
 
     return "\n".join(lines)
 

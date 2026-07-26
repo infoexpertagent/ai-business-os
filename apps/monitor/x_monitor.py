@@ -28,6 +28,19 @@ logger = app_logger.bind(module="monitor.x_monitor")
 # ── Constants ─────────────────────────────────────────────────────────────────
 
 DEFAULT_TWEET_LIMIT = 20
+
+# Nitter instances for RSS-based tweet fetching (used when X API credentials
+# are absent or the API call fails).  Multiple instances are tried in order
+# because some Nitter instances may be rate-limited or down.
+_NITTER_INSTANCES = [
+    "https://nitter.net",
+    "https://nitter.skep.one",
+    "https://nitter.litter.tf",
+    "https://nitter.rawbit.ninja",
+    "https://nitter.privacydev.net",
+    "https://nitter.poast.org",
+]
+
 POSITIVE_WORDS = {
     "amazing", "excellent", "breakthrough", "thrilled", "excited", "proud",
     "incredible", "fantastic", "outstanding", "milestone", "growing", "growth",
@@ -385,6 +398,87 @@ def _demo_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
     return tweets
 
 
+# ── Nitter RSS Fetcher (public, no auth required) ───────────────────────────────
+
+
+def _nitter_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
+    """
+    Fetch recent tweets via Nitter RSS feeds (public, no authentication).
+
+    Tries multiple Nitter instances in order — the first one that returns
+    results wins.  If all instances fail the account is skipped gracefully.
+
+    Returns:
+        List of Tweet objects, or empty list if all instances failed.
+    """
+    import feedparser
+    from email.utils import parsedate_to_datetime
+
+    for instance in _NITTER_INSTANCES:
+        url = f"{instance}/{account.handle}/rss"
+        try:
+            parsed = feedparser.parse(url)
+            if parsed.bozo and not parsed.entries:
+                logger.debug(f"Nitter bozo feed for @{account.handle} on {instance}")
+                continue
+
+            tweets: List[Tweet] = []
+            for entry in parsed.entries[:limit]:
+                title = (getattr(entry, "title", "") or "").strip()
+                link = getattr(entry, "link", "") or ""
+                published = getattr(entry, "published", "") or ""
+
+                if not title:
+                    continue
+
+                # Extract tweet ID from the Nitter URL path
+                tweet_id = ""
+                if link:
+                    match = re.search(r"/status/(\d+)", link)
+                    if match:
+                        tweet_id = match.group(1)
+
+                # Parse the publication date (RFC 2822 in Nitter feeds)
+                created_at = ""
+                try:
+                    if published:
+                        dt = parsedate_to_datetime(published)
+                        created_at = dt.isoformat()
+                except Exception:
+                    created_at = published or ""
+
+                tweet = Tweet(
+                    id=tweet_id or f"nitter_{account.handle}_{int(time.time())}",
+                    account_handle=account.handle,
+                    account_name=account.name,
+                    account_category=account.category,
+                    text=title,
+                    created_at=created_at,
+                    url=link or (
+                        f"https://x.com/{account.handle}/status/{tweet_id}"
+                        if tweet_id else ""
+                    ),
+                )
+                tweet.sentiment = compute_sentiment(tweet.text)
+                tweet.topics = classify_topics(tweet.text)
+                tweet.engagement_score = compute_engagement_score(tweet)
+                tweets.append(tweet)
+
+            if tweets:
+                logger.info(
+                    f"Nitter: fetched {len(tweets)} tweets from @{account.handle} "
+                    f"via {instance}"
+                )
+                return tweets
+
+        except Exception as e:
+            logger.debug(f"Nitter fetch failed for @{account.handle} on {instance}: {e}")
+            continue
+
+    logger.warning(f"Nitter: all instances failed for @{account.handle}")
+    return []
+
+
 # ── Account Fetching ────────────────────────────────────────────────────────────
 
 
@@ -397,23 +491,37 @@ async def fetch_account_tweets(
     """
     Fetch recent tweets for a single monitored account.
 
+    Fetches in priority order:
+        1. Live X API (Tweepy) — when credentials are available.
+        2. Nitter RSS feeds — public, no authentication required.
+        3. Graceful skip — returns empty list if all methods fail.
+
     Args:
         account: The account config to fetch.
         limit: Max tweets to retrieve.
-        use_api: Whether to attempt API fetch (falls back to demo if False).
+        use_api: Whether to attempt API fetch (falls back to Nitter if False).
         client: Optional pre-initialised Tweepy client.
 
     Returns:
-        List of Tweet objects.
+        List of Tweet objects (empty if all fetch methods failed).
     """
+    # 1. Try live X API via Tweepy
     if use_api and client is not None:
         tweets = await asyncio.to_thread(_tweepy_fetch_tweets, client, account, limit)
         if tweets:
             return tweets
 
-    # Demo / fallback mode
-    tweets = await asyncio.to_thread(_demo_fetch_tweets, account, limit)
-    return tweets
+    # 2. Try Nitter RSS feeds (public, no auth)
+    tweets = await asyncio.to_thread(_nitter_fetch_tweets, account, limit)
+    if tweets:
+        return tweets
+
+    # 3. All methods failed — skip gracefully
+    logger.warning(
+        f"Skipping @{account.handle} — X API unavailable and Nitter RSS "
+        f"returned no results"
+    )
+    return []
 
 
 async def fetch_all_accounts(
@@ -423,7 +531,7 @@ async def fetch_all_accounts(
     """
     Fetch tweets from all monitored accounts.
 
-    Attempts live X API first; falls back to demo mode silently.
+    Attempts live X API first, then Nitter RSS; skips accounts that fail.
     """
     client = _init_tweepy_client()
     use_api = client is not None

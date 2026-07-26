@@ -52,9 +52,9 @@ logger = app_logger.bind(module="approval_bot")
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 ALLOWED_CHAT_IDS_ENV = os.getenv("TELEGRAM_APPROVAL_CHAT_IDS", "")
 
-# Callback data prefix format: "action:record_id"
-CB_APPROVE = "app"
-CB_REJECT = "rej"
+# Callback data prefix format: "action_record_id"  e.g. "approve_74aedbfc4ea6c2b8"
+CB_APPROVE = "approve"
+CB_REJECT = "reject"
 CB_REGENERATE = "rgn"
 CB_EDIT = "edt"
 
@@ -75,17 +75,17 @@ def parse_action(action: str) -> str:
 
 
 def callback_data(action_prefix: str, record_id: str) -> str:
-    """Build callback data string (kept short for Telegram's 64-byte limit)."""
-    return f"{action_prefix}:{record_id}"
+    """Build callback data string (underscore separator for 64-byte limit)."""
+    return f"{action_prefix}_{record_id}"
 
 
 def parse_callback_data(data: str) -> Tuple[str, str]:
     """
     Parse callback data into (action, record_id).
 
-    Format: "prefix:record_id"  e.g. "app:74aedbfc4ea6c2b8"
+    Format: ``"action_record_id"``  e.g. ``"approve_74aedbfc4ea6c2b8"``
     """
-    parts = data.split(":", 1)
+    parts = data.split("_", 1)
     if len(parts) != 2:
         return ("unknown", "")
     return (parse_action(parts[0]), parts[1])
@@ -114,8 +114,11 @@ def status_label(status: str) -> str:
 def build_content_preview(record: ContentRecord) -> str:
     """Build an HTML-formatted content preview for the approval message."""
     body = record.post_body
-    truncated = len(body) > 300
-    display = body[:300] + "…" if truncated else body
+    # Telegram supports up to ~4096 chars per message; reserve ~500 for the
+    # surrounding metadata so we can safely show the full body in most cases.
+    MAX_BODY_DISPLAY = 3500
+    truncated = len(body) > MAX_BODY_DISPLAY
+    display = body[:MAX_BODY_DISPLAY] + "…" if truncated else body
 
     lines = [
         f"<b>📄 Content for Review</b>",
@@ -128,7 +131,10 @@ def build_content_preview(record: ContentRecord) -> str:
     ]
 
     if truncated:
-        lines.append("<i>… (content truncated, view full record for complete text)</i>")
+        lines.append(
+            "<i>… (content exceeds Telegram display limit — "
+            "view full record in the content calendar)</i>"
+        )
 
     char_count = record.metadata.get("char_count", len(record.post_body))
     word_count = record.metadata.get("word_count", len(record.post_body.split()))

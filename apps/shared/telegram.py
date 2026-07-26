@@ -30,12 +30,12 @@ TELEGRAM_API_BASE = "https://api.telegram.org/bot{token}/{method}"
 
 def _approve_callback(record_id: str) -> str:
     """Return callback data for the Approve button on an approval card."""
-    return f"app:{record_id}"
+    return f"approve_{record_id}"
 
 
 def _reject_callback(record_id: str) -> str:
     """Return callback data for the Reject button on an approval card."""
-    return f"rej:{record_id}"
+    return f"reject_{record_id}"
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
