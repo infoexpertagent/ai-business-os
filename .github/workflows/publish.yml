@@ -62,6 +62,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           LOG_LEVEL: ${{ inputs.log-level || 'info' }}
+          PYTHONPATH: .
         run: |
           if [ "${{ inputs.dry-run }}" = "true" ]; then
             python -m apps.publisher.main --dry-run
@@ -72,14 +73,14 @@ jobs:
           fi
 
       - name: Upload publish history as artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: publish-history
           path: data/publish_history.json
           retention-days: 30
 
       - name: Upload content calendar as artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: content-calendar
           path: data/content_calendar.json
