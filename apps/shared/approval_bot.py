@@ -93,9 +93,10 @@ def parse_callback_data(data: str) -> Tuple[str, str]:
 
 def status_emoji(status: str) -> str:
     return {
-        "draft": "📝",
-        "pending_approval": "⏳",
-        "queued_for_posting": "✅",
+        "research_found": "🔍",
+        "draft_generated": "📝",
+        "awaiting_approval": "⏳",
+        "approved": "✅",
         "rejected": "❌",
         "published": "🚀",
         "scheduled": "📅",
@@ -194,11 +195,11 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await query.edit_message_text(f"⚠️ Content record `{record_id[:8]}…` not found.")
         return
 
-    # ── Approve ─────────────────────────────────────────────────────────
+    # ── Approve → transitions to 'approved', ready for publishing ───────
     if action == "approve":
-        result = transition_status(record_id, "queued_for_posting", note="Approved via Telegram")
+        result = transition_status(record_id, "approved", note="Approved via Telegram")
         if result:
-            await _update_message_after_action(query, result, "✅ Approved — queued for posting")
+            await _update_message_after_action(query, result, "✅ Approved — Status: Approved")
         else:
             await query.edit_message_text(
                 f"⚠️ Could not approve. Current status: {record.status}"
@@ -270,13 +271,13 @@ async def _handle_regenerate(query, context, record: ContentRecord):
     # Archive old record
     transition_status(record.id, "archived", note="Replaced by regeneration")
 
-    # Add new draft to calendar as pending_approval
+    # Add new draft to calendar as awaiting_approval
     from apps.content.queue_manager import add_drafts
     added = add_drafts([new_draft])
     if added:
         new_record = added[0]
-        # Move to pending_approval immediately
-        transition_status(new_record.id, "pending_approval", note="Regenerated via Telegram")
+        # Move to awaiting_approval immediately
+        transition_status(new_record.id, "awaiting_approval", note="Regenerated via Telegram")
         new_record = get_record_by_id(new_record.id)
 
         # Send the new version
@@ -338,7 +339,7 @@ async def handle_edit_reply(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         text=(
             f"✅ <b>Content updated!</b>\n\n"
-            f"Status reset to {status_emoji('draft')} Draft for re-review.\n"
+            f"Status reset to {status_emoji('draft_generated')} Draft Generated for re-review.\n"
             f"{preview}"
         ),
         parse_mode="HTML",
@@ -452,11 +453,11 @@ async def dispatch_pending_for_approval(
     app: Optional[Application] = None,
 ) -> int:
     """
-    Send all draft + pending_approval content items as approval messages with inline buttons.
+    Send all draft_generated + awaiting_approval content items as approval messages
+    with inline buttons.
 
-    Queries for BOTH ``draft`` and ``pending_approval`` statuses so that
-    pre-existing drafts (e.g. items reset to draft after an edit) are not
-    silently skipped.
+    Queries for BOTH ``draft_generated`` and ``awaiting_approval`` statuses so that
+    pre-existing drafts (e.g. items reset after an edit) are not silently skipped.
 
     Args:
         chat_id: Target Telegram chat ID (uses env var TELEGRAM_CHAT_ID if None).
@@ -566,7 +567,7 @@ def parse_args():
     parser.add_argument(
         "--send-pending",
         action="store_true",
-        help="Send all pending_approval items as approval messages and exit",
+        help="Send all awaiting_approval items as approval messages and exit",
     )
     parser.add_argument(
         "--chat-id",

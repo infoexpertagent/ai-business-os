@@ -3,20 +3,20 @@
 Publisher Agent — Automated Publishing Layer.
 
 Master runner that:
-    1. Checks the content calendar for items with status 'queued_for_posting'.
+    1. Checks the content calendar for items with status 'approved'.
     2. Validates against the deduplication engine (no double-posting).
     3. Routes to the correct platform publisher (X or Reddit).
     4. Transitions successfully posted items to 'published'.
     5. Logs failures for manual review.
 
 Environment Overrides (take precedence over CLI flags):
-    FORCE_PUBLISH=true        Auto-approve all pending/draft content and publish it.
+    FORCE_PUBLISH=true        Auto-approve all awaiting/draft content and publish it.
     SKIP_DEDUPLICATION=true   Skip the deduplication check entirely.
     DRY_RUN=false             Explicitly force real publishing (negates --dry-run).
     LOG_LEVEL=debug           Enable verbose checkpoint logging.
 
 Usage:
-    python -m apps.publisher.main                       # publish all queued items
+    python -m apps.publisher.main                       # publish all approved items
     python -m apps.publisher.main --dry-run             # simulate, no actual API calls
     python -m apps.publisher.main --force               # skip deduplication
     python -m apps.publisher.main --record-id RECORD_ID # publish one specific item
@@ -126,7 +126,7 @@ def log_checkpoint(stage: str, message: str, detail: str = ""):
 
 def auto_approve_all() -> int:
     """
-    Transition ALL draft + pending_approval items to queued_for_posting.
+    Transition ALL draft_generated + awaiting_approval items to approved.
 
     Called when FORCE_PUBLISH=true, bypassing the Telegram approval waiting loop
     so that manually triggered runs publish immediately.
@@ -136,12 +136,12 @@ def auto_approve_all() -> int:
     """
     log_checkpoint("telegram", "FORCE_PUBLISH enabled — auto-approving all content")
     count = 0
-    for status in ("pending_approval", "draft"):
+    for status in ("awaiting_approval", "draft_generated"):
         records = get_records(status=status)
         for record in records:
             result = transition_status(
                 record.id,
-                "queued_for_posting",
+                "approved",
                 note="Force-approved via FORCE_PUBLISH env var",
             )
             if result is not None:
@@ -163,7 +163,7 @@ def auto_generate_and_queue() -> int:
     This is the on-the-fly LLM generation path used when FORCE_PUBLISH is set
     and there are no pending or draft items. It loads unpublished research items,
     generates platform-optimised content, and transitions it straight to
-    queued_for_posting.
+    approved.
 
     Returns:
         Number of items generated and queued.
@@ -221,10 +221,10 @@ def auto_generate_and_queue() -> int:
 
     approved = 0
     for record in added:
-        # Skip straight to queued_for_posting (bypass approval loop)
+        # Skip straight to approved (bypass approval loop)
         result = transition_status(
             record.id,
-            "queued_for_posting",
+            "approved",
             note="Auto-generated and approved via FORCE_PUBLISH",
         )
         if result is not None:
@@ -478,7 +478,7 @@ def publish_queued(
     platform_filter: Optional[str] = None,
 ) -> List[dict]:
     """
-    Publish all items currently queued for posting.
+    Publish all items currently approved for posting (status = approved).
 
     Args:
         dry_run: Simulate without API calls.
@@ -490,23 +490,23 @@ def publish_queued(
         List of result dicts.
     """
     log_checkpoint("fetch",
-                   "Fetching queued content from calendar",
+                   "Fetching approved content from calendar",
                    detail=f"max_items={max_items}, "
                           f"dry_run={dry_run}, "
                           f"force={force}, "
                           f"platform_filter={platform_filter or 'all'}")
 
-    # Fetch records with status 'queued_for_posting'
-    records = get_records(status="queued_for_posting", limit=max_items)
+    # Only process records with status 'approved' (ready to publish)
+    records = get_records(status="approved", limit=max_items)
 
     if platform_filter:
         records = [r for r in records if r.target_platform == platform_filter]
 
     if not records:
-        logger.info("No items queued for posting")
+        logger.info("No items approved for posting")
         return []
 
-    logger.info(f"Found {len(records)} items queued for posting")
+    logger.info(f"Found {len(records)} items approved for posting")
     if VERBOSE:
         for r in records:
             logger.info(f"  Queued: [{r.content_type}] -> {r.target_platform}: "
@@ -591,9 +591,10 @@ def build_publish_summary(results: List[dict]) -> str:
 
 
 _STATUS_EMOJI = {
-    "draft": "📝",
-    "pending_approval": "⏳",
-    "queued_for_posting": "✅",
+    "research_found": "🔍",
+    "draft_generated": "📝",
+    "awaiting_approval": "⏳",
+    "approved": "✅",
     "rejected": "❌",
     "published": "🚀",
     "scheduled": "📅",
@@ -627,14 +628,13 @@ def _build_approval_preview(record) -> str:
 
 def send_approval_notifications(max_items: int = 10) -> int:
     """
-    Send Telegram approval cards for all draft + pending_approval items.
+    Send Telegram approval cards for all draft_generated + awaiting_approval items.
 
     Called when AUTO_APPROVE is False, so that operators can review and
     approve content via Telegram inline buttons before it gets published.
 
     Fixes the "silent exit" problem: if the queue contains valid drafts,
-    approval cards are dispatched *before* the publishing pipeline runs,
-    preventing a premature "No items were queued" exit.
+    approval cards are dispatched *before* the publishing pipeline runs.
 
     Returns:
         Number of approval cards successfully sent.
@@ -644,12 +644,12 @@ def send_approval_notifications(max_items: int = 10) -> int:
 
     pending = get_pending_and_draft(limit=max_items)
     if not pending:
-        logger.info("No draft or pending_approval items to send for approval")
+        logger.info("No draft_generated or awaiting_approval items to send for approval")
         return 0
 
     log_checkpoint(
         "telegram",
-        f"Found {len(pending)} draft/pending items — sending approval cards",
+        f"Found {len(pending)} draft/awaiting items — sending approval cards",
         detail="AUTO_APPROVE=False, sending cards for operator review",
     )
 
@@ -826,7 +826,7 @@ async def main():
         flag = "FORCE_PUBLISH" if FORCE_PUBLISH else "AUTO_APPROVE"
         log_checkpoint("telegram",
                        f"{flag}=true detected — bypassing approval loop",
-                       detail="All draft + pending_approval items will be auto-approved")
+                       detail="All draft_generated + awaiting_approval items will be auto-approved")
 
         count = auto_approve_all()
 
@@ -852,10 +852,9 @@ async def main():
             logger.warning("No content was generated")
             return
 
-    # ── Send approval cards for pending/draft items (when not auto-approving) ──
+    # ── Send approval cards for awaiting_approval/draft_generated items ──
     # This ensures drafts are surfaced for operator review BEFORE the publishing
-    # pipeline runs, preventing a premature "No items were queued" exit when
-    # there are actually valid drafts waiting for approval.
+    # pipeline runs, preventing a premature exit when there are valid drafts.
     if not FORCE_PUBLISH and not AUTO_APPROVE:
         approval_sent = send_approval_notifications(max_items=args.max)
         if approval_sent > 0:

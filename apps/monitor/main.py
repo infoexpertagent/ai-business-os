@@ -163,11 +163,28 @@ def parse_args():
         action="store_true",
         help="Log actions without writing files or sending messages",
     )
+    parser.add_argument(
+        "--fast-mode",
+        action="store_true",
+        help="Run fast monitor cycle (every 15 min): AI relevance scoring + urgent Telegram dispatch",
+    )
     return parser.parse_args()
 
 
 async def main():
     args = parse_args()
+
+    if args.fast_mode:
+        from apps.monitor.fast_monitor import run_fast_monitor
+
+        logger.info("Starting fast-mode monitor cycle")
+        stats = await run_fast_monitor(
+            enable_telegram=not args.no_telegram,
+            dry_run=args.dry_run,
+        )
+        logger.info(f"Fast-mode cycle finished: {stats}")
+        return
+
     agent = MonitorAgent(
         enable_telegram=not args.no_telegram,
         dry_run=args.dry_run,

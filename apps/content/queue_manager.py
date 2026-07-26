@@ -2,7 +2,9 @@
 """
 Content Queue Manager — Handles the content lifecycle:
 
-    Draft → Pending Approval → Queued for Posting → Published
+    research_found → draft_generated → awaiting_approval → approved → published
+                                                            ↘ scheduled ↗
+                                                            → rejected
 
 Supports:
     - Adding new drafts from the content generator
@@ -31,12 +33,13 @@ logger = app_logger.bind(module="content.queue_manager")
 CALENDAR_FILE = "data/content_calendar.json"
 
 VALID_TRANSITIONS = {
-    "draft": ["pending_approval", "archived"],
-    "pending_approval": ["queued_for_posting", "draft", "rejected", "archived"],
-    "queued_for_posting": ["published", "pending_approval", "archived"],
-    "scheduled": ["published", "pending_approval", "archived"],
+    "research_found": ["draft_generated", "archived"],
+    "draft_generated": ["awaiting_approval", "archived"],
+    "awaiting_approval": ["approved", "draft_generated", "rejected", "archived"],
+    "approved": ["published", "scheduled", "archived"],
+    "scheduled": ["published", "awaiting_approval", "archived"],
     "published": ["archived"],
-    "rejected": ["draft", "pending_approval", "archived"],
+    "rejected": ["draft_generated", "archived"],
     "archived": [],
 }
 
@@ -54,7 +57,7 @@ class ContentRecord:
     content_type: str          # "x_tweet" | "x_thread" | "reddit_post"
     target_platform: str       # "x" | "reddit"
     post_body: str
-    status: str = "draft"
+    status: str = "draft_generated"
     source_item_title: str = ""
     source_item_url: str = ""
     source_item_category: str = ""
@@ -97,13 +100,13 @@ class ContentRecord:
 
     @staticmethod
     def from_draft(draft: ContentDraft) -> "ContentRecord":
-        """Create a ContentRecord from a ContentDraft (status: draft)."""
+        """Create a ContentRecord from a ContentDraft (status: draft_generated)."""
         return ContentRecord(
             id=draft.id,
             content_type=draft.content_type,
             target_platform=draft.target_platform,
             post_body=draft.post_body,
-            status="draft",
+            status="draft_generated",
             source_item_title=draft.source_item_title,
             source_item_url=draft.source_item_url,
             source_item_category=draft.source_item_category,
@@ -117,12 +120,27 @@ class ContentRecord:
 
 
 def load_calendar(path: str = CALENDAR_FILE) -> dict:
-    """Load the content calendar from disk."""
+    """Load the content calendar from disk, migrating legacy status names."""
     if not os.path.isfile(path):
         return {"records": [], "last_updated": 0}
     try:
         with open(path, "r") as f:
-            return json.load(f)
+            data = json.load(f)
+        # Migrate legacy status names to the new standard lifecycle
+        legacy_map = {
+            "draft": "draft_generated",
+            "pending_approval": "awaiting_approval",
+            "queued_for_posting": "approved",
+        }
+        migrated = 0
+        for record in data.get("records", []):
+            old_status = record.get("status", "")
+            if old_status in legacy_map:
+                record["status"] = legacy_map[old_status]
+                migrated += 1
+        if migrated:
+            logger.info(f"Migrated {migrated} record(s) from legacy status names")
+        return data
     except (json.JSONDecodeError, FileNotFoundError):
         logger.warning(f"Corrupt calendar file {path}, resetting")
         return {"records": [], "last_updated": 0}
@@ -243,7 +261,8 @@ def transition_status(
     Transition a content record's status through the lifecycle.
 
     Valid flow:
-        draft → pending_approval → queued_for_posting → published
+        research_found → draft_generated → awaiting_approval → approved → published
+                                                               → scheduled ↗
 
     Args:
         record_id: The content record ID.
@@ -323,13 +342,13 @@ def get_records(
 
 
 def get_pending_approval() -> List[ContentRecord]:
-    """Get all items awaiting approval (status = pending_approval)."""
-    return get_records(status="pending_approval")
+    """Get all items awaiting approval (status = awaiting_approval)."""
+    return get_records(status="awaiting_approval")
 
 
 def get_pending_and_draft(limit: int = 50) -> List[ContentRecord]:
     """
-    Get all items with status 'draft' or 'pending_approval'.
+    Get all items with status 'draft_generated' or 'awaiting_approval'.
 
     This is the comprehensive query used by the approval dispatch to
     catch both pre-existing draft items and items explicitly awaiting
@@ -339,11 +358,11 @@ def get_pending_and_draft(limit: int = 50) -> List[ContentRecord]:
         limit: Max items to return.
 
     Returns:
-        List of ContentRecords with status draft or pending_approval.
+        List of ContentRecords with status draft_generated or awaiting_approval.
     """
     calendar = load_calendar()
     records = [ContentRecord(**r) for r in calendar["records"]]
-    records = [r for r in records if r.status in ("draft", "pending_approval")]
+    records = [r for r in records if r.status in ("draft_generated", "awaiting_approval")]
     records.sort(key=lambda r: r.created_at, reverse=True)
     return records[:limit]
 
@@ -415,9 +434,9 @@ def update_record_body(record_id: str, new_body: str) -> Optional[ContentRecord]
     target.metadata["char_count"] = len(new_body)
     target.metadata["word_count"] = len(new_body.split())
 
-    # Reset to draft so it goes through review again
-    if target.status in ("queued_for_posting", "rejected", "pending_approval"):
-        target.status = "draft"
+    # Reset to draft_generated so it goes through review again
+    if target.status in ("approved", "rejected", "awaiting_approval"):
+        target.status = "draft_generated"
 
     save_calendar(records)
     logger.info(f"Updated body for {record_id} ({len(old_body)} -> {len(new_body)} chars, reset to draft)")
@@ -453,8 +472,10 @@ if __name__ == "__main__":
         print(f"Records ({len(items)}):")
         for item in items[:10]:
             status_icon = {
-                "draft": "📝", "pending_approval": "⏳", "approved": "✅",
-                "scheduled": "📅", "published": "🚀", "archived": "🗄️",
+                "research_found": "🔍", "draft_generated": "📝",
+                "awaiting_approval": "⏳", "approved": "✅",
+                "scheduled": "📅", "published": "🚀", "rejected": "❌",
+                "archived": "🗄️",
             }.get(item.status, "📌")
             print(f"  {status_icon} [{item.status}] {item.content_type} → {item.target_platform}: {item.source_item_title[:50]}...")
 

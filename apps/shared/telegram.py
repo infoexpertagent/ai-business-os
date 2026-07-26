@@ -197,6 +197,94 @@ class TelegramNotifier:
               f"{record_id[:12]}…: {desc}")
         return False
 
+    # ── Urgent tweet-reply approval card (fast-monitor) ──────────────────────
+
+    def send_tweet_approval_card(self,
+                                  tweet_url: str,
+                                  tweet_text: str,
+                                  account_handle: str,
+                                  account_category: str,
+                                  proposed_reply: str,
+                                  pending_id: str) -> bool:
+        """
+        Send an urgent interactive approval card for a newly detected,
+        AI-scored relevant tweet.
+
+        The card includes the tweet link, the proposed AI reply, and an inline
+        [Approve & Post] button.  The callback data ``twt_app:{pending_id}``
+        can be consumed by the approval bot to actually post the reply to X.
+
+        Args:
+            tweet_url:         Direct URL to the tweet.
+            tweet_text:        The tweet body text (truncated to 200 chars
+                               inside the message).
+            account_handle:    X handle of the account that tweeted.
+            account_category:  e.g. "founder", "competitor", "investor".
+            proposed_reply:    The AI-generated reply text.
+            pending_id:        UUID referencing the pending reply record stored
+                               in the fast-monitor state file.
+
+        Returns:
+            True if Telegram confirmed delivery.
+        """
+        if not self.bot_token or not self.chat_id:
+            reason = ("TELEGRAM_BOT_TOKEN not set" if not self.bot_token
+                      else "TELEGRAM_CHAT_ID not set")
+            print(f"[TELEGRAM ERROR] {reason}")
+            return False
+
+        truncated_tweet = tweet_text[:200]
+        if len(tweet_text) > 200:
+            truncated_tweet += "…"
+
+        text = (
+            "<b>🚨 Urgent — Relevant Tweet Detected</b>\n\n"
+            f"<b>Account:</b> @{account_handle}\n"
+            f"<b>Category:</b> {account_category}\n\n"
+            "<b>📝 Tweet:</b>\n"
+            f"<i>{truncated_tweet}</i>\n\n"
+            f"🔗 <a href=\"{tweet_url}\">View on X</a>\n\n"
+            "<b>💬 Proposed AI Reply:</b>\n"
+            f"<code>{proposed_reply}</code>\n\n"
+            "⬇️ Approve to post this reply on X, or Skip to ignore."
+        )
+
+        keyboard = {
+            "inline_keyboard": [
+                [
+                    {
+                        "text": "✅ Approve & Post",
+                        "callback_data": f"twt_app:{pending_id}",
+                    },
+                    {
+                        "text": "❌ Skip",
+                        "callback_data": f"twt_skip:{pending_id}",
+                    },
+                ],
+            ],
+        }
+
+        payload: dict = {
+            "chat_id": self.chat_id,
+            "text": text,
+            "parse_mode": "HTML",
+            "reply_markup": keyboard,
+            "disable_web_page_preview": False,
+        }
+
+        result = self._api_request("sendMessage", payload)
+
+        if result.get("ok"):
+            print(f"[TELEGRAM] Tweet-approval card dispatched for "
+                  f"@{account_handle} (pending_id={pending_id[:12]}…)")
+            app_logger.info(f"Tweet-approval card sent for {pending_id[:12]}… "
+                            f"to {self.chat_id}")
+            return True
+
+        desc = result.get("description", "Unknown error")
+        print(f"[TELEGRAM ERROR] Tweet-approval card failed: {desc}")
+        return False
+
     # ── Convenience: send approval card for a single pending record ────────
 
     def send_pending_approval_card(self, record_id: str,
