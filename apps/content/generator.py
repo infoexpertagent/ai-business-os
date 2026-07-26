@@ -307,10 +307,49 @@ def generate_content(
     )
 
 
+def get_existing_source_urls() -> set:
+    """
+    Load all existing source_item_url values from content_calendar.json and content_drafts.json.
+
+    This is used to prevent duplicate content generation for the same source URL.
+    """
+    existing_urls: set = set()
+
+    # Check content calendar (canonical record store)
+    try:
+        from apps.content.queue_manager import CALENDAR_FILE
+        if os.path.isfile(CALENDAR_FILE):
+            with open(CALENDAR_FILE, "r") as f:
+                data = json.load(f)
+            for record in data.get("records", []):
+                url = record.get("source_item_url", "")
+                if url:
+                    existing_urls.add(url)
+    except Exception as e:
+        logger.warning(f"Failed to load calendar source URLs: {e}")
+
+    # Check content drafts (ephemeral draft store)
+    try:
+        if os.path.isfile(DRAFTS_FILE):
+            with open(DRAFTS_FILE, "r") as f:
+                data = json.load(f)
+            for draft in data.get("drafts", []):
+                url = draft.get("source_item_url", "")
+                if url:
+                    existing_urls.add(url)
+    except Exception as e:
+        logger.warning(f"Failed to load drafts source URLs: {e}")
+
+    if existing_urls:
+        logger.info(f"Loaded {len(existing_urls)} existing source URLs for dedup check")
+    return existing_urls
+
+
 def generate_batch(
     items: List[dict],
     content_types: Optional[List[str]] = None,
     max_drafts: int = 15,
+    skip_existing_source_urls: bool = True,
 ) -> List[ContentDraft]:
     """
     Generate content drafts from multiple research items.
@@ -319,6 +358,8 @@ def generate_batch(
         items: Research item dicts from the content queue.
         content_types: Allowed content types (None = all).
         max_drafts: Maximum total drafts to generate.
+        skip_existing_source_urls: If True, skip items whose source URL already
+            exists in the content calendar or drafts store (prevents duplicates).
 
     Returns:
         List of ContentDraft objects.
@@ -328,8 +369,32 @@ def generate_batch(
     if content_types is None:
         content_types = list(CONTENT_TYPE_MAP.keys())
 
+    # Pre-load existing source URLs to avoid generating duplicates
+    existing_urls = get_existing_source_urls() if skip_existing_source_urls else set()
+    # Also deduplicate within the same batch so two identical URLs in one run
+    # don't both generate content
+    batch_seen_urls: set = set()
+
     drafts: List[ContentDraft] = []
     for item in items:
+        item_url = item.get("url", "")
+
+        # Skip if source_item_url already exists in the content store
+        if skip_existing_source_urls and item_url and item_url in existing_urls:
+            logger.info(
+                f"Skipping '{item.get('title', '')[:50]}...' — "
+                f"source_item_url '{item_url}' already exists in content store"
+            )
+            continue
+
+        # Skip if we've already processed this URL within this batch
+        if skip_existing_source_urls and item_url and item_url in batch_seen_urls:
+            logger.info(
+                f"Skipping '{item.get('title', '')[:50]}...' — "
+                f"duplicate source_item_url within this batch"
+            )
+            continue
+
         # Select the best content type for each item
         ct = select_content_type(item)
         if ct not in content_types:
@@ -338,6 +403,8 @@ def generate_batch(
         draft = generate_content(item, content_type=ct, client=client, model=model)
         if draft:
             drafts.append(draft)
+            batch_seen_urls.add(item_url)
+            existing_urls.add(item_url)  # also prevent duplicates across items in the same batch
             logger.info(f"Generated {ct} from '{item.get('title', '')[:50]}...'")
 
         if len(drafts) >= max_drafts:

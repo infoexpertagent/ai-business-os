@@ -32,6 +32,7 @@ from apps.content.queue_manager import (
     transition_status,
     get_stats,
     get_pending_approval,
+    deduplicate_calendar_by_source_url,
 )
 from apps.shared.logger import app_logger
 from apps.shared.telegram import TelegramNotifier
@@ -146,6 +147,12 @@ class ContentAgent:
             Number of drafts generated.
         """
         logger.info(f"Starting {self.name} pipeline...")
+
+        # Step 0: Clean up any duplicate source URLs in the calendar
+        if not self.dry_run:
+            removed = deduplicate_calendar_by_source_url()
+            if removed > 0:
+                logger.info(f"Cleaned up {removed} duplicate records from calendar")
 
         # Step 1: Load research queue
         if not os.path.isfile(queue_path):

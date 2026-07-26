@@ -152,15 +152,28 @@ def save_calendar(records: List[ContentRecord], path: str = CALENDAR_FILE) -> in
 def add_drafts(drafts: List[ContentDraft]) -> List[ContentRecord]:
     """
     Add new content drafts to the calendar.
-    Deduplicates by ID to avoid re-adding existing drafts.
+    Deduplicates by ID and source_item_url to avoid re-adding existing content.
 
     Returns:
         List of newly added ContentRecords.
     """
     calendar = load_calendar()
     existing_ids = {r["id"] for r in calendar["records"]}
+    existing_urls = {r.get("source_item_url", "") for r in calendar["records"] if r.get("source_item_url")}
 
-    records = [ContentRecord.from_draft(d) for d in drafts if d.id not in existing_ids]
+    records = []
+    for d in drafts:
+        if d.id in existing_ids:
+            continue
+        if d.source_item_url and d.source_item_url in existing_urls:
+            logger.info(
+                f"Skipping draft '{d.source_item_title[:50]}...' — "
+                f"source_item_url '{d.source_item_url}' already in calendar"
+            )
+            continue
+        records.append(ContentRecord.from_draft(d))
+        existing_ids.add(d.id)
+        existing_urls.add(d.source_item_url)
 
     if records:
         calendar["records"].extend(r.to_dict() for r in records)
@@ -170,6 +183,54 @@ def add_drafts(drafts: List[ContentDraft]) -> List[ContentRecord]:
 
     logger.info(f"Added {len(records)} new drafts to calendar ({len(drafts) - len(records)} duplicates skipped)")
     return records
+
+
+def deduplicate_calendar_by_source_url(path: str = CALENDAR_FILE) -> int:
+    """
+    Find and remove duplicate records that share the same source_item_url.
+
+    For each group of records with the same source_item_url, only the most
+    recently created record is kept and older duplicates are removed.
+
+    Returns:
+        Number of duplicate records removed.
+    """
+    calendar = load_calendar(path)
+    records = [ContentRecord(**r) for r in calendar["records"]]
+
+    # Group by source_item_url (skip empty URLs)
+    url_groups: dict = {}
+    for r in records:
+        url = r.source_item_url
+        if url:
+            url_groups.setdefault(url, []).append(r)
+
+    # Collect IDs of duplicates to remove
+    to_remove: set = set()
+    for url, group in url_groups.items():
+        if len(group) > 1:
+            # Sort by created_at descending — keep the newest
+            group.sort(key=lambda r: r.created_at, reverse=True)
+            keeper = group[0]
+            for dup in group[1:]:
+                to_remove.add(dup.id)
+                logger.info(
+                    f"Duplicate found: '{dup.source_item_title[:50]}...' "
+                    f"(ID: {dup.id[:12]}..., URL: {url}) — "
+                    f"keeping ID: {keeper.id[:12]}... (created {keeper.created_at})"
+                )
+
+    if not to_remove:
+        logger.info("No duplicate source URLs found in calendar")
+        return 0
+
+    # Keep only records not in the removal set
+    cleaned = [r for r in records if r.id not in to_remove]
+    save_calendar(cleaned, path)
+
+    removed = len(records) - len(cleaned)
+    logger.info(f"Removed {removed} duplicate records from calendar (kept {len(cleaned)} unique)")
+    return removed
 
 
 def transition_status(
@@ -375,3 +436,7 @@ if __name__ == "__main__":
                 "scheduled": "📅", "published": "🚀", "archived": "🗄️",
             }.get(item.status, "📌")
             print(f"  {status_icon} [{item.status}] {item.content_type} → {item.target_platform}: {item.source_item_title[:50]}...")
+
+    elif action == "cleanup":
+        removed = deduplicate_calendar_by_source_url()
+        print(f"Cleanup complete. Removed {removed} duplicate records.")
