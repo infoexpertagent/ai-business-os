@@ -1,6 +1,6 @@
 {
-  "generated_at": 1785084738.267845,
-  "generated_at_iso": "2026-07-26T16:52:18Z",
+  "generated_at": 1785100651.9112713,
+  "generated_at_iso": "2026-07-26T21:17:31Z",
   "total_fetched": 82,
   "total_enqueued": 8,
   "items": [
@@ -20,7 +20,7 @@
         "authority": 0.9,
         "composite": 0.9
       },
-      "fetched_at": 1785084604.5458064
+      "fetched_at": 1785100517.294835
     },
     {
       "source": "rss:https://feeds.feedburner.com/TechCrunch/",
@@ -38,7 +38,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785084604.5458188
+      "fetched_at": 1785100517.2948477
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -56,7 +56,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785084609.6839263
+      "fetched_at": 1785100522.1859248
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -74,7 +74,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785084609.6839607
+      "fetched_at": 1785100522.1859581
     },
     {
       "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
@@ -92,7 +92,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785084605.019895
+      "fetched_at": 1785100517.7415009
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -110,7 +110,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785084609.6839087
+      "fetched_at": 1785100522.1859076
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -128,7 +128,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785084609.683935
+      "fetched_at": 1785100522.185933
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -146,7 +146,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785084609.6839943
+      "fetched_at": 1785100522.1859908
     }
   ]
 }

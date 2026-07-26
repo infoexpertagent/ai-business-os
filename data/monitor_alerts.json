@@ -1,107 +1,77 @@
 {
-  "generated_at": 1785084599.322949,
-  "generated_at_iso": "2026-07-26T16:49:59Z",
-  "total_alerts": 10,
+  "generated_at": 1785100514.8736115,
+  "generated_at_iso": "2026-07-26T21:15:14Z",
+  "total_alerts": 7,
   "alerts": [
     {
       "type": "strategic",
-      "priority": "high",
-      "account_handle": "StabilityAI",
-      "tweet_id": "1991176616551289182",
-      "tweet_url": "https://nitter.net/StabilityAI/status/1991176616551289182#m",
-      "headline": "🚨 Strategic signal from @StabilityAI",
-      "detail": "Matched keywords — strategic: partnership | product: ship, announce | sentiment: revenue",
-      "score": 8.0
-    },
-    {
-      "type": "strategic",
-      "priority": "high",
-      "account_handle": "paulg",
-      "tweet_id": "2080605663508439359",
-      "tweet_url": "https://nitter.net/dessaigne/status/2080605663508439359#m",
-      "headline": "🚨 Strategic signal from @paulg",
-      "detail": "Matched keywords — strategic: fundraising | product: api",
-      "score": 5.0
-    },
-    {
-      "type": "strategic",
-      "priority": "high",
-      "account_handle": "StabilityAI",
-      "tweet_id": "2077109035531149728",
-      "tweet_url": "https://nitter.net/StabilityAI/status/2077109035531149728#m",
-      "headline": "🚨 Strategic signal from @StabilityAI",
-      "detail": "Matched keywords — strategic: partnership | product: ship",
-      "score": 5.0
-    },
-    {
-      "type": "strategic",
-      "priority": "high",
-      "account_handle": "MistralAI",
-      "tweet_id": "2079598447234064801",
-      "tweet_url": "https://nitter.net/MistralAI/status/2079598447234064801#m",
-      "headline": "🚨 Strategic signal from @MistralAI",
-      "detail": "Matched keywords — strategic: partnership | product: ship",
-      "score": 5.0
-    },
-    {
-      "type": "strategic",
-      "priority": "high",
-      "account_handle": "openai",
-      "tweet_id": "2077807977193714080",
-      "tweet_url": "https://nitter.net/OpenAI/status/2077807977193714080#m",
-      "headline": "🚨 Strategic signal from @openai",
-      "detail": "Matched keywords — strategic: collaboration",
-      "score": 3.0
-    },
-    {
-      "type": "strategic",
-      "priority": "high",
-      "account_handle": "MistralAI",
-      "tweet_id": "2075131809638088865",
-      "tweet_url": "https://nitter.net/MistralAI/status/2075131809638088865#m",
-      "headline": "🚨 Strategic signal from @MistralAI",
-      "detail": "Matched keywords — strategic: hiring",
-      "score": 3.0
+      "priority": "medium",
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2079527699157008775",
+      "tweet_url": "https://nitter.net/pushmeet/status/2079527699157008775#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: launch",
+      "score": 2.0
     },
     {
       "type": "strategic",
       "priority": "medium",
-      "account_handle": "pmarca",
-      "tweet_id": "2077801200477421981",
-      "tweet_url": "https://nitter.net/Saronic/status/2077801200477421981#m",
-      "headline": "📦 Strategic signal from @pmarca",
-      "detail": "Matched keywords — product: ship, announce, new model",
-      "score": 6.0
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2079653801502380543",
+      "tweet_url": "https://nitter.net/GoogleDeepMind/status/2079653801502380543#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: api",
+      "score": 2.0
     },
     {
       "type": "strategic",
       "priority": "medium",
-      "account_handle": "elonmusk",
-      "tweet_id": "2081204422281949372",
-      "tweet_url": "https://nitter.net/elonmusk/status/2081204422281949372#m",
-      "headline": "📦 Strategic signal from @elonmusk",
-      "detail": "Matched keywords — product: launch, ship",
-      "score": 4.0
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2079615468294320365",
+      "tweet_url": "https://nitter.net/GoogleDeepMind/status/2079615468294320365#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: api",
+      "score": 2.0
     },
     {
       "type": "strategic",
       "priority": "medium",
-      "account_handle": "elonmusk",
-      "tweet_id": "2081159033461895500",
-      "tweet_url": "https://nitter.net/elonmusk/status/2081159033461895500#m",
-      "headline": "📦 Strategic signal from @elonmusk",
-      "detail": "Matched keywords — product: launch, ship",
-      "score": 4.0
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2079589698490572961",
+      "tweet_url": "https://nitter.net/GoogleDeepMind/status/2079589698490572961#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: new model",
+      "score": 2.0
     },
     {
       "type": "strategic",
       "priority": "medium",
-      "account_handle": "paulg",
-      "tweet_id": "2080655833810231505",
-      "tweet_url": "https://nitter.net/ycombinator/status/2080655833810231505#m",
-      "headline": "📦 Strategic signal from @paulg",
-      "detail": "Matched keywords — product: open source | sentiment: revenue, growth",
-      "score": 4.0
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2079589701795627317",
+      "tweet_url": "https://nitter.net/GoogleDeepMind/status/2079589701795627317#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: api",
+      "score": 2.0
+    },
+    {
+      "type": "strategic",
+      "priority": "medium",
+      "account_handle": "GoogleDeepMind",
+      "tweet_id": "2077721122116640969",
+      "tweet_url": "https://nitter.net/GoogleDeepMind/status/2077721122116640969#m",
+      "headline": "📦 Strategic signal from @GoogleDeepMind",
+      "detail": "Matched keywords — product: api",
+      "score": 2.0
+    },
+    {
+      "type": "strategic",
+      "priority": "medium",
+      "account_handle": "Cohere",
+      "tweet_id": "2081470432415260682",
+      "tweet_url": "https://nitter.net/cohere/status/2081470432415260682#m",
+      "headline": "📦 Strategic signal from @Cohere",
+      "detail": "Matched keywords — product: release",
+      "score": 2.0
     }
   ]
 }
