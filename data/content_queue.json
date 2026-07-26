@@ -1,8 +1,8 @@
 {
-  "generated_at": 1785084104.256614,
-  "generated_at_iso": "2026-07-26T16:41:44Z",
-  "total_fetched": 67,
-  "total_enqueued": 2,
+  "generated_at": 1785084738.267845,
+  "generated_at_iso": "2026-07-26T16:52:18Z",
+  "total_fetched": 82,
+  "total_enqueued": 8,
   "items": [
     {
       "source": "rss:https://feeds.feedburner.com/TechCrunch/",
@@ -16,11 +16,11 @@
       "category": "tech",
       "metrics": {
         "relevance": 0.9,
-        "virality": 0.72,
-        "authority": 0.81,
-        "composite": 0.819
+        "virality": 0.9,
+        "authority": 0.9,
+        "composite": 0.9
       },
-      "fetched_at": 1785084086.707965
+      "fetched_at": 1785084604.5458064
     },
     {
       "source": "rss:https://feeds.feedburner.com/TechCrunch/",
@@ -34,11 +34,119 @@
       "category": "tech",
       "metrics": {
         "relevance": 0.8,
-        "virality": 0.64,
-        "authority": 0.72,
-        "composite": 0.728
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
       },
-      "fetched_at": 1785084086.707971
+      "fetched_at": 1785084604.5458188
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "Multi-Tenant SaaS: Which Architecture Would You Choose? [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v794kw/multitenant_saas_which_architecture_would_you/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>NOTE -&gt; I expect answer from people who actually have experience and strong understanding of these. please give something beneficial.</p> <p>I'm building a SaaS platform in Sri Lanka that handles documents and other sensitive data.</p> <p>Each user can upload the",
+      "author": "/u/Fickle_Degree_2728",
+      "published": "2026-07-26T16:47:11+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785084609.6839263
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "I want to use AI coding agents for machine learning projects [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v758ek/i_want_to_use_ai_coding_agents_for_machine/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>I'm a software engineer who mainly builds softwaes/applications, and I'm starting to work on machine learning projects.</p> <p>Since ML workloads often require GPUs, I know services like Google Colab and Kaggle exist. but, I'm looking for something a bit different.<",
+      "author": "/u/Fickle_Degree_2728",
+      "published": "2026-07-26T14:21:15+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785084609.6839607
+    },
+    {
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "Canadian legislator reads out apparent LLM response in floor speech",
+      "url": "https://arstechnica.com/ai/2026/07/canadian-legislator-reads-out-apparent-llm-response-in-floor-speech/",
+      "summary": "\"Here’s a more natural, flowing version of that section...\"",
+      "author": "Kyle Orland",
+      "published": "Fri, 24 Jul 2026 21:25:15 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785084605.019895
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "Open-weight 4B models approach o3-level medical question answering in Swedish [P]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v71wds/openweight_4b_models_approach_o3level_medical/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>I have been running some experiments with smaller open-weight LLMs on multiple-choice questions of Swedish medical licensing exams. On a dataset called MedQA-SWE, GPT-4 scored 84% accuracy in 2024 and o3 scored 88% in 2025 on a smaller, overlapping dataset.</p> <p>W",
+      "author": "/u/AccomplishedCat4770",
+      "published": "2026-07-26T11:58:39+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785084609.6839087
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "We compared different LLMs on IMO 2026 [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v6wskz/we_compared_different_llms_on_imo_2026_r/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>There are a few reasons why problems from International Mathematical Olympiad function as a good benchmark for LLMs:</p> <p>- The problems are new, not included in the training data of any model</p> <p>- Hard math problems are quite a good proxy for general intellig",
+      "author": "/u/pequalnp92",
+      "published": "2026-07-26T07:21:40+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785084609.683935
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "GPT-5.5 Scores 10.6% on ActiveVision, Humans Hit 96.1% [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v4ns8l/gpt55_scores_106_on_activevision_humans_hit_961_r/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>The interesting finding from a new [arXiv paper](<a href=\"https://arxiv.org/abs/2607.16165\">https://arxiv.org/abs/2607.16165</a>) isn't that a frontier vision model failed a new benchmark, that happens weekly, but the specific shape of the failure and the fact that ",
+      "author": "/u/Justgototheeffinmoon",
+      "published": "2026-07-23T19:20:01+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785084609.6839943
     }
   ]
 }
