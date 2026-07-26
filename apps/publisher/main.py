@@ -65,6 +65,8 @@ if PROJECT_ROOT not in sys.path:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 FORCE_PUBLISH = os.getenv("FORCE_PUBLISH", "").strip().lower() == "true"
+# AUTO_APPROVE acts as an alias for FORCE_PUBLISH in the publisher
+AUTO_APPROVE = os.getenv("AUTO_APPROVE", "").strip().lower() == "true"
 SKIP_DEDUPLICATION_ENV = os.getenv("SKIP_DEDUPLICATION", "").strip().lower() == "true"
 DRY_RUN_ENV_RAW = os.getenv("DRY_RUN", "").strip().lower()
 # DRY_RUN=false explicitly means "do NOT dry-run"; DRY_RUN=true means dry-run
@@ -706,11 +708,13 @@ async def main():
         effective_dry_run = DRY_RUN_ENV_OVERRIDE
         logger.info(f"DRY_RUN env var override: dry_run={effective_dry_run}")
 
-    effective_force = args.force or SKIP_DEDUPLICATION_ENV or FORCE_PUBLISH
+    effective_force = args.force or SKIP_DEDUPLICATION_ENV or FORCE_PUBLISH or AUTO_APPROVE
     if effective_force and not args.force:
         sources = []
         if FORCE_PUBLISH:
             sources.append("FORCE_PUBLISH")
+        if AUTO_APPROVE:
+            sources.append("AUTO_APPROVE")
         if SKIP_DEDUPLICATION_ENV:
             sources.append("SKIP_DEDUPLICATION")
         logger.info(f"Force mode activated via env var override: {', '.join(sources)}")
@@ -718,16 +722,18 @@ async def main():
     if args.verbose or VERBOSE:
         logger.info("Verbose diagnostic logging enabled")
         logger.info(f"  FORCE_PUBLISH       = {FORCE_PUBLISH}")
+        logger.info(f"  AUTO_APPROVE        = {AUTO_APPROVE}")
         logger.info(f"  SKIP_DEDUPLICATION  = {SKIP_DEDUPLICATION_ENV}")
         logger.info(f"  DRY_RUN env         = {DRY_RUN_ENV_RAW or '(not set)'}")
         logger.info(f"  LOG_LEVEL           = {LOG_LEVEL}")
         logger.info(f"  Effective dry_run   = {effective_dry_run}")
         logger.info(f"  Effective force     = {effective_force}")
 
-    # ── Auto-approve when FORCE_PUBLISH is set ──────────────────────────────────
-    if FORCE_PUBLISH:
+    # ── Auto-approve when FORCE_PUBLISH or AUTO_APPROVE is set ──────────────────
+    if FORCE_PUBLISH or AUTO_APPROVE:
+        flag = "FORCE_PUBLISH" if FORCE_PUBLISH else "AUTO_APPROVE"
         log_checkpoint("telegram",
-                       "FORCE_PUBLISH=true detected — bypassing approval loop",
+                       f"{flag}=true detected — bypassing approval loop",
                        detail="All draft + pending_approval items will be auto-approved")
 
         count = auto_approve_all()
@@ -745,7 +751,7 @@ async def main():
             logger.info("No pending/draft items found to auto-approve. "
                         "Use --generate to create fresh content from the research queue.")
     elif args.generate:
-        # --generate without FORCE_PUBLISH: just generate and queue (no auto-approve)
+        # --generate without FORCE_PUBLISH/AUTO_APPROVE: just generate and queue (no auto-approve)
         log_checkpoint("generate",
                        "Generating fresh content (--generate flag)",
                        detail="Items will be added as drafts for manual approval")
