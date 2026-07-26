@@ -1,1 +1,107 @@
-{"records": []}
+{
+  "generated_at": 1785081291.936122,
+  "generated_at_iso": "2026-07-26T15:54:51Z",
+  "total_alerts": 10,
+  "alerts": [
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "samaltman",
+      "tweet_id": "demo_samaltman_2_1784998491",
+      "tweet_url": "https://x.com/samaltman/status/demo_samaltman_2_1784998491",
+      "headline": "🚨 Strategic signal from @samaltman",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "elonmusk",
+      "tweet_id": "demo_elonmusk_8_1784962491",
+      "tweet_url": "https://x.com/elonmusk/status/demo_elonmusk_8_1784962491",
+      "headline": "🚨 Strategic signal from @elonmusk",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "aileenteaches",
+      "tweet_id": "demo_aileenteaches_4_1785041691",
+      "tweet_url": "https://x.com/aileenteaches/status/demo_aileenteaches_4_1785041691",
+      "headline": "🚨 Strategic signal from @aileenteaches",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "paulg",
+      "tweet_id": "demo_paulg_2_1784987691",
+      "tweet_url": "https://x.com/paulg/status/demo_paulg_2_1784987691",
+      "headline": "🚨 Strategic signal from @paulg",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "PerplexityAI",
+      "tweet_id": "demo_PerplexityAI_3_1784930091",
+      "tweet_url": "https://x.com/PerplexityAI/status/demo_PerplexityAI_3_1784930091",
+      "headline": "🚨 Strategic signal from @PerplexityAI",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "MistralAI",
+      "tweet_id": "demo_MistralAI_10_1784919291",
+      "tweet_url": "https://x.com/MistralAI/status/demo_MistralAI_10_1784919291",
+      "headline": "🚨 Strategic signal from @MistralAI",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "MistralAI",
+      "tweet_id": "demo_MistralAI_11_1784912091",
+      "tweet_url": "https://x.com/MistralAI/status/demo_MistralAI_11_1784912091",
+      "headline": "🚨 Strategic signal from @MistralAI",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "MistralAI",
+      "tweet_id": "demo_MistralAI_12_1784919291",
+      "tweet_url": "https://x.com/MistralAI/status/demo_MistralAI_12_1784919291",
+      "headline": "🚨 Strategic signal from @MistralAI",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "Cohere",
+      "tweet_id": "demo_Cohere_3_1784930091",
+      "tweet_url": "https://x.com/Cohere/status/demo_Cohere_3_1784930091",
+      "headline": "🚨 Strategic signal from @Cohere",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    },
+    {
+      "type": "strategic",
+      "priority": "high",
+      "account_handle": "Cohere",
+      "tweet_id": "demo_Cohere_4_1784940891",
+      "tweet_url": "https://x.com/Cohere/status/demo_Cohere_4_1784940891",
+      "headline": "🚨 Strategic signal from @Cohere",
+      "detail": "Matched keywords — strategic: partnership | product: ship, announce",
+      "score": 7.0
+    }
+  ]
+}

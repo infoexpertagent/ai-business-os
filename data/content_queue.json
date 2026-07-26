@@ -1,80 +1,224 @@
 {
-  "generated_at": 1784992144.356714,
-  "generated_at_iso": "2026-07-25T15:09:04Z",
-  "total_fetched": 4,
-  "total_enqueued": 4,
+  "generated_at": 1785081447.4428744,
+  "generated_at_iso": "2026-07-26T15:57:27Z",
+  "total_fetched": 90,
+  "total_enqueued": 12,
   "items": [
     {
-      "source": "rss:techcrunch",
-      "source_url": "https://techcrunch.com",
-      "title": "OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities",
-      "url": "https://example.com/gpt5",
-      "summary": "OpenAI has launched GPT-5, featuring unprecedented reasoning abilities, multimodal understanding, and a 10x improvement in factual accuracy over previous models. Early benchmarks show it outperforms competitors on complex math and coding tasks, while being more cost-efficient per token. The API pricing remains competitive.",
-      "author": "TechCrunch",
-      "published": "2026-07-25",
-      "score": 1500,
-      "category": "ai",
-      "metrics": {
-        "relevance": 0.95,
-        "virality": 0.9,
-        "authority": 0.85,
-        "composite": 0.91
-      },
-      "fetched_at": 1784992144.35688
-    },
-    {
-      "source": "reddit:r/startups",
-      "source_url": "https://reddit.com/r/startups",
-      "title": "Startup Raises M Series C to Build AI-Powered Developer Tools",
-      "url": "https://example.com/devtools",
-      "summary": "A stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language models. They report 50% reduction in development cycles for early customers.",
-      "author": "u/techvc",
-      "published": "2026-07-25",
-      "score": 850,
-      "category": "business",
-      "metrics": {
-        "relevance": 0.88,
-        "virality": 0.75,
-        "authority": 0.7,
-        "composite": 0.8
-      },
-      "fetched_at": 1784992144.356881
-    },
-    {
-      "source": "rss:fastcompany",
-      "source_url": "https://fastcompany.com",
-      "title": "The Rise of AI Agents: How Autonomous Systems Are Changing SaaS",
-      "url": "https://example.com/ai-agents",
-      "summary": "AI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human intervention. Industry analysts predict AI agents will be integrated into 80% of SaaS products by 2028.",
-      "author": "Fast Company",
-      "published": "2026-07-25",
-      "score": 620,
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
+      "url": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
+      "summary": "<p style=\"text-align: left;\">Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold. My course showed up as the fir",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Thu, 04 Dec 2025 05:37:00 +0000",
+      "score": 0,
       "category": "tech",
       "metrics": {
-        "relevance": 0.82,
-        "virality": 0.6,
-        "authority": 0.75,
-        "composite": 0.74
+        "relevance": 0.9,
+        "virality": 0.9,
+        "authority": 0.9,
+        "composite": 0.9
       },
-      "fetched_at": 1784992144.356883
+      "fetched_at": 1785081298.011663
     },
     {
-      "source": "rss:wired",
-      "source_url": "https://wired.com",
-      "title": "New EU AI Regulations Take Effect: What Startups Need to Know",
-      "url": "https://example.com/eu-ai",
-      "summary": "The EU AI Act has come into effect, imposing new compliance requirements on AI companies operating in Europe. Startups face tiered requirements based on risk classification. Non-compliance penalties can reach up to 7% of global revenue. Legal experts advise early compliance audits.",
-      "author": "WIRED",
-      "published": "2026-07-25",
-      "score": 430,
-      "category": "business",
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
+      "url": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html",
+      "summary": "<div style=\"text-align: left;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s1920/Blue",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Thu, 02 Jan 2025 09:26:00 +0000",
+      "score": 0,
+      "category": "tech",
       "metrics": {
-        "relevance": 0.7,
-        "virality": 0.55,
-        "authority": 0.65,
-        "composite": 0.65
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
       },
-      "fetched_at": 1784992144.356884
+      "fetched_at": 1785081298.0116754
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
+      "url": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html",
+      "summary": "<p><span style=\"font-family: Montserrat;\"><br /></span></p><div class=\"separator\" style=\"clear: both; text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Wed, 25 Jan 2023 19:52:00 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785081298.011695
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "Top 10 AI Content Generator & Writer Tools in 2022",
+      "url": "https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html",
+      "summary": "<div class=\"separator\" style=\"clear: both; text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBctm5Egmcjk0M2MgIO-nxagQkcnEng710MSuurlF8JRIZETNCnB2Rq8PxbVumtmA9KQBwJr6fHI5o-6ZZQnVjmhr7WEIiUxggtbSYDLb0_F5ZrDxSDEIBdTLB6S6U3L9RS-Cqze1JJmz3_QNVrtoT-roeH_CjoF-7ER2J4A",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Tue, 15 Nov 2022 08:58:00 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785081298.0117033
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)",
+      "url": "https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html",
+      "summary": "<p><span style=\"font-family: Comfortaa;\">&nbsp;&nbsp;<br /></span></p><table align=\"center\" cellpadding=\"0\" cellspacing=\"0\" class=\"tr-caption-container\" style=\"margin-left: auto; margin-right: auto;\"><tbody><tr><td style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29v",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Wed, 13 Jul 2022 15:25:00 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785081298.0117211
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/TechCrunch/",
+      "source_url": "https://feeds.feedburner.com/TechCrunch/",
+      "title": "What is Blockchain: Everything You Need to Know (2022)",
+      "url": "https://techncruncher.blogspot.com/2022/04/what-is-blockchain-everything-you-need.html",
+      "summary": "<table align=\"center\" cellpadding=\"0\" cellspacing=\"0\" class=\"tr-caption-container\" style=\"margin-left: auto; margin-right: auto;\"><tbody><tr><td style=\"text-align: center;\"><img alt=\"What is Blockchain\" border=\"0\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGSmMnm7rS8T3FdymStVEU",
+      "author": "noreply@blogger.com (Unknown)",
+      "published": "Mon, 18 Apr 2022 05:49:00 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785081298.0117383
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "I want to use AI coding agents for machine learning projects [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v758ek/i_want_to_use_ai_coding_agents_for_machine/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>I'm a software engineer who mainly builds softwaes/applications, and I'm starting to work on machine learning projects.</p> <p>Since ML workloads often require GPUs, I know services like Google Colab and Kaggle exist. but, I'm looking for something a bit different.<",
+      "author": "/u/Fickle_Degree_2728",
+      "published": "2026-07-26T14:21:15+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8
+      },
+      "fetched_at": 1785081302.5969496
+    },
+    {
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "Canadian legislator reads out apparent LLM response in floor speech",
+      "url": "https://arstechnica.com/ai/2026/07/canadian-legislator-reads-out-apparent-llm-response-in-floor-speech/",
+      "summary": "\"Here’s a more natural, flowing version of that section...\"",
+      "author": "Kyle Orland",
+      "published": "Fri, 24 Jul 2026 21:25:15 +0000",
+      "score": 0,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785081298.5276926
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "Open-weight 4B models approach o3-level medical question answering in Swedish [P]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v71wds/openweight_4b_models_approach_o3level_medical/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>I have been running some experiments with smaller open-weight LLMs on multiple-choice questions of Swedish medical licensing exams. On a dataset called MedQA-SWE, GPT-4 scored 84% accuracy in 2024 and o3 scored 88% in 2025 on a smaller, overlapping dataset.</p> <p>W",
+      "author": "/u/AccomplishedCat4770",
+      "published": "2026-07-26T11:58:39+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785081302.5969074
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "We compared different LLMs on IMO 2026 [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v6wskz/we_compared_different_llms_on_imo_2026_r/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>There are a few reasons why problems from International Mathematical Olympiad function as a good benchmark for LLMs:</p> <p>- The problems are new, not included in the training data of any model</p> <p>- Hard math problems are quite a good proxy for general intellig",
+      "author": "/u/pequalnp92",
+      "published": "2026-07-26T07:21:40+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785081302.5969243
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "GPT-5.5 Scores 10.6% on ActiveVision, Humans Hit 96.1% [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v4ns8l/gpt55_scores_106_on_activevision_humans_hit_961_r/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>The interesting finding from a new [arXiv paper](<a href=\"https://arxiv.org/abs/2607.16165\">https://arxiv.org/abs/2607.16165</a>) isn't that a frontier vision model failed a new benchmark, that happens weekly, but the specific shape of the failure and the fact that ",
+      "author": "/u/Justgototheeffinmoon",
+      "published": "2026-07-23T19:20:01+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785081302.5969946
+    },
+    {
+      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
+      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
+      "title": "Prompt Injection in NeurIPS 2026? [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1v4j1uk/prompt_injection_in_neurips_2026_d/",
+      "summary": "<!-- SC_OFF --><div class=\"md\"><p>The reviews were just released, and I downloaded my paper from OpenReview to identify areas that needed improvement. However, GPT warned me that the PDF contained a prompt injection.</p> <p>I never inserted such a prompt. After comparing my original submission with ",
+      "author": "/u/Kwangryeol",
+      "published": "2026-07-23T16:34:33+00:00",
+      "score": 0,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5
+      },
+      "fetched_at": 1785081302.5970135
     }
   ]
 }
