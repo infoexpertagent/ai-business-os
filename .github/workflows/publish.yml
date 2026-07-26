@@ -16,6 +16,16 @@ name: Automated Publisher
         required: false
         default: false
         type: boolean
+      force-publish:
+        description: 'Auto-approve all pending content and publish'
+        required: false
+        default: false
+        type: boolean
+      generate:
+        description: 'Generate fresh content from research queue'
+        required: false
+        default: false
+        type: boolean
       log-level:
         description: 'Log level'
         required: true
@@ -59,18 +69,27 @@ jobs:
           REDDIT_USERNAME: ${{ secrets.REDDIT_USERNAME }}
           REDDIT_PASSWORD: ${{ secrets.REDDIT_PASSWORD }}
           REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+          REDDIT_COOKIES_JSON: ${{ secrets.REDDIT_COOKIES_JSON }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           LOG_LEVEL: ${{ inputs.log-level || 'info' }}
+          FORCE_PUBLISH: ${{ inputs.force-publish && 'true' || '' }}
           PYTHONPATH: .
         run: |
+          ARGS=""
           if [ "${{ inputs.dry-run }}" = "true" ]; then
-            python -m apps.publisher.main --dry-run
-          elif [ "${{ inputs.force }}" = "true" ]; then
-            python -m apps.publisher.main --force
-          else
-            python -m apps.publisher.main
+            ARGS="$ARGS --dry-run"
           fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ "${{ inputs.force-publish }}" = "true" ]; then
+            ARGS="$ARGS --generate"
+          fi
+          if [ "${{ inputs.log-level }}" = "debug" ]; then
+            ARGS="$ARGS --verbose"
+          fi
+          python -m apps.publisher.main $ARGS
 
       - name: Upload publish history as artifact
         uses: actions/upload-artifact@v4

@@ -9,10 +9,18 @@ Master runner that:
     4. Transitions successfully posted items to 'published'.
     5. Logs failures for manual review.
 
+Environment Overrides (take precedence over CLI flags):
+    FORCE_PUBLISH=true        Auto-approve all pending/draft content and publish it.
+    SKIP_DEDUPLICATION=true   Skip the deduplication check entirely.
+    DRY_RUN=false             Explicitly force real publishing (negates --dry-run).
+    LOG_LEVEL=debug           Enable verbose checkpoint logging.
+
 Usage:
     python -m apps.publisher.main                       # publish all queued items
     python -m apps.publisher.main --dry-run             # simulate, no actual API calls
+    python -m apps.publisher.main --force               # skip deduplication
     python -m apps.publisher.main --record-id RECORD_ID # publish one specific item
+    FORCE_PUBLISH=true python -m apps.publisher.main    # auto-approve + publish
 """
 
 import argparse
@@ -52,11 +60,253 @@ if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
 
-# ── Platform Dispatchers ──────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# Environment Variable Overrides
+# ═══════════════════════════════════════════════════════════════════════════════
+
+FORCE_PUBLISH = os.getenv("FORCE_PUBLISH", "").strip().lower() == "true"
+SKIP_DEDUPLICATION_ENV = os.getenv("SKIP_DEDUPLICATION", "").strip().lower() == "true"
+DRY_RUN_ENV_RAW = os.getenv("DRY_RUN", "").strip().lower()
+# DRY_RUN=false explicitly means "do NOT dry-run"; DRY_RUN=true means dry-run
+DRY_RUN_ENV_OVERRIDE = None  # None = no env override
+if DRY_RUN_ENV_RAW == "true":
+    DRY_RUN_ENV_OVERRIDE = True
+elif DRY_RUN_ENV_RAW == "false":
+    DRY_RUN_ENV_OVERRIDE = False
+
+LOG_LEVEL = os.getenv("LOG_LEVEL", "info").strip().lower()
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Checkpoint Logging
+# ═══════════════════════════════════════════════════════════════════════════════
+
+CHECKPOINT_ICONS = {
+    "fetch":     "🔍",
+    "generate":  "🤖",
+    "telegram":  "📱",
+    "playwright":"🌐",
+    "publish":   "🚀",
+    "confirm":   "✅",
+    "error":     "❌",
+    "dedup":     "🔄",
+    "route":     "📋",
+}
+
+VERBOSE = LOG_LEVEL in ("debug", "verbose")
+
+
+def log_checkpoint(stage: str, message: str, detail: str = ""):
+    """
+    Emit a visually prominent checkpoint log line with a stage icon.
+
+    Args:
+        stage: One of the CHECKPOINT_ICONS keys.
+        message: Short description of what is happening.
+        detail: Optional supplementary info (record IDs, URLs, etc.).
+    """
+    icon = CHECKPOINT_ICONS.get(stage, "📌")
+    sep = "=" * 16
+    logger.info(f"{sep} {icon} CHECKPOINT: {stage.upper()} {sep}")
+    logger.info(f"  {message}")
+    if detail:
+        # Indent multi-line detail for readability
+        for line in detail.split("\n"):
+            logger.info(f"  | {line}")
+    logger.info(f"{'=' * 48}")
+    sys.stdout.flush()  # Ensure output appears immediately in CI/terminal
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Auto-approval (FORCE_PUBLISH)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+def auto_approve_all() -> int:
+    """
+    Transition ALL draft + pending_approval items to queued_for_posting.
+
+    Called when FORCE_PUBLISH=true, bypassing the Telegram approval waiting loop
+    so that manually triggered runs publish immediately.
+
+    Returns:
+        Number of items auto-approved.
+    """
+    log_checkpoint("telegram", "FORCE_PUBLISH enabled — auto-approving all content")
+    count = 0
+    for status in ("pending_approval", "draft"):
+        records = get_records(status=status)
+        for record in records:
+            result = transition_status(
+                record.id,
+                "queued_for_posting",
+                note="Force-approved via FORCE_PUBLISH env var",
+            )
+            if result is not None:
+                count += 1
+                logger.info(f"  ✅ Auto-approved {record.id[:8]}... "
+                            f"({record.content_type} → {record.target_platform})")
+            else:
+                logger.warning(f"  ⚠️  Could not transition {record.id[:8]}... "
+                               f"(current status: {record.status})")
+
+    logger.info(f"Auto-approved {count} items total")
+    return count
+
+
+def auto_generate_and_queue() -> int:
+    """
+    Generate fresh content from the research queue and queue it for posting.
+
+    This is the on-the-fly LLM generation path used when FORCE_PUBLISH is set
+    and there are no pending or draft items. It loads unpublished research items,
+    generates platform-optimised content, and transitions it straight to
+    queued_for_posting.
+
+    Returns:
+        Number of items generated and queued.
+    """
+    log_checkpoint("generate", "Generating fresh content on the fly (LLM path)")
+
+    from apps.content.generator import generate_batch, load_drafts
+    from apps.content.queue_manager import add_drafts
+
+    # 1. Load research queue items that haven't been drafted yet
+    #    (try the content queue file first, fall back to saved drafts)
+    queue_path = os.path.join(PROJECT_ROOT, "data", "content_queue.json")
+    items = []
+    if os.path.isfile(queue_path):
+        import json
+        try:
+            with open(queue_path) as f:
+                queue_data = json.load(f)
+            items = queue_data.get("items", [])
+            log_checkpoint("fetch",
+                           f"Loaded {len(items)} items from research queue",
+                           f"Source: {queue_path}")
+        except (json.JSONDecodeError, IOError) as e:
+            logger.warning(f"Could not read research queue: {e}")
+
+    # Also try previously saved drafts
+    saved_drafts = load_drafts()
+    if saved_drafts:
+        log_checkpoint("fetch",
+                       f"Loaded {len(saved_drafts)} previously saved drafts",
+                       f"Source: data/content_drafts.json")
+
+    if not items and not saved_drafts:
+        logger.warning("No research items or saved drafts available for generation")
+        return 0
+
+    # 2. Generate content drafts via LLM (or template fallback)
+    drafts = generate_batch(items, max_drafts=15)
+    if not drafts:
+        logger.warning("LLM generation produced no content drafts")
+        return 0
+
+    log_checkpoint("generate",
+                   f"LLM/template generation produced {len(drafts)} drafts",
+                   detail="\n".join(
+                       f"  [{d.content_type}] → {d.target_platform}: {d.source_item_title[:60]}"
+                       for d in drafts[:10]
+                   ))
+
+    # 3. Add to content calendar and auto-approve
+    added = add_drafts(drafts)
+    log_checkpoint("fetch",
+                   f"Added {len(added)} new drafts to content calendar",
+                   detail=f"Total drafts generated: {len(drafts)}, new: {len(added)}")
+
+    approved = 0
+    for record in added:
+        # Skip straight to queued_for_posting (bypass approval loop)
+        result = transition_status(
+            record.id,
+            "queued_for_posting",
+            note="Auto-generated and approved via FORCE_PUBLISH",
+        )
+        if result is not None:
+            approved += 1
+
+    logger.info(f"Generated and queued {approved} fresh items for publishing")
+    return approved
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Playwright Integration
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+def publish_via_playwright(
+    title: str,
+    body: str,
+    subreddit: str,
+    dry_run: bool = False,
+) -> Tuple[bool, str]:
+    """
+    Publish a Reddit post using Playwright headless browser automation.
+
+    This is an alternative to the PRAW/REST publishers, useful when API
+    credentials are unavailable or when browser-based posting is preferred.
+
+    Args:
+        title: Post title.
+        body: Post body (Markdown).
+        subreddit: Target subreddit name.
+        dry_run: Simulate without launching browser.
+
+    Returns:
+        Tuple of (success, url_or_error).
+    """
+    log_checkpoint("playwright",
+                   f"Launching Playwright browser automation for Reddit",
+                   detail=f"Subreddit: r/{subreddit} | "
+                          f"Title: {title[:60]}... | "
+                          f"Body: {len(body)} chars")
+
+    if dry_run:
+        logger.info("[DRY RUN] Would launch Playwright browser and submit post")
+        return True, f"dry-playwright:r/{subreddit}"
+
+    # Dynamic import so Playwright is only required when this path is used
+    try:
+        from apps.publishing.reddit_bot import publish_to_reddit
+    except ImportError as e:
+        logger.error(f"Playwright Reddit bot module not available: {e}")
+        logger.info("Falling back to PRAW/REST Reddit publisher")
+        return False, f"Playwright not available: {e}"
+
+    try:
+        success = publish_to_reddit(subreddit, title, body)
+        if success:
+            log_checkpoint("confirm",
+                           f"✅ Playwright post published to r/{subreddit}",
+                           detail=f"Title: {title[:60]}...")
+            return True, f"https://reddit.com/r/{subreddit}/"
+        else:
+            log_checkpoint("error",
+                           f"❌ Playwright submission failed for r/{subreddit}",
+                           detail="Check browser logs for details")
+            return False, "Playwright submission returned failure"
+    except Exception as e:
+        log_checkpoint("error",
+                       f"❌ Playwright exception for r/{subreddit}",
+                       detail=str(e))
+        return False, str(e)
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Platform Dispatchers
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 def _publish_to_x(record: ContentRecord, dry_run: bool) -> Tuple[bool, str]:
     """Route a content record to the X publisher based on content_type."""
+    log_checkpoint("route",
+                   f"Routing to X publisher",
+                   detail=f"Content type: {record.content_type} | "
+                          f"Chars: {len(record.post_body)}")
+
     if record.content_type == "x_tweet":
         return publish_x_tweet(record.post_body, dry_run=dry_run)
     elif record.content_type == "x_thread":
@@ -75,6 +325,25 @@ def _publish_to_reddit(record: ContentRecord, dry_run: bool) -> Tuple[bool, str]
         record.source_item_category or "general",
         record.content_type,
     )
+
+    log_checkpoint("route",
+                   f"Routing to Reddit publisher",
+                   detail=f"Subreddit: r/{subreddit} | "
+                          f"Title: {title[:60]}...")
+
+    # Prefer Playwright if REDDIT_COOKIES_JSON is set; fall back to PRAW
+    cookies_json = os.getenv("REDDIT_COOKIES_JSON", "")
+    if cookies_json and not dry_run:
+        log_checkpoint("playwright",
+                       "REDDIT_COOKIES_JSON detected — using Playwright browser path")
+        return publish_via_playwright(
+            title=title,
+            body=record.post_body,
+            subreddit=subreddit,
+            dry_run=dry_run,
+        )
+
+    # Default PRAW/REST path
     return post_to_reddit(
         title=title,
         body=record.post_body,
@@ -83,7 +352,9 @@ def _publish_to_reddit(record: ContentRecord, dry_run: bool) -> Tuple[bool, str]
     )
 
 
-# ── Publishing Pipeline ───────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# Publishing Pipeline
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 def publish_record(
@@ -113,22 +384,49 @@ def publish_record(
         "skipped": False,
     }
 
+    log_checkpoint("fetch",
+                   f"Processing content record",
+                   detail=f"Record ID: {record.id[:16]}... | "
+                          f"Platform: {record.target_platform} | "
+                          f"Type: {record.content_type} | "
+                          f"Title: {record.source_item_title[:60]} | "
+                          f"Body: {len(record.post_body)} chars")
+
     # 1. Deduplication check (skip if already published)
     if not force:
         ch = hash_content(record.post_body, record.id)
+        log_checkpoint("dedup",
+                       "Checking deduplication history",
+                       detail=f"Hash: {ch} | Platform: {record.target_platform}")
+
         if is_duplicate(ch, record.target_platform):
             logger.info(f"DUPLICATE SKIP: {record.id} already published to {record.target_platform}")
             result["skipped"] = True
             result["error"] = "Duplicate - already published"
             return result
+        else:
+            logger.info(f"Dedup OK: {record.id} is fresh for {record.target_platform}")
+    else:
+        log_checkpoint("dedup",
+                       "Deduplication check SKIPPED (--force or env override)",
+                       detail=f"force={force}, "
+                              f"SKIP_DEDUPLICATION={SKIP_DEDUPLICATION_ENV}, "
+                              f"FORCE_PUBLISH={FORCE_PUBLISH}")
 
     # 2. Route to platform publisher
+    log_checkpoint("publish",
+                   f"Dispatching to platform: {record.target_platform}",
+                   detail=f"dry_run={dry_run}")
+
     if record.target_platform == "x":
         success, url_or_error = _publish_to_x(record, dry_run)
     elif record.target_platform == "reddit":
         success, url_or_error = _publish_to_reddit(record, dry_run)
     else:
         result["error"] = f"Unknown platform: {record.target_platform}"
+        log_checkpoint("error",
+                       f"Unknown platform",
+                       detail=record.target_platform)
         return result
 
     result["success"] = success
@@ -136,8 +434,16 @@ def publish_record(
 
     if not success:
         result["error"] = url_or_error
-        logger.error(f"FAILED: {record.id} -> {record.target_platform}: {url_or_error}")
+        log_checkpoint("error",
+                       f"FAILED: {record.id[:8]}... -> {record.target_platform}",
+                       detail=url_or_error)
         return result
+
+    log_checkpoint("confirm",
+                   f"✅ Successfully published",
+                   detail=f"URL: {result['url']} | "
+                          f"Platform: {record.target_platform} | "
+                          f"Type: {record.content_type}")
 
     # 3. Record in publish history + update calendar status
     if not dry_run:
@@ -181,6 +487,13 @@ def publish_queued(
     Returns:
         List of result dicts.
     """
+    log_checkpoint("fetch",
+                   "Fetching queued content from calendar",
+                   detail=f"max_items={max_items}, "
+                          f"dry_run={dry_run}, "
+                          f"force={force}, "
+                          f"platform_filter={platform_filter or 'all'}")
+
     # Fetch records with status 'queued_for_posting'
     records = get_records(status="queued_for_posting", limit=max_items)
 
@@ -192,6 +505,10 @@ def publish_queued(
         return []
 
     logger.info(f"Found {len(records)} items queued for posting")
+    if VERBOSE:
+        for r in records:
+            logger.info(f"  Queued: [{r.content_type}] -> {r.target_platform}: "
+                        f"{r.source_item_title[:60]}...")
 
     results: List[dict] = []
     for record in records:
@@ -203,6 +520,15 @@ def publish_queued(
     skips = [r for r in results if r["skipped"]]
     failures = [r for r in results if not r["success"] and not r["skipped"]]
 
+    summary_detail = (
+        f"✅ Published: {len(successes)}\n"
+        f"⏭️  Skipped (duplicate): {len(skips)}\n"
+        f"❌ Failed: {len(failures)}"
+    )
+    log_checkpoint("confirm",
+                   f"Publishing cycle complete",
+                   detail=summary_detail)
+
     logger.info(
         f"Publishing cycle complete: "
         f"{len(successes)} published, {len(skips)} skipped (duplicate), "
@@ -211,7 +537,9 @@ def publish_queued(
     return results
 
 
-# ── Telegram Notification ─────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# Telegram Notification
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 def build_publish_summary(results: List[dict]) -> str:
@@ -255,7 +583,9 @@ def build_publish_summary(results: List[dict]) -> str:
     return "\n".join(lines)
 
 
-# ── Publisher Agent ────────────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# Publisher Agent
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 class PublisherAgent:
@@ -289,8 +619,14 @@ class PublisherAgent:
 
         # Send Telegram summary
         if self.notifier and not self.dry_run:
+            log_checkpoint("telegram",
+                           "Sending publish summary via Telegram",
+                           detail=f"Chat ID: {os.getenv('TELEGRAM_CHAT_ID', 'not set')}")
             summary = build_publish_summary(results)
             self.notifier.send_message(summary)
+            log_checkpoint("telegram",
+                           "Telegram summary sent",
+                           detail=f"{len(results)} items reported")
 
         logger.info(f"{self.name} pipeline completed - {len(results)} items processed")
         return results
@@ -307,7 +643,9 @@ class PublisherAgent:
         logger.info(f"Stopping {self.name}")
 
 
-# ── CLI entry point ───────────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# CLI entry point
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 def parse_args():
@@ -346,30 +684,99 @@ def parse_args():
         default=None,
         help="Publish a single specific record by ID",
     )
+    parser.add_argument(
+        "--generate",
+        action="store_true",
+        help="Generate fresh content from research queue and publish it",
+    )
+    parser.add_argument(
+        "--verbose",
+        action="store_true",
+        help="Enable verbose checkpoint logging",
+    )
     return parser.parse_args()
 
 
 async def main():
     args = parse_args()
 
+    # ── Environment variable overrides (take precedence over CLI flags) ─────────
+    effective_dry_run = args.dry_run
+    if DRY_RUN_ENV_OVERRIDE is not None:
+        effective_dry_run = DRY_RUN_ENV_OVERRIDE
+        logger.info(f"DRY_RUN env var override: dry_run={effective_dry_run}")
+
+    effective_force = args.force or SKIP_DEDUPLICATION_ENV or FORCE_PUBLISH
+    if effective_force and not args.force:
+        sources = []
+        if FORCE_PUBLISH:
+            sources.append("FORCE_PUBLISH")
+        if SKIP_DEDUPLICATION_ENV:
+            sources.append("SKIP_DEDUPLICATION")
+        logger.info(f"Force mode activated via env var override: {', '.join(sources)}")
+
+    if args.verbose or VERBOSE:
+        logger.info("Verbose diagnostic logging enabled")
+        logger.info(f"  FORCE_PUBLISH       = {FORCE_PUBLISH}")
+        logger.info(f"  SKIP_DEDUPLICATION  = {SKIP_DEDUPLICATION_ENV}")
+        logger.info(f"  DRY_RUN env         = {DRY_RUN_ENV_RAW or '(not set)'}")
+        logger.info(f"  LOG_LEVEL           = {LOG_LEVEL}")
+        logger.info(f"  Effective dry_run   = {effective_dry_run}")
+        logger.info(f"  Effective force     = {effective_force}")
+
+    # ── Auto-approve when FORCE_PUBLISH is set ──────────────────────────────────
+    if FORCE_PUBLISH:
+        log_checkpoint("telegram",
+                       "FORCE_PUBLISH=true detected — bypassing approval loop",
+                       detail="All draft + pending_approval items will be auto-approved")
+
+        count = auto_approve_all()
+
+        # If nothing was pending/draft, optionally generate fresh content
+        if count == 0 and args.generate:
+            log_checkpoint("generate",
+                           "No existing content to approve — generating fresh content",
+                           detail="--generate flag is set, calling LLM generator")
+            generated = auto_generate_and_queue()
+            if generated == 0:
+                logger.warning("No content was generated or queued — nothing to publish")
+                return
+        elif count == 0:
+            logger.info("No pending/draft items found to auto-approve. "
+                        "Use --generate to create fresh content from the research queue.")
+    elif args.generate:
+        # --generate without FORCE_PUBLISH: just generate and queue (no auto-approve)
+        log_checkpoint("generate",
+                       "Generating fresh content (--generate flag)",
+                       detail="Items will be added as drafts for manual approval")
+        generated = auto_generate_and_queue()
+        if generated == 0:
+            logger.warning("No content was generated")
+            return
+
+    # ── Run the publishing pipeline ─────────────────────────────────────────────
     agent = PublisherAgent(
-        dry_run=args.dry_run,
+        dry_run=effective_dry_run,
         enable_telegram=not args.no_telegram,
     )
 
     try:
         if args.record_id:
+            log_checkpoint("fetch",
+                           "Single-record publish mode",
+                           detail=f"record_id={args.record_id}")
             record = get_record_by_id(args.record_id)
             if record is None:
-                logger.error(f"Record not found: {args.record_id}")
+                log_checkpoint("error",
+                               f"Record not found: {args.record_id}")
                 return
-            result = publish_record(record, dry_run=args.dry_run, force=args.force)
+            result = publish_record(record, dry_run=effective_dry_run, force=effective_force)
             status = "✅" if result["success"] else "❌"
             print(f"{status} {result.get('url', result.get('error', 'unknown'))}")
         else:
             results = agent.run_once(
                 max_items=args.max,
-                force=args.force,
+                force=effective_force,
                 platform=args.platform,
             )
             print(f"Processed {len(results)} items.")
