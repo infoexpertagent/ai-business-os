@@ -45,6 +45,7 @@ jobs:
 
       - name: Run founder & competitor monitor
         env:
+          PYTHONPATH: .
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET_KEY: ${{ secrets.X_API_SECRET_KEY }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
@@ -61,14 +62,14 @@ jobs:
           fi
 
       - name: Upload monitoring alerts as artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: monitor-alerts
           path: data/monitor_alerts.json
           retention-days: 7
 
       - name: Upload monitoring state as artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: monitor-state
           path: data/monitor_state.json
