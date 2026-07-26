@@ -32,6 +32,8 @@ from apps.content.queue_manager import (
     transition_status,
     get_stats,
     get_pending_approval,
+    get_pending_and_draft,
+    load_calendar,
     deduplicate_calendar_by_source_url,
 )
 from apps.shared.logger import app_logger
@@ -198,12 +200,26 @@ class ContentAgent:
             # Step 5: Dispatch Telegram approval cards or auto-approve
             if self.notifier and not AUTO_APPROVE:
                 # Manual approval mode — send interactive cards to Telegram
-                print(f"[TELEGRAM] AUTO_APPROVE=False — sending approval cards "
-                      f"for {len(added)} pending draft(s)")
+                from apps.shared.approval_bot import build_content_preview
+
+                # Query ALL items needing approval (draft + pending_approval)
+                # This catches both newly-added items and any pre-existing drafts
+                # that were left behind from previous cycles (e.g. after an edit
+                # reset the status back to draft).
+                all_calendar = load_calendar()
+                all_records = all_calendar.get("records", [])
+                pending_items = get_pending_and_draft(limit=50)
+
+                print(f"[PUBLISHER DEBUG] Total queue items: {len(all_records)}")
+                print(f"[PUBLISHER DEBUG] Filtered pending/draft items: "
+                      f"{len(pending_items)}")
                 logger.info(f"AUTO_APPROVE=False — dispatching approval cards "
-                            f"for {len(added)} drafts")
-                for rec in added:
-                    from apps.shared.approval_bot import build_content_preview
+                            f"for {len(pending_items)} pending/draft items "
+                            f"(of {len(all_records)} total in calendar)")
+
+                for rec in pending_items:
+                    print(f"[PUBLISHER DEBUG] Dispatching Telegram alert for "
+                          f"ID: {rec.id}")
                     preview = build_content_preview(rec)
                     sent = send_telegram_approval_card(rec.id, preview)
                     if sent:
@@ -215,17 +231,22 @@ class ContentAgent:
 
             elif self.notifier and AUTO_APPROVE:
                 # Auto-approve mode — transition straight to queued_for_posting
+                # Also pick up any pre-existing draft items, not just the ones
+                # just added, so no item gets stuck in draft status.
+                all_pending = get_pending_and_draft(limit=50)
                 print(f"[TELEGRAM] AUTO_APPROVE=True — auto-approving "
-                      f"{len(added)} draft(s), skipping Telegram approval cards")
-                logger.info(f"AUTO_APPROVE=True — auto-approving {len(added)} drafts "
+                      f"{len(all_pending)} pending/draft item(s), "
+                      f"skipping Telegram approval cards")
+                logger.info(f"AUTO_APPROVE=True — auto-approving "
+                            f"{len(all_pending)} items "
                             f"(skipping Telegram approval dispatch)")
-                for rec in added:
+                for rec in all_pending:
                     transition_status(
                         rec.id,
                         "queued_for_posting",
                         note="Auto-approved via AUTO_APPROVE env var",
                     )
-                print(f"[TELEGRAM] Auto-approved {len(added)} item(s)")
+                print(f"[TELEGRAM] Auto-approved {len(all_pending)} item(s)")
         else:
             logger.info(f"[DRY RUN] Would save {len(drafts)} drafts and add {len(drafts)} to calendar")
 

@@ -39,6 +39,7 @@ from apps.content.queue_manager import (
     get_record_by_id,
     update_record_body,
     get_pending_approval,
+    get_pending_and_draft,
     get_records,
     VALID_TRANSITIONS,
 )
@@ -451,7 +452,11 @@ async def dispatch_pending_for_approval(
     app: Optional[Application] = None,
 ) -> int:
     """
-    Send all pending_approval content items as approval messages with inline buttons.
+    Send all draft + pending_approval content items as approval messages with inline buttons.
+
+    Queries for BOTH ``draft`` and ``pending_approval`` statuses so that
+    pre-existing drafts (e.g. items reset to draft after an edit) are not
+    silently skipped.
 
     Args:
         chat_id: Target Telegram chat ID (uses env var TELEGRAM_CHAT_ID if None).
@@ -466,10 +471,14 @@ async def dispatch_pending_for_approval(
         logger.warning("No chat ID configured for approval dispatch")
         return 0
 
-    pending = get_pending_approval()[:max_items]
+    pending = get_pending_and_draft()[:max_items]
     if not pending:
-        logger.info("No pending approval items to dispatch")
+        logger.info("No pending or draft items to dispatch")
         return 0
+
+    print(f"[PUBLISHER DEBUG] Total queue items (all statuses): "
+          f"{len(get_records(limit=9999))}")
+    print(f"[PUBLISHER DEBUG] Filtered pending/draft items: {len(pending)}")
 
     own_app = False
     if app is None:
@@ -482,6 +491,7 @@ async def dispatch_pending_for_approval(
 
     sent = 0
     for record in pending:
+        print(f"[PUBLISHER DEBUG] Dispatching Telegram alert for ID: {record.id}")
         success = await _send_approval_for_record(app, target_chat, record)
         if success:
             sent += 1
@@ -489,7 +499,7 @@ async def dispatch_pending_for_approval(
     if own_app:
         await app.shutdown()
 
-    logger.info(f"Dispatched {sent}/{len(pending)} pending items for approval")
+    logger.info(f"Dispatched {sent}/{len(pending)} pending/draft items for approval")
     return sent
 
 

@@ -323,8 +323,29 @@ def get_records(
 
 
 def get_pending_approval() -> List[ContentRecord]:
-    """Get all items awaiting approval."""
+    """Get all items awaiting approval (status = pending_approval)."""
     return get_records(status="pending_approval")
+
+
+def get_pending_and_draft(limit: int = 50) -> List[ContentRecord]:
+    """
+    Get all items with status 'draft' or 'pending_approval'.
+
+    This is the comprehensive query used by the approval dispatch to
+    catch both pre-existing draft items and items explicitly awaiting
+    approval.  Items are sorted most-recent-first.
+
+    Args:
+        limit: Max items to return.
+
+    Returns:
+        List of ContentRecords with status draft or pending_approval.
+    """
+    calendar = load_calendar()
+    records = [ContentRecord(**r) for r in calendar["records"]]
+    records = [r for r in records if r.status in ("draft", "pending_approval")]
+    records.sort(key=lambda r: r.created_at, reverse=True)
+    return records[:limit]
 
 
 def get_upcoming_scheduled(days: int = 3) -> List[ContentRecord]:
