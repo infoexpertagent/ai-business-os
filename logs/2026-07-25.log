@@ -20,3 +20,209 @@
 2026-07-25 18:28:02 | INFO     | __main__:<module>:26 - loguru import successful
 2026-07-25 18:28:02 | INFO     | __main__:<module>:32 - All required packages installed successfully
 2026-07-25 18:28:02 | INFO     | __main__:<module>:36 - Health check completed
+2026-07-25 19:17:17 | INFO     | apps.research.analyzer:load_queue:304 - Loaded 0 items from queue file data/content_queue.json
+2026-07-25 19:17:17 | INFO     | apps.research.analyzer:save_queue:289 - Saved 1 items to queue file /tmp/test_queue.json (filtered from 1 qualified / 1 total)
+2026-07-25 19:18:38 | INFO     | apps.research.analyzer:load_queue:304 - Loaded 0 items from queue file data/content_queue.json
+2026-07-25 19:18:38 | INFO     | apps.research.analyzer:save_queue:289 - Saved 1 items to queue file /tmp/final_test_queue.json (filtered from 1 qualified / 1 total)
+2026-07-25 19:18:38 | INFO     | apps.research.analyzer:load_queue:304 - Loaded 1 items from queue file /tmp/final_test_queue.json
+2026-07-25 19:56:18 | INFO     | apps.monitor.x_monitor:parse_accounts:120 - Parsed 19 monitored accounts (9 founders, 10 competitors)
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:detect_viral_velocity:121 - Viral velocity: 18 alerts from 25 tweets (threshold=0.5%)
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:detect_strategic_signals:206 - Strategic signals: 25 alerts from 25 tweets
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:detect_viral_velocity:121 - Viral velocity: 1 alerts from 25 tweets (threshold=10.0%)
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:detect_strategic_signals:206 - Strategic signals: 25 alerts from 25 tweets
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:detect_sentiment_shifts:262 - Sentiment shifts: 0 alerts from 5 accounts (threshold=0.3)
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:save_state:83 - Monitoring state saved to data/monitor_state.json
+2026-07-25 19:56:18 | INFO     | apps.monitor.alert_engine:run_analysis:434 - Analysis complete: 1 viral, 25 strategic, 0 sentiment shifts → 10 alerts (after dedup + capping)
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:parse_accounts:120 - Parsed 19 monitored accounts (9 founders, 10 competitors)
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_init_tweepy_client:243 - No valid X API credentials found — will use demo mode
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 4 synthetic tweets for @samaltman
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 5 synthetic tweets for @elonmusk
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 5 synthetic tweets for @nivekh
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:fetch_all_accounts:436 - Fetched 14 tweets from 3 accounts (demo mode)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_viral_velocity:121 - Viral velocity: 3 alerts from 14 tweets (threshold=10.0%)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_strategic_signals:206 - Strategic signals: 7 alerts from 14 tweets
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_sentiment_shifts:262 - Sentiment shifts: 0 alerts from 3 accounts (threshold=0.3)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:save_state:83 - Monitoring state saved to data/monitor_state.json
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:run_analysis:434 - Analysis complete: 3 viral, 7 strategic, 0 sentiment shifts → 10 alerts (after dedup + capping)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:persist_alerts:464 - Persisted 10 alerts to data/monitor_alerts.json
+2026-07-25 19:58:42 | INFO     | apps.monitor.main:__init__:67 - Monitor Agent initialized (telegram=False, dry_run=True)
+2026-07-25 19:58:42 | INFO     | apps.monitor.main:run_once:79 - Starting Monitor Agent pipeline...
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:load_accounts:97 - Loaded monitored accounts config from config/monitored_accounts.yaml
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:parse_accounts:120 - Parsed 19 monitored accounts (9 founders, 10 competitors)
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_init_tweepy_client:243 - No valid X API credentials found — will use demo mode
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 13 synthetic tweets for @samaltman
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 3 synthetic tweets for @elonmusk
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 19 synthetic tweets for @nivekh
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 5 synthetic tweets for @aileenteaches
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 16 synthetic tweets for @paulg
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 20 synthetic tweets for @garrytan
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 15 synthetic tweets for @pmarca
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 13 synthetic tweets for @jack
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 14 synthetic tweets for @naval
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 19 synthetic tweets for @openai
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 11 synthetic tweets for @AnthropicAI
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 19 synthetic tweets for @GoogleDeepMind
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 19 synthetic tweets for @MetaAI
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 6 synthetic tweets for @StabilityAI
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 18 synthetic tweets for @PerplexityAI
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 20 synthetic tweets for @MistralAI
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 14 synthetic tweets for @Cohere
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 8 synthetic tweets for @huggingface
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:_demo_fetch_tweets:384 - Demo: generated 17 synthetic tweets for @Replit
+2026-07-25 19:58:42 | INFO     | apps.monitor.x_monitor:fetch_all_accounts:436 - Fetched 269 tweets from 19 accounts (demo mode)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_viral_velocity:121 - Viral velocity: 31 alerts from 269 tweets (threshold=10.0%)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_strategic_signals:206 - Strategic signals: 163 alerts from 269 tweets
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:detect_sentiment_shifts:262 - Sentiment shifts: 0 alerts from 19 accounts (threshold=0.3)
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:save_state:83 - Monitoring state saved to data/monitor_state.json
+2026-07-25 19:58:42 | INFO     | apps.monitor.alert_engine:run_analysis:434 - Analysis complete: 31 viral, 163 strategic, 0 sentiment shifts → 10 alerts (after dedup + capping)
+2026-07-25 19:58:42 | INFO     | apps.monitor.main:run_once:126 - Monitor Agent pipeline completed - 19 accounts, 269 tweets, 10 alerts (H:10 M:0 L:0)
+2026-07-25 20:12:12 | INFO     | apps.content.generator:_init_openai_client:173 - No OPENAI_API_KEY — content generation will use template mode
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'OpenAI Launches GPT-5 with Breakthrough Reasoning ...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'Startup Raises M Series C to Build AI-Powered Deve...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'The Rise of AI Agents: How Autonomous Systems Are ...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:346 - Generated 3 content drafts (from 3 items)
+2026-07-25 20:12:12 | INFO     | apps.content.generator:save_drafts:369 - Saved 3 drafts to data/content_drafts.json
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:save_calendar:142 - Saved 3 records to data/content_calendar.json
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:add_drafts:170 - Added 3 new drafts to calendar (0 duplicates skipped)
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:add_drafts:170 - Added 0 new drafts to calendar (3 duplicates skipped)
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:save_calendar:142 - Saved 3 records to data/content_calendar.json
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:transition_status:232 - Transitioned 45f2607122465ec6: draft -> pending_approval
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:save_calendar:142 - Saved 3 records to data/content_calendar.json
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:transition_status:232 - Transitioned 45f2607122465ec6: pending_approval -> approved
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:save_calendar:142 - Saved 3 records to data/content_calendar.json
+2026-07-25 20:12:12 | INFO     | apps.content.queue_manager:transition_status:232 - Transitioned 45f2607122465ec6: approved -> published
+2026-07-25 20:12:12 | WARNING  | apps.content.queue_manager:transition_status:211 - Invalid transition: published -> draft. Allowed: ['archived']
+2026-07-25 20:12:12 | INFO     | apps.content.main:__init__:129 - Content Agent initialized (telegram=False, dry_run=True)
+2026-07-25 20:12:12 | INFO     | apps.content.main:run_once:145 - Starting Content Agent pipeline...
+2026-07-25 20:12:12 | INFO     | apps.content.main:run_once:155 - Loaded 4 items from research queue
+2026-07-25 20:12:12 | INFO     | apps.content.generator:_init_openai_client:173 - No OPENAI_API_KEY — content generation will use template mode
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'OpenAI Launches GPT-5 with Breakthrough Reasoning ...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'Startup Raises M Series C to Build AI-Powered Deve...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'The Rise of AI Agents: How Autonomous Systems Are ...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'New EU AI Regulations Take Effect: What Startups N...'
+2026-07-25 20:12:12 | INFO     | apps.content.generator:generate_batch:346 - Generated 4 content drafts (from 4 items)
+2026-07-25 20:12:12 | INFO     | apps.content.main:run_once:180 - [DRY RUN] Would save 4 drafts and add 4 to calendar
+2026-07-25 20:12:12 | INFO     | apps.content.main:run_once:186 - Content Agent pipeline completed — 4 drafts generated
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 4 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:add_drafts:171 - Added 1 new drafts to calendar (0 duplicates skipped)
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 4 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned test1234abcd5678: draft -> pending_approval
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 4 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned test1234abcd5678: pending_approval -> queued_for_posting
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 4 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned test1234abcd5678: queued_for_posting -> published
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 5 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:add_drafts:171 - Added 1 new drafts to calendar (0 duplicates skipped)
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 5 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned reject_test_001: draft -> pending_approval
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 5 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned reject_test_001: pending_approval -> rejected
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 5 records to data/content_calendar.json
+2026-07-25 20:35:03 | INFO     | apps.content.queue_manager:update_record_body:341 - Updated body for reject_test_001 (26 -> 39 chars, reset to draft)
+2026-07-25 20:35:03 | WARNING  | apps.content.queue_manager:transition_status:212 - Invalid transition: draft -> published. Allowed: ['pending_approval', 'archived']
+2026-07-25 20:54:24 | INFO     | apps.content.main:__init__:131 - Content Agent initialized (telegram=False, dry_run=True)
+2026-07-25 20:54:24 | INFO     | apps.content.main:run_once:148 - Starting Content Agent pipeline...
+2026-07-25 20:54:24 | INFO     | apps.content.main:run_once:158 - Loaded 4 items from research queue
+2026-07-25 20:54:24 | INFO     | apps.content.generator:_init_openai_client:173 - No OPENAI_API_KEY — content generation will use template mode
+2026-07-25 20:54:24 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'OpenAI Launches GPT-5 with Breakthrough Reasoning ...'
+2026-07-25 20:54:24 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'Startup Raises M Series C to Build AI-Powered Deve...'
+2026-07-25 20:54:24 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'The Rise of AI Agents: How Autonomous Systems Are ...'
+2026-07-25 20:54:24 | INFO     | apps.content.generator:generate_batch:341 - Generated reddit_post from 'New EU AI Regulations Take Effect: What Startups N...'
+2026-07-25 20:54:24 | INFO     | apps.content.generator:generate_batch:346 - Generated 4 content drafts (from 4 items)
+2026-07-25 20:54:24 | INFO     | apps.content.main:run_once:190 - [DRY RUN] Would save 4 drafts and add 4 to calendar
+2026-07-25 20:54:24 | INFO     | apps.content.main:run_once:196 - Content Agent pipeline completed — 4 drafts generated
+2026-07-25 20:58:12 | INFO     | apps.publisher.dedupe:mark_published:159 - Recorded publish: rec_001 -> x (https://x.com/post/1)
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (35 chars): Hello from AI Business OS! #Testing...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:285 - [DRY RUN] Would post thread with 3 tweets
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 1 (21 chars): First tweet in thread...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 2 (25 chars): Second tweet with details...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 3 (22 chars): Final thoughts and CTA...
+2026-07-25 20:58:12 | INFO     | apps.publisher.reddit_publisher:post_to_reddit:112 - [DRY RUN] Would post to r/artificial: "Test Title…" (9 chars)
+2026-07-25 20:58:12 | WARNING  | apps.publisher.reddit_publisher:post_to_reddit:106 - Title too short or empty (5 chars)
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:add_drafts:171 - Added 3 new drafts to calendar (0 duplicates skipped)
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_0: draft -> pending_approval
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_0: pending_approval -> queued_for_posting
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_1: draft -> pending_approval
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_1: pending_approval -> queued_for_posting
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_2: draft -> pending_approval
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 8 records to data/content_calendar.json
+2026-07-25 20:58:12 | INFO     | apps.content.queue_manager:transition_status:233 - Transitioned pub_test_2: pending_approval -> queued_for_posting
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (51 chars): Excited to share our latest milestone! #AI #startup...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_0 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_0 (x_tweet) -> x: dry-run:no-post
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:194 - Found 3 items queued for posting
+2026-07-25 20:58:12 | INFO     | apps.publisher.reddit_publisher:post_to_reddit:112 - [DRY RUN] Would post to r/technology: "Test Post 2…" (32 chars)
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_2 as published on reddit
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_2 (reddit_post) -> reddit: dry-run:r/technology
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:285 - [DRY RUN] Would post thread with 3 tweets
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 1 (12 chars): Thread start...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 2 (13 chars): Thread middle...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 3 (10 chars): Thread end...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_1 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_1 (x_thread) -> x: dry-run:tweet-1
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (51 chars): Excited to share our latest milestone! #AI #startup...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_0 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_0 (x_tweet) -> x: dry-run:no-post
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:206 - Publishing cycle complete: 3 published, 0 skipped (duplicate), 0 failed
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:194 - Found 3 items queued for posting
+2026-07-25 20:58:12 | INFO     | apps.publisher.reddit_publisher:post_to_reddit:112 - [DRY RUN] Would post to r/technology: "Test Post 2…" (32 chars)
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_2 as published on reddit
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_2 (reddit_post) -> reddit: dry-run:r/technology
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:285 - [DRY RUN] Would post thread with 3 tweets
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 1 (12 chars): Thread start...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 2 (13 chars): Thread middle...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 3 (10 chars): Thread end...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_1 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_1 (x_thread) -> x: dry-run:tweet-1
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (51 chars): Excited to share our latest milestone! #AI #startup...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_0 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_0 (x_tweet) -> x: dry-run:no-post
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:206 - Publishing cycle complete: 3 published, 0 skipped (duplicate), 0 failed
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:__init__:271 - Publisher Agent initialized (dry_run=True, telegram=False)
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:run_once:282 - Starting Publisher Agent pipeline...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:194 - Found 3 items queued for posting
+2026-07-25 20:58:12 | INFO     | apps.publisher.reddit_publisher:post_to_reddit:112 - [DRY RUN] Would post to r/technology: "Test Post 2…" (32 chars)
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_2 as published on reddit
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_2 (reddit_post) -> reddit: dry-run:r/technology
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:285 - [DRY RUN] Would post thread with 3 tweets
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 1 (12 chars): Thread start...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 2 (13 chars): Thread middle...
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_thread:287 -   Tweet 3 (10 chars): Thread end...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_1 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_1 (x_thread) -> x: dry-run:tweet-1
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (51 chars): Excited to share our latest milestone! #AI #startup...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_0 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_0 (x_tweet) -> x: dry-run:no-post
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_queued:206 - Publishing cycle complete: 3 published, 0 skipped (duplicate), 0 failed
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:run_once:295 - Publisher Agent pipeline completed - 3 items processed
+2026-07-25 20:58:12 | INFO     | apps.publisher.x_publisher:publish_x_tweet:252 - [DRY RUN] Would post tweet (51 chars): Excited to share our latest milestone! #AI #startup...
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:157 - [DRY RUN] Would mark pub_test_0 as published on x
+2026-07-25 20:58:12 | INFO     | apps.publisher.main:publish_record:159 - [DRY RUN] PUBLISHED: pub_test_0 (x_tweet) -> x: dry-run:no-post
+2026-07-25 20:59:00 | INFO     | apps.content.queue_manager:save_calendar:143 - Saved 3 records to data/content_calendar.json
+2026-07-25 21:05:20 | INFO     | apps.analytics.tracker:collect_metrics:359 - Collected metrics for 5 posts
+2026-07-25 21:05:20 | INFO     | apps.analytics.reporter:save_analytics_history:52 - Analytics history saved to data/analytics_history.json
+2026-07-25 21:05:20 | INFO     | apps.analytics.reporter:save_daily_snapshot:165 - Saved daily snapshot for 2026-07-25 (5 posts)
+2026-07-25 21:05:20 | INFO     | apps.analytics.tracker:collect_metrics:359 - Collected metrics for 5 posts
+2026-07-25 21:05:20 | INFO     | apps.analytics.reporter:save_analytics_history:52 - Analytics history saved to data/analytics_history.json
+2026-07-25 21:05:20 | INFO     | apps.analytics.reporter:save_daily_snapshot:165 - Saved daily snapshot for 2026-07-25 (5 posts)
+2026-07-25 21:05:20 | INFO     | apps.analytics.reporter:run_daily_analytics:424 - Daily analytics complete: 5 posts tracked
+2026-07-25 21:05:20 | INFO     | apps.analytics.main:__init__:62 - Analytics Agent initialized (telegram=False, dry_run=True, demo=False)
+2026-07-25 21:05:20 | INFO     | apps.analytics.main:run_daily:69 - Starting Analytics Agent daily collection...
+2026-07-25 21:05:22 | INFO     | apps.analytics.tracker:collect_metrics:359 - Collected metrics for 5 posts
+2026-07-25 21:05:22 | INFO     | apps.analytics.main:run_daily:74 - [DRY RUN] Collected 5 metrics
+2026-07-25 21:05:22 | INFO     | apps.analytics.main:run_weekly:85 - Starting Analytics Agent weekly digest...
+2026-07-25 21:05:25 | INFO     | apps.analytics.tracker:collect_metrics:359 - Collected metrics for 5 posts
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:save_analytics_history:52 - Analytics history saved to data/analytics_history.json
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:save_daily_snapshot:165 - Saved daily snapshot for 2026-07-25 (5 posts)
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:run_daily_analytics:424 - Daily analytics complete: 5 posts tracked
+2026-07-25 21:05:25 | INFO     | apps.analytics.main:run_weekly:89 - [DRY RUN] Weekly digest built (1049 chars)
+2026-07-25 21:05:25 | INFO     | apps.analytics.tracker:collect_metrics:359 - Collected metrics for 5 posts
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:save_analytics_history:52 - Analytics history saved to data/analytics_history.json
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:save_daily_snapshot:165 - Saved daily snapshot for 2026-07-25 (5 posts)
+2026-07-25 21:05:25 | INFO     | apps.analytics.reporter:run_daily_analytics:424 - Daily analytics complete: 5 posts tracked

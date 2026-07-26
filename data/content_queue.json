@@ -1,7 +1,80 @@
 {
-  "generated_at": 0.0,
-  "generated_at_iso": "",
-  "total_fetched": 0,
-  "total_enqueued": 0,
-  "items": []
+  "generated_at": 1784992144.356714,
+  "generated_at_iso": "2026-07-25T15:09:04Z",
+  "total_fetched": 4,
+  "total_enqueued": 4,
+  "items": [
+    {
+      "source": "rss:techcrunch",
+      "source_url": "https://techcrunch.com",
+      "title": "OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities",
+      "url": "https://example.com/gpt5",
+      "summary": "OpenAI has launched GPT-5, featuring unprecedented reasoning abilities, multimodal understanding, and a 10x improvement in factual accuracy over previous models. Early benchmarks show it outperforms competitors on complex math and coding tasks, while being more cost-efficient per token. The API pricing remains competitive.",
+      "author": "TechCrunch",
+      "published": "2026-07-25",
+      "score": 1500,
+      "category": "ai",
+      "metrics": {
+        "relevance": 0.95,
+        "virality": 0.9,
+        "authority": 0.85,
+        "composite": 0.91
+      },
+      "fetched_at": 1784992144.35688
+    },
+    {
+      "source": "reddit:r/startups",
+      "source_url": "https://reddit.com/r/startups",
+      "title": "Startup Raises M Series C to Build AI-Powered Developer Tools",
+      "url": "https://example.com/devtools",
+      "summary": "A stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language models. They report 50% reduction in development cycles for early customers.",
+      "author": "u/techvc",
+      "published": "2026-07-25",
+      "score": 850,
+      "category": "business",
+      "metrics": {
+        "relevance": 0.88,
+        "virality": 0.75,
+        "authority": 0.7,
+        "composite": 0.8
+      },
+      "fetched_at": 1784992144.356881
+    },
+    {
+      "source": "rss:fastcompany",
+      "source_url": "https://fastcompany.com",
+      "title": "The Rise of AI Agents: How Autonomous Systems Are Changing SaaS",
+      "url": "https://example.com/ai-agents",
+      "summary": "AI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human intervention. Industry analysts predict AI agents will be integrated into 80% of SaaS products by 2028.",
+      "author": "Fast Company",
+      "published": "2026-07-25",
+      "score": 620,
+      "category": "tech",
+      "metrics": {
+        "relevance": 0.82,
+        "virality": 0.6,
+        "authority": 0.75,
+        "composite": 0.74
+      },
+      "fetched_at": 1784992144.356883
+    },
+    {
+      "source": "rss:wired",
+      "source_url": "https://wired.com",
+      "title": "New EU AI Regulations Take Effect: What Startups Need to Know",
+      "url": "https://example.com/eu-ai",
+      "summary": "The EU AI Act has come into effect, imposing new compliance requirements on AI companies operating in Europe. Startups face tiered requirements based on risk classification. Non-compliance penalties can reach up to 7% of global revenue. Legal experts advise early compliance audits.",
+      "author": "WIRED",
+      "published": "2026-07-25",
+      "score": 430,
+      "category": "business",
+      "metrics": {
+        "relevance": 0.7,
+        "virality": 0.55,
+        "authority": 0.65,
+        "composite": 0.65
+      },
+      "fetched_at": 1784992144.356884
+    }
+  ]
 }
