@@ -1,75 +1,36 @@
-name: Health Check
+name: System Health Check
 
 on:
   workflow_dispatch:
-    inputs:
-      log-level:
-        description: 'Log level'
-        required: true
-        default: 'info'
-        type: choice
-        options:
-          - debug
-          - info
-          - warning
-          - error
+  schedule:
+    - cron: '0 8 * * *'
 
 jobs:
   health-check:
     runs-on: ubuntu-latest
-
     steps:
-    - name: Checkout code
-      uses: actions/checkout@v3
+      - name: Checkout Code
+        uses: actions/checkout@v4
 
-    - name: Set up Python
-      uses: actions/setup-python@v4
-      with:
-        python-version: '3.9'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          playwright install chromium
 
-    - name: Run health check
-      env:
-        LOG_LEVEL: ${{ github.event.inputs.log-level }}
-        # Note: In a real workflow, you would add your secrets here
-        # For now, we're just checking if the environment loads correctly
-        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || 'test_token' }}
-        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || 'test_chat_id' }}
-        OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || 'test_key' }}
-      run: |
-        python -c "
-import sys
-import os
-sys.path.append('./apps/shared')
-from logger import setup_logger
-import logging
-
-# Test logger setup
-logger = setup_logger('health_check', os.getenv('LOG_LEVEL', 'info'))
-logger.info('Health check started')
-
-# Test imports
-try:
-    from telegram import Bot
-    logger.info('Telegram import successful')
-except Exception as e:
-    logger.error(f'Telegram import failed: {e}')
-
-try:
-    import openai
-    logger.info('OpenAI import successful')
-except Exception as e:
-    logger.error(f'OpenAI import failed: {e}')
-
-try:
-    import tweepy
-    logger.info('Tweepy import successful')
-except Exception as e:
-    logger.error(f'Tweepy import failed: {e}')
-
-logger.info('Health check completed')
-        "
+      - name: Run Diagnostics
+        env:
+          PYTHONPATH: .
+          NARAROUTE_API_KEY: ${{ secrets.NARAROUTE_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          REDDIT_COOKIES_JSON: ${{ secrets.REDDIT_COOKIES_JSON }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "from apps.shared.llm import llm_client; print('LLM Status:', llm_client.generate([{'role': 'user', 'content': 'ping'}]))"
