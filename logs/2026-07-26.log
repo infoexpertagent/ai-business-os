@@ -1,0 +1,54 @@
+2026-07-26 21:40:56 | INFO     | __main__:__init__:118 - Research Agent initialized (telegram=True, dry_run=True)
+2026-07-26 21:40:56 | INFO     | __main__:run_once:125 - Starting Research Agent pipeline…
+2026-07-26 21:40:56 | INFO     | apps.research.fetcher:load_sources:114 - Loaded research sources config from config/research_sources.yaml
+2026-07-26 21:40:56 | INFO     | apps.research.fetcher:load_sources:114 - Loaded research sources config from config/research_sources.yaml
+2026-07-26 21:40:56 | INFO     | apps.research.fetcher:fetch_all:250 - Starting fetch from all sources…
+2026-07-26 21:40:58 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.feedburner.com/TechCrunch/
+2026-07-26 21:40:58 | INFO     | apps.research.fetcher:fetch_all:262 - Filtered out 8 stale item(s) from RSS feed https://feeds.feedburner.com/TechCrunch/ (published before 2025-01-01)
+2026-07-26 21:40:58 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://www.theverge.com/rss/index.xml
+2026-07-26 21:40:59 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://www.wired.com/feed/rss
+2026-07-26 21:41:00 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.arstechnica.com/arstechnica/index
+2026-07-26 21:41:03 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 15 items from RSS feed https://hnrss.org/frontpage
+2026-07-26 21:41:04 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.feedburner.com/entrepreneur/latest
+2026-07-26 21:41:07 | WARNING  | apps.research.fetcher:fetch_rss_feed:161 - Bozo feed (malformed XML) at https://www.fastcompany.com/.rss/full: <unknown>:6:3062: not well-formed (invalid token)
+2026-07-26 21:41:09 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://news.google.com/rss/search?q=artificial+intelligence+startup&hl=en-US&gl=US&ceid=US:en
+2026-07-26 21:41:11 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 15 items from RSS feed https://www.reddit.com/r/MachineLearning/.rss
+2026-07-26 21:41:12 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/artificial: 403 Client Error: Blocked for url: https://www.reddit.com/r/artificial/hot.json?limit=15
+2026-07-26 21:41:13 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/startups: 403 Client Error: Blocked for url: https://www.reddit.com/r/startups/hot.json?limit=15
+2026-07-26 21:41:14 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/technology: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/hot.json?limit=15
+2026-07-26 21:41:16 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/MachineLearning: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/hot.json?limit=10
+2026-07-26 21:41:17 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/sideproject: 403 Client Error: Blocked for url: https://www.reddit.com/r/sideproject/hot.json?limit=10
+2026-07-26 21:41:18 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/entrepreneur: 403 Client Error: Blocked for url: https://www.reddit.com/r/entrepreneur/hot.json?limit=10
+2026-07-26 21:41:19 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/SaaS: 403 Client Error: Blocked for url: https://www.reddit.com/r/SaaS/hot.json?limit=10
+2026-07-26 21:41:19 | INFO     | apps.research.fetcher:fetch_all:284 - Fetched 82 total items from all sources (after freshness filtering)
+2026-07-26 21:41:19 | INFO     | apps.research.analyzer:score_items:215 - No OPENAI_API_KEY set — falling back to keyword scoring
+2026-07-26 21:41:19 | INFO     | apps.research.analyzer:score_items:236 - Scored 82 items. Top: 'How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)' (0.819)
+2026-07-26 21:41:19 | INFO     | apps.research.analyzer:save_queue:289 - Saved 3 items to queue file data/content_queue.json (filtered from 3 qualified / 82 total)
+2026-07-26 21:41:19 | INFO     | __main__:run_once:147 - Research Agent pipeline completed — 3 items enqueued
+2026-07-26 21:41:24 | INFO     | __main__:__init__:118 - Research Agent initialized (telegram=True, dry_run=True)
+2026-07-26 21:41:24 | INFO     | __main__:run_once:125 - Starting Research Agent pipeline…
+2026-07-26 21:41:24 | INFO     | apps.research.fetcher:load_sources:114 - Loaded research sources config from config/research_sources.yaml
+2026-07-26 21:41:24 | INFO     | apps.research.fetcher:load_sources:114 - Loaded research sources config from config/research_sources.yaml
+2026-07-26 21:41:24 | INFO     | apps.research.fetcher:fetch_all:250 - Starting fetch from all sources…
+2026-07-26 21:41:26 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.feedburner.com/TechCrunch/
+2026-07-26 21:41:26 | INFO     | apps.research.fetcher:fetch_all:262 - Filtered out 8 stale item(s) from RSS feed https://feeds.feedburner.com/TechCrunch/ (published before 2025-01-01)
+2026-07-26 21:41:27 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://www.theverge.com/rss/index.xml
+2026-07-26 21:41:27 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://www.wired.com/feed/rss
+2026-07-26 21:41:28 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.arstechnica.com/arstechnica/index
+2026-07-26 21:41:31 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 15 items from RSS feed https://hnrss.org/frontpage
+2026-07-26 21:41:32 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://feeds.feedburner.com/entrepreneur/latest
+2026-07-26 21:41:33 | WARNING  | apps.research.fetcher:fetch_rss_feed:161 - Bozo feed (malformed XML) at https://www.fastcompany.com/.rss/full: <unknown>:6:3062: not well-formed (invalid token)
+2026-07-26 21:41:34 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 10 items from RSS feed https://news.google.com/rss/search?q=artificial+intelligence+startup&hl=en-US&gl=US&ceid=US:en
+2026-07-26 21:41:34 | INFO     | apps.research.fetcher:fetch_rss_feed:170 - Fetched 0 items from RSS feed https://www.reddit.com/r/MachineLearning/.rss
+2026-07-26 21:41:35 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/artificial: 403 Client Error: Blocked for url: https://www.reddit.com/r/artificial/hot.json?limit=15
+2026-07-26 21:41:37 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/startups: 403 Client Error: Blocked for url: https://www.reddit.com/r/startups/hot.json?limit=15
+2026-07-26 21:41:38 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/technology: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/hot.json?limit=15
+2026-07-26 21:41:39 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/MachineLearning: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/hot.json?limit=10
+2026-07-26 21:41:41 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/sideproject: 403 Client Error: Blocked for url: https://www.reddit.com/r/sideproject/hot.json?limit=10
+2026-07-26 21:41:42 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/entrepreneur: 403 Client Error: Blocked for url: https://www.reddit.com/r/entrepreneur/hot.json?limit=10
+2026-07-26 21:41:44 | ERROR    | apps.research.fetcher:fetch_subreddit_hot:226 - Failed to fetch Reddit r/SaaS: 403 Client Error: Blocked for url: https://www.reddit.com/r/SaaS/hot.json?limit=10
+2026-07-26 21:41:44 | INFO     | apps.research.fetcher:fetch_all:284 - Fetched 67 total items from all sources (after freshness filtering)
+2026-07-26 21:41:44 | INFO     | apps.research.analyzer:score_items:215 - No OPENAI_API_KEY set — falling back to keyword scoring
+2026-07-26 21:41:44 | INFO     | apps.research.analyzer:score_items:236 - Scored 67 items. Top: 'How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)' (0.819)
+2026-07-26 21:41:44 | INFO     | apps.research.analyzer:save_queue:289 - Saved 2 items to queue file data/content_queue.json (filtered from 2 qualified / 67 total)
+2026-07-26 21:41:44 | INFO     | __main__:run_once:147 - Research Agent pipeline completed — 2 items enqueued

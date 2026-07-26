@@ -6,6 +6,7 @@ Supported sources:
     - RSS / Atom feeds (via feedparser)
     - Reddit JSON endpoints (hot / top posts via requests)
 """
+from __future__ import annotations
 
 import asyncio
 import time
@@ -25,6 +26,28 @@ logger = app_logger.bind(module="research.fetcher")
 # Minimum publication date: items older than this are discarded as stale.
 # Real-time tech developments should reflect 2025+ content.
 MIN_PUB_DATE = datetime(2025, 1, 1, tzinfo=timezone.utc)
+
+
+# ── Data structures ───────────────────────────────────────────────────────────
+
+
+@dataclass
+class ResearchItem:
+    """Normalized item from any source."""
+    source: str                 # e.g. "rss:techcrunch" or "reddit:r/artificial"
+    source_url: str             # The feed / subreddit URL
+    title: str
+    url: str
+    summary: str = ""
+    author: str = ""
+    published: str = ""
+    score: int = 0              # Upvotes / points (0 if not available)
+    category: str = "general"   # From config category
+    fetched_at: float = 0.0
+
+    def __post_init__(self):
+        if not self.fetched_at:
+            self.fetched_at = time.time()
 
 
 # ── Freshness Filter ────────────────────────────────────────────────────────────
@@ -79,27 +102,6 @@ def _is_fresh(item: ResearchItem) -> bool:
         dt = dt.replace(tzinfo=timezone.utc)
 
     return dt >= MIN_PUB_DATE
-
-# ── Data structures ───────────────────────────────────────────────────────────
-
-
-@dataclass
-class ResearchItem:
-    """Normalized item from any source."""
-    source: str                 # e.g. "rss:techcrunch" or "reddit:r/artificial"
-    source_url: str             # The feed / subreddit URL
-    title: str
-    url: str
-    summary: str = ""
-    author: str = ""
-    published: str = ""
-    score: int = 0              # Upvotes / points (0 if not available)
-    category: str = "general"   # From config category
-    fetched_at: float = 0.0
-
-    def __post_init__(self):
-        if not self.fetched_at:
-            self.fetched_at = time.time()
 
 
 # ── Config loader ─────────────────────────────────────────────────────────────

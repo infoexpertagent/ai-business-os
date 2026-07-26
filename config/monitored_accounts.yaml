@@ -14,41 +14,16 @@ founders:
     category: founder
     tags: [tesla, spacex, ai, xai]
     priority: high
-  - handle: nivekh
-    name: Naveen Rao
-    category: founder
-    tags: [ai, ml, biotech]
-    priority: medium
-  - handle: aileenteaches
-    name: Aileen Lee
-    category: investor
-    tags: [vc, startups, funding]
-    priority: medium
   - handle: paulg
     name: Paul Graham
     category: founder
     tags: [startups, yc, essay]
     priority: high
-  - handle: garrytan
-    name: Garry Tan
-    category: investor
-    tags: [yc, startups, design]
-    priority: medium
   - handle: pmarca
     name: Marc Andreessen
     category: investor
     tags: [vc, crypto, ai, tech]
     priority: high
-  - handle: jack
-    name: Jack Dorsey
-    category: founder
-    tags: [block, bluesky, fintech]
-    priority: medium
-  - handle: naval
-    name: Naval Ravikant
-    category: founder
-    tags: [startups, philosophy, investing]
-    priority: medium
 
 # ── Competitor Accounts ────────────────────────────────────────────────────────
 # Companies or competitor product accounts.
@@ -110,14 +85,14 @@ keyword_watchlist:
   strategic:
     - "acquire"
     - "acquisition"
-    - "merger"
-    - "ipo"
+    - "crypto"
+    - "ai automations"
     - "fundraising"
-    - "raise"
+    - "blockchain"
     - "partnership"
     - "collaboration"
     - "hiring"
-    - "layoff"
+    - "marketing"
     - "restructure"
   product:
     - "launch"

@@ -340,7 +340,7 @@ _DEMO_TEXTS = [
     "Open sourcing our training framework. Hope the community finds this useful!",
     "Major product launch next week. Stay tuned — you won't want to miss this.",
     "Had some setbacks this quarter but we're learning and iterating fast.",
-    "Proud to be recognized as one of the top AI companies to watch in 2025.",
+    "Proud to be recognized as one of the top AI companies to watch in 2026.",
     "The future of work is being redefined by AI. We're building tools to empower creators.",
     "Just raised a seed round from top investors. Time to build!",
     "Deprecating several legacy endpoints. Check our changelog for migration guides.",
