@@ -586,6 +586,98 @@ def build_publish_summary(results: List[dict]) -> str:
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
+# Approval Notification Dispatch (non-auto-approve path)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+_STATUS_EMOJI = {
+    "draft": "📝",
+    "pending_approval": "⏳",
+    "queued_for_posting": "✅",
+    "rejected": "❌",
+    "published": "🚀",
+    "scheduled": "📅",
+    "archived": "🗄️",
+}
+
+
+def _build_approval_preview(record) -> str:
+    """Build an HTML-formatted content preview for Telegram approval cards."""
+    body = record.post_body
+    truncated = len(body) > 300
+    display = body[:300] + "…" if truncated else body
+
+    emoji = _STATUS_EMOJI.get(record.status, "📌")
+    label = record.status.replace("_", " ").title()
+
+    lines = [
+        f"<b>📄 Content for Review</b>",
+        f"<i>{record.content_type.replace('_', ' ').title()}</i>"
+        f"  →  <i>{record.target_platform}</i>\n",
+        f"<b>Source:</b> {record.source_item_title}",
+        f"<b>Status:</b> {emoji}  {label}",
+        "",
+        f"<code>{display}</code>",
+    ]
+    if truncated:
+        lines.append("<i>… (content truncated)</i>")
+
+    return "\n".join(lines)
+
+
+def send_approval_notifications(max_items: int = 10) -> int:
+    """
+    Send Telegram approval cards for all draft + pending_approval items.
+
+    Called when AUTO_APPROVE is False, so that operators can review and
+    approve content via Telegram inline buttons before it gets published.
+
+    Fixes the "silent exit" problem: if the queue contains valid drafts,
+    approval cards are dispatched *before* the publishing pipeline runs,
+    preventing a premature "No items were queued" exit.
+
+    Returns:
+        Number of approval cards successfully sent.
+    """
+    from apps.content.queue_manager import get_pending_and_draft
+    from apps.shared.telegram import send_telegram_approval_card
+
+    pending = get_pending_and_draft(limit=max_items)
+    if not pending:
+        logger.info("No draft or pending_approval items to send for approval")
+        return 0
+
+    log_checkpoint(
+        "telegram",
+        f"Found {len(pending)} draft/pending items — sending approval cards",
+        detail="AUTO_APPROVE=False, sending cards for operator review",
+    )
+
+    sent = 0
+    for record in pending:
+        logger.info(
+            f"[PUBLISHER] Sending Telegram approval card for item id: {record.id}"
+        )
+        preview = _build_approval_preview(record)
+        if send_telegram_approval_card(record.id, preview):
+            sent += 1
+            logger.info(f"  ✅ Approval card sent for {record.id[:12]}...")
+        else:
+            logger.warning(
+                f"  ⚠️  Failed to send approval card for {record.id[:12]}..."
+            )
+
+    if sent:
+        logger.info(f"Sent {sent}/{len(pending)} approval cards via Telegram")
+    else:
+        logger.warning(
+            f"Failed to send {len(pending) - sent}/{len(pending)} "
+            f"approval cards"
+        )
+    return sent
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
 # Publisher Agent
 # ═══════════════════════════════════════════════════════════════════════════════
 
@@ -759,6 +851,18 @@ async def main():
         if generated == 0:
             logger.warning("No content was generated")
             return
+
+    # ── Send approval cards for pending/draft items (when not auto-approving) ──
+    # This ensures drafts are surfaced for operator review BEFORE the publishing
+    # pipeline runs, preventing a premature "No items were queued" exit when
+    # there are actually valid drafts waiting for approval.
+    if not FORCE_PUBLISH and not AUTO_APPROVE:
+        approval_sent = send_approval_notifications(max_items=args.max)
+        if approval_sent > 0:
+            logger.info(
+                f"Dispatched {approval_sent} approval card(s) — "
+                f"operators can approve via Telegram inline buttons"
+            )
 
     # ── Run the publishing pipeline ─────────────────────────────────────────────
     agent = PublisherAgent(
