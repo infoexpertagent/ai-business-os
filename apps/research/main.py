@@ -117,10 +117,14 @@ class ResearchAgent:
             self.notifier = TelegramNotifier()
         logger.info(f"{self.name} initialized (telegram={enable_telegram}, dry_run={dry_run})")
 
-    async def run_once(self) -> int:
+    async def run_once(self, daily_mode: bool = False) -> int:
         """
         Execute one full research cycle:
         fetch → score → save → notify (optional)
+
+        Args:
+            daily_mode: If True, enforces 24-hour freshness, authentic URLs,
+                       and category filtering for the daily master pipeline.
         """
         logger.info(f"Starting {self.name} pipeline…")
 
@@ -130,6 +134,7 @@ class ResearchAgent:
             config_path=CONFIG_PATH,
             queue_file=QUEUE_FILE,
             use_llm=True,
+            daily_mode=daily_mode,
         )
 
         if items == 0:
@@ -176,6 +181,11 @@ def parse_args():
         action="store_true",
         help="Log actions without writing files or sending messages",
     )
+    parser.add_argument(
+        "--daily-mode",
+        action="store_true",
+        help="Daily pipeline mode: 24h freshness, authentic URLs, strict categories",
+    )
     return parser.parse_args()
 
 
@@ -186,7 +196,7 @@ async def main():
         dry_run=args.dry_run,
     )
     try:
-        await agent.run_once()
+        await agent.run_once(daily_mode=args.daily_mode)
     except KeyboardInterrupt:
         logger.info("Received interrupt signal")
         agent.stop()

@@ -1,8 +1,8 @@
-name: AI Business OS — Fast Monitor (15 min)
+name: AI Business OS — Fast Real-Time Monitor (15 min)
 
 "on":
   schedule:
-    # Every 15 minutes — quick relevance check on monitored tweets
+    # Every 15 minutes — quick relevance check on monitored founders
     - cron: '*/15 * * * *'
   workflow_dispatch:
 
@@ -40,7 +40,12 @@ jobs:
         shell: bash
 
       # ────────────────────────────────────────────────────────────────────────
-      # 4. Fast Monitor — AI relevance scoring + urgent Telegram dispatch
+      # 4. Fast Monitor — Founder Signal Detection + Strategic Alert
+      #
+      # Monitors ONLY @elonmusk, @samaltman, @DarioAmodei, @neilpatel.
+      # Filters out retweets, ads, and low-signal replies.
+      # Extracts a 1-sentence strategic summary + direct X URL for new tweets.
+      # Sends instant, high-priority Telegram alerts.
       # ────────────────────────────────────────────────────────────────────────
       - name: Fast Monitor Cycle
         env:
@@ -64,7 +69,7 @@ jobs:
         shell: bash
 
       # ────────────────────────────────────────────────────────────────────────
-      # 5. Commit Fast-Monitor State Updates (seen tweets + pending replies)
+      # 5. Commit Fast-Monitor State Updates (seen tweets)
       # ────────────────────────────────────────────────────────────────────────
       - name: Commit State File Updates
         run: |

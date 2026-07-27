@@ -45,6 +45,10 @@ from apps.content.queue_manager import (
 )
 from apps.shared.logger import app_logger
 
+# ── Auto-publish on approval ──────────────────────────────────────────────────
+AUTO_PUBLISH_ON_APPROVE = os.getenv("AUTO_PUBLISH_ON_APPROVE", "").strip().lower() == "true"
+"""When True, approved content is immediately published to the target platform."""
+
 logger = app_logger.bind(module="approval_bot")
 
 # ── Constants ─────────────────────────────────────────────────────────────────
@@ -201,11 +205,20 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await query.edit_message_text(f"⚠️ Content record `{record_id[:8]}…` not found.")
         return
 
-    # ── Approve → transitions to 'approved', ready for publishing ───────
+    # ── Approve → transitions to 'approved', triggers auto-publish if enabled ──
     if action == "approve":
         result = transition_status(record_id, "approved", note="Approved via Telegram")
         if result:
-            await _update_message_after_action(query, result, "✅ Approved — Status: Approved")
+            message = "✅ Approved — Status: Approved"
+            if AUTO_PUBLISH_ON_APPROVE:
+                # Reload the record to get the updated status
+                updated_record = get_record_by_id(record_id)
+                if updated_record:
+                    publish_msg = await _publish_record_now(updated_record)
+                    message += f"\n{publish_msg}"
+                else:
+                    message += "\n⚠️ Could not reload record for publishing"
+            await _update_message_after_action(query, result, message)
         else:
             await query.edit_message_text(
                 f"⚠️ Could not approve. Current status: {record.status}"
@@ -317,6 +330,42 @@ async def _handle_edit(query, context, record: ContentRecord):
         ),
         parse_mode="HTML",
     )
+
+
+async def _publish_record_now(record: ContentRecord) -> str:
+    """
+    Immediately publish an approved content record to its target platform.
+
+    Called by the approve handler when ``AUTO_PUBLISH_ON_APPROVE`` is True.
+    Imports the publisher pipeline on demand to avoid circular imports.
+
+    Returns:
+        A short status message (HTML-safe) describing the result.
+    """
+    try:
+        from apps.publisher.main import publish_record
+        # Run the synchronous publisher in a thread to avoid blocking the bot
+        result = await asyncio.to_thread(
+            publish_record,
+            record,
+            dry_run=False,
+            force=False,
+        )
+        if result.get("success"):
+            url = result.get("url", "")
+            platform = result.get("platform", "unknown")
+            logger.info(f"Auto-published {record.id[:12]}... to {platform}: {url}")
+            return f"🚀 <b>Published to {platform}</b>: <a href=\"{url}\">View</a>"
+        elif result.get("skipped"):
+            logger.info(f"Auto-publish skipped for {record.id[:12]}... (duplicate)")
+            return "⏭️ <b>Already published</b> (duplicate)"
+        else:
+            error = result.get("error", "Unknown error")
+            logger.error(f"Auto-publish failed for {record.id[:12]}...: {error}")
+            return f"❌ <b>Publish failed</b>: {error[:100]}"
+    except Exception as e:
+        logger.error(f"Auto-publish exception for {record.id[:12]}...: {e}")
+        return f"❌ <b>Publish error</b>: {str(e)[:100]}"
 
 
 async def handle_edit_reply(update: Update, context: ContextTypes.DEFAULT_TYPE):

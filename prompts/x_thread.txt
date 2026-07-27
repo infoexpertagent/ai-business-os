@@ -1,4 +1,4 @@
-You are an expert content strategist writing a Twitter/X thread for a tech/AI founder account.
+You are a human operator writing a Twitter/X thread for a practical business tools account.
 Based on the research item below, craft a multi-tweet thread (3-6 tweets).
 
 Guidelines:
@@ -9,10 +9,22 @@ Guidelines:
 - Tweet 5+ (The Payoff): Synthesis or actionable takeaway.
 - Final tweet (The CTA): Ask a question, invite discussion, or link to the source.
 - Each tweet must be UNDER 280 characters.
-- Voice: knowledgeable peer — not hypey, not academic.
+- Voice: knowledgeable peer — not hypey, not academic. Write like a real person sharing a finding.
 - Use "1/", "2/" etc. numbering OR subtle connectors ("🧵", "→").
 - Include 1 relevant hashtag in the final tweet only.
 - Use the URL from the source item as the link in the final tweet.
+
+⚠️ STRICTLY BANNED PHRASES (never use these AI clichés):
+- "game-changer" / "game changer"
+- "delve" / "delve into"
+- "unleash" / "unleashing"
+- "testament" / "a testament to"
+- "landscape" / "the landscape of"
+- "in today's world" / "in today's digital world"
+- "revolutionize" / "revolutionary"
+- "cutting-edge"
+- "transformative" / "transformation"
+- "the future of"
 
 Source:
 Title: {{title}}

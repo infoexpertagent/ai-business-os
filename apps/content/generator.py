@@ -32,6 +32,25 @@ logger = app_logger.bind(module="content.generator")
 PROMPTS_DIR = "prompts"
 DEFAULT_MODEL = "gpt-4o-mini"
 
+# Banned AI clichés — post-generation filter to strip/reject output containing these.
+# Each entry is a regex pattern targeting the cliché phrase with surrounding word
+# boundaries so standalone legitimate words are not affected.
+BANNED_PHRASE_PATTERNS = [
+    r"\bgame[- ]changer\b",
+    r"\bdelve\s+into\b",
+    r"\bunleash(?:ing)?\b",
+    r"\ba?\s*testament\s+to\b",
+    r"\bthe\s+landscape\s+of\b",
+    r"\bin\s+today['’]s\s+(?:digital\s+)?world\b",
+    r"\brevolutioniz(?:e|ing)\b",
+    r"\brevolutionary\b",
+    r"\bcutting[- ]edge\b",
+    r"\btransformative\b",
+    r"\btransformation\b",
+    r"\bthe\s+future\s+of\b",
+]
+_BANNED_RE = re.compile("|".join(BANNED_PHRASE_PATTERNS), re.IGNORECASE)
+
 # ═══════════════════════════════════════════════════════════════════════════════
 # Data Models
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -147,6 +166,26 @@ def select_content_type(item: dict) -> str:
 
     # Default
     return "x_tweet"
+
+
+def _strip_banned_phrases(text: str) -> str:
+    """
+    Post-generation filter: remove or flag banned AI clichés from generated text.
+
+    Replaces each banned phrase occurrence with an empty string.
+    Returns the cleaned text. Logs a warning for each detection so prompt
+    quality can be tracked over time.
+    """
+    original = text
+    cleaned = _BANNED_RE.sub("", text)
+    # Clean up double spaces left by removal
+    cleaned = re.sub(r"  +", " ", cleaned).strip()
+
+    if cleaned != original:
+        for pattern in BANNED_PHRASE_PATTERNS:
+            if re.search(pattern, original, re.IGNORECASE):
+                logger.warning(f"Banned phrase detected in generated content: /{pattern}/")
+    return cleaned
 
 
 def generate_draft_id(item: dict, content_type: str) -> str:
@@ -286,6 +325,15 @@ def generate_content(
 
     if not post_body:
         post_body = _generate_template_fallback(item, content_type)
+
+    # Post-generation filter: strip banned AI clichés
+    cleaned_body = _strip_banned_phrases(post_body)
+    if cleaned_body != post_body:
+        logger.info(
+            f"Banned phrases stripped from generated content "
+            f"(removed {len(post_body) - len(cleaned_body)} chars)"
+        )
+    post_body = cleaned_body
 
     draft_id = generate_draft_id(item, content_type)
 

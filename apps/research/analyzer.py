@@ -312,14 +312,21 @@ async def run_pipeline(
     config_path: str = "config/research_sources.yaml",
     queue_file: str = QUEUE_FILE,
     use_llm: bool = True,
+    daily_mode: bool = False,
 ) -> int:
     """
     Full research pipeline: fetch → score → save to queue.
+
+    When ``daily_mode`` is True:
+        - Enforces 24-hour freshness filter on fetched items.
+        - Validates all source URLs are authentic (no placeholders).
+        - Filters items to only configured allowed categories.
 
     Args:
         config_path: Path to YAML config.
         queue_file: Path to output queue JSON.
         use_llm: Whether to use LLM scoring.
+        daily_mode: Enable strict daily pipeline filtering.
 
     Returns:
         Number of items enqueued.
@@ -327,7 +334,18 @@ async def run_pipeline(
     from apps.research.fetcher import fetch_all
 
     cfg = load_sources(config_path)
-    items = await fetch_all(cfg)
+    items = await fetch_all(cfg, daily_mode=daily_mode)
+
+    # Category enforcement for daily mode
+    if daily_mode:
+        allowed = set(cfg.get("allowed_categories", []))
+        if allowed:
+            before = len(items)
+            items = [it for it in items if it.category in allowed]
+            filtered = before - len(items)
+            if filtered:
+                logger.info(f"Filtered out {filtered} item(s) not in allowed categories")
+
     scored = score_items(items, config=cfg, use_llm=use_llm)
     count = save_queue(scored, queue_file=queue_file)
     return count

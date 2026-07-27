@@ -14,6 +14,16 @@ founders:
     category: founder
     tags: [tesla, spacex, ai, xai]
     priority: high
+  - handle: DarioAmodei
+    name: Dario Amodei
+    category: founder
+    tags: [anthropic, ai, safety, claude]
+    priority: high
+  - handle: neilpatel
+    name: Neil Patel
+    category: founder
+    tags: [marketing, digital, growth, seo]
+    priority: high
   - handle: paulg
     name: Paul Graham
     category: founder

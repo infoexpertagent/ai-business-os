@@ -197,6 +197,73 @@ class TelegramNotifier:
               f"{record_id[:12]}…: {desc}")
         return False
 
+    # ── High-priority strategic alert (fast-monitor) ─────────────────────────
+
+    def send_strategic_alert(self,
+                              tweet_url: str,
+                              tweet_text: str,
+                              account_handle: str,
+                              strategic_summary: str,
+                              relevance_score: float) -> bool:
+        """
+        Send an instant, high-priority Telegram alert for a newly detected
+        relevant tweet from a monitored founder.
+
+        Includes:
+          - The tweet's direct X URL
+          - A 1-sentence strategic summary (why this matters)
+          - The relevance score
+          - The tweet text
+
+        Args:
+            tweet_url:         Direct URL to the tweet on X.
+            tweet_text:        The tweet body text.
+            account_handle:    X handle of the account that tweeted.
+            strategic_summary: One-sentence strategic summary of why this matters.
+            relevance_score:   AI relevance score (0-10).
+
+        Returns:
+            True if Telegram confirmed delivery.
+        """
+        if not self.bot_token or not self.chat_id:
+            reason = ("TELEGRAM_BOT_TOKEN not set" if not self.bot_token
+                      else "TELEGRAM_CHAT_ID not set")
+            print(f"[TELEGRAM ERROR] {reason}")
+            return False
+
+        truncated_tweet = tweet_text[:300]
+        if len(tweet_text) > 300:
+            truncated_tweet += "…"
+
+        text = (
+            "<b>🚨 High-Priority Founder Signal</b>\n\n"
+            f"<b>Account:</b> @{account_handle}\n"
+            f"<b>Relevance:</b> {relevance_score:.1f}/10\n\n"
+            "<b>📝 Tweet:</b>\n"
+            f"<i>{truncated_tweet}</i>\n\n"
+            "<b>💡 Strategic Summary:</b>\n"
+            f"{strategic_summary}\n\n"
+            f"🔗 <a href=\"{tweet_url}\">View on X</a>"
+        )
+
+        payload: dict = {
+            "chat_id": self.chat_id,
+            "text": text,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": False,
+        }
+
+        result = self._api_request("sendMessage", payload)
+
+        if result.get("ok"):
+            print(f"[TELEGRAM] Strategic alert dispatched for @{account_handle}")
+            app_logger.info(f"Strategic alert sent for @{account_handle}")
+            return True
+
+        desc = result.get("description", "Unknown error")
+        print(f"[TELEGRAM ERROR] Strategic alert failed: {desc}")
+        return False
+
     # ── Urgent tweet-reply approval card (fast-monitor) ──────────────────────
 
     def send_tweet_approval_card(self,

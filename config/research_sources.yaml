@@ -1,94 +1,149 @@
 # Research Sources Configuration
 # Customize this file to control which sources the Research Engine fetches and scores.
+# Categories must match one of: AI & AI Agents, Workflow Automation, Digital Marketing & Growth,
+# Crypto, Trading & Markets
 
 # ── RSS Feeds ────────────────────────────────────────────────────────────────
 # Add or remove RSS feed URLs. The fetcher pulls the top N items from each.
 rss_feeds:
-  # Tech & AI News
+  # AI & AI Agents
   - url: https://feeds.feedburner.com/TechCrunch/
-    category: tech
+    category: AI & AI Agents
     max_items: 10
   - url: https://www.theverge.com/rss/index.xml
-    category: tech
+    category: AI & AI Agents
     max_items: 10
   - url: https://www.wired.com/feed/rss
-    category: tech
+    category: AI & AI Agents
     max_items: 10
   - url: https://feeds.arstechnica.com/arstechnica/index
-    category: tech
+    category: AI & AI Agents
     max_items: 10
   - url: https://hnrss.org/frontpage
-    category: tech
+    category: AI & AI Agents
     max_items: 15
+  - url: https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en
+    category: AI & AI Agents
+    max_items: 10
+  - url: https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en
+    category: AI & AI Agents
+    max_items: 10
 
-  # Business & Startups
+  # Workflow Automation
+  - url: https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en
+    category: Workflow Automation
+    max_items: 10
+  - url: https://news.google.com/rss/search?q=process+automation+tool&hl=en-US&gl=US&ceid=US:en
+    category: Workflow Automation
+    max_items: 10
+
+  # Digital Marketing & Growth
   - url: https://feeds.feedburner.com/entrepreneur/latest
-    category: business
+    category: Digital Marketing & Growth
     max_items: 10
   - url: https://www.fastcompany.com/.rss/full
-    category: business
+    category: Digital Marketing & Growth
+    max_items: 10
+  - url: https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en
+    category: Digital Marketing & Growth
     max_items: 10
 
-  # AI / Machine Learning
-  - url: https://news.google.com/rss/search?q=artificial+intelligence+startup&hl=en-US&gl=US&ceid=US:en
-    category: ai
+  # Trading & Markets
+  - url: https://news.google.com/rss/search?q=forex+trading+AI&hl=en-US&gl=US&ceid=US:en
+    category: Trading & Markets
     max_items: 10
-  - url: https://www.reddit.com/r/MachineLearning/.rss
-    category: ai
-    max_items: 15
+  - url: https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en
+    category: Trading & Markets
+    max_items: 10
 
 # ── Subreddits ────────────────────────────────────────────────────────────────
 # Public subreddits fetched via the JSON API (no auth required for top/hot).
 subreddits:
+  # AI & AI Agents
   - name: artificial
-    category: ai
-    post_limit: 15
-  - name: startups
-    category: business
-    post_limit: 15
-  - name: technology
-    category: tech
+    category: AI & AI Agents
     post_limit: 15
   - name: MachineLearning
-    category: ai
+    category: AI & AI Agents
+    post_limit: 15
+  - name: OpenAI
+    category: AI & AI Agents
     post_limit: 10
-  - name: sideproject
-    category: business
+  - name: LocalLLaMA
+    category: AI & AI Agents
     post_limit: 10
+
+  # Workflow Automation
+  - name: automation
+    category: Workflow Automation
+    post_limit: 15
+  - name: devops
+    category: Workflow Automation
+    post_limit: 10
+
+  # Digital Marketing & Growth
+  - name: startups
+    category: Digital Marketing & Growth
+    post_limit: 15
   - name: entrepreneur
-    category: business
+    category: Digital Marketing & Growth
     post_limit: 10
   - name: SaaS
-    category: business
+    category: Digital Marketing & Growth
+    post_limit: 10
+  - name: sideproject
+    category: Digital Marketing & Growth
+    post_limit: 10
+
+  # Crypto
+  - name: CryptoCurrency
+    category: Crypto
+    post_limit: 15
+  - name: ethdev
+    category: Crypto
+    post_limit: 10
+  - name: defi
+    category: Crypto
+    post_limit: 10
+
+  # Trading & Markets
+  - name: Forex
+    category: Trading & Markets
+    post_limit: 10
+  - name: stocks
+    category: Trading & Markets
     post_limit: 10
 
 # ── Keyword Triggers ──────────────────────────────────────────────────────────
 # Items matching these keywords get a relevance score bonus.
-# Categories help group related terms.
 keyword_triggers:
   high_priority:
-    - "artificial intelligence"
-    - "machine learning"
-    - "LLM"
-    - "GPT"
+    - "AI agent"
+    - "autonomous"
+    - "workflow automation"
+    - "trading bot"
+    - "crypto"
+    - "defi"
+    - "digital marketing"
+    - "growth hack"
+    - "breakthrough"
     - "fundraising"
     - "acquisition"
-    - "IPO"
-    - "regulation"
-    - "breakthrough"
 
   medium_priority:
     - "startup"
     - "SaaS"
     - "venture capital"
-    - "series [a-z]"
+    - "LLM"
+    - "GPT"
     - "valuation"
     - "growth"
     - "revenue"
     - "automation"
-    - "cloud"
     - "API"
     - "open source"
+    - "content marketing"
+    - "SEO"
 
   low_priority:
     - "product launch"
@@ -96,7 +151,6 @@ keyword_triggers:
     - "expansion"
     - "hiring"
     - "remote work"
-    - "pivot"
     - "rebrand"
     - "patent"
 
@@ -109,3 +163,12 @@ scoring:
   authority_weight: 0.30
   min_score_to_queue: 0.50
   max_items_per_run: 20
+
+# ── Category Filter ──────────────────────────────────────────────────────────
+# Only items matching these categories will be scored and queued.
+allowed_categories:
+  - "AI & AI Agents"
+  - "Workflow Automation"
+  - "Digital Marketing & Growth"
+  - "Crypto"
+  - "Trading & Markets"

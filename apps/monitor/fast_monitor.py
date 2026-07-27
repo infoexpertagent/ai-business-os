@@ -17,6 +17,7 @@ Usage:
 
 import json
 import os
+import re
 import time
 import uuid
 from pathlib import Path
@@ -24,6 +25,7 @@ from typing import List, Optional, Tuple
 
 from apps.monitor.x_monitor import (
     Tweet,
+    AccountConfig,
     load_accounts,
     parse_accounts,
     fetch_all_accounts,
@@ -44,6 +46,50 @@ RELEVANCE_THRESHOLD = 7
 Minimum relevance score (out of 10) required before a tweet triggers an urgent
 approval notification.
 """
+
+# Fast-monitor accounts: strictly limited to these four founders.
+FAST_FOUNDER_HANDLES = {"elonmusk", "samaltman", "DarioAmodei", "neilpatel"}
+
+# Retweet / ad / low-signal patterns to filter out.
+_LOW_SIGNAL_PATTERNS = (
+    r"^\s*RT\s",                          # Retweets
+    r"^\s*@\w+",                          # Replies (starts with @mention)
+    r"\b(?:ad|sponsored|promoted|paid partnership)\b",  # Generic ads
+    r"^\s*(thanks|thank you|great|awesome|100|agree|this)\s*$",  # Low-effort replies
+    r"(?:follow|like|retweet|comment)\s*(?:for|if|to)",  # Engagement bait
+)
+
+_LOW_SIGNAL_RE = re.compile("|".join(_LOW_SIGNAL_PATTERNS), re.IGNORECASE)
+
+
+def _is_low_signal_tweet(tweet: Tweet) -> bool:
+    """
+    Return True if the tweet is a retweet, generic ad, reply, or low-signal
+    content that should be filtered out of fast-monitor results.
+    """
+    text = tweet.text.strip()
+    if not text:
+        return True  # Empty text — skip
+    if _LOW_SIGNAL_RE.search(text):
+        return True
+    return False
+
+
+def _restrict_to_founders(accounts: List[AccountConfig]) -> List[AccountConfig]:
+    """
+    Return only accounts whose handle is in FAST_FOUNDER_HANDLES.
+
+    This ensures the fast-monitor pipeline ONLY processes the four designated
+    founders, ignoring all competitor and investor accounts.
+    """
+    restricted = [a for a in accounts if a.handle in FAST_FOUNDER_HANDLES]
+    skipped = len(accounts) - len(restricted)
+    if skipped:
+        logger.info(
+            f"Fast-monitor restricted to {len(restricted)} founder accounts "
+            f"({skipped} non-founder accounts skipped)"
+        )
+    return restricted
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -99,13 +145,14 @@ def detect_new_tweets(tweets: List[Tweet], state: dict) -> List[Tweet]:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 
-def score_tweet_relevance(tweet: Tweet) -> Tuple[float, str]:
+def score_tweet_relevance(tweet: Tweet) -> Tuple[float, str, str]:
     """
-    Score a tweet's business relevance on a scale 1-10 via multi-provider LLM.
+    Score a tweet's business relevance on a scale 1-10 via multi-provider LLM,
+    and extract a 1-sentence strategic summary.
 
     Returns
-        ``(score, one_line_reason)``.  Score is always clamped to [1, 10]
-        regardless of what the LLM returns.
+        ``(score, one_line_reason, strategic_summary)``.
+        Score is always clamped to [1, 10] regardless of what the LLM returns.
     """
     prompt = (
         "You are an AI analyst for a business intelligence system monitoring "
@@ -124,7 +171,8 @@ def score_tweet_relevance(tweet: Tweet) -> Tuple[float, str]:
         f"Tweet: \"{tweet.text}\"\n\n"
         "Respond in exactly this format with no other text:\n"
         "SCORE: <number 1-10>\n"
-        "REASON: <one-line reason>"
+        "REASON: <one-line reason>\n"
+        "SUMMARY: <one-sentence strategic summary of why this matters>"
     )
 
     try:
@@ -135,6 +183,7 @@ def score_tweet_relevance(tweet: Tweet) -> Tuple[float, str]:
         lines = response.strip().split("\n")
         score = 0.0
         reason = "Could not parse LLM response"
+        strategic_summary = ""
         for line in lines:
             upper = line.upper().strip()
             if upper.startswith("SCORE:"):
@@ -144,15 +193,19 @@ def score_tweet_relevance(tweet: Tweet) -> Tuple[float, str]:
                     score = 0.0
             elif upper.startswith("REASON:"):
                 reason = line.split(":", 1)[1].strip()
+            elif upper.startswith("SUMMARY:"):
+                strategic_summary = line.split(":", 1)[1].strip()
 
         score = max(1.0, min(10.0, score))
         logger.info(
             f"Relevance for @{tweet.account_handle}: {score}/10 — {reason}"
         )
-        return score, reason
+        if strategic_summary:
+            logger.info(f"Strategic summary: {strategic_summary}")
+        return score, reason, strategic_summary
     except Exception as e:
         logger.error(f"LLM relevance scoring failed: {e}")
-        return 0.0, f"LLM error: {e}"
+        return 0.0, f"LLM error: {e}", ""
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -203,28 +256,27 @@ def generate_ai_reply(tweet: Tweet, max_chars: int = 280) -> str:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 
-def dispatch_urgent_approval(
+def dispatch_strategic_alert(
     tweet: Tweet,
-    proposed_reply: str,
-    pending_id: str,
+    strategic_summary: str,
+    relevance_score: float,
     notifier: TelegramNotifier,
 ) -> bool:
     """
-    Send an interactive Telegram card with the tweet link, AI reply, and an
-    inline [Approve & Post] button.
+    Send an instant, high-priority Telegram alert with the tweet's direct X URL,
+    a 1-sentence strategic summary, and relevance score.
 
-    Delegates to :meth:`TelegramNotifier.send_tweet_approval_card` for the
-    actual API call so all Telegram payloads stay in one module.
+    Uses the TelegramNotifier.send_strategic_alert method to deliver a
+    compact, high-signal notification — no reply buttons, just the intelligence.
 
     Returns ``True`` if Telegram confirmed delivery.
     """
-    return notifier.send_tweet_approval_card(
+    return notifier.send_strategic_alert(
         tweet_url=tweet.url,
         tweet_text=tweet.text,
         account_handle=tweet.account_handle,
-        account_category=tweet.account_category,
-        proposed_reply=proposed_reply,
-        pending_id=pending_id,
+        strategic_summary=strategic_summary,
+        relevance_score=relevance_score,
     )
 
 
@@ -241,26 +293,32 @@ async def run_fast_monitor(
     Execute one full fast-monitor cycle.
 
     Steps
-        fetch → dedup → score → reply → dispatch
+        restrict → fetch → dedup → filter → score → alert → persist
+
+    Strictly monitors only the four designated founders (@elonmusk, @samaltman,
+    @DarioAmodei, @neilpatel). Filters out retweets, ads, and low-signal tweets.
+    For each relevant tweet, extracts a 1-sentence strategic summary and sends
+    an instant, high-priority Telegram alert with the direct X URL.
 
     Returns a summary dict (logged and also returned for programmatic use).
     """
     logger.info("=" * 50)
     logger.info("Fast Monitor — starting cycle")
 
-    # ── 1. Load config & accounts ───────────────────────────────────────────
+    # ── 1. Load config & restrict to founders ───────────────────────────────
     cfg = load_accounts()
-    accounts = parse_accounts(cfg)
+    all_accounts = parse_accounts(cfg)
+    accounts = _restrict_to_founders(all_accounts)
 
     if not accounts:
-        logger.warning("No monitored accounts configured")
+        logger.warning("No founder accounts matched the fast-monitor list")
         return {"accounts": 0, "tweets": 0, "new": 0, "relevant": 0, "dispatched": 0}
 
-    # ── 2. Fetch tweets ─────────────────────────────────────────────────────
+    # ── 2. Fetch tweets from restricted accounts ────────────────────────────
     limit = cfg.get("alert_thresholds", {}).get("tweet_limit_per_account", 20)
-    tweets = await fetch_all_accounts(accounts, limit=limit)
+    all_tweets = await fetch_all_accounts(accounts, limit=limit)
 
-    if not tweets:
+    if not all_tweets:
         logger.info("No tweets fetched this cycle")
         return {
             "accounts": len(accounts),
@@ -270,28 +328,36 @@ async def run_fast_monitor(
             "dispatched": 0,
         }
 
-    # ── 3. Detect new tweets ────────────────────────────────────────────────
+    # ── 3. Filter out low-signal tweets (retweets, ads, replies) ────────────
+    before_filter = len(all_tweets)
+    signal_tweets = [t for t in all_tweets if not _is_low_signal_tweet(t)]
+    filtered = before_filter - len(signal_tweets)
+    if filtered:
+        logger.info(f"Filtered out {filtered} low-signal tweets "
+                    f"(retweets, ads, replies) — {len(signal_tweets)} signal tweets remain")
+
+    # ── 4. Detect new tweets (not seen in prior runs) ───────────────────────
     state = load_fast_state()
-    new_tweets = detect_new_tweets(tweets, state)
+    new_tweets = detect_new_tweets(signal_tweets, state)
 
     if not new_tweets:
-        logger.info("No new tweets since last fast-monitor run")
+        logger.info("No new signal tweets since last fast-monitor run")
         state["last_run"] = time.time()
         save_fast_state(state)
         return {
             "accounts": len(accounts),
-            "tweets": len(tweets),
+            "tweets": len(all_tweets),
             "new": 0,
             "relevant": 0,
             "dispatched": 0,
         }
 
-    # ── 4. Initialise Telegram notifier ─────────────────────────────────────
+    # ── 5. Initialise Telegram notifier ─────────────────────────────────────
     notifier: Optional[TelegramNotifier] = None
     if enable_telegram and not dry_run:
         notifier = TelegramNotifier()
 
-    # ── 5. Score + reply + dispatch for each new tweet ──────────────────────
+    # ── 6. Score + strategic summary + alert for each new tweet ─────────────
     relevant_count = 0
     dispatched_count = 0
 
@@ -301,54 +367,35 @@ async def run_fast_monitor(
             f"\"{tweet.text[:60]}…\""
         )
 
-        score, reason = score_tweet_relevance(tweet)
+        score, reason, strategic_summary = score_tweet_relevance(tweet)
 
         if score >= RELEVANCE_THRESHOLD:
             relevant_count += 1
             logger.info(f"✅ Relevant (score={score:.1f}) — {reason}")
 
-            # Generate AI reply
-            reply = generate_ai_reply(tweet)
-
-            # Create pending record
-            pending_id = str(uuid.uuid4())
-            pending_replies = state.setdefault("pending_replies", {})
-            pending_replies[pending_id] = {
-                "tweet_id": tweet.id,
-                "account_handle": tweet.account_handle,
-                "tweet_url": tweet.url,
-                "tweet_text": tweet.text,
-                "proposed_reply": reply,
-                "relevance_score": score,
-                "reason": reason,
-                "created_at": time.time(),
-                "status": "pending",
-            }
-
-            # Dispatch urgent approval card
+            # Dispatch high-priority strategic alert
             if notifier:
-                ok = dispatch_urgent_approval(tweet, reply, pending_id, notifier)
+                ok = dispatch_strategic_alert(tweet, strategic_summary, score, notifier)
                 if ok:
                     dispatched_count += 1
-                    pending_replies[pending_id]["dispatched"] = True
                 else:
                     logger.warning(
-                        f"Dispatch failed for pending_id={pending_id[:12]}…"
+                        f"Strategic alert dispatch failed for @{tweet.account_handle}"
                     )
         else:
             logger.info(f"⏭️ Low relevance (score={score:.1f}) — {reason}")
 
-    # ── 6. Persist (seen-tweets + pending replies) ──────────────────────────
+    # ── 7. Persist (seen-tweets) ────────────────────────────────────────────
     state["last_run"] = time.time()
     save_fast_state(state)
 
-    # ── 7. Summary notification ─────────────────────────────────────────────
+    # ── 8. Summary notification ─────────────────────────────────────────────
     summary = (
         f"<b>⏱ Fast-Monitor Summary</b>\n"
-        f"• {len(accounts)} accounts checked\n"
-        f"• {len(tweets)} tweets fetched\n"
-        f"• {len(new_tweets)} new, {relevant_count} relevant\n"
-        f"• {dispatched_count} urgent approvals sent 🚀"
+        f"• {len(accounts)} founders checked\n"
+        f"• {len(all_tweets)} tweets fetched, {filtered} filtered (low-signal)\n"
+        f"• {len(new_tweets)} new signal tweets, {relevant_count} relevant\n"
+        f"• {dispatched_count} high-priority alerts sent 🚀"
     )
     logger.info(summary.replace("<b>", "").replace("</b>", ""))
 
@@ -357,7 +404,8 @@ async def run_fast_monitor(
 
     stats = {
         "accounts": len(accounts),
-        "tweets": len(tweets),
+        "tweets": len(all_tweets),
+        "filtered": filtered,
         "new": len(new_tweets),
         "relevant": relevant_count,
         "dispatched": dispatched_count,

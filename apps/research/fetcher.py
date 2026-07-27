@@ -14,6 +14,7 @@ from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from typing import List, Optional
+from urllib.parse import urlparse
 from xml.etree import ElementTree
 
 import requests
@@ -26,6 +27,12 @@ logger = app_logger.bind(module="research.fetcher")
 # Minimum publication date: items older than this are discarded as stale.
 # Real-time tech developments should reflect 2025+ content.
 MIN_PUB_DATE = datetime(2025, 1, 1, tzinfo=timezone.utc)
+
+# Placeholder / fake domains that must never appear in output.
+_PLACEHOLDER_DOMAINS = {
+    "example.com", "example.org", "example.net", "test.com",
+    "placeholder.com", "localhost", "domain.com",
+}
 
 
 # ── Data structures ───────────────────────────────────────────────────────────
@@ -52,21 +59,23 @@ class ResearchItem:
 
 # ── Freshness Filter ────────────────────────────────────────────────────────────
 
+# Maximum age for items in the daily pipeline (24 hours in seconds)
+MAX_ITEM_AGE_HOURS = 24
 
-def _is_fresh(item: ResearchItem) -> bool:
+
+def _parse_datetime(item: ResearchItem) -> Optional[datetime]:
     """
-    Check whether a ResearchItem was published after MIN_PUB_DATE.
+    Parse a ResearchItem's published field into a timezone-aware datetime.
 
-    Handles multiple date formats:
-      - Unix timestamps (used by Reddit JSON endpoints).
+    Handles:
+      - Unix timestamps (Reddit JSON endpoints).
       - RFC 2822 strings (most RSS feeds).
       - ISO 8601 strings (some RSS / Atom feeds).
 
-    Items with no parseable date are *kept* (fail open) rather than silently
-    discarded, so a temporary date-parsing issue never drops legitimate items.
+    Returns None if the date cannot be parsed (caller decides fallback).
     """
     if not item.published:
-        return True  # no date metadata — keep the item
+        return None
 
     dt = None
 
@@ -94,14 +103,62 @@ def _is_fresh(item: ResearchItem) -> bool:
         except (ValueError, AttributeError):
             pass
 
-    if dt is None:
-        return True  # can't parse — keep the item
-
-    # Ensure timezone-aware for fair comparison
-    if dt.tzinfo is None:
+    if dt is not None and dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
 
+    return dt
+
+
+def _is_fresh(item: ResearchItem) -> bool:
+    """
+    Check whether a ResearchItem was published after MIN_PUB_DATE.
+
+    Items with no parseable date are *kept* (fail open) rather than silently
+    discarded, so a temporary date-parsing issue never drops legitimate items.
+    """
+    dt = _parse_datetime(item)
+    if dt is None:
+        return True  # can't parse — keep the item
     return dt >= MIN_PUB_DATE
+
+
+def _is_recent_24h(item: ResearchItem) -> bool:
+    """
+    Check whether a ResearchItem was published in the last 24 hours.
+
+    Used by the daily pipeline to enforce strict freshness filtering.
+    Items with no parseable date are *kept* (fail open).
+    """
+    dt = _parse_datetime(item)
+    if dt is None:
+        return True  # can't parse — keep the item
+    age = datetime.now(timezone.utc) - dt
+    return age.total_seconds() <= MAX_ITEM_AGE_HOURS * 3600
+
+
+def _is_authentic_url(url: str) -> bool:
+    """
+    Verify that a URL points to a real external domain, not a placeholder.
+
+    Returns False for empty URLs, placeholder domains, or malformed URLs.
+    Items with placeholder URLs MUST be discarded to prevent publishing
+    fake/example.com content downstream.
+    """
+    if not url:
+        return False
+    try:
+        parsed = urlparse(url)
+        domain = parsed.netloc.lower()
+        # Remove www. prefix for comparison
+        if domain.startswith("www."):
+            domain = domain[4:]
+        if not domain:
+            return False
+        if domain in _PLACEHOLDER_DOMAINS:
+            return False
+        return True
+    except Exception:
+        return False
 
 
 # ── Config loader ─────────────────────────────────────────────────────────────
@@ -239,23 +296,38 @@ def fetch_subreddit_hot(subreddit: str, category: str, limit: int = 15) -> List[
 # ── Orchestrator ──────────────────────────────────────────────────────────────
 
 
-async def fetch_all(cfg: dict) -> List[ResearchItem]:
+async def fetch_all(cfg: dict, daily_mode: bool = False) -> List[ResearchItem]:
     """Fetch items from all configured sources and return a flat list.
 
     Applies a freshness filter (:func:`_is_fresh`) to discard items published
     before ``MIN_PUB_DATE`` so that top research items reflect real-time tech
     developments rather than archived articles.
+
+    When ``daily_mode`` is True (daily pipeline):
+        - Enforces strict 24-hour freshness filter.
+        - Validates all URLs are authentic (rejects placeholders).
+        - Filters to only allowed categories from config.
     """
     all_items: List[ResearchItem] = []
     logger.info("Starting fetch from all sources…")
+
+    # Allowed categories for daily pipeline
+    allowed_categories = set(cfg.get("allowed_categories", []))
 
     # 1. RSS feeds (use to_thread for blocking I/O)
     for feed_cfg in cfg.get("rss_feeds", []):
         url = feed_cfg["url"]
         category = feed_cfg.get("category", "general")
         max_items = feed_cfg.get("max_items", 10)
+
+        # Skip feeds not in allowed categories when in daily mode
+        if daily_mode and allowed_categories and category not in allowed_categories:
+            logger.info(f"Skipping RSS feed {url} — category '{category}' not in allowed list")
+            continue
+
         items = await asyncio.to_thread(fetch_rss_feed, url, category, max_items)
-        # Freshness filter
+
+        # Type-based freshness filter (MIN_PUB_DATE)
         fresh = [it for it in items if _is_fresh(it)]
         stale = len(items) - len(fresh)
         if stale:
@@ -263,6 +335,22 @@ async def fetch_all(cfg: dict) -> List[ResearchItem]:
                 f"Filtered out {stale} stale item(s) from RSS feed {url} "
                 f"(published before {MIN_PUB_DATE.date()})"
             )
+
+        # 24-hour freshness filter (daily mode only)
+        if daily_mode:
+            fresh = [it for it in fresh if _is_recent_24h(it)]
+            logger.info(
+                f"24h filter applied to RSS feed {url}: {len(fresh)} items remain "
+                f"(discarded items older than {MAX_ITEM_AGE_HOURS}h)"
+            )
+
+        # Authentic URL validation (daily mode only)
+        if daily_mode:
+            fresh = [it for it in fresh if _is_authentic_url(it.url)]
+            logger.info(
+                f"Authentic URL check for RSS feed {url}: {len(fresh)} items remain"
+            )
+
         all_items.extend(fresh)
 
     # 2. Subreddits
@@ -270,8 +358,15 @@ async def fetch_all(cfg: dict) -> List[ResearchItem]:
         name = sub_cfg["name"]
         category = sub_cfg.get("category", "general")
         limit = sub_cfg.get("post_limit", 15)
+
+        # Skip subreddits not in allowed categories when in daily mode
+        if daily_mode and allowed_categories and category not in allowed_categories:
+            logger.info(f"Skipping subreddit r/{name} — category '{category}' not in allowed list")
+            continue
+
         items = await asyncio.to_thread(fetch_subreddit_hot, name, category, limit)
-        # Freshness filter
+
+        # Type-based freshness filter (MIN_PUB_DATE)
         fresh = [it for it in items if _is_fresh(it)]
         stale = len(items) - len(fresh)
         if stale:
@@ -279,6 +374,22 @@ async def fetch_all(cfg: dict) -> List[ResearchItem]:
                 f"Filtered out {stale} stale item(s) from r/{name} "
                 f"(published before {MIN_PUB_DATE.date()})"
             )
+
+        # 24-hour freshness filter (daily mode only)
+        if daily_mode:
+            fresh = [it for it in fresh if _is_recent_24h(it)]
+            logger.info(
+                f"24h filter applied to r/{name}: {len(fresh)} items remain "
+                f"(discarded items older than {MAX_ITEM_AGE_HOURS}h)"
+            )
+
+        # Authentic URL validation (daily mode only)
+        if daily_mode:
+            fresh = [it for it in fresh if _is_authentic_url(it.url)]
+            logger.info(
+                f"Authentic URL check for r/{name}: {len(fresh)} items remain"
+            )
+
         all_items.extend(fresh)
 
     logger.info(

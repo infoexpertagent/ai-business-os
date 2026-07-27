@@ -1,0 +1,9 @@
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bgame[- ]changer\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\brevolutioniz(?:e|ing)\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\ba?\s*testament\s+to\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bin\s+today['’]s\s+(?:digital\s+)?world\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bcutting[- ]edge\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bunleash(?:ing)?\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\btransformative\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bdelve\s+into\b/
+2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bthe\s+future\s+of\b/

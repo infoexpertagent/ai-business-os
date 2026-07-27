@@ -1,9 +1,9 @@
-name: AI Business OS — Unified Automation Pipeline
+name: AI Business OS — Daily Master Pipeline
 
 "on":
   schedule:
-    # Run every 6 hours
-    - cron: '0 */6 * * *'
+    # Once daily at 04:00 UTC / 09:00 PKT
+    - cron: '0 4 * * *'
   workflow_dispatch:
 
 jobs:
@@ -40,41 +40,58 @@ jobs:
         shell: bash
 
       # ────────────────────────────────────────────────────────────────
-      # 4. Run Monitor Engine
+      # Step 4: Research Engine — Daily Mode
+      # Filters items < 24 hours old in categories:
+      #   "AI & AI Agents", "Workflow Automation",
+      #   "Digital Marketing & Growth", "Crypto", "Trading & Markets"
+      # Enforces authentic URLs (no placeholder/example.com).
+      # Ranks by engagement demand and audience interest.
       # ────────────────────────────────────────────────────────────────
-      - name: Run Monitor Engine
+      - name: Run Research Engine (Daily Mode)
         env:
           PYTHONPATH: .
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET_KEY: ${{ secrets.X_API_SECRET_KEY }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          NARAROUTE_API_KEY: ${{ secrets.NARAROUTE_API_KEY }}
+          NARAROUTE_MODEL: ${{ secrets.NARAROUTE_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -m apps.monitor.main
+        run: python -m apps.research.main --daily-mode
         shell: bash
 
       # ────────────────────────────────────────────────────────────────
-      # 5. Run Research Engine
+      # Step 5: Content Engine — Generate Drafts
+      # Generates platform-optimised drafts using human operator persona.
+      # Enforces banned AI clichés via prompt templates.
+      # Outputs practical, high-value insights for X and Reddit.
       # ────────────────────────────────────────────────────────────────
-      - name: Run Research Engine
+      - name: Run Content Engine
         env:
           PYTHONPATH: .
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NARAROUTE_API_KEY: ${{ secrets.NARAROUTE_API_KEY }}
+          NARAROUTE_MODEL: ${{ secrets.NARAROUTE_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -m apps.research.main
+        run: python -m apps.content.main
         shell: bash
 
       # ────────────────────────────────────────────────────────────────
-      # 6. Run Publisher & Telegram Dispatcher
+      # Step 6: Publisher & Telegram Dispatch
+      # Sends daily review cards to Telegram with:
+      #   [ ✅ Approve ] and [ ❌ Reject ] inline buttons.
       # ────────────────────────────────────────────────────────────────
       - name: Run Publisher & Telegram Dispatcher
         env:
           PYTHONPATH: .
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NARAROUTE_API_KEY: ${{ secrets.NARAROUTE_API_KEY }}
+          NARAROUTE_MODEL: ${{ secrets.NARAROUTE_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
@@ -89,7 +106,8 @@ jobs:
         shell: bash
 
       # ────────────────────────────────────────────────────────────────
-      # 7. Commit State File Updates
+      # Step 7: Commit State File Updates
+      # Auto-commits updated data/*.json back to main branch.
       # ────────────────────────────────────────────────────────────────
       - name: Commit State File Updates
         run: |
