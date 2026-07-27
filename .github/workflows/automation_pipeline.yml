@@ -118,15 +118,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # 1. Stage all modified state files first
-          git add data/*.json
+          # 1. Stage ALL modified files in data directory
+          git add data/
 
-          # 2. Commit changes locally if diff exists
+          # 2. Commit local changes if any exist
           git diff-index --quiet HEAD || git commit -m "chore(auto): update system state files [skip ci]"
 
-          # 3. Pull latest remote changes with rebase AFTER local commit is clean
+          # 3. Pull latest changes with rebase AFTER local working tree is completely clean
           git pull origin main --rebase --autostash || git rebase --skip
 
-          # 4. Push clean rebased commits back to origin
+          # 4. Push clean commit history back to origin
           git push origin main
         shell: bash
