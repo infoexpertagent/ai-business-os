@@ -1,8 +1,8 @@
 {
-  "generated_at": 1785100651.9112713,
-  "generated_at_iso": "2026-07-26T21:17:31Z",
+  "generated_at": 1785156202.8480325,
+  "generated_at_iso": "2026-07-27T12:43:22Z",
   "total_fetched": 82,
-  "total_enqueued": 8,
+  "total_enqueued": 7,
   "items": [
     {
       "source": "rss:https://feeds.feedburner.com/TechCrunch/",
@@ -20,7 +20,7 @@
         "authority": 0.9,
         "composite": 0.9
       },
-      "fetched_at": 1785100517.294835
+      "fetched_at": 1785156066.8052459
     },
     {
       "source": "rss:https://feeds.feedburner.com/TechCrunch/",
@@ -38,7 +38,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785100517.2948477
+      "fetched_at": 1785156066.8052588
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -56,7 +56,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785100522.1859248
+      "fetched_at": 1785156070.423792
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -74,7 +74,7 @@
         "authority": 0.8,
         "composite": 0.8
       },
-      "fetched_at": 1785100522.1859581
+      "fetched_at": 1785156070.4238002
     },
     {
       "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
@@ -92,7 +92,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785100517.7415009
+      "fetched_at": 1785156067.284264
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
@@ -110,14 +110,14 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785100522.1859076
+      "fetched_at": 1785156070.423742
     },
     {
       "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
       "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
       "title": "We compared different LLMs on IMO 2026 [R]",
       "url": "https://www.reddit.com/r/MachineLearning/comments/1v6wskz/we_compared_different_llms_on_imo_2026_r/",
-      "summary": "<!-- SC_OFF --><div class=\"md\"><p>There are a few reasons why problems from International Mathematical Olympiad function as a good benchmark for LLMs:</p> <p>- The problems are new, not included in the training data of any model</p> <p>- Hard math problems are quite a good proxy for general intellig",
+      "summary": "<table> <tr><td> <a href=\"https://www.reddit.com/r/MachineLearning/comments/1v6wskz/we_compared_different_llms_on_imo_2026_r/\"> <img alt=\"We compared different LLMs on IMO 2026 [R]\" src=\"https://preview.redd.it/fy4ayale5nfh1.png?width=140&amp;height=73&amp;auto=webp&amp;s=473d0bc0475a2513ba0bb7106f2",
       "author": "/u/pequalnp92",
       "published": "2026-07-26T07:21:40+00:00",
       "score": 0,
@@ -128,25 +128,7 @@
         "authority": 0.5,
         "composite": 0.5
       },
-      "fetched_at": 1785100522.185933
-    },
-    {
-      "source": "rss:https://www.reddit.com/r/MachineLearning/.rss",
-      "source_url": "https://www.reddit.com/r/MachineLearning/.rss",
-      "title": "GPT-5.5 Scores 10.6% on ActiveVision, Humans Hit 96.1% [R]",
-      "url": "https://www.reddit.com/r/MachineLearning/comments/1v4ns8l/gpt55_scores_106_on_activevision_humans_hit_961_r/",
-      "summary": "<!-- SC_OFF --><div class=\"md\"><p>The interesting finding from a new [arXiv paper](<a href=\"https://arxiv.org/abs/2607.16165\">https://arxiv.org/abs/2607.16165</a>) isn't that a frontier vision model failed a new benchmark, that happens weekly, but the specific shape of the failure and the fact that ",
-      "author": "/u/Justgototheeffinmoon",
-      "published": "2026-07-23T19:20:01+00:00",
-      "score": 0,
-      "category": "ai",
-      "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5
-      },
-      "fetched_at": 1785100522.1859908
+      "fetched_at": 1785156070.4237585
     }
   ]
 }
