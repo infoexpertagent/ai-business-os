@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785072106.168222,
-  "last_updated_iso": "2026-07-26T13:21:46Z",
-  "total_records": 3,
+  "last_updated": 1785160797.5495744,
+  "last_updated_iso": "2026-07-27T13:59:57Z",
+  "total_records": 8,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -29,7 +29,7 @@
       "content_type": "reddit_post",
       "target_platform": "reddit",
       "post_body": "**Startup Raises M Series C to Build AI-Powered Developer Tools**\n\nA stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language models. They report 50% reduction in development cycles for early customers.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/devtools",
-      "status": "draft",
+      "status": "draft_generated",
       "source_item_title": "Startup Raises M Series C to Build AI-Powered Developer Tools",
       "source_item_url": "https://example.com/devtools",
       "source_item_category": "business",
@@ -50,7 +50,7 @@
       "content_type": "reddit_post",
       "target_platform": "reddit",
       "post_body": "**The Rise of AI Agents: How Autonomous Systems Are Changing SaaS**\n\nAI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human intervention. Industry analysts predict AI agents will be integrated into 80% of SaaS products by 2028.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/ai-agents",
-      "status": "draft",
+      "status": "draft_generated",
       "source_item_title": "The Rise of AI Agents: How Autonomous Systems Are Changing SaaS",
       "source_item_url": "https://example.com/ai-agents",
       "source_item_category": "tech",
@@ -65,6 +65,111 @@
       "published_at": null,
       "scheduled_for": null,
       "approval_note": ""
+    },
+    {
+      "id": "4566120af1c5576d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Boss of startup hacked by rogue OpenAI agent urges ‘radical transparency’ in investigation - The Guardian**\n\n<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3R1TFdlUFhndw?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Boss of startup hacked by rogue OpenAI agent urges ‘radical transparency’ in investigation - The Guardian",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3R1TFdlUFhndw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 836,
+        "word_count": 37,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785160797.5436752,
+      "updated_at": 1785160797.544688,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "00729bacc7cd6f9f",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Autonomous Executive AI Agents - Trend Hunter",
+      "status": "awaiting_approval",
+      "source_item_title": "Autonomous Executive AI Agents - Trend Hunter",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NNIBYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 45,
+        "word_count": 7,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785160797.543682,
+      "updated_at": 1785160797.5467389,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "338060d3eeb89504",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Siemens adds characterisation AI agent to automate design iteration - Electronics Weekly",
+      "status": "awaiting_approval",
+      "source_item_title": "Siemens adds characterisation AI agent to automate design iteration - Electronics Weekly",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU4zdGRhVWV6dWIzcE9qWFhXZTlneFpmZHkzTEoxZ1VlR1dSek9MZGJfVU4xTV9fbjAtTFRkMkU3Yk1MaGpocDM2ZG84VUxqMlMwNjZIZjFrM0JsdEU3ZGxldzZNaHJiQzlPaTBGd1Q3N2FVZ1pZSHNYTkZWSzBEd0F3b3JkUnhBd0tCYkRYM0lOaUFuM3FfYVgwMHhZc1ludVZ2YlotNi1vRjMzQTNhU3ZjNmxZUQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 88,
+        "word_count": 12,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785160797.5436866,
+      "updated_at": 1785160797.5477223,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "38016ec566a9431b",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Nvidia is putting its Vera CPUs to work alongside AI agents to speed up chip design - SiliconANGLE",
+      "status": "awaiting_approval",
+      "source_item_title": "Nvidia is putting its Vera CPUs to work alongside AI agents to speed up chip design - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1BHTTExS1NxS1A3Vmd0Z09ia3YzSDZBWkZ4bjJXc1g2b0o5RUZCRzF6TjNYQUxrZE9wMjk1NFdvcG9EU1kxX3JwSmF4VXlDR2pEbVlmZTlWMFhBNHlvTTIySmhIbFd6YnhxZFVaMG5uTWZMRER1bzVrcE50NmtMME9rTF9GbDlkakJud1VIVkpXT2l5N2dtRkZtWnJYLTlTR081eHd3NA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 98,
+        "word_count": 18,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785160797.5436902,
+      "updated_at": 1785160797.5486717,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "08c816e55961eafe",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "New Emerson AI agents compress diagnostic time from hours or days to minutes - Stock Titan",
+      "status": "awaiting_approval",
+      "source_item_title": "New Emerson AI agents compress diagnostic time from hours or days to minutes - Stock Titan",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajhXNzJDbEFCTjlJS0lKaGVPUmN0N2dMcDYtZVVNT3RvWEFpR2txVW9mQ01BblMwVjhEMXIwLUFnbVhoVTUzRFFBWmdzMnNMaV9ycS1VSVV6d2tVdjlIN2hremsxYnM3LWEzNXBnMEx6VWkwZzlqdU5nRHdaelFmb29iUUJaT0VNYm1CdUNDcmpFMXFZeDZPNWtSa2pxOE5BcnBBWGc1WGs3TTl6MEFNeg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 90,
+        "word_count": 16,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785160797.5436935,
+      "updated_at": 1785160797.5495403,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
     }
   ]
 }

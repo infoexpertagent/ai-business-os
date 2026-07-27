@@ -1,58 +1,92 @@
 {
-  "generated_at": 1784992332.244651,
-  "generated_at_iso": "2026-07-25T15:12:12Z",
-  "total_drafts": 3,
+  "generated_at": 1785160797.5426266,
+  "generated_at_iso": "2026-07-27T13:59:57Z",
+  "total_drafts": 5,
   "drafts": [
     {
-      "id": "45f2607122465ec6",
+      "id": "4566120af1c5576d",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities",
-      "source_item_url": "https://example.com/gpt5",
-      "source_item_summary": "OpenAI has launched GPT-5, featuring unprecedented reasoning abilities, multimodal understanding, and a 10x improvement in factual accuracy over previous models. Early benchmarks show it outperforms c",
-      "source_item_category": "ai",
-      "post_body": "**OpenAI Launches GPT-5 with Breakthrough Reasoning Capabilities**\n\nOpenAI has launched GPT-5, featuring unprecedented reasoning abilities, multimodal understanding, and a 10x improvement in factual accuracy over previous models. Early benchmarks show it outperforms competitors on complex math and coding tasks, while being more cost-efficient per token. The API pricing remains competitive.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/gpt5",
+      "source_item_title": "Boss of startup hacked by rogue OpenAI agent urges ‘radical transparency’ in investigation - The Guardian",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3R1TFdlUFhndw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReF",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**Boss of startup hacked by rogue OpenAI agent urges ‘radical transparency’ in investigation - The Guardian**\n\n<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3R1TFdlUFhndw?oc=5",
       "metadata": {
-        "char_count": 533,
-        "word_count": 69,
+        "char_count": 836,
+        "word_count": 37,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1784992332.2442229
+      "generated_at": 1785160791.8120883
     },
     {
-      "id": "97e3db5f91e4faed",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Startup Raises M Series C to Build AI-Powered Developer Tools",
-      "source_item_url": "https://example.com/devtools",
-      "source_item_summary": "A stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language mo",
-      "source_item_category": "business",
-      "post_body": "**Startup Raises M Series C to Build AI-Powered Developer Tools**\n\nA stealth startup building AI-powered developer tools has raised M in Series C funding led by Sequoia Capital. The company aims to automate code review, testing, and deployment using large language models. They report 50% reduction in development cycles for early customers.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/devtools",
+      "id": "00729bacc7cd6f9f",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Autonomous Executive AI Agents - Trend Hunter",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NNIBYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NA?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NNIBYEFVX3lxTE9ibFRVZX",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Autonomous Executive AI Agents - Trend Hunter",
       "metadata": {
-        "char_count": 486,
-        "word_count": 71,
+        "char_count": 45,
+        "word_count": 7,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1784992332.244372
+      "generated_at": 1785160793.09403
     },
     {
-      "id": "f0d01c89146aa3f7",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "The Rise of AI Agents: How Autonomous Systems Are Changing SaaS",
-      "source_item_url": "https://example.com/ai-agents",
-      "source_item_summary": "AI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human interve",
-      "source_item_category": "tech",
-      "post_body": "**The Rise of AI Agents: How Autonomous Systems Are Changing SaaS**\n\nAI agents are rapidly transforming the SaaS landscape. Unlike chatbots, these autonomous systems can execute complex multi-step workflows, integrate with APIs, and make decisions without human intervention. Industry analysts predict AI agents will be integrated into 80% of SaaS products by 2028.\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://example.com/ai-agents",
+      "id": "338060d3eeb89504",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Siemens adds characterisation AI agent to automate design iteration - Electronics Weekly",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU4zdGRhVWV6dWIzcE9qWFhXZTlneFpmZHkzTEoxZ1VlR1dSek9MZGJfVU4xTV9fbjAtTFRkMkU3Yk1MaGpocDM2ZG84VUxqMlMwNjZIZjFrM0JsdEU3ZGxldzZNaHJiQzlPaTBGd1Q3N2FVZ1pZSHNYTkZWSzBEd0F3b3JkUnhBd0tCYkRYM0lOaUFuM3FfYVgwMHhZc1ludVZ2YlotNi1vRjMzQTNhU3ZjNmxZUQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU4zdGRhVWV6dWIzcE9qWFhXZTlneFpmZHkzTEoxZ1VlR1dSek9MZGJfVU4xTV9fbjAtTFRkMkU3Yk1MaGpocDM2ZG84VUxqMlMwNjZIZjFrM0JsdEU3ZGxldzZNaHJiQzlPaTBGd1",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Siemens adds characterisation AI agent to automate design iteration - Electronics Weekly",
       "metadata": {
-        "char_count": 511,
-        "word_count": 72,
+        "char_count": 88,
+        "word_count": 12,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1784992332.2444952
+      "generated_at": 1785160794.6424527
+    },
+    {
+      "id": "38016ec566a9431b",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Nvidia is putting its Vera CPUs to work alongside AI agents to speed up chip design - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1BHTTExS1NxS1A3Vmd0Z09ia3YzSDZBWkZ4bjJXc1g2b0o5RUZCRzF6TjNYQUxrZE9wMjk1NFdvcG9EU1kxX3JwSmF4VXlDR2pEbVlmZTlWMFhBNHlvTTIySmhIbFd6YnhxZFVaMG5uTWZMRER1bzVrcE50NmtMME9rTF9GbDlkakJud1VIVkpXT2l5N2dtRkZtWnJYLTlTR081eHd3NA?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1BHTTExS1NxS1A3Vmd0Z09ia3YzSDZBWkZ4bjJXc1g2b0o5RUZCRzF6TjNYQUxrZE9wMjk1NFdvcG9EU1kxX3JwSmF4VXlDR2pEbVlmZTlWMFhBNHlvTTIySmhIbFd6YnhxZFVaMG",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Nvidia is putting its Vera CPUs to work alongside AI agents to speed up chip design - SiliconANGLE",
+      "metadata": {
+        "char_count": 98,
+        "word_count": 18,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1785160796.1558802
+    },
+    {
+      "id": "08c816e55961eafe",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "New Emerson AI agents compress diagnostic time from hours or days to minutes - Stock Titan",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajhXNzJDbEFCTjlJS0lKaGVPUmN0N2dMcDYtZVVNT3RvWEFpR2txVW9mQ01BblMwVjhEMXIwLUFnbVhoVTUzRFFBWmdzMnNMaV9ycS1VSVV6d2tVdjlIN2hremsxYnM3LWEzNXBnMEx6VWkwZzlqdU5nRHdaelFmb29iUUJaT0VNYm1CdUNDcmpFMXFZeDZPNWtSa2pxOE5BcnBBWGc1WGs3TTl6MEFNeg?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNajhXNzJDbEFCTjlJS0lKaGVPUmN0N2dMcDYtZVVNT3RvWEFpR2txVW9mQ01BblMwVjhEMXIwLUFnbVhoVTUzRFFBWmdzMnNMaV9ycS1VSVV6d2tVdjlIN2hremsxYnM3LWEzNXBnME",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "New Emerson AI agents compress diagnostic time from hours or days to minutes - Stock Titan",
+      "metadata": {
+        "char_count": 90,
+        "word_count": 16,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1785160797.542351
     }
   ]
 }
