@@ -6,6 +6,10 @@ name: AI Business OS — Daily Master Pipeline
     - cron: '0 4 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   run-ai-os-pipeline:
     permissions:
@@ -114,7 +118,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/*.json
-          git diff --staged --quiet || \
+          git diff-index --quiet HEAD || \
             git commit -m "chore(auto): update system state files [skip ci]"
-          git push
+          git pull origin main --rebase
+          git push origin main
         shell: bash

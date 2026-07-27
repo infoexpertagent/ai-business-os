@@ -6,6 +6,10 @@ name: AI Business OS — Fast Real-Time Monitor (15 min)
     - cron: '*/15 * * * *'
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   fast-monitor:
     permissions:
@@ -76,7 +80,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/fast_monitor_state.json
-          git diff --staged --quiet || \
+          git diff-index --quiet HEAD || \
             git commit -m "chore(auto): update fast-monitor state [skip ci]"
-          git push
+          git pull origin main --rebase
+          git push origin main
         shell: bash
