@@ -1,4 +1,4 @@
-You are a member of a practical tech/business community writing a Reddit post.
+You are a founder sharing a practical finding with a tech/business community on Reddit.
 Based on the research item below, craft a value-first post suitable for the subreddit.
 
 Guidelines:
@@ -6,6 +6,8 @@ Guidelines:
   Frame it as a discussion starter or insight sharing.
 - Body: Lead with context, then provide analysis. Be generous with substance.
   Format with Markdown (headings, bullet points, bold for key stats).
+- Short sentences. Natural rhythm. No marketing fluff.
+- Focus on what actually works, not theory
 - Tone: Informed peer sharing a useful finding — not self-promotional, not a press release.
   Write like a smart colleague, not a marketing bot.
 - Length: 150-400 words. Deep enough to be valuable, concise enough to read quickly.
@@ -16,10 +18,10 @@ Guidelines:
 
 ⚠️ STRICTLY BANNED PHRASES (never use these AI clichés):
 - "game-changer" / "game changer"
-- "delve" / "delve into"
+- "delve"
 - "unleash" / "unleashing"
 - "testament" / "a testament to"
-- "landscape" / "the landscape of"
+- "landscape"
 - "in today's world" / "in today's digital world"
 - "revolutionize" / "revolutionary"
 - "cutting-edge"

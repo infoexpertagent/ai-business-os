@@ -20,6 +20,7 @@ from xml.etree import ElementTree
 import requests
 import yaml
 
+from apps.shared.dedupe import check_and_mark
 from apps.shared.logger import app_logger
 
 logger = app_logger.bind(module="research.fetcher")
@@ -351,6 +352,16 @@ async def fetch_all(cfg: dict, daily_mode: bool = False) -> List[ResearchItem]:
                 f"Authentic URL check for RSS feed {url}: {len(fresh)} items remain"
             )
 
+        # Deduplication: skip items already seen in previous runs (always on)
+        duo_before = len(fresh)
+        fresh = [it for it in fresh
+                 if check_and_mark(it.url, it.title, source=it.source)]
+        skipped = duo_before - len(fresh)
+        if skipped:
+            logger.info(
+                f"Dedup: skipped {skipped} already-seen item(s) from RSS feed {url}"
+            )
+
         all_items.extend(fresh)
 
     # 2. Subreddits
@@ -388,6 +399,16 @@ async def fetch_all(cfg: dict, daily_mode: bool = False) -> List[ResearchItem]:
             fresh = [it for it in fresh if _is_authentic_url(it.url)]
             logger.info(
                 f"Authentic URL check for r/{name}: {len(fresh)} items remain"
+            )
+
+        # Deduplication: skip items already seen in previous runs (always on)
+        duo_before = len(fresh)
+        fresh = [it for it in fresh
+                 if check_and_mark(it.url, it.title, source=it.source)]
+        skipped = duo_before - len(fresh)
+        if skipped:
+            logger.info(
+                f"Dedup: skipped {skipped} already-seen item(s) from r/{name}"
             )
 
         all_items.extend(fresh)

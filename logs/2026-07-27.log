@@ -7,3 +7,5 @@
 2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\btransformative\b/
 2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bdelve\s+into\b/
 2026-07-27 18:34:34 | WARNING  | apps.content.generator:_strip_banned_phrases:187 - Banned phrase detected in generated content: /\bthe\s+future\s+of\b/
+2026-07-27 19:20:21 | INFO     | apps.shared.dedupe:clear_all:184 - Cleared 2 entries from data/seen_hashes.json
+2026-07-27 19:20:40 | INFO     | apps.content.queue_manager:load_calendar:142 - Migrated 2 record(s) from legacy status names

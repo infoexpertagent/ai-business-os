@@ -26,7 +26,7 @@ logger = app_logger.bind(module="research.analyzer")
 # Minimum composite score (0.0 – 1.0) for an item to be enqueued
 MIN_SCORE_TO_QUEUE = 0.50
 # Maximum items to persist per run
-MAX_ITEMS_PER_RUN = 20
+MAX_ITEMS_PER_RUN = 2  # Strict top-2 output: only the highest-scoring items survive
 # Queue file path
 QUEUE_FILE = "data/content_queue.json"
 
@@ -40,9 +40,12 @@ AUTHORITY_WEIGHT = 0.30
 
 
 class ScoredItem:
-    """Wrapper around ResearchItem with added score dimensions."""
+    """Wrapper around ResearchItem with added score dimensions and context."""
 
-    __slots__ = ("item", "relevance", "virality", "authority", "composite")
+    __slots__ = (
+        "item", "relevance", "virality", "authority", "composite",
+        "virality_100", "context_summary",
+    )
 
     def __init__(
         self,
@@ -50,6 +53,8 @@ class ScoredItem:
         relevance: float = 0.0,
         virality: float = 0.0,
         authority: float = 0.0,
+        virality_100: int = 0,
+        context_summary: str = "",
     ):
         self.item = item
         self.relevance = relevance
@@ -60,6 +65,8 @@ class ScoredItem:
             + virality * VIRALITY_WEIGHT
             + authority * AUTHORITY_WEIGHT
         )
+        self.virality_100 = virality_100    # 0-100 engagement/virality score
+        self.context_summary = context_summary  # 2-sentence plain-English summary
 
     def to_dict(self) -> dict:
         return {
@@ -77,7 +84,9 @@ class ScoredItem:
                 "virality": round(self.virality, 3),
                 "authority": round(self.authority, 3),
                 "composite": round(self.composite, 3),
+                "virality_100": self.virality_100,
             },
+            "context_summary": self.context_summary,
             "fetched_at": self.item.fetched_at,
         }
 
@@ -122,16 +131,18 @@ def _keyword_score(item: ResearchItem, patterns: dict) -> float:
 
 
 def _build_llm_prompt(item: ResearchItem) -> str:
-    """Build the scoring prompt for the LLM."""
+    """Build the scoring prompt for the LLM — now also returns context summary."""
     return f"""You are a research analyst evaluating content for a business intelligence system.
-Score the following item on three axes from 0.0 to 1.0.
+Score the following item, and write a short context summary.
 
-**Relevancy** — How relevant is this to a tech / AI / startup audience?
-**Virality Potential** — How likely is this to spread / trend?
-**Technical Authority** — Does it come from or refer to authoritative sources?
+**Relevancy** — How relevant is this to a tech / AI / startup audience? (0.0 to 1.0)
+**Virality Potential** — How likely is this to spread / trend? (0.0 to 1.0)
+**Technical Authority** — Does it come from or refer to authoritative sources? (0.0 to 1.0)
+**Engagement Score** — Rate 0-100 how engaging/viral this is for our specific audience.
+**Context Summary** — EXACTLY 2 sentences max. Sentence 1: What happened. Sentence 2: Why it matters for our growth/audience.
 
 Respond ONLY with valid JSON on one line like:
-{{"relevance": 0.85, "virality": 0.60, "authority": 0.90}}
+{{"relevance": 0.85, "virality": 0.60, "authority": 0.90, "virality_100": 72, "context_summary": "OpenAI released GPT-5 with native agentic capabilities. This matters because it will reshape how AI agents are built, opening new opportunities for automation startups."}}
 
 Title: {item.title}
 Source: {item.source}
@@ -141,14 +152,15 @@ Original Score (upvotes): {item.score}
 
 
 def _llm_score_item(client: OpenAI, model: str, item: ResearchItem) -> dict:
-    """Score a single item via the LLM."""
+    """Score a single item via the LLM — returns relevance, virality, authority,
+    virality_100 (0-100), and context_summary."""
     prompt = _build_llm_prompt(item)
     try:
         resp = client.chat.completions.create(
             model=model,
             messages=[{"role": "user", "content": prompt}],
             temperature=0.1,
-            max_tokens=100,
+            max_tokens=250,
         )
         raw = resp.choices[0].message.content.strip()
         # The response should be JSON — try to parse it
@@ -162,6 +174,8 @@ def _llm_score_item(client: OpenAI, model: str, item: ResearchItem) -> dict:
             "relevance": float(scores.get("relevance", 0)),
             "virality": float(scores.get("virality", 0)),
             "authority": float(scores.get("authority", 0)),
+            "virality_100": int(scores.get("virality_100", 0)),
+            "context_summary": str(scores.get("context_summary", "")),
         }
     except Exception as e:
         logger.warning(f"LLM scoring failed for '{item.title[:60]}': {e}")
@@ -221,13 +235,18 @@ def score_items(
             relevance = scores.get("relevance", _keyword_score(item, patterns))
             virality = scores.get("virality", _keyword_score(item, patterns))
             authority = scores.get("authority", _keyword_score(item, patterns))
+            virality_100 = scores.get("virality_100", 0)
+            context_summary = scores.get("context_summary", "")
         else:
             kw = _keyword_score(item, patterns)
             relevance = kw
             virality = kw * 0.8  # discount virality when no LLM
             authority = kw * 0.9
+            virality_100 = int(kw * 100 * 0.8)
+            context_summary = ""
 
-        si = ScoredItem(item, relevance, virality, authority)
+        si = ScoredItem(item, relevance, virality, authority,
+                        virality_100, context_summary)
         scored.append(si)
         logger.debug(f"Scored [{i + 1}/{len(items)}]: {si}")
 

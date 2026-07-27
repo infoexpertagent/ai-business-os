@@ -744,6 +744,53 @@ class PublisherAgent:
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
+# Telegram Callback Processing
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+def process_telegram_callback(
+    callback_data: str,
+    callback_query_id: str = "",
+    chat_id: str = "",
+    message_id: int = 0,
+    auto_publish: bool = True,
+) -> dict:
+    """
+    Process a Telegram approval callback and update the content lifecycle.
+
+    This is the publisher-level entry point for handling inline button
+    clicks from Telegram approval cards.  It delegates to the shared
+    telegram module's callback processor and optionally edits the
+    Telegram message.
+
+    Args:
+        callback_data: Raw callback data string
+                       (e.g. ``"approve_74aedbfc4ea6c2b8"``).
+        callback_query_id: The callback query ID (for answering).
+        chat_id: Chat ID where the message lives.
+        message_id: Message ID to edit.
+        auto_publish: If True, auto-publish on approve.
+
+    Returns:
+        Dict with action result (see ``telegram.process_approval_callback``).
+    """
+    # If we have full callback details, use the full-flow handler
+    if callback_query_id and chat_id and message_id:
+        from apps.shared.telegram import handle_telegram_approval_callback
+        return handle_telegram_approval_callback(
+            callback_query_id=callback_query_id,
+            chat_id=chat_id,
+            message_id=message_id,
+            callback_data=callback_data,
+            auto_publish=auto_publish,
+        )
+
+    # Otherwise just process the action without Telegram API calls
+    from apps.shared.telegram import process_approval_callback
+    return process_approval_callback(callback_data, auto_publish=auto_publish)
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
 # CLI entry point
 # ═══════════════════════════════════════════════════════════════════════════════
 
@@ -794,6 +841,22 @@ def parse_args():
         action="store_true",
         help="Enable verbose checkpoint logging",
     )
+    parser.add_argument(
+        "--process-callback",
+        default=None,
+        help="Process a Telegram callback data string (e.g. 'approve_<id>')",
+    )
+    parser.add_argument(
+        "--callback-chat-id",
+        default=None,
+        help="Chat ID for --process-callback (defaults to TELEGRAM_CHAT_ID)",
+    )
+    parser.add_argument(
+        "--callback-msg-id",
+        type=int,
+        default=0,
+        help="Message ID for --process-callback (message to edit on approve/reject)",
+    )
     return parser.parse_args()
 
 
@@ -816,6 +879,27 @@ async def main():
         if SKIP_DEDUPLICATION_ENV:
             sources.append("SKIP_DEDUPLICATION")
         logger.info(f"Force mode activated via env var override: {', '.join(sources)}")
+
+    # ── Process a Telegram callback (no publishing) ──────────────────────────
+    if args.process_callback:
+        callback_chat = args.callback_chat_id or os.getenv("TELEGRAM_CHAT_ID", "")
+        log_checkpoint(
+            "telegram",
+            "Processing Telegram approval callback",
+            detail=f"callback_data={args.process_callback[:40]}... | "
+                   f"chat_id={callback_chat} | msg_id={args.callback_msg_id}",
+        )
+        result = process_telegram_callback(
+            callback_data=args.process_callback,
+            callback_query_id="",
+            chat_id=callback_chat,
+            message_id=args.callback_msg_id,
+            auto_publish=True,
+        )
+        status = "✅" if result.get("success") else "❌"
+        print(f"{status} Callback result: {result.get('action', 'error')} "
+              f"- {result.get('new_text', result.get('error', 'unknown'))}")
+        return
 
     if args.verbose or VERBOSE:
         logger.info("Verbose diagnostic logging enabled")

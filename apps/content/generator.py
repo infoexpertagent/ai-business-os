@@ -37,10 +37,10 @@ DEFAULT_MODEL = "gpt-4o-mini"
 # boundaries so standalone legitimate words are not affected.
 BANNED_PHRASE_PATTERNS = [
     r"\bgame[- ]changer\b",
-    r"\bdelve\s+into\b",
+    r"\bdelve\b",                     # catches "delve", "delves", "delved" (was only "delve into")
     r"\bunleash(?:ing)?\b",
     r"\ba?\s*testament\s+to\b",
-    r"\bthe\s+landscape\s+of\b",
+    r"\blandscape\b",                 # catches standalone "landscape" (was only "the landscape of")
     r"\bin\s+today['’]s\s+(?:digital\s+)?world\b",
     r"\brevolutioniz(?:e|ing)\b",
     r"\brevolutionary\b",
@@ -219,7 +219,7 @@ def _generate_with_llm(client: OpenAI, model: str, prompt: str) -> Optional[str]
         resp = client.chat.completions.create(
             model=model,
             messages=[
-                {"role": "system", "content": "You are a content creation specialist. Generate high-quality, platform-native content. Return ONLY the post body — no explanations, no meta-commentary."},
+                {"role": "system", "content": "You are a thoughtful startup founder sharing practical insights. Write like a real person — short sentences, natural rhythm, no marketing fluff. Focus on what actually works, not theory. Never use AI clichés like 'delve', 'game-changer', 'unleash', 'landscape', 'testament', or 'in today's world'. Return ONLY the post body — no explanations, no meta-commentary."},
                 {"role": "user", "content": prompt},
             ],
             temperature=0.7,
