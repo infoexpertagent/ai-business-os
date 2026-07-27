@@ -15,13 +15,14 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 3
 
     steps:
       # ────────────────────────────────────────────────────────────────────────
       # 1. Checkout Repository
       # ────────────────────────────────────────────────────────────────────────
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.2.2
         with:
           fetch-depth: 0
 
@@ -29,7 +30,7 @@ jobs:
       # 2. Set up Python with pip cache
       # ────────────────────────────────────────────────────────────────────────
       - name: Set up Python 3.9
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v5.5.0
         with:
           python-version: '3.9'
           cache: 'pip'

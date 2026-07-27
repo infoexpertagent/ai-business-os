@@ -401,23 +401,36 @@ def _demo_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
 # ── Nitter RSS Fetcher (public, no auth required) ───────────────────────────────
 
 
-def _nitter_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
+async def _nitter_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
     """
     Fetch recent tweets via Nitter RSS feeds (public, no authentication).
 
     Tries multiple Nitter instances in order — the first one that returns
-    results wins.  If all instances fail the account is skipped gracefully.
+    results wins.  Each instance attempt has a 5-second HTTP timeout.
+    If all instances fail the account is skipped gracefully.
 
     Returns:
         List of Tweet objects, or empty list if all instances failed.
     """
     import feedparser
     from email.utils import parsedate_to_datetime
+    from urllib.request import urlopen, Request
+    from urllib.error import URLError
 
     for instance in _NITTER_INSTANCES:
         url = f"{instance}/{account.handle}/rss"
         try:
-            parsed = feedparser.parse(url)
+            # Fetch RSS content with user-agent and 5-second timeout
+            def _do_fetch(url):
+                req = Request(url, headers={
+                    "User-Agent": "Mozilla/5.0 (compatible; AIBusinessOS/1.0)",
+                })
+                with urlopen(req, timeout=5) as resp:
+                    return resp.read()
+
+            content = await asyncio.to_thread(_do_fetch, url)
+            parsed = feedparser.parse(content)
+
             if parsed.bozo and not parsed.entries:
                 logger.debug(f"Nitter bozo feed for @{account.handle} on {instance}")
                 continue
@@ -471,7 +484,7 @@ def _nitter_fetch_tweets(account: AccountConfig, limit: int) -> List[Tweet]:
                 )
                 return tweets
 
-        except Exception as e:
+        except (URLError, OSError, ValueError) as e:
             logger.debug(f"Nitter fetch failed for @{account.handle} on {instance}: {e}")
             continue
 
@@ -489,12 +502,15 @@ async def fetch_account_tweets(
     client=None,
 ) -> List[Tweet]:
     """
-    Fetch recent tweets for a single monitored account.
+    Fetch recent tweets for a single monitored account with 10-second timeout.
 
     Fetches in priority order:
         1. Live X API (Tweepy) — when credentials are available.
         2. Nitter RSS feeds — public, no authentication required.
         3. Graceful skip — returns empty list if all methods fail.
+
+    Each account gets a hard 10-second timeout — exceeding it returns empty
+    rather than blocking the rest of the pipeline.
 
     Args:
         account: The account config to fetch.
@@ -503,25 +519,30 @@ async def fetch_account_tweets(
         client: Optional pre-initialised Tweepy client.
 
     Returns:
-        List of Tweet objects (empty if all fetch methods failed).
+        List of Tweet objects (empty if all fetch methods failed or timed out).
     """
-    # 1. Try live X API via Tweepy
-    if use_api and client is not None:
-        tweets = await asyncio.to_thread(_tweepy_fetch_tweets, client, account, limit)
+    ACCOUNT_TIMEOUT = 10.0
+
+    async def _fetch():
+        # 1. Try live X API via Tweepy
+        if use_api and client is not None:
+            tweets = await asyncio.to_thread(_tweepy_fetch_tweets, client, account, limit)
+            if tweets:
+                return tweets
+
+        # 2. Try Nitter RSS feeds (public, no auth)
+        tweets = await _nitter_fetch_tweets(account, limit)
         if tweets:
             return tweets
 
-    # 2. Try Nitter RSS feeds (public, no auth)
-    tweets = await asyncio.to_thread(_nitter_fetch_tweets, account, limit)
-    if tweets:
-        return tweets
+        # 3. All methods failed — skip gracefully
+        return []
 
-    # 3. All methods failed — skip gracefully
-    logger.warning(
-        f"Skipping @{account.handle} — X API unavailable and Nitter RSS "
-        f"returned no results"
-    )
-    return []
+    try:
+        return await asyncio.wait_for(_fetch(), timeout=ACCOUNT_TIMEOUT)
+    except asyncio.TimeoutError:
+        logger.warning(f"Timeout fetching @{account.handle} after {ACCOUNT_TIMEOUT}s — returning empty")
+        return []
 
 
 async def fetch_all_accounts(
@@ -529,17 +550,22 @@ async def fetch_all_accounts(
     limit: int = DEFAULT_TWEET_LIMIT,
 ) -> List[Tweet]:
     """
-    Fetch tweets from all monitored accounts.
+    Fetch tweets from all monitored accounts CONCURRENTLY with per-account timeout.
 
-    Attempts live X API first, then Nitter RSS; skips accounts that fail.
+    Attempts live X API first, then Nitter RSS; skips accounts that fail or time out.
+    Runs all account fetches in parallel via asyncio.gather so total wall-clock time
+    is bounded by the slowest single account (~10s max) rather than (N × slowest).
     """
     client = _init_tweepy_client()
     use_api = client is not None
 
-    all_tweets: List[Tweet] = []
-    for account in accounts:
-        tweets = await fetch_account_tweets(account, limit, use_api=use_api, client=client)
-        all_tweets.extend(tweets)
+    tasks = [
+        fetch_account_tweets(account, limit, use_api=use_api, client=client)
+        for account in accounts
+    ]
+    results = await asyncio.gather(*tasks)
+
+    all_tweets = [tweet for batch in results for tweet in batch]
 
     logger.info(
         f"Fetched {len(all_tweets)} tweets from {len(accounts)} accounts "
