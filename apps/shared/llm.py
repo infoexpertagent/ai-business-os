@@ -1,117 +1,88 @@
 import os
-import time
-from typing import List, Dict, Any
+import logging
+from pathlib import Path
+from dotenv import load_dotenv
 from openai import OpenAI
-from apps.shared.logger import app_logger
 
-logger = app_logger.bind(module="llm_router")
+# Explicitly load environment variables from project root
+env_path = Path(__file__).resolve().parent.parent.parent / '.env'
+load_dotenv(dotenv_path=env_path)
 
+logger = logging.getLogger(__name__)
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)-7s | %(name)s:%(funcName)s:%(lineno)d - %(message)s"
+)
 
-class ResilientLLM:
-    """
-    Multi-provider, multi-model resilient LLM client.
-    Cascades through top reasoning models per provider before falling over to the next gateway.
-    """
-
+class LLMClient:
     def __init__(self):
-        self.providers = []
-
-        # 1. Primary Gateway: Nara Route (Configured with high-performing reasoning & speed models)
-        if os.getenv("NARAROUTE_API_KEY"):
-            self.providers.append({
+        self.providers = [
+            # Tier 1: Nara Route (Attempts if key exists, instant skip on connection drop)
+            {
                 "name": "Nara Route",
-                "client": OpenAI(
-                    api_key=os.getenv("NARAROUTE_API_KEY"),
-                    base_url="https://router.bynara.id/v1",
-                    timeout=10.0
-                ),
-                "models": [
-                    os.getenv("NARAROUTE_MODEL", "deepseek-v4-pro"),
-                    "claude-sonnet-5",
-                    "qwen3.7-max",
-                    "gpt-5.6-luna-promo",
-                    "deepseek-v4-flash",
-                    "nemotron-3-ultra"
-                ]
-            })
-
-        # 2. Secondary Gateway: OpenRouter (Configured with powerful free models)
-        if os.getenv("OPENROUTER_API_KEY"):
-            self.providers.append({
+                "base_url": os.getenv("NARAROUTE_BASE_URL", "https://api.nararoute.com/v1"),
+                "api_key": os.getenv("NARAROUTE_API_KEY"),
+                "models": ["deepseek-v4-flash", "gpt-5.6-luna-promo"]
+            },
+            # Tier 2: OpenRouter Fast Free Tier (Verified Active Models First)
+            {
                 "name": "OpenRouter",
-                "client": OpenAI(
-                    api_key=os.getenv("OPENROUTER_API_KEY"),
-                    base_url="https://openrouter.ai/api/v1",
-                    timeout=12.0
-                ),
+                "base_url": "https://openrouter.ai/api/v1",
+                "api_key": os.getenv("OPENROUTER_API_KEY"),
                 "models": [
-                    os.getenv("OPENROUTER_MODEL", "google/gemma-4-31b-it:free"),
-                    "nvidia/nemotron-3-ultra-550b-a55b:free",
-                    "google/gemma-4-26b-a4b-it:free",
+                    "openai/gpt-oss-20b:free",
+                    "openrouter/free",
                     "nvidia/nemotron-3-super-120b-a12b:free",
-                    "openrouter/free"
+                    "google/gemma-4-26b-a4b-it:free"
                 ]
-            })
+            },
+            # Tier 3: Official Google Gemini
+            {
+                "name": "Google Gemini",
+                "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+                "api_key": os.getenv("GEMINI_API_KEY"),
+                "models": ["gemini-2.0-flash", "gemini-1.5-flash"]
+            },
+            # Tier 4: NVIDIA NIM Direct
+            {
+                "name": "NVIDIA NIM",
+                "base_url": "https://integrate.api.nvidia.com/v1",
+                "api_key": os.getenv("NVIDIA_API_KEY"),
+                "models": ["meta/llama-3.3-70b-instruct"]
+            }
+        ]
 
-        # 3. Safety Net: Official OpenAI
-        if os.getenv("OPENAI_API_KEY"):
-            self.providers.append({
-                "name": "Official OpenAI",
-                "client": OpenAI(
-                    api_key=os.getenv("OPENAI_API_KEY"),
-                    timeout=15.0
-                ),
-                "models": ["gpt-4o-mini", "gpt-4o"]
-            })
-
-    def generate(
-        self,
-        messages: List[Dict[str, str]],
-        temperature: float = 0.7
-    ) -> str:
-        """
-        Attempt inference across all providers and models in priority order.
-        Returns the first successful response.
-        """
-        if not self.providers:
-            raise RuntimeError("No API keys found in Environment Variables.")
-
+    def generate(self, messages: list[dict], temperature: float = 0.7, max_tokens: int = 1000) -> str:
         last_error = None
 
         for provider in self.providers:
-            p_name = provider["name"]
-            client = provider["client"]
+            api_key = provider["api_key"]
+            if not api_key:
+                continue
 
-            for model_name in provider["models"]:
+            # max_retries=0 ensures ZERO delay during model fallback
+            client = OpenAI(
+                base_url=provider["base_url"],
+                api_key=api_key,
+                timeout=5.0,
+                max_retries=0
+            )
+
+            for model in provider["models"]:
                 try:
-                    logger.info(
-                        f"Attempting inference via {p_name} using model [{model_name}]..."
-                    )
+                    logger.info(f"Attempting inference via {provider['name']} using model [{model}]...")
                     response = client.chat.completions.create(
-                        model=model_name,
+                        model=model,
                         messages=messages,
-                        temperature=temperature
+                        temperature=temperature,
+                        max_tokens=max_tokens
                     )
-
-                    content = response.choices[0].message.content
-                    if content:
-                        logger.info(
-                            f"Successfully generated response via {p_name} [{model_name}]"
-                        )
-                        return content
-
+                    return response.choices[0].message.content
                 except Exception as e:
-                    logger.warning(
-                        f"Model [{model_name}] on {p_name} failed: {str(e)}. "
-                        f"Attempting next model..."
-                    )
-                    last_error = e
-                    time.sleep(0.3)
+                    last_error = str(e)
+                    logger.warning(f"Model [{model}] on {provider['name']} failed: {last_error} — skipping instantly")
 
         logger.error("All LLM providers and model tiers failed execution.")
-        raise RuntimeError(
-            f"All LLM endpoints down. Last Error: {last_error}"
-        )
+        raise RuntimeError(f"All LLM endpoints down. Last Error: {last_error}")
 
-
-llm_client = ResilientLLM()
+llm_client = LLMClient()
