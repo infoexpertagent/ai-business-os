@@ -467,7 +467,109 @@
       "title": "U.S. and Korean tech stocks are now tightly linked — and that could be a worry for investors - CNBC",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1785227328.2670927
+    },
+    "498240c1f20b1cd2bfa083f38e79b0905d20c748b36d45020e16068ba427ced6": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/971723/hugging-face-nudify-deepfake-undress-women-children",
+      "title": "Hugging Face is being used to easily undress women and children",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785238673.4886866
+    },
+    "01359e6c5fbc7fcf387b61715f52c71daa9fef4c7907316bf7016464728c2ea5": {
+      "url": "https://www.wired.com/gallery/best-apple-watch/",
+      "title": "Best Apple Watch (2026): Series 11, SE 3, and Ultra 3",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.618119
+    },
+    "1de0c5f672baca3e09d8a3c90ea4519885f5817b8bf9698ab47d3a83573a5678": {
+      "url": "https://www.wired.com/gallery/awesome-gifts-for-hikers-backpackers-outdoorsy-people/",
+      "title": "Best Gifts for Hikers, Backpackers, Outdoorsy People (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.6193452
+    },
+    "f64748c9c161d58c75d57db734a6e30909bf829d7e6e07ccf6930b7cd3633051": {
+      "url": "https://www.wired.com/story/a-two-person-startup-has-fixed-one-of-the-most-hated-sounds-in-modern-life/",
+      "title": "A Two-Person Startup Has Fixed One of the Most Hated Sounds in Modern Life",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.6205184
+    },
+    "9b06b2e33435e2f7972d27b8f4be2d10c1a1697846755f93bed2758bd8d99935": {
+      "url": "https://www.wired.com/story/the-big-interview-podcast-a-g-sulzberger-new-york-times/",
+      "title": "Can the New York Times Save Journalism From Our AI Overlords?",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.6216884
+    },
+    "a60c47131a8b990b0521b518935958d28b01e9c0d1a0bc4f3f3ca852fb7a8c29": {
+      "url": "https://www.wired.com/story/nonprofits-are-getting-ready-for-the-funding-anthropalypse/",
+      "title": "Silicon Valley’s Next IPO Billionaires Are Coming. Nonprofits Are Ready for Them",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.622868
+    },
+    "f09a0d5bbf25d4f6f235d9f548c1ee044a63eeae23c8f90baaa919cb4a6ce3c9": {
+      "url": "https://www.wired.com/review/dyson-v16-piston-animal-submarine/",
+      "title": "Dyson V16 Piston Animal Submarine Review: Powerful but Pricey",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.624024
+    },
+    "dc3e889f7f6cf908b3e607b9a484c92679cfdb0a4d76fa96a92c5b8a706c2cd5": {
+      "url": "https://www.wired.com/story/7-oh-users-brace-for-dea-ban/",
+      "title": "7-OH Users Are Stockpiling and Doing Reddit Detoxes to Prep for Ban",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.6253855
+    },
+    "5b3d0cbbe72bf9fc4bab24891bdf6bc02596d3ee7860e45b6ca76b38e21c9f68": {
+      "url": "https://www.wired.com/story/an-extreme-solar-storm-may-be-even-more-devastating-than-previously-imagined/",
+      "title": "An Extreme Solar Storm May Be Even More Devastating Than Previously Imagined",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785238673.6265864
+    },
+    "9cb79c86a07c630bf0578f0025f2c93070b6609bec5062394e6448e6617342ab": {
+      "url": "https://spawn-queue.acm.org/doi/10.1145/3819083",
+      "title": "Google's Beyond Zero: Enterprise Security for the AI Era",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785238678.1131425
+    },
+    "495e771403f4717469c1e24d20821eb99bf68c2d3289d921c6b2d14ade3a7629": {
+      "url": "https://support.apple.com/en-us/128067",
+      "title": "About the security content of macOS Tahoe 26.6",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785238678.1145658
+    },
+    "d0f09f20982f5f712e73127f7d5b990d6bddac6630b8e580cf3ac3247e15f4af": {
+      "url": "https://justinflick.com/2026/07/27/llm-confidence-scores.html",
+      "title": "Don't ask an LLM for a confidence score",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785238678.1173615
+    },
+    "dc1d22abab08ee1d866c14e2cb7b9b050b9efb5904137e22d60be02cddcd7f9c": {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWJTVWJMQmk1ZW9TbGFjRWlZTXJ3TTJCWHJhdGRvdWhWNTlqZmxvQW1MWk5kMkVxVzAtZWlkUnQ5X3E4WXVEMmk2ak1KQ3UwOTA3eFpNMXV1Q3BIT1FMYkZqWG9RQUtmRElwWndENTNCR0pIMWVvNVNiR29DYXJsWjJGLU40ZDJlTkpucGczcXFLWG5tYlpJSFJTYkk4enRLbUJmQndXLVBXdXRRMkE?oc=5",
+      "title": "BlackLine rolls out Verity Prepare AI for finance teams - International Accounting Bulletin",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785238678.6560664
+    },
+    "273570bf8e61f346f81761bfd68426bff072fc1f365cb5f30cf470c7da012f9a": {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORktvNl9MRldQYklpNEFGOWl3RW1XSlN4NmdJS19iQnpxbWdFQnZxVHNURkxJZDNCY3pRVlBzV1drLTNReENqR29NV0hoNlpJVFFJRWtqV0VUY05LZWxMS29tbXVJVndDTjVFMGJCWFEtMjJZbzk4Z0xUMWRERTlKMWhmVmZLbHPSAYwBQVVfeXFMTUd1UFlTYWlCWG5TWE9RZTlVb3JGeHM2NUVCRERnMzYwN3o2UnM2bmJ1NnQxRFZMcHBJdHZMUW43Wm1TTzFkNHhLWUk1Unc4eW0taW9TV3hWNmZVUlpUc01TWGEwbG9UTFpYZHRpY1FFajVmQnpJdy1LV2FzRUxlNF9rb3B4Smt3bUpJVEo?oc=5",
+      "title": "Nvidia and Tech Giants Launch AI Security Alliance - SecurityWeek",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785238679.1653178
+    },
+    "a6b3382316ac2d2e122fe20cbc926940faae5d075f6e01e768747c7e80b5f859": {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZHhseTVXZC1vYlFPZDIxRjdVNks5aU1QcjRpanVPTGVZQzBRYkZEUDlOVEVhamh1Vk12eWF1dms1dTduU0VTQ1d3RFJUZDJqV256VHI3SU1qUXVKZVFoN1VrSEdMaTBVcDY4NDlCOGt5V0dBZFBEeU9JNEtoR1FPQnhVaDFQT1ZpelZlXzducnhkOWYzb0JzNXY4Q2ItWXNueDVuVlN2ZVJjaGlDY2F5c2xMX3pXaW8?oc=5",
+      "title": "First-Rule of Robotic Process Automation Club - CIOReview",
+      "source": "rss:https://news.google.com/rss/search?q=process+automation+tool&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785238680.3724885
+    },
+    "7e42ca578627db4141d2c58153378245ef36b828f5ea959a37cabfb5857b1856": {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDZ1TkxhcjZBUF83b1NTTC0yMDR2Z2xGZzk1bVRSOUJONno2b3AtRndlN29kR0VvMWVldVFnbUlrekhfdW9LTUw3aGtUQWNpdW1LZy1xc1d4aVhwelFWNVJhTk9CVDI1VndHY0YyMXdnTUttU1lSNFRwaWJURHk4anpRNnQ4c0Nma1ZZNEU5UFNheGxXclc2RVdJcm1GR084?oc=5",
+      "title": "Where the US Stock Market May Be Heading Next - Morningstar",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785238682.7267847
+    },
+    "9d95fc46c5546b8a420d5d43a97ecc211783054cf026ae1cb4f8d5f5a4c53157": {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2FBUjdoN3ljbEJVRzlPVnZJOWVHTGQ5WG1HQUpGYUtQbGFjX1M0UXFqeFVaUENNa2J3cGNydjdCeVJDazZzX05FYXVBaXhPX0VTVE10aHVIanpXRlRuNnJaMzJlcW1JdV9JLWRLWFpLZ0ZzRlFvYVVZRFJIM2tSejhybzVIdmdFQTNuenR5QzlxOE0?oc=5",
+      "title": "Take-Two Stock Guides to $8.2 Billion. GTA VI’s Launch Date Is Why. - TIKR.com",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785238682.729743
     }
   },
-  "last_updated": 1785227328.2671275
+  "last_updated": 1785238682.7297726
 }

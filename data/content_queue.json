@@ -1,48 +1,7 @@
 {
-  "generated_at": 1785227443.598793,
-  "generated_at_iso": "2026-07-28T08:30:43Z",
-  "total_fetched": 78,
-  "total_enqueued": 2,
-  "items": [
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Emerson adds AI agents to Ovation automation platform for power, water utilities (EMR:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?o",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 15:19:55 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785227324.320405
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Boss of startup hacked by rogue OpenAI agent urges ‘radical transparency’ in investigation - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3R1TFdlUFhndw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1poY2V1V0N1Z01uMVlpNjA0dmNveGJ0dUFIS2dfR3FudGpVMkllQ3lnZ29YYjdjNkZHT0F6TUp1RlVJaUl1Y25CZ195el9fMVJfSEJUOURHaS0tODFfbVV1cnJWNFVuVUhlTUxReFE4ZEVUZGlUMzc4UldDaVF2UHNnODBDQi1GQktJeFk3enhYN1NaUGpuaUZiemlpMURkR2VRUlBVeHFkVm9aeUhSeG84ai1QZ0F4c3",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 12:13:00 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785227324.9208565
-    }
-  ]
+  "generated_at": 1785238710.651347,
+  "generated_at_iso": "2026-07-28T11:38:30Z",
+  "total_fetched": 17,
+  "total_enqueued": 0,
+  "items": []
 }
