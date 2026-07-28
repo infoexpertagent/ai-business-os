@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785160797.5495744,
-  "last_updated_iso": "2026-07-27T13:59:57Z",
-  "total_records": 8,
+  "last_updated": 1785227447.268593,
+  "last_updated_iso": "2026-07-28T08:30:47Z",
+  "total_records": 9,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -167,6 +167,27 @@
       },
       "created_at": 1785160797.5436935,
       "updated_at": 1785160797.5495403,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "0880f1ebf7ba67fe",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Emerson adds AI agents to Ovation automation platform for power, water utilities (EMR:NYSE) - Seeking Alpha**\n\n<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?o\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Emerson adds AI agents to Ovation automation platform for power, water utilities (EMR:NYSE) - Seeking Alpha",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 824,
+        "word_count": 37,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785227447.2673166,
+      "updated_at": 1785227447.2685559,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

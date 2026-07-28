@@ -1,9 +1,29 @@
 {
-  "generated_at": 1785160788.3299854,
-  "generated_at_iso": "2026-07-27T13:59:48Z",
-  "total_fetched": 52,
-  "total_enqueued": 5,
+  "generated_at": 1785227443.598793,
+  "generated_at_iso": "2026-07-28T08:30:43Z",
+  "total_fetched": 78,
+  "total_enqueued": 2,
   "items": [
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Emerson adds AI agents to Ovation automation platform for power, water utilities (EMR:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlVTM0VDbFl0Zm45V0xjTFhrTFN5am4tOVhSTmF0azlTQmx2M21hdldPZ3l3R044T181MkZyMGtCZWhMY25ET0V6aENvdEZiWGw5anMzYk45Z2x4cTUwVDQxcnFxMEQyNncxWUEtaHFnWHlHZWNxSlB2S3M0dGxOUW5xZGUxUUs3TXM0M3dmcWxaeGVmOGxvcVQ2cG5uejN0WG1wWjRrendNcVJveHZQMWkyYVNFRjRB?o",
+      "author": "",
+      "published": "Mon, 27 Jul 2026 15:19:55 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1785227324.320405
+    },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
@@ -18,81 +38,11 @@
         "relevance": 0.8,
         "virality": 0.8,
         "authority": 0.8,
-        "composite": 0.8
+        "composite": 0.8,
+        "virality_100": 0
       },
-      "fetched_at": 1785160701.7670782
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Autonomous Executive AI Agents - Trend Hunter",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NNIBYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUkNIQXZjeXc4NNIBYEFVX3lxTE9ibFRVZXVUYU02eFdyYWczYnBNLVhYUTd4SVphaGFtamo1LXZCRlJsNlNqcFhTYzRsT1ZyZVVYSjdubFpqeFAzN2k5UUZlVUlYMDJGS0FkUk",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 08:34:50 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5
-      },
-      "fetched_at": 1785160701.2224047
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Siemens adds characterisation AI agent to automate design iteration - Electronics Weekly",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU4zdGRhVWV6dWIzcE9qWFhXZTlneFpmZHkzTEoxZ1VlR1dSek9MZGJfVU4xTV9fbjAtTFRkMkU3Yk1MaGpocDM2ZG84VUxqMlMwNjZIZjFrM0JsdEU3ZGxldzZNaHJiQzlPaTBGd1Q3N2FVZ1pZSHNYTkZWSzBEd0F3b3JkUnhBd0tCYkRYM0lOaUFuM3FfYVgwMHhZc1ludVZ2YlotNi1vRjMzQTNhU3ZjNmxZUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU4zdGRhVWV6dWIzcE9qWFhXZTlneFpmZHkzTEoxZ1VlR1dSek9MZGJfVU4xTV9fbjAtTFRkMkU3Yk1MaGpocDM2ZG84VUxqMlMwNjZIZjFrM0JsdEU3ZGxldzZNaHJiQzlPaTBGd1Q3N2FVZ1pZSHNYTkZWSzBEd0F3b3JkUnhBd0tCYkRYM0lOaUFuM3FfYVgwMHhZc1ludVZ2YlotNi1vRjMzQTNhU3ZjNmxZUQ?oc=",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 08:36:43 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5
-      },
-      "fetched_at": 1785160701.2224135
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nvidia is putting its Vera CPUs to work alongside AI agents to speed up chip design - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1BHTTExS1NxS1A3Vmd0Z09ia3YzSDZBWkZ4bjJXc1g2b0o5RUZCRzF6TjNYQUxrZE9wMjk1NFdvcG9EU1kxX3JwSmF4VXlDR2pEbVlmZTlWMFhBNHlvTTIySmhIbFd6YnhxZFVaMG5uTWZMRER1bzVrcE50NmtMME9rTF9GbDlkakJud1VIVkpXT2l5N2dtRkZtWnJYLTlTR081eHd3NA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1BHTTExS1NxS1A3Vmd0Z09ia3YzSDZBWkZ4bjJXc1g2b0o5RUZCRzF6TjNYQUxrZE9wMjk1NFdvcG9EU1kxX3JwSmF4VXlDR2pEbVlmZTlWMFhBNHlvTTIySmhIbFd6YnhxZFVaMG5uTWZMRER1bzVrcE50NmtMME9rTF9GbDlkakJud1VIVkpXT2l5N2dtRkZtWnJYLTlTR081eHd3NA?oc=5\" target=\"_blank\">N",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 03:24:03 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5
-      },
-      "fetched_at": 1785160701.2224214
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "New Emerson AI agents compress diagnostic time from hours or days to minutes - Stock Titan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajhXNzJDbEFCTjlJS0lKaGVPUmN0N2dMcDYtZVVNT3RvWEFpR2txVW9mQ01BblMwVjhEMXIwLUFnbVhoVTUzRFFBWmdzMnNMaV9ycS1VSVV6d2tVdjlIN2hremsxYnM3LWEzNXBnMEx6VWkwZzlqdU5nRHdaelFmb29iUUJaT0VNYm1CdUNDcmpFMXFZeDZPNWtSa2pxOE5BcnBBWGc1WGs3TTl6MEFNeg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNajhXNzJDbEFCTjlJS0lKaGVPUmN0N2dMcDYtZVVNT3RvWEFpR2txVW9mQ01BblMwVjhEMXIwLUFnbVhoVTUzRFFBWmdzMnNMaV9ycS1VSVV6d2tVdjlIN2hremsxYnM3LWEzNXBnMEx6VWkwZzlqdU5nRHdaelFmb29iUUJaT0VNYm1CdUNDcmpFMXFZeDZPNWtSa2pxOE5BcnBBWGc1WGs3TTl6MEFNeg?oc=5\" targe",
-      "author": "",
-      "published": "Mon, 27 Jul 2026 13:00:00 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5
-      },
-      "fetched_at": 1785160701.2224374
+      "context_summary": "",
+      "fetched_at": 1785227324.9208565
     }
   ]
 }
