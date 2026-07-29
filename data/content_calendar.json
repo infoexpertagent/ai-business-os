@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785227447.268593,
-  "last_updated_iso": "2026-07-28T08:30:47Z",
-  "total_records": 9,
+  "last_updated": 1785325980.609394,
+  "last_updated_iso": "2026-07-29T11:53:00Z",
+  "total_records": 11,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -188,6 +188,48 @@
       },
       "created_at": 1785227447.2673166,
       "updated_at": 1785227447.2685559,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "49d98477e99e9210",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Abridge buys agentic AI, workflow automation company - TechTarget**\n\n<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9mMGxoelJNTW5IVzZQcXFNbjhNRklwOV9GWi1GdFVhZHE4U3k4SUxRSEFDOTJtbFZqUkhLUUZuclBNTzdfdVlpcUFkall3QTFWcHpzUXE2cnQyS0w5aEhudDIwOHFnTFJNVC1KV05ObndkOVFpbnBpdVlnZEctZEswZFFJeE1VSHQxLWZUb2cyb3FXWXBNQkNTdWFYbHQtODA1UFJhdnJXdktq?oc=5\" target=\"_bl\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9mMGxoelJNTW5IVzZQcXFNbjhNRklwOV9GWi1GdFVhZHE4U3k4SUxRSEFDOTJtbFZqUkhLUUZuclBNTzdfdVlpcUFkall3QTFWcHpzUXE2cnQyS0w5aEhudDIwOHFnTFJNVC1KV05ObndkOVFpbnBpdVlnZEctZEswZFFJeE1VSHQxLWZUb2cyb3FXWXBNQkNTdWFYbHQtODA1UFJhdnJXdktq?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Abridge buys agentic AI, workflow automation company - TechTarget",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9mMGxoelJNTW5IVzZQcXFNbjhNRklwOV9GWi1GdFVhZHE4U3k4SUxRSEFDOTJtbFZqUkhLUUZuclBNTzdfdVlpcUFkall3QTFWcHpzUXE2cnQyS0w5aEhudDIwOHFnTFJNVC1KV05ObndkOVFpbnBpdVlnZEctZEswZFFJeE1VSHQxLWZUb2cyb3FXWXBNQkNTdWFYbHQtODA1UFJhdnJXdktq?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 766,
+        "word_count": 31,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785325980.6066802,
+      "updated_at": 1785325980.608122,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "35a4a1b696c5a166",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "** Wall Street is here as startups and brokers build AI agents to trade 24/7 - CNBC**\n\n<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOck5BU0I5S0R4MUhkWFRrOWloN1hGQWY5SV9QbWg5Z3EzRm50dkszNEU3VlN5anRiVUt3ejY4V2RVcnNiMUVENjdZVFZzbVhEejYxSDhWZnNmazA1TS16WFI2RkNjNXdHYzd2eVhSWG41TDJKZ0dTN2ctdDI0TmlOb2JBS05PbUtfQURZQkFoUnZFdXdKRUpn0gGcAUFVX3lxTE8yazl4QmlHZXZ1elpzaV9iUENzTm9PLW\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMilwFBVV95cUxOck5BU0I5S0R4MUhkWFRrOWloN1hGQWY5SV9QbWg5Z3EzRm50dkszNEU3VlN5anRiVUt3ejY4V2RVcnNiMUVENjdZVFZzbVhEejYxSDhWZnNmazA1TS16WFI2RkNjNXdHYzd2eVhSWG41TDJKZ0dTN2ctdDI0TmlOb2JBS05PbUtfQURZQkFoUnZFdXdKRUpn0gGcAUFVX3lxTE8yazl4QmlHZXZ1elpzaV9iUENzTm9PLWlnU09OXzJzRnhnekpYV2xORUhKN1RUUUM5VDRPTnFZNGhaWjFKX2REcjlpLTczOUhhN3Y5dk90cjdibThnaTRQRU90LVNhZTZJZzkwdmYzVzJCUDI3bzUwWUl6OWlCY3E5YWZEN1NVdzdfOTdzUGhuMVUzMjVGY2lXMGNFWQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "The future of Wall Street is here as startups and brokers build AI agents to trade 24/7 - CNBC",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck5BU0I5S0R4MUhkWFRrOWloN1hGQWY5SV9QbWg5Z3EzRm50dkszNEU3VlN5anRiVUt3ejY4V2RVcnNiMUVENjdZVFZzbVhEejYxSDhWZnNmazA1TS16WFI2RkNjNXdHYzd2eVhSWG41TDJKZ0dTN2ctdDI0TmlOb2JBS05PbUtfQURZQkFoUnZFdXdKRUpn0gGcAUFVX3lxTE8yazl4QmlHZXZ1elpzaV9iUENzTm9PLWlnU09OXzJzRnhnekpYV2xORUhKN1RUUUM5VDRPTnFZNGhaWjFKX2REcjlpLTczOUhhN3Y5dk90cjdibThnaTRQRU90LVNhZTZJZzkwdmYzVzJCUDI3bzUwWUl6OWlCY3E5YWZEN1NVdzdfOTdzUGhuMVUzMjVGY2lXMGNFWQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 968,
+        "word_count": 38,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785325980.6066864,
+      "updated_at": 1785325980.6093585,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
