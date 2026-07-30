@@ -19,10 +19,9 @@ import re
 import time
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional
 
-from openai import OpenAI
-
+from apps.shared.llm import llm_client
 from apps.shared.logger import app_logger
 
 logger = app_logger.bind(module="content.generator")
@@ -30,7 +29,6 @@ logger = app_logger.bind(module="content.generator")
 # ── Constants ─────────────────────────────────────────────────────────────────
 
 PROMPTS_DIR = "prompts"
-DEFAULT_MODEL = "gpt-4o-mini"
 
 # Banned AI clichés — post-generation filter to strip/reject output containing these.
 # Each entry is a regex pattern targeting the cliché phrase with surrounding word
@@ -199,33 +197,18 @@ def generate_draft_id(item: dict, content_type: str) -> str:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 
-def _init_openai_client() -> Tuple[Optional[OpenAI], str]:
-    """Initialise OpenAI client if credentials are available."""
-    api_key = os.getenv("OPENAI_API_KEY", "")
-    if api_key and api_key != "your_openai_api_key_here":
-        try:
-            client = OpenAI(api_key=api_key)
-            logger.info("OpenAI client initialised for content generation")
-            return client, DEFAULT_MODEL
-        except Exception as e:
-            logger.warning(f"Failed to init OpenAI client: {e}")
-    logger.info("No OPENAI_API_KEY — content generation will use template mode")
-    return None, DEFAULT_MODEL
-
-
-def _generate_with_llm(client: OpenAI, model: str, prompt: str) -> Optional[str]:
-    """Generate content by calling the LLM."""
+def _generate_with_llm(prompt: str) -> Optional[str]:
+    """Generate content via the shared LLM client with unified fallback."""
     try:
-        resp = client.chat.completions.create(
-            model=model,
-            messages=[
-                {"role": "system", "content": "You are a thoughtful startup founder sharing practical insights. Write like a real person — short sentences, natural rhythm, no marketing fluff. Focus on what actually works, not theory. Never use AI clichés like 'delve', 'game-changer', 'unleash', 'landscape', 'testament', or 'in today's world'. Return ONLY the post body — no explanations, no meta-commentary."},
-                {"role": "user", "content": prompt},
-            ],
+        messages = [
+            {"role": "system", "content": "You are a thoughtful startup founder sharing practical insights. Write like a real person — short sentences, natural rhythm, no marketing fluff. Focus on what actually works, not theory. Never use AI clichés like 'delve', 'game-changer', 'unleash', 'landscape', 'testament', or 'in today's world'. Return ONLY the post body — no explanations, no meta-commentary."},
+            {"role": "user", "content": prompt},
+        ]
+        content = llm_client.generate(
+            messages=messages,
             temperature=0.7,
             max_tokens=1000,
-        )
-        content = resp.choices[0].message.content.strip()
+        ).strip()
         logger.debug(f"LLM generated {len(content)} chars")
         return content
     except Exception as e:
@@ -279,8 +262,6 @@ def _generate_template_fallback(item: dict, content_type: str) -> str:
 def generate_content(
     item: dict,
     content_type: Optional[str] = None,
-    client: Optional[OpenAI] = None,
-    model: str = DEFAULT_MODEL,
 ) -> Optional[ContentDraft]:
     """
     Generate a content draft from a single research queue item.
@@ -288,8 +269,6 @@ def generate_content(
     Args:
         item: A research item dict from the content queue.
         content_type: Target type (auto-selected if None).
-        client: Optional pre-initialised OpenAI client.
-        model: LLM model name.
 
     Returns:
         ContentDraft or None if generation failed.
@@ -318,10 +297,8 @@ def generate_content(
     }
     prompt = fill_template(template, variables)
 
-    # Generate
-    post_body = None
-    if client is not None:
-        post_body = _generate_with_llm(client, model, prompt)
+    # Generate via shared LLM client (with unified fallback across providers)
+    post_body = _generate_with_llm(prompt)
 
     if not post_body:
         post_body = _generate_template_fallback(item, content_type)
@@ -412,7 +389,8 @@ def generate_batch(
     Returns:
         List of ContentDraft objects.
     """
-    client, model = _init_openai_client()
+    # All LLM requests are routed through the shared client (apps/shared/llm.py)
+    # which handles OpenRouter → Gemini → NVIDIA fallback automatically.
 
     if content_types is None:
         content_types = list(CONTENT_TYPE_MAP.keys())
@@ -448,7 +426,7 @@ def generate_batch(
         if ct not in content_types:
             continue
 
-        draft = generate_content(item, content_type=ct, client=client, model=model)
+        draft = generate_content(item, content_type=ct)
         if draft:
             drafts.append(draft)
             batch_seen_urls.add(item_url)
@@ -499,12 +477,285 @@ def load_drafts(path: str = DRAFTS_FILE) -> List[dict]:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 
+# ═══════════════════════════════════════════════════════════════════════════════
+# Live Feed Ingestion — force-fetch fresh RSS items for the content pipeline
+# ═══════════════════════════════════════════════════════════════════════════════
+
+QUEUE_FILE = "data/content_queue.json"
+"""Path to the content queue JSON file (shared with research pipeline)."""
+
+DEFAULT_CONTENT_FEEDS: List[Dict[str, str]] = [
+    {
+        "url": "https://news.google.com/rss/search?q=AI+agents+when:24h&hl=en-US&gl=US&ceid=US:en",
+        "category": "AI & AI Agents",
+    },
+    {
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "category": "AI & AI Agents",
+    },
+    {
+        "url": "https://venturebeat.com/category/ai/feed/",
+        "category": "AI & AI Agents",
+    },
+]
+"""Default high-frequency tech feeds for live ingestion in the content pipeline."""
+
+
+def purge_stale_queue_items(
+    queue_path: str = QUEUE_FILE,
+    max_age_hours: int = 24,
+) -> int:
+    """
+    Remove all items from the content queue if *any* item exceeds the age limit.
+
+    This is a wholesale purge: if a single item in the queue is stale, the
+    entire queue is cleared so fresh ingestion is forced on the next fetch.
+
+    Args:
+        queue_path: Path to the queue JSON file.
+        max_age_hours: Maximum item age in hours.
+
+    Returns:
+        Number of items removed (0 if queue was already fresh or missing).
+    """
+    if not os.path.isfile(queue_path):
+        return 0
+
+    try:
+        with open(queue_path, "r") as f:
+            queue = json.load(f)
+    except (json.JSONDecodeError, FileNotFoundError):
+        return 0
+
+    items = queue.get("items", [])
+    if not items:
+        return 0
+
+    now = time.time()
+
+    def _is_item_stale(item: dict) -> bool:
+        """Check whether a single queue item exceeds the max age."""
+        # Primary signal: fetched_at timestamp
+        fetched_at = item.get("fetched_at", 0)
+        if fetched_at and (now - fetched_at) > max_age_hours * 3600:
+            return True
+        # Secondary signal: published date string
+        published = item.get("published", "")
+        if published:
+            try:
+                from email.utils import parsedate_to_datetime
+                from datetime import datetime, timezone
+                dt = parsedate_to_datetime(published)
+                if dt is not None:
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt.timestamp() > 0 and (now - dt.timestamp()) > max_age_hours * 3600:
+                        return True
+            except (ValueError, TypeError, OverflowError):
+                pass
+        return False
+
+    if not any(_is_item_stale(it) for it in items):
+        return 0
+
+    removed = len(items)
+    logger.info(
+        f"Purging {removed} stale item(s) from {queue_path} "
+        f"(older than {max_age_hours}h)"
+    )
+    queue["items"] = []
+    queue["total_enqueued"] = 0
+    queue["generated_at"] = now
+    queue["generated_at_iso"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with open(queue_path, "w") as f:
+        json.dump(queue, f, indent=2, ensure_ascii=False)
+
+    return removed
+
+
+def fetch_live_feeds_for_content(
+    max_items_per_feed: int = 10,
+    custom_feeds: Optional[List[Dict[str, str]]] = None,
+) -> List[dict]:
+    """
+    Fetch live items from high-frequency tech RSS feeds.
+
+    Uses ``feedparser`` to pull the latest entries from each configured feed.
+    Returned dicts match the format expected by :func:`generate_batch` so they
+    can be passed directly as queue items.
+
+    Args:
+        max_items_per_feed: Max entries to pull from each feed.
+        custom_feeds: Optional override feed list. Falls back to
+                      :data:`DEFAULT_CONTENT_FEEDS` if ``None``.
+
+    Returns:
+        List of item dicts compatible with ``generate_batch()`` input.
+    """
+    feeds = custom_feeds if custom_feeds is not None else DEFAULT_CONTENT_FEEDS
+    all_items: List[dict] = []
+    now = time.time()
+
+    for feed_cfg in feeds:
+        url = feed_cfg["url"]
+        category = feed_cfg.get("category", "AI & AI Agents")
+
+        try:
+            import feedparser as _fp
+            parsed = _fp.parse(url)
+            if parsed.bozo and not parsed.entries:
+                logger.warning(
+                    f"Bozo feed (malformed XML) at {url}: "
+                    f"{parsed.bozo_exception}"
+                )
+                continue
+
+            count = 0
+            for entry in parsed.entries[:max_items_per_feed]:
+                title = (getattr(entry, "title", None) or "").strip()
+                link = (getattr(entry, "link", None) or "").strip()
+                summary = (getattr(entry, "summary", None) or "").strip()
+                published = (getattr(entry, "published", None) or "").strip()
+                author = (getattr(entry, "author", None) or "").strip()
+
+                if not title or not link:
+                    continue
+
+                item: dict = {
+                    "source": f"rss:{url}",
+                    "source_url": url,
+                    "title": title,
+                    "url": link,
+                    "summary": summary,
+                    "author": author,
+                    "published": published,
+                    "score": 0,
+                    "category": category,
+                    "metrics": {
+                        "relevance": 0.7,
+                        "virality": 0.5,
+                        "authority": 0.5,
+                        "composite": 0.6,
+                    },
+                    "fetched_at": now,
+                }
+                all_items.append(item)
+                count += 1
+
+            logger.info(f"Fetched {count} items from live feed: {url}")
+        except ImportError:
+            logger.error(
+                "feedparser is not installed. "
+                "Install it with: pip install feedparser"
+            )
+            break
+        except Exception as exc:
+            logger.error(f"Failed to fetch live feed {url}: {exc}")
+            continue
+
+    logger.info(
+        f"Live feed ingestion complete — {len(all_items)} items "
+        f"from {len(feeds)} feed(s)"
+    )
+    return all_items
+
+
+def ensure_fresh_queue_items(
+    queue_path: str = QUEUE_FILE,
+    max_age_hours: int = 24,
+    max_items_per_feed: int = 10,
+    custom_feeds: Optional[List[Dict[str, str]]] = None,
+) -> int:
+    """
+    Orchestrate queue refresh: purge stale → fetch live feeds → save.
+
+    Call this before running the generation pipeline to guarantee the queue
+    contains only fresh items.
+
+    Steps:
+        1. Purge items older than ``max_age_hours`` from the queue file.
+        2. If the queue is empty after purge, fetch latest entries from
+           the configured RSS feeds.
+        3. Write fetched items back to the queue file.
+
+    Args:
+        queue_path: Path to the queue JSON file.
+        max_age_hours: Max item age before the queue is purged.
+        max_items_per_feed: Max entries to pull from each feed.
+        custom_feeds: Optional override feed list.
+
+    Returns:
+        Number of items in the queue after refresh.
+    """
+    # Step 1: Purge stale items
+    removed = purge_stale_queue_items(queue_path, max_age_hours)
+    if removed:
+        logger.info(f"Purged {removed} stale item(s) — will ingest fresh feeds")
+
+    # Step 2: Check what's left — if the queue still has items, keep them
+    if os.path.isfile(queue_path):
+        try:
+            with open(queue_path, "r") as f:
+                data = json.load(f)
+            remaining = data.get("items", [])
+            if remaining:
+                logger.info(
+                    f"Queue has {len(remaining)} fresh items after age check — "
+                    f"keeping current queue"
+                )
+                return len(remaining)
+        except (json.JSONDecodeError, FileNotFoundError):
+            pass
+
+    # Step 3: Queue is empty (or purged) — fetch fresh items
+    fresh_items = fetch_live_feeds_for_content(max_items_per_feed, custom_feeds)
+
+    if not fresh_items:
+        logger.warning("No items fetched from live feeds — queue remains empty")
+        return 0
+
+    # Step 4: Write fresh items to queue file
+    Path(os.path.dirname(queue_path)).mkdir(parents=True, exist_ok=True)
+    payload = {
+        "generated_at": time.time(),
+        "generated_at_iso": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "total_fetched": len(fresh_items),
+        "total_enqueued": len(fresh_items),
+        "items": fresh_items,
+    }
+    with open(queue_path, "w") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+
+    logger.info(
+        f"Queue refreshed with {len(fresh_items)} fresh items "
+        f"from live feeds → {queue_path}"
+    )
+    return len(fresh_items)
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CLI / Standalone
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
 if __name__ == "__main__":
     import sys
+
+    # If --fetch-live is passed, run live ingestion first
+    if "--fetch-live" in sys.argv:
+        count = ensure_fresh_queue_items()
+        print(f"📡 Ingested {count} fresh items from live feeds")
+        sys.argv.remove("--fetch-live")
+
     # Load research queue
-    queue_path = sys.argv[1] if len(sys.argv) > 1 else "data/content_queue.json"
-    with open(queue_path) as f:
-        queue = json.load(f)
+    queue_path = sys.argv[1] if len(sys.argv) > 1 else QUEUE_FILE
+    try:
+        with open(queue_path) as f:
+            queue = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        print(f"Queue file not found or empty: {queue_path}")
+        sys.exit(1)
+
     items = queue.get("items", [])
     print(f"Loaded {len(items)} items from {queue_path}")
 
