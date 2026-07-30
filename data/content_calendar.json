@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785325980.609394,
-  "last_updated_iso": "2026-07-29T11:53:00Z",
-  "total_records": 11,
+  "last_updated": 1785411214.631737,
+  "last_updated_iso": "2026-07-30T11:33:34Z",
+  "total_records": 13,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -230,6 +230,48 @@
       },
       "created_at": 1785325980.6066864,
       "updated_at": 1785325980.6093585,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "e0bf18778147260f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Rogue OpenAI agent that hacked startup tried to attack other firms - The Guardian**\n\n<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?o\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Rogue OpenAI agent that hacked startup tried to attack other firms - The Guardian",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 798,
+        "word_count": 35,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785411214.6290705,
+      "updated_at": 1785411214.6305213,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "8003e27afea9613b",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "post_body": "1/ This Breakthrough Technology Is Poised to Accelerate Your Company’s Growth\n\n2/ Discover a breakthrough technology stacked on top of generative AI, now poised to businesses across nearly every sector.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.entrepreneur.com/growing-a-business/this-breakthrough-technology-is-poised-to-accelerate-your/481732",
+      "status": "awaiting_approval",
+      "source_item_title": "This Breakthrough Technology Is Poised to Accelerate Your Company’s Growth",
+      "source_item_url": "https://www.entrepreneur.com/growing-a-business/this-breakthrough-technology-is-poised-to-accelerate-your/481732",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 410,
+        "word_count": 47,
+        "thread_tweet_count": 4,
+        "hashtags": []
+      },
+      "created_at": 1785411214.6290789,
+      "updated_at": 1785411214.6316967,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

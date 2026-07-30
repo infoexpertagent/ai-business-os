@@ -1,37 +1,17 @@
 {
-  "generated_at": 1785325975.2382581,
-  "generated_at_iso": "2026-07-29T11:52:55Z",
-  "total_fetched": 90,
+  "generated_at": 1785411209.6087284,
+  "generated_at_iso": "2026-07-30T11:33:29Z",
+  "total_fetched": 75,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Abridge buys agentic AI, workflow automation company - TechTarget",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9mMGxoelJNTW5IVzZQcXFNbjhNRklwOV9GWi1GdFVhZHE4U3k4SUxRSEFDOTJtbFZqUkhLUUZuclBNTzdfdVlpcUFkall3QTFWcHpzUXE2cnQyS0w5aEhudDIwOHFnTFJNVC1KV05ObndkOVFpbnBpdVlnZEctZEswZFFJeE1VSHQxLWZUb2cyb3FXWXBNQkNTdWFYbHQtODA1UFJhdnJXdktq?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOdl9mMGxoelJNTW5IVzZQcXFNbjhNRklwOV9GWi1GdFVhZHE4U3k4SUxRSEFDOTJtbFZqUkhLUUZuclBNTzdfdVlpcUFkall3QTFWcHpzUXE2cnQyS0w5aEhudDIwOHFnTFJNVC1KV05ObndkOVFpbnBpdVlnZEctZEswZFFJeE1VSHQxLWZUb2cyb3FXWXBNQkNTdWFYbHQtODA1UFJhdnJXdktq?oc=5\" target=\"_bl",
-      "author": "",
-      "published": "Tue, 28 Jul 2026 19:04:44 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785325836.9573998
-    },
-    {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "The future of Wall Street is here as startups and brokers build AI agents to trade 24/7 - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck5BU0I5S0R4MUhkWFRrOWloN1hGQWY5SV9QbWg5Z3EzRm50dkszNEU3VlN5anRiVUt3ejY4V2RVcnNiMUVENjdZVFZzbVhEejYxSDhWZnNmazA1TS16WFI2RkNjNXdHYzd2eVhSWG41TDJKZ0dTN2ctdDI0TmlOb2JBS05PbUtfQURZQkFoUnZFdXdKRUpn0gGcAUFVX3lxTE8yazl4QmlHZXZ1elpzaV9iUENzTm9PLWlnU09OXzJzRnhnekpYV2xORUhKN1RUUUM5VDRPTnFZNGhaWjFKX2REcjlpLTczOUhhN3Y5dk90cjdibThnaTRQRU90LVNhZTZJZzkwdmYzVzJCUDI3bzUwWUl6OWlCY3E5YWZEN1NVdzdfOTdzUGhuMVUzMjVGY2lXMGNFWQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOck5BU0I5S0R4MUhkWFRrOWloN1hGQWY5SV9QbWg5Z3EzRm50dkszNEU3VlN5anRiVUt3ejY4V2RVcnNiMUVENjdZVFZzbVhEejYxSDhWZnNmazA1TS16WFI2RkNjNXdHYzd2eVhSWG41TDJKZ0dTN2ctdDI0TmlOb2JBS05PbUtfQURZQkFoUnZFdXdKRUpn0gGcAUFVX3lxTE8yazl4QmlHZXZ1elpzaV9iUENzTm9PLW",
+      "title": "Rogue OpenAI agent that hacked startup tried to attack other firms - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?o",
       "author": "",
-      "published": "Tue, 28 Jul 2026 15:00:21 GMT",
+      "published": "Wed, 29 Jul 2026 12:38:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785325837.556801
+      "fetched_at": 1785411082.4932275
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
+      "title": "This Breakthrough Technology Is Poised to Accelerate Your Company’s Growth",
+      "url": "https://www.entrepreneur.com/growing-a-business/this-breakthrough-technology-is-poised-to-accelerate-your/481732",
+      "summary": "Discover a breakthrough technology stacked on top of generative AI, now poised to revolutionize businesses across nearly every sector.",
+      "author": "Albert Santalo",
+      "published": "Wed, 29 Jul 2026 13:00:00 GMT",
+      "score": 0,
+      "category": "Digital Marketing & Growth",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1785411083.8635771
     }
   ]
 }
