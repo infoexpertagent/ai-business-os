@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785411214.631737,
-  "last_updated_iso": "2026-07-30T11:33:34Z",
-  "total_records": 13,
+  "last_updated": 1785498735.2147582,
+  "last_updated_iso": "2026-07-31T11:52:15Z",
+  "total_records": 15,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -272,6 +272,48 @@
       },
       "created_at": 1785411214.6290789,
       "updated_at": 1785411214.6316967,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "f353bc715282c2d6",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "We need to produce a Reddit post body only, no title? The instruction says Title: Compelling but factual — no clickbait, no ALL CAPS. Frame it as a discussion starter or insight sharing. Probably we need to include title? It says \"Title: Compelling but factual — no clickbait, no ALL CAPS.\" So we need to output a title as part of the post? The instruction says \"Return ONLY the post body — no explanations, no meta-commentary.\" But also says Title: ... So maybe we need to include title? The earlier instruction says \"Return ONLY the post body — no explanations, no meta-commentary.\" That seems contradictory: they want title as part of post? Usually Reddit post includes title and body. The instruction says \"Title: Compelling but factual — no clickbait, no ALL CAPS.\" So we need to output both title and body? But \"Return ONLY the post body — no explanations, no meta-commentary.\" That seems to refer to the content of the post body only, not the title? However they also say Title: ... So perhaps they want us to output the title as part of the response? The instruction \"Return ONLY the post body — no explanations, no meta-commentary.\" Means we should not add any extra text beyond the post content (including title? maybe not). But they also gave a title requirement. Usually we would output something like:\n\n**Title:** Israeli cyber startup raises $113m to secure and control autonomous AI agents\n\nThen body. But they said \"Return ONLY the post body — no explanations, no meta-commentary.\" So maybe we should output just the body, but include the title as part of the body? That seems odd. Perhaps they want the title as the first line (maybe as a heading) but still part of the post body. Let's interpret: They want the whole post (title + body) but no extra meta. So we should output the title (maybe as a heading) then the body. The instruction \"Return ONLY the post body — no explanations, no meta-commentary.\" Could be ambiguous. But earlier they said \"Title: Compelling but factual — no clickbait, no ALL CAPS.\" So we need to include a title. I think we should output the title as a separate line, then the body. The body must be 150-400 words, include markdown headings, bullet points, bold for key stats. No banned phrases. No AI clichés. Must end with a discussion question. Must not mention \"I wrote this\" etc. Must not include affiliate links. Must cite source at bottom as: Source: https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1Bxd1JOODd0LTFRTnotS0hPbHFiZkszZ2UyeUk3Y3lPbkNFbUc2M1RxbWZrbEhScEJ5NDk4b0JnZVlxNTAwLVprVC03MmdOM2xWSTFpeHdTbWpKZUpTMVhLempkdmNNVklhNXNUb3NRc0x4X25EODBwR2xqX21vOUVlSEQ0WFdUSXd3T0hwN0NxNVlOc1FJb1FCMnRjYy11d2xNbUJOcUllQmvSAbABQVVfeXFMTmdQQzV0cDdRLWtleURUMWhRTUNGaFJrM29qb2d0Y0pSOG44bXFJMjFsWWNPeHB0ckpVY01neXhMM3oxZjY0TDR6aTBuMk9tVDhMZzA4NXd4LUtEdEc2Wloya3BPdEQ0Y0NBVDg3RGVZODBCOG45Ykt3OXZMRU9JVExIZzhxbTBua0p6ZGVidXJvMTBsRFVQaWloSkplVDhrUEYzQWpfX1pEUFRKZmdBWVo?oc=5\n\nWe need to embed that citation at bottom. Use markdown maybe as plain text line.\n\nWe must keep length 150-400 words. Let's craft about 250 words.\n\nStructure:\n\nTitle line maybe as plain text (no markdown heading?). Could be just a line.\n\nThen body with headings like \"## What happened\" etc.\n\nInclude bullet points",
+      "status": "awaiting_approval",
+      "source_item_title": "Israeli cyber startup raises $113m to secure and control autonomous AI agents - The Times of Israel",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1Bxd1JOODd0LTFRTnotS0hPbHFiZkszZ2UyeUk3Y3lPbkNFbUc2M1RxbWZrbEhScEJ5NDk4b0JnZVlxNTAwLVprVC03MmdOM2xWSTFpeHdTbWpKZUpTMVhLempkdmNNVklhNXNUb3NRc0x4X25EODBwR2xqX21vOUVlSEQ0WFdUSXd3T0hwN0NxNVlOc1FJb1FCMnRjYy11d2xNbUJOcUllQmvSAbABQVVfeXFMTmdQQzV0cDdRLWtleURUMWhRTUNGaFJrM29qb2d0Y0pSOG44bXFJMjFsWWNPeHB0ckpVY01neXhMM3oxZjY0TDR6aTBuMk9tVDhMZzA4NXd4LUtEdEc2Wloya3BPdEQ0Y0NBVDg3RGVZODBCOG45Ykt3OXZMRU9JVExIZzhxbTBua0p6ZGVidXJvMTBsRFVQaWloSkplVDhrUEYzQWpfX1pEUFRKZmdBWVo?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 3233,
+        "word_count": 473,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785498735.2115715,
+      "updated_at": 1785498735.2133844,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "5b17c42cefb76038",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Lovable snaps up team behind Swedish AI agent startup Nalvin - Tech.eu**\n\n<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tjcnowMWt5aWdtUVptS3p0V081SHRXUnFSUmpYNjJPVW95Uzd4Smg2a09NSjZQNzREb0RoalF5VTJLU2JJcEE5MHJUMHlaeXpqUFBUYnFGQnFaRFVWR2g3LXhMekZ6SGc3dm5xM3V6Y082SWdGcGo2eUt4Y1JoX2k3ZDFTN0U4NUhGU0hEd09pUQ?oc=5\" target=\"_blank\">Lovable snaps up team behind \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tjcnowMWt5aWdtUVptS3p0V081SHRXUnFSUmpYNjJPVW95Uzd4Smg2a09NSjZQNzREb0RoalF5VTJLU2JJcEE5MHJUMHlaeXpqUFBUYnFGQnFaRFVWR2g3LXhMekZ6SGc3dm5xM3V6Y082SWdGcGo2eUt4Y1JoX2k3ZDFTN0U4NUhGU0hEd09pUQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Lovable snaps up team behind Swedish AI agent startup Nalvin - Tech.eu",
+      "source_item_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tjcnowMWt5aWdtUVptS3p0V081SHRXUnFSUmpYNjJPVW95Uzd4Smg2a09NSjZQNzREb0RoalF5VTJLU2JJcEE5MHJUMHlaeXpqUFBUYnFGQnFaRFVWR2g3LXhMekZ6SGc3dm5xM3V6Y082SWdGcGo2eUt4Y1JoX2k3ZDFTN0U4NUhGU0hEd09pUQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 737,
+        "word_count": 38,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785498735.2115781,
+      "updated_at": 1785498735.2147202,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

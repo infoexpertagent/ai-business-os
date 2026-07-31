@@ -1,17 +1,17 @@
 {
-  "generated_at": 1785411209.6087284,
-  "generated_at_iso": "2026-07-30T11:33:29Z",
-  "total_fetched": 75,
+  "generated_at": 1785498689.24695,
+  "generated_at_iso": "2026-07-31T11:51:29Z",
+  "total_fetched": 69,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Rogue OpenAI agent that hacked startup tried to attack other firms - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHUyRzFkQktHQWpzTURFT0tldXRZcDljOG9JN2gtOWstVlEwdEtieV8wTHZJZU16aW12Qk9oV282MGFCa1NFUWN0d2twNTFXZnd2V0NNNmwyOUhTRU0wWVE5VG1OLVRSTFU2U09QLVliUTJYMlhGUjdRRXUtVWJhc0l0enVVNks1T01WTGlKWjlBM3FIUUhza1UtYnoyRVd2Yl9PTlozZE9aODlKNUY5THlaUFRRbm1S?o",
+      "title": "Israeli cyber startup raises $113m to secure and control autonomous AI agents - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1Bxd1JOODd0LTFRTnotS0hPbHFiZkszZ2UyeUk3Y3lPbkNFbUc2M1RxbWZrbEhScEJ5NDk4b0JnZVlxNTAwLVprVC03MmdOM2xWSTFpeHdTbWpKZUpTMVhLempkdmNNVklhNXNUb3NRc0x4X25EODBwR2xqX21vOUVlSEQ0WFdUSXd3T0hwN0NxNVlOc1FJb1FCMnRjYy11d2xNbUJOcUllQmvSAbABQVVfeXFMTmdQQzV0cDdRLWtleURUMWhRTUNGaFJrM29qb2d0Y0pSOG44bXFJMjFsWWNPeHB0ckpVY01neXhMM3oxZjY0TDR6aTBuMk9tVDhMZzA4NXd4LUtEdEc2Wloya3BPdEQ0Y0NBVDg3RGVZODBCOG45Ykt3OXZMRU9JVExIZzhxbTBua0p6ZGVidXJvMTBsRFVQaWloSkplVDhrUEYzQWpfX1pEUFRKZmdBWVo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1Bxd1JOODd0LTFRTnotS0hPbHFiZkszZ2UyeUk3Y3lPbkNFbUc2M1RxbWZrbEhScEJ5NDk4b0JnZVlxNTAwLVprVC03MmdOM2xWSTFpeHdTbWpKZUpTMVhLempkdmNNVklhNXNUb3NRc0x4X25EODBwR2xqX21vOUVlSEQ0WFdUSXd3T0hwN0NxNVlOc1FJb1FCMnRjYy11d2xNbUJOcUllQmvSAbABQVVfeXFMTmdQQz",
       "author": "",
-      "published": "Wed, 29 Jul 2026 12:38:00 GMT",
+      "published": "Thu, 30 Jul 2026 18:02:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785411082.4932275
+      "fetched_at": 1785498582.6687484
     },
     {
-      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
-      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
-      "title": "This Breakthrough Technology Is Poised to Accelerate Your Company’s Growth",
-      "url": "https://www.entrepreneur.com/growing-a-business/this-breakthrough-technology-is-poised-to-accelerate-your/481732",
-      "summary": "Discover a breakthrough technology stacked on top of generative AI, now poised to revolutionize businesses across nearly every sector.",
-      "author": "Albert Santalo",
-      "published": "Wed, 29 Jul 2026 13:00:00 GMT",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Lovable snaps up team behind Swedish AI agent startup Nalvin - Tech.eu",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tjcnowMWt5aWdtUVptS3p0V081SHRXUnFSUmpYNjJPVW95Uzd4Smg2a09NSjZQNzREb0RoalF5VTJLU2JJcEE5MHJUMHlaeXpqUFBUYnFGQnFaRFVWR2g3LXhMekZ6SGc3dm5xM3V6Y082SWdGcGo2eUt4Y1JoX2k3ZDFTN0U4NUhGU0hEd09pUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tjcnowMWt5aWdtUVptS3p0V081SHRXUnFSUmpYNjJPVW95Uzd4Smg2a09NSjZQNzREb0RoalF5VTJLU2JJcEE5MHJUMHlaeXpqUFBUYnFGQnFaRFVWR2g3LXhMekZ6SGc3dm5xM3V6Y082SWdGcGo2eUt4Y1JoX2k3ZDFTN0U4NUhGU0hEd09pUQ?oc=5\" target=\"_blank\">Lovable snaps up team behind ",
+      "author": "",
+      "published": "Fri, 31 Jul 2026 09:15:58 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785411083.8635771
+      "fetched_at": 1785498582.6687703
     }
   ]
 }
