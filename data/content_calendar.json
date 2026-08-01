@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785498735.2147582,
-  "last_updated_iso": "2026-07-31T11:52:15Z",
-  "total_records": 15,
+  "last_updated": 1785579799.1743603,
+  "last_updated_iso": "2026-08-01T10:23:19Z",
+  "total_records": 17,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -314,6 +314,48 @@
       },
       "created_at": 1785498735.2115781,
       "updated_at": 1785498735.2147202,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3686d733600c2d9d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**How a 2‑year runway can turn a clinical‑trial AI startup into an acquisition target**\n\nWhen a startup like Grove AI goes from zero to a deal in just 24 months, a few repeat patterns emerge. I’ve broken down what I saw that could apply to any AI‑driven healthtech.\n\n### 1. Nail the problem before the hype\n- **Real‑world data gap**: They focused on the hard part of trials—patient recruitment and data integrity—rather than generic AI tools.\n- **Early pilots**: The first demo was with a single pharma partner, not a broad market push.\n\n### 2. Build a lean, high‑impact MVP\n- **Feature‑first**: The MVP shipped in 4 months, solving 2 pain points (identifying eligible patients, automating data capture).\n- **Iterate fast**: Every sprint added a new data source, keeping the product useful to the partner.\n\n### 3. Metrics that matter to buyers\n- **Patient enrollment speed**: 30 % faster than the partner’s دنبال. \n- **Data quality score**: 95 % accuracy from automated checks. \n- **Cost per patient**: 25 % lower than the partner’s previous tool.\n\nBuyers look for numbers that translate directly into savings or faster timelines.\n\n### 4. Strategic partnerships, not just funding\n- **Co‑development**: They partnered Counselor with a pharma company, giving them credibility and a revenue stream. \n- **Advisory board**: Included regulators and clinicians, smoothing regulatory pathways.\n\n### 5. Exit timing\n- **Runway, not runway**: They raised a $5 M Series A, then a $12 M Series B. \n- **Acquisition trigger**: The pharma partner needed to scale, and Grove had the tech and the partnership to make the transition smooth.\n\n### Bottom line gửi\nIf you’re building an AI‑health product, focus first on solving a specific, measurable problem for a single client. Deliver early, iterate, and keep your metrics tight. When you can show a partner real savings or speed, the acquisition conversation often follows.\n\n**Discussion question:** \nWhat early‑stage metrics have you used to attract a strategic partner or buyer in the healthtech space?",
+      "status": "awaiting_approval",
+      "source_item_title": "Startup to Acquisition in 2 Years: Grove AI’s Journey to Transform Clinical Trials - MedCity News",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZHUWZETmVuMVNMQjNCeTJBNDRmRmRoY2lhT1M5NHRDUFh3MTdfWHZITUZWYnR2OUVMOWk3NW9XMVNaYkpDUnpnZlNkdGlRazYzMVg4ME9UQlZLSmtmVUZ5cm9TdDJzSS02akpzby1IOGIwRVBFalRBeldXUWJHTnE0dGdpUDBzcVlEMWxfT3Jad2JjRkNWOVdxS2VWOVZmdVE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2037,
+        "word_count": 327,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785579799.1681302,
+      "updated_at": 1785579799.1705616,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "08b9c7a4292dbdae",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "The ban on robot vacuums won’t make them safer, only worse",
+      "status": "awaiting_approval",
+      "source_item_title": "The ban on robot vacuums won’t make them safer, only worse",
+      "source_item_url": "https://www.theverge.com/tech/973738/robot-vacuum-ban-fewer-choices-higher-prices",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 58,
+        "word_count": 11,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785579799.1681352,
+      "updated_at": 1785579799.174302,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
