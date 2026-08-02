@@ -1,41 +1,44 @@
 {
-  "generated_at": 1785579799.1673477,
-  "generated_at_iso": "2026-08-01T10:23:19Z",
+  "generated_at": 1785666016.8184493,
+  "generated_at_iso": "2026-08-02T10:20:16Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "3686d733600c2d9d",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Startup to Acquisition in 2 Years: Grove AI’s Journey to Transform Clinical Trials - MedCity News",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZHUWZETmVuMVNMQjNCeTJBNDRmRmRoY2lhT1M5NHRDUFh3MTdfWHZITUZWYnR2OUVMOWk3NW9XMVNaYkpDUnpnZlNkdGlRazYzMVg4ME9UQlZLSmtmVUZ5cm9TdDJzSS02akpzby1IOGIwRVBFalRBeldXUWJHTnE0dGdpUDBzcVlEMWxfT3Jad2JjRkNWOVdxS2VWOVZmdVE?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZHUWZETmVuMVNMQjNCeTJBNDRmRmRoY2lhT1M5NHRDUFh3MTdfWHZITUZWYnR2OUVMOWk3NW9XMVNaYkpDUnpnZlNkdGlRazYzMVg4ME9UQlZLSmtmVUZ5cm9TdDJzSS02akpzby",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**How a 2‑year runway can turn a clinical‑trial AI startup into an acquisition target**\n\nWhen a startup like Grove AI goes from zero to a deal in just 24 months, a few repeat patterns emerge. I’ve broken down what I saw that could apply to any AI‑driven healthtech.\n\n### 1. Nail the problem before the hype\n- **Real‑world data gap**: They focused on the hard part of trials—patient recruitment and data integrity—rather than generic AI tools.\n- **Early pilots**: The first demo was with a single pharma partner, not a broad market push.\n\n### 2. Build a lean, high‑impact MVP\n- **Feature‑first**: The MVP shipped in 4 months, solving 2 pain points (identifying eligible patients, automating data capture).\n- **Iterate fast**: Every sprint added a new data source, keeping the product useful to the partner.\n\n### 3. Metrics that matter to buyers\n- **Patient enrollment speed**: 30 % faster than the partner’s دنبال. \n- **Data quality score**: 95 % accuracy from automated checks. \n- **Cost per patient**: 25 % lower than the partner’s previous tool.\n\nBuyers look for numbers that translate directly into savings or faster timelines.\n\n### 4. Strategic partnerships, not just funding\n- **Co‑development**: They partnered Counselor with a pharma company, giving them credibility and a revenue stream. \n- **Advisory board**: Included regulators and clinicians, smoothing regulatory pathways.\n\n### 5. Exit timing\n- **Runway, not runway**: They raised a $5 M Series A, then a $12 M Series B. \n- **Acquisition trigger**: The pharma partner needed to scale, and Grove had the tech and the partnership to make the transition smooth.\n\n### Bottom line gửi\nIf you’re building an AI‑health product, focus first on solving a specific, measurable problem for a single client. Deliver early, iterate, and keep your metrics tight. When you can show a partner real savings or speed, the acquisition conversation often follows.\n\n**Discussion question:** \nWhat early‑stage metrics have you used to attract a strategic partner or buyer in the healthtech space?",
-      "metadata": {
-        "char_count": 2037,
-        "word_count": 327,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1785579769.9792767
-    },
-    {
-      "id": "08b9c7a4292dbdae",
+      "id": "945db76cc15923b0",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "The ban on robot vacuums won’t make them safer, only worse",
-      "source_item_url": "https://www.theverge.com/tech/973738/robot-vacuum-ban-fewer-choices-higher-prices",
-      "source_item_summary": "No other gadget knows as much about your home as a robot vacuum. They map your space, learn your routines, and many now carry a camera and microphone into every room in your house. As AI gives them a ",
+      "source_item_title": "After noise complaints, judge orders Waymo to stop overnight charging in Santa Monica",
+      "source_item_url": "https://arstechnica.com/tech-policy/2026/08/after-noise-complaints-judge-orders-waymo-to-stop-overnight-charging-in-santa-monica/",
+      "source_item_summary": "Autonomous vehicle giant disturbs residents' sleep.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "The ban on robot vacuums won’t make them safer, only worse",
+      "post_body": "Waymo hits pause on overnight charging after Santa Monica noise complaints. 🚗 Quiet chargers or off‑peak windows are the only way to keep the streets sleep‑friendly. #evcharging #autonomousvehicles thoughts?",
       "metadata": {
-        "char_count": 58,
-        "word_count": 11,
+        "char_count": 207,
+        "word_count": 29,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#evcharging",
+          "#autonomousvehicles"
+        ]
+      },
+      "generated_at": 1785665974.3087597
+    },
+    {
+      "id": "20a82d36822fb6b5",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "AI Agents Move From Experiment to Business Infrastructure: Why Companies Are Preparing for the Next Workforce Shift - Times Square Chronicles",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXFRM21nX1VRMHZQZFFiSldnMWI4YWpBNnhCd21uUGM3el9pQjBMWUg4QS1yVHdFRFlpOW5mdTEtR2NpWmpacEJXcU5sRmlySFpnU3BZMDQ2WDVVOUpvQ01UVTVjYnJVT3BQOU5IOU1RdXNqbC1MR2NpZFNFaHM4TjhqQ3NvTzV5UUVGTWV2R0NPSWdfQXBpU01mMHNLU2VyeDhQeE52azVHS0JMLUpPWEZ6MlhmWTItdEVodDgzeUVOWndPVkZKWVA0YTFYMTdTdTZB?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXFRM21nX1VRMHZQZFFiSldnMWI4YWpBNnhCd21uUGM3el9pQjBMWUg4QS1yVHdFRFlpOW5mdTEtR2NpWmpacEJXcU5sRmlySFpnU3BZMDQ2WDVVOUpvQ01UVTVjYnJVT3BQOU5IOU",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "AI Agents Move From Experiment to Business Infrastructure: Why Companies Are Preparing for the Next Workforce Shift - Times Square Chronicles",
+      "metadata": {
+        "char_count": 141,
+        "word_count": 21,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1785579799.1670384
+      "generated_at": 1785666016.8182638
     }
   ]
 }

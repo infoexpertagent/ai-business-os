@@ -2375,7 +2375,271 @@
       "title": "Analysis: Santander finally taking its Brazilian unit off the stock market - Valor International",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1785579619.3586135
+    },
+    "56bbf7cee10367500e6e106d7c9b6e571a8242ef0b51495ffd4b47008e45b940": {
+      "url": "https://www.theverge.com/tech/974238/pixel-11-specs-and-price-leak",
+      "title": "Pixel 11 specs and price leak with no surprises",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7168875
+    },
+    "6b34ecae1212e4507883d1befb2fdde8b4a428ba3eba097bac399b28005cfcb1": {
+      "url": "https://www.theverge.com/report/974226/angela-nissel-interview-good-grief-pass-the-bread-mom-is-dead",
+      "title": "Angela Nissel faces down grief with a laugh",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.71983
+    },
+    "4dbc333c91f119aff7865b7578c60aa2ea968476ddc709dd13f164a70e892f87": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/974209/fenix-flexin-billboard-hot-100-rubberz-ai-slop",
+      "title": "Is this Billboard Hot 100 hit AI slop?",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7225351
+    },
+    "327dba335cf0947a5629b390a6310ec42e6cda5b8692ad400619a7c2c0fbfa10": {
+      "url": "https://www.theverge.com/entertainment/974199/spider-man-brand-new-day-leak-box-office-records",
+      "title": "Spider-Man: Brand New Day leak racks up millions of views",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.725195
+    },
+    "ff5183e64d3b9ce7bc5a10c3e057ff7852f6e466a1ee0e2b8f3066e40273a9e0": {
+      "url": "https://www.theverge.com/policy/974197/trump-tim-walz-minnesota-water-hacks-iran",
+      "title": "Trump blames Tim Walz for water hacks even though it’s probably Iran",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7279756
+    },
+    "71fd560380170ca286e96e619b68e49cebc610967c7ed4f78381c481c8ac4a0d": {
+      "url": "https://www.theverge.com/gadgets/968645/back-to-school-shopping-guide-gifts",
+      "title": "The Verge’s 2026 back-to-school shopping guide",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7308247
+    },
+    "d348b751417ed15ddbb98dc909a4fbc03f6854d9f5725b99b32a5c682b83b672": {
+      "url": "https://www.theverge.com/tech/973055/how-to-take-better-smartphone-photos",
+      "title": "You could be taking way better photos on your phone",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7337818
+    },
+    "d8afd099f79037a4ec9703a417b0c7e92efafe7dfca5b04e3f3e12861eee454b": {
+      "url": "https://www.theverge.com/games/971660/the-mermaid-mask-review",
+      "title": "The Mermaid Mask is a perfect vacation murder mystery",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.736542
+    },
+    "0d073fcaa2e0da95d16a9df37ba9981f931b5699e48db388190c50c42b0b9ce4": {
+      "url": "https://www.theverge.com/tech/973929/instapaper-app-pastebot-spiderman-movie-installer",
+      "title": "The OG reading app just got a big update",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1785665879.7393167
+    },
+    "76390a3fc0e075544d143f2f0fefc3daf182738a785ef0b760e87129ed410394": {
+      "url": "https://www.wired.com/gallery/best-kids-backpacks-2026/",
+      "title": "The Best Kids’ Backpacks for the 2026 School Year",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665879.8713226
+    },
+    "055162a0869e6cf3e4db57ba3e4ab629ba7d1dcd725457e14bf69202b92b6f71": {
+      "url": "https://www.wired.com/story/is-it-possible-to-make-privacy-friendly-smart-glasses/",
+      "title": "Is It Possible to Make Smart Glasses That Aren’t Creepy?",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665879.8742201
+    },
+    "d6b5123e81273aa4e72f7aa0daa525d402fe426f724a1f0bbef33bfe6648f064": {
+      "url": "https://www.wired.com/story/europeans-are-about-to-find-out-how-entrenched-ai-is-in-their-daily-lives/",
+      "title": "Europeans Are About to Find Out How Entrenched AI Is in Their Daily Lives",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665879.8769813
+    },
+    "b4971b51174cf190a87213fceda2f98b3bb069cbdbc4452c54975d7c9630ebc2": {
+      "url": "https://www.wired.com/story/youtube-star-aboflah-made-streaming-his-life-he-wants-his-kids-to-live-offline/",
+      "title": "YouTube Star AboFlah Made Streaming His Life. He Wants His Kids to Live Offline",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.1585174
+    },
+    "cb2ecb9295cfbac74ee70b6f58e0ff6933d4f9b5ce22ea8cc18cbe8b47fafb4e": {
+      "url": "https://www.wired.com/gallery/best-office-chairs/",
+      "title": "15 Best Office Chairs of 2026—We Tested 70 to Pick Them",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.1613584
+    },
+    "44fb9c6408ec1516134d2770e73a0d4a7621226e56a571aef3fe1a5c9e3f1031": {
+      "url": "https://www.wired.com/story/best-organic-mattress/",
+      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.164072
+    },
+    "819bfe9a564a3eecca43ad663a9470b82c9508d7e9546be95e90fc63f3cf4699": {
+      "url": "https://www.wired.com/story/china-millions-of-evs-battery-recycling/",
+      "title": "China’s EV Market Is Booming. There’s Just One Problem",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.166756
+    },
+    "235188a59d4974b46b8e9061d7c3ec7ecc009acbd4f73ed45a716be942a5c671": {
+      "url": "https://www.wired.com/story/security-news-this-week-7-states-water-systems-hit-by-cyberattacks-likely-tied-to-iran/",
+      "title": "7 States’ Water Systems Hit by Cyberattacks Likely Tied to Iran",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.1694508
+    },
+    "1b1f3c4a3d8f927277efe636bef83bc2f7d3646921fc84088185eda378619669": {
+      "url": "https://www.wired.com/story/steel-water-filters-head-to-head/",
+      "title": "Boroux vs. Rorra vs. Culligan: Water Filters, Tested Head to Head",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1785665880.1722546
+    },
+    "5e165381fbd4a4bff97bda0df8d734e3ab47152fcc15214a6c1da4a15e2a7413": {
+      "url": "https://arstechnica.com/space/2026/08/heres-how-engineers-plan-to-save-the-satellite-sent-to-save-nasas-swift-mission/",
+      "title": "Here's how engineers plan to save the satellite sent to save NASA's Swift mission",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1785665880.3756518
+    },
+    "2a526b32605b0d66610b3100018be3ef2a6cb465aa48b8f26b9434a2c33f0c41": {
+      "url": "https://arstechnica.com/culture/2026/08/review-yes-were-still-arguing-about-nolans-the-odyssey/",
+      "title": "Review: Yes, we're still arguing about Nolan's The Odyssey",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1785665880.3787112
+    },
+    "40bbb23926bb7dafbcad75b81d0636dc652f7b86818f84b487af87de32d405e5": {
+      "url": "https://arstechnica.com/ai/2026/08/reddit-ceo-on-ai-overviews-were-still-looking-for-that-win-win/",
+      "title": "As Reddit stock falls, CEO questions value of Google's AI Overviews",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1785665880.3815627
+    },
+    "a70ebf144fc57481cdedcfe7963b13d3b8eb4ac061b713bd9eaf71789dca4fbc": {
+      "url": "https://arstechnica.com/tech-policy/2026/08/after-noise-complaints-judge-orders-waymo-to-stop-overnight-charging-in-santa-monica/",
+      "title": "After noise complaints, judge orders Waymo to stop overnight charging in Santa Monica",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1785665880.3844028
+    },
+    "6bbf468e0af34f693034b36c9a5a93e2d016a7df2fa0668673bf315c06ad46e2": {
+      "url": "https://github.com/syncular/syncular",
+      "title": "Show HN: Syncular – offline-first SQL sync with TypeScript and Rust cores",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665881.782695
+    },
+    "d685d4572132d511ddc47106ac1c29163f5bee400c25c6af364d1269c487b0e3": {
+      "url": "https://mastodon.online/@mwichary/117023736804129342",
+      "title": "The time filter in Google Search broke a few days ago",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665881.83615
+    },
+    "3473d778db23dbb4110f2384eac68fa739a59cd7fb001bb312a8dcbfb293e342": {
+      "url": "https://en.andros.dev/blog/af3ee191/why-i-dont-recommend-tailwind-css/",
+      "title": "I don't recommend Tailwind CSS",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.0447419
+    },
+    "d0b5e70448acb3e4cd39cfb5059421b6cf12f5fb93fe9c5b5673b9e5f8aa4577": {
+      "url": "https://www.wafer.ai/blog/kimi-k3-mi355x",
+      "title": "Running Kimi K3 on MI355X at Better Performance per Dollar Than B300",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.0851595
+    },
+    "3dec8c4d408d8baf2064783b0873844e1c21cdb6aac72a57803c2c56ff61d733": {
+      "url": "http://oldvcr.blogspot.com/2026/08/mklinux-and-pimped-out-apple-workgroup.html",
+      "title": "MkLinux and the pimped-out Apple Workgroup Server 9150",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1145306
+    },
+    "3e8947e30870b884fdd1dda8be6e03af88c8f55882af0ee36c2ffef91ca2bedb": {
+      "url": "https://www.science.org/content/article/deep-sea-vehicles-spot-alien-sharks-deep-beneath-waves-pacific",
+      "title": "Deep-sea vehicles spot 'alien' sharks deep beneath the waves in the Pacific",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1270204
+    },
+    "81129315b522aae1417239b80e81a0d3cdb2e4ff48932678ff1f885fd076700e": {
+      "url": "https://insider.btcpp.dev/p/when-randombytes-runs-but-doesnt",
+      "title": "When random.bytes() runs but doesn't work",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.129802
+    },
+    "2fe0b77e314f5a06523e6c221b2084fecd484502b8f11187f5585be5f75c4941": {
+      "url": "https://github.com/tom-ilan/cycloidal_gearbox",
+      "title": "Show HN: I'm a 15 Year Old Wannabe Engineer, This Is a Cycloidal Gearbox I Built",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1326947
+    },
+    "8474e8d7dc9f8ec89b6521c808ab495e46c50a8164b161cf1ce071615ec3cacf": {
+      "url": "https://victoriametrics.com/blog/go-1-27/index.html",
+      "title": "Go 1.27 Interactive Tour",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1354973
+    },
+    "54029d076a527dad761333950dc692bd4d921c783ad67cb30ac70938709b4e8e": {
+      "url": "https://plug-world.com/posts/2026/asrock-bc250-the-budget-steam-machine/",
+      "title": "ASRock BC-250: Building the Budget Steam Machine",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1382825
+    },
+    "b47ccf1c66a56c0dc49a25e8af4f3d01a7464260da20076becd9f7299e41bb8f": {
+      "url": "https://yarchive.net/comp/128bit.html",
+      "title": "The Prospects for 128 Bit Processors ( John Mashey SGI 1995)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1410556
+    },
+    "f7fc6f8748e376ff84e386cada5f99cdd2e56b57f621c3031776897ec939845a": {
+      "url": "https://www.rfc-editor.org/rfc/rfc10015.html",
+      "title": "RFC 10015: Deprecating Obsolete Key Exchange Methods in TLS 1.2 and DTLS 1.2",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1438282
+    },
+    "bfe25989ba1af80b5fc09218a5d41b2465fd4799d78b452c23fab25a02f69a48": {
+      "url": "https://www.kyoto-u.ac.jp/en/research-news/2026-07-28",
+      "title": "Unraveling the mysteries of habit formation",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.146608
+    },
+    "39b2a7c6b29b8307d79e3b67cf8aebc9d9c604e5881eb9bbdb4c4bd0769d2d3c": {
+      "url": "https://www.ycombinator.com/companies/morph/jobs/0Z8vI3K-member-of-technical-staff",
+      "title": "Morph (YC S23) Is Hiring Member of Technical Staff",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1493812
+    },
+    "43163dfa987742bcd45db34d21c923a00aa4cc0ffb2f5634ca85a9c286fb17c5": {
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/ai-financial-advice-surprisingly-good-especially-if-you-ask-right-questions",
+      "title": "AI financial advice is surprisingly good, especially if you ask right questions",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1785665882.1521773
+    },
+    "2915f8f82d10fdb3b2ec5469e9b94311cb4146ca1ab38302817abe8f5440385f": {
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXFRM21nX1VRMHZQZFFiSldnMWI4YWpBNnhCd21uUGM3el9pQjBMWUg4QS1yVHdFRFlpOW5mdTEtR2NpWmpacEJXcU5sRmlySFpnU3BZMDQ2WDVVOUpvQ01UVTVjYnJVT3BQOU5IOU1RdXNqbC1MR2NpZFNFaHM4TjhqQ3NvTzV5UUVGTWV2R0NPSWdfQXBpU01mMHNLU2VyeDhQeE52azVHS0JMLUpPWEZ6MlhmWTItdEVodDgzeUVOWndPVkZKWVA0YTFYMTdTdTZB?oc=5",
+      "title": "AI Agents Move From Experiment to Business Infrastructure: Why Companies Are Preparing for the Next Workforce Shift - Times Square Chronicles",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665882.8578446
+    },
+    "18d9f4e2e940c5d2a0eed8cb30556ad27482e5e334df722eb23b565a8fb7c327": {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFOF9zeElXSDdaQlY2X25UQ1F5bGdaajlHNXA0UWkzR2Q2eEtXV19pbHcxb1V6VUQ5V2swYUVRV1lybmxhNE9WMkFaZ2dRZGQ0YjQ5el9IUUs5OGxTeFprVHpmVTZnR1Ex?oc=5",
+      "title": "Israeli startups raised $1.5 billion in July as investors doubled down on enterprise AI - calcalistech.com",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665883.5600166
+    },
+    "8aa68782bdb65819f6a1aa1df6a4bf53d7c8a725e9359bc6ba7f29d7ffe81ea7": {
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3dGhkMzBpTVJkWVQ5Y1BVeG9scm9MNFA0YmxaeURVUFZKc3E1bjJEUlpJV3hMZDZhZjZTemNmYTl1UWhWMks0T3lNbEM2UTMtX19ZUHEtWGp5amRIc3fSAV5BVV95cUxQd3RoZDMwaU1SZFlUOWNQVXhvbHJvTDRQNGJsWnlEVVBWSnNxNW4yRFJaSVd4TGQ2YWY2U3pjZmE5dVFoVjJLNE95TWxDNlEzLV9fWVBxLVhqeWpkSHN3?oc=5",
+      "title": "AI Command Tools - Trend Hunter",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665884.0522199
+    },
+    "e7aa27ebcb428b89561b56121d718e284059b4a9b15113d1e8869b01a04e0966": {
+      "url": "https://www.entrepreneur.com/business-news/how-to-track-your-brands-ai-visiblity-in-2026",
+      "title": "How to Track Your Brand’s AI Visiblity in 2026",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1785665884.9166803
+    },
+    "4d1c18384898580e42f863c08e5f3625bfd395ccccb3b5f045ca8d9852fdf99a": {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDA2eEdWZUVjWFNkbGdwZVFhZ0FUODRfU2dGQy1OaHVENmgzcFBDak1na3JzY08yTWtWS3N4STF0VjV3R0w5bzFMYTJxMl9XajZFYVFNd2s0ckdKdThkTlZ5UzZyRlo3RnZnSHU0eFpZM0JrMDdPNUtBNzhQOFV2TnFqbGZpY2FXbmRTSUhVOGVOTGU5Yjh5ZFAxWWRhYnBYUXIw?oc=5",
+      "title": "Stock market turmoil sheds stark light on the opaque AI economy - The Guardian",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665887.3776052
+    },
+    "02e0c189baedaa9e560dd257e6366d263b912e3f34f35ee1ec987ab1f8917acf": {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2FkMG42Rmh3aXFzM0xLX2hESGVCcnR6NW1MWjhiaFZjNGtST2pXOGY4dzVnUzFnQy13dHY5OGh0QzlnRjlxcmZrbEhEcGFtc00xWjY3S2g2NGZzTllfMzNMaGdWTmNfUEgyTEVRekF6aWZNLTRUOGNzcTRQVjdBb2M1c0Fia21VUTM1QWw2UXRodw?oc=5",
+      "title": "These 7 Stocks Are Analyst Favorites For Magnificent Earnings Growth; Google Rebounds After Sell-Off - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665887.3824484
+    },
+    "a40a542d513cfeef74e37d362e3cc828b801ce00ff441023ad5f02327f317f33": {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZFFoUEhhaXhUdE0xcUVWTzhtNE1qcm5wYlp1YVgzV05nLWNhbGFpak9CR2Rod0xVV0R3ajE3bXBLenJkc2ktMEU1T2ZRbnN2cl8xSDg5U3d1aGFvQmEtR2M2UjJGdElpZjZ0bDRmS2FLOFNvcVNQd3JyT3MzdUFjVUZOSEVnWjZLNHhlRzBoWGcyUQ?oc=5",
+      "title": "(SMAX) Strategic Market Analysis (SMAX:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1785665887.4862502
     }
   },
-  "last_updated": 1785579619.3587062
+  "last_updated": 1785665887.4862776
 }

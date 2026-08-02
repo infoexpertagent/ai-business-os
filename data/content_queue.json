@@ -1,37 +1,17 @@
 {
-  "generated_at": 1785579724.409968,
-  "generated_at_iso": "2026-08-01T10:22:04Z",
-  "total_fetched": 67,
+  "generated_at": 1785665959.241925,
+  "generated_at_iso": "2026-08-02T10:19:19Z",
+  "total_fetched": 44,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Startup to Acquisition in 2 Years: Grove AI’s Journey to Transform Clinical Trials - MedCity News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZHUWZETmVuMVNMQjNCeTJBNDRmRmRoY2lhT1M5NHRDUFh3MTdfWHZITUZWYnR2OUVMOWk3NW9XMVNaYkpDUnpnZlNkdGlRazYzMVg4ME9UQlZLSmtmVUZ5cm9TdDJzSS02akpzby1IOGIwRVBFalRBeldXUWJHTnE0dGdpUDBzcVlEMWxfT3Jad2JjRkNWOVdxS2VWOVZmdVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZHUWZETmVuMVNMQjNCeTJBNDRmRmRoY2lhT1M5NHRDUFh3MTdfWHZITUZWYnR2OUVMOWk3NW9XMVNaYkpDUnpnZlNkdGlRazYzMVg4ME9UQlZLSmtmVUZ5cm9TdDJzSS02akpzby1IOGIwRVBFalRBeldXUWJHTnE0dGdpUDBzcVlEMWxfT3Jad2JjRkNWOVdxS2VWOVZmdVE?oc=5\" target=\"_blank\">Startup ",
-      "author": "",
-      "published": "Fri, 31 Jul 2026 21:02:12 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785579615.5881114
-    },
-    {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "The ban on robot vacuums won’t make them safer, only worse",
-      "url": "https://www.theverge.com/tech/973738/robot-vacuum-ban-fewer-choices-higher-prices",
-      "summary": "No other gadget knows as much about your home as a robot vacuum. They map your space, learn your routines, and many now carry a camera and microphone into every room in your house. As AI gives them a better understanding of what they see, the privacy and security risks these autonomous robots pose a",
-      "author": "Jennifer Pattison Tuohy",
-      "published": "2026-07-31T13:30:49-04:00",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "After noise complaints, judge orders Waymo to stop overnight charging in Santa Monica",
+      "url": "https://arstechnica.com/tech-policy/2026/08/after-noise-complaints-judge-orders-waymo-to-stop-overnight-charging-in-santa-monica/",
+      "summary": "Autonomous vehicle giant disturbs residents' sleep.",
+      "author": "Cyrus Farivar",
+      "published": "Sat, 01 Aug 2026 11:30:54 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785579612.2016056
+      "fetched_at": 1785665880.374167
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Move From Experiment to Business Infrastructure: Why Companies Are Preparing for the Next Workforce Shift - Times Square Chronicles",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXFRM21nX1VRMHZQZFFiSldnMWI4YWpBNnhCd21uUGM3el9pQjBMWUg4QS1yVHdFRFlpOW5mdTEtR2NpWmpacEJXcU5sRmlySFpnU3BZMDQ2WDVVOUpvQ01UVTVjYnJVT3BQOU5IOU1RdXNqbC1MR2NpZFNFaHM4TjhqQ3NvTzV5UUVGTWV2R0NPSWdfQXBpU01mMHNLU2VyeDhQeE52azVHS0JMLUpPWEZ6MlhmWTItdEVodDgzeUVOWndPVkZKWVA0YTFYMTdTdTZB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXFRM21nX1VRMHZQZFFiSldnMWI4YWpBNnhCd21uUGM3el9pQjBMWUg4QS1yVHdFRFlpOW5mdTEtR2NpWmpacEJXcU5sRmlySFpnU3BZMDQ2WDVVOUpvQ01UVTVjYnJVT3BQOU5IOU1RdXNqbC1MR2NpZFNFaHM4TjhqQ3NvTzV5UUVGTWV2R0NPSWdfQXBpU01mMHNLU2VyeDhQeE52azVHS0JMLUpPWEZ6MlhmWTItdE",
+      "author": "",
+      "published": "Sun, 02 Aug 2026 03:37:32 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1785665882.856295
     }
   ]
 }
