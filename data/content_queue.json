@@ -1,48 +1,7 @@
 {
-  "generated_at": 1785765044.2652767,
-  "generated_at_iso": "2026-08-03T13:50:44Z",
-  "total_fetched": 57,
-  "total_enqueued": 2,
-  "items": [
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Column: AI agents are advancing rapidly, but the automation map remains smaller than expected - digitimes",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDQjQtM2pQZUlpY0VxeEdZcV9xLUFSZmJCWkZpRHN5VXZfOFlmUW5TVlU0S2JLOC12ZzNaOGdobHFLMWxFWmRzQ0JpMjFkanE0UXhTT3BMaUhMc3Nxb0E0ajhzaFdwNGRqQmhubVQ5NlJzSmF6YVFfTF9zTXl6dVR0RGNzMGstUjdv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDQjQtM2pQZUlpY0VxeEdZcV9xLUFSZmJCWkZpRHN5VXZfOFlmUW5TVlU0S2JLOC12ZzNaOGdobHFLMWxFWmRzQ0JpMjFkanE0UXhTT3BMaUhMc3Nxb0E0ajhzaFdwNGRqQmhubVQ5NlJzSmF6YVFfTF9zTXl6dVR0RGNzMGstUjdv?oc=5\" target=\"_blank\">Column: AI agents are advancing rapidly",
-      "author": "",
-      "published": "Mon, 03 Aug 2026 00:10:04 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785764947.3369749
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Why AI Agent Startups Are Becoming The New Solo-Founder Playbook - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZGNC1XVjcwYjFaYVpxZVdHekUwSGxOVnk2dkVEeEh6bEZoM3g1eW0zU0s0Z1lzUGNRc2oxMXEwT0ZIRVh4b3JWM252Y1NvZTJjV3FqeWhYQ0lxVWlNeGxmMEJaczF0dmZzWWk2azlPSDJEQVpocVpEdmxFVFVzVVdOX3o0RmpvRFdZMXNEdXZNNDR0aG5RNXN6YS1SVUs0UTFxNFA4d2docGl2a253M0ZqOWhWUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZGNC1XVjcwYjFaYVpxZVdHekUwSGxOVnk2dkVEeEh6bEZoM3g1eW0zU0s0Z1lzUGNRc2oxMXEwT0ZIRVh4b3JWM252Y1NvZTJjV3FqeWhYQ0lxVWlNeGxmMEJaczF0dmZzWWk2azlPSDJEQVpocVpEdmxFVFVzVVdOX3o0RmpvRFdZMXNEdXZNNDR0aG5RNXN6YS1SVUs0UTFxNFA4d2docGl2a253M0ZqOWhWUQ?oc=",
-      "author": "",
-      "published": "Mon, 03 Aug 2026 07:44:49 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1785764947.9996386
-    }
-  ]
+  "generated_at": 1785765884.2304175,
+  "generated_at_iso": "2026-08-03T14:04:44Z",
+  "total_fetched": 3,
+  "total_enqueued": 0,
+  "items": []
 }
