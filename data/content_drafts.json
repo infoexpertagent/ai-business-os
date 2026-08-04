@@ -1,41 +1,44 @@
 {
-  "generated_at": 1785765123.794739,
-  "generated_at_iso": "2026-08-03T13:52:03Z",
+  "generated_at": 1785844391.641123,
+  "generated_at_iso": "2026-08-04T11:53:11Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "07de00d881ebe4dc",
+      "id": "e21fa7d09d5ea6c5",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Column: AI agents are advancing rapidly, but the automation map remains smaller than expected - digitimes",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDQjQtM2pQZUlpY0VxeEdZcV9xLUFSZmJCWkZpRHN5VXZfOFlmUW5TVlU0S2JLOC12ZzNaOGdobHFLMWxFWmRzQ0JpMjFkanE0UXhTT3BMaUhMc3Nxb0E0ajhzaFdwNGRqQmhubVQ5NlJzSmF6YVFfTF9zTXl6dVR0RGNzMGstUjdv?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDQjQtM2pQZUlpY0VxeEdZcV9xLUFSZmJCWkZpRHN5VXZfOFlmUW5TVlU0S2JLOC12ZzNaOGdobHFLMWxFWmRzQ0JpMjFkanE0UXhTT3BMaUhMc3Nxb0E0ajhzaFdwNGRqQmhubV",
+      "source_item_title": "Israeli startup Zenity bags $125M in funding to build the security layer for AI agents - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Title:** \nAI agents are advancing fast, but the automation map is still small – what does that mean for us?\n\n**Body**\n\nA recent column in Digitimes points out that while AI agents are getting smarter, only a handful of companies have mapped out large‑scale automation. The gap is real, and it matters for anyone looking to deploy AI in production.\n\n### Key takeaways\n\n- **Capability ≠ Coverage** – The newest models can draft emails, pull data, and even make simple decisions, but most firms still limit them to a few high‑volume tasks. \n- **ROI is context‑specific** – Firms that measured cost savings early (e.g., ticket‑treatment time) saw quick wins, whereas those that tried to automate everything saw mixed results. \n- **Human‑in‑the‑loop remains essential** – Even the best agents need oversight for edge cases, compliance checks, and escalation logic. \n- **Incremental build‑out works better** – Start with a single workflow, prove value, then expand. A “big‑bang” rollout often stalls because the underlying data or processes aren’t ready. \n- **Metrics matter** – Track cycle time, error rate, and user satisfaction. These numbers guide whether you should scale or pull back.\n\n### Practical steps\n\n1. **Map the process** – Identify repeatable, high‑volume steps that don’t need deep reasoning. \n2. **Pilot with a clear goal** – Pick a metric (e.g., reduce ticket triage time by 30 %) and measure. \n3. **Iterate, not overhaul** – Add new prompts or training data incrementally; monitor drift. \n4. **Keep a human gate** – Design a simple escalation path that a human can trigger quickly. \n\n**Question** \nWhat process did you choose for your first AI agent pilot, and how did you decide its scope? \n\nSource: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkRDQjQtM2pQZUlpY0VxeEdZcV9xLUFSZmJCWkZpRHN5VXZfOFlmUW5TVlU0S",
+      "post_body": "**Title:** Israeli startup Zenity raises $125 M to add clear security to AI agents – what can we learn?\n\n---\n\n**Context**\n\n- Zenity is a security‑tech firm from Israel that builds a “guard‑rail” layer for AI agents.\n- They just closed a $125 M round led by a major venture firm.\n- The focus is on preventing malicious or accidental behavior from autonomous agents that can interact with APIs, data, and other software.\n\n**Why it matters**\n\n- **Agent safety is a bottleneck.** 70 % of developers say they’re hesitant to deploy an AI agent that could act without human oversight.\n- **Compliance pressure is tightening.** 2025 regulations in the EU and US will require “explainable” agent decisions.\n- **Operational risk spikes.** A single mis‑behaving agent can cause financial loss or brand damage.\n\n**What Zenity is doing**\n\n- The layer sits between the agent and the downstream services.\n- It monitors every outbound request, validates against a policy set by the owner, and can automatically rollback or block actions.\n- The architecture is modular, so you can plug in new APIs or data sources without rewriting the security logic.\n\n**Takeaways for builders**\n\n- **Invest early in guard‑rails.** If you’re building an agent‑driven product, a dedicated security layer will reduce friction with regulators and customers.\n- **Use policy‑as‑code.** Define what the agent can and can’t do in a declarative file; this keeps compliance audit‑ready.\n- **Start with a sandbox.** Test the guard‑rail in a controlled environment before exposing it to production workloads.\n\n**Question for the community**\n\nHow are you currently handling agent safety and compliance in your products? Are you thinking of adding a dedicated security layer?",
       "metadata": {
-        "char_count": 1830,
-        "word_count": 277,
+        "char_count": 1728,
+        "word_count": 275,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1785765075.119898
+      "generated_at": 1785844377.4250705
     },
     {
-      "id": "b0eea7011d2a1d68",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Why AI Agent Startups Are Becoming The New Solo-Founder Playbook - Forbes",
-      "source_item_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZGNC1XVjcwYjFaYVpxZVdHekUwSGxOVnk2dkVEeEh6bEZoM3g1eW0zU0s0Z1lzUGNRc2oxMXEwT0ZIRVh4b3JWM252Y1NvZTJjV3FqeWhYQ0lxVWlNeGxmMEJaczF0dmZzWWk2azlPSDJEQVpocVpEdmxFVFVzVVdOX3o0RmpvRFdZMXNEdXZNNDR0aG5RNXN6YS1SVUs0UTFxNFA4d2docGl2a253M0ZqOWhWUQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZGNC1XVjcwYjFaYVpxZVdHekUwSGxOVnk2dkVEeEh6bEZoM3g1eW0zU0s0Z1lzUGNRc2oxMXEwT0ZIRVh4b3JWM252Y1NvZTJjV3FqeWhYQ0lxVWlNeGxmMEJaczF0dmZzWWk2az",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**Title** \nHow AI‑agent startups are proving the solo‑founder route works.pick up the conversation\n\n**Body**\n\nI’ve watched a handful of early‑stage AI‑agent founders launch after‑hours and the pattern is clear: they can get a product to market in weeks, not months. \nWhy? Because the agent itself can do what a whole team used to do—research, drafting, coding, and even customer support. \n\n**Key take‑aways**\n\n- **Speed to MVP** – A simple prompt‑based agent can prototype a feature set in a day. \n- **Lower burn** – No need for a full engineering squad upfront; the Volley of the agent handles most repetitive tasks. \n- **Iterative learning** – Each user interaction feeds back into the agent, improving quality without a full್ರೀ‑rollout. \n- **Customer hooks** – Agents can launch a chatbot on a website, gather feedback, and validate the problem before building a full product. \n\nThis doesn’t mean you can skip all other roles. You still need a product manager, a designer, and a little marketing to get people to try it. But the agent reduces the gatekeeper between idea and prototype.\n\nIf you’re a solo founder, a short‑term experiment with an AI agent can confirm whether the core value holds. The barrier to entry is lower, and you’re free to pivot quickly if it doesn’t.\n\n**Discussion question** \nWhat’s the first feature you’d try to build with an AI agent, and how would you test its success? \n\nSource: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZGNC1XVjcwYjFaYVpxZVdHekUwSGxOVnk2dkVEeEh6bEZoM3g1eW0zU0s0Z1lzUGNRc2oxMXEwT0ZIRVh4b3JWM252Y1NvZTJjV3FqeWhYQ0lxVWlNeGxmMEJaczF0dmZzWWk2azlPSDJEQVpocVpEdmxFVFVzVVdOX3o0RmpvRFdZMXNEdXZNNDR0aG5RNXN6YS1SVUs0UTFxNFA4d2docGl2a253M0ZqOWhWUQ?oc=5",
+      "id": "55715ba18929632c",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Financial Statements Assume Human Customers. What Happens When AI Agents Drive Your Revenue?",
+      "source_item_url": "https://www.entrepreneur.com/science-technology/why-the-rise-of-ai-customers-could-force-changes-to-finances/502966",
+      "source_item_summary": "The gap between what companies report and what investors need to know is widening.",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "AI agents are buying. Companies still report human sales. That mismatch hurts investors. Adjust your metrics now. 🤖 #fintech #AI thoughts?",
       "metadata": {
-        "char_count": 1704,
-        "word_count": 234,
+        "char_count": 138,
+        "word_count": 21,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#fintech",
+          "#AI"
+        ]
       },
-      "generated_at": 1785765123.794444
+      "generated_at": 1785844391.6406746
     }
   ]
 }

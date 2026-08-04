@@ -1,7 +1,48 @@
 {
-  "generated_at": 1785765884.2304175,
-  "generated_at_iso": "2026-08-03T14:04:44Z",
-  "total_fetched": 3,
-  "total_enqueued": 0,
-  "items": []
+  "generated_at": 1785844340.5275283,
+  "generated_at_iso": "2026-08-04T11:52:20Z",
+  "total_fetched": 70,
+  "total_enqueued": 2,
+  "items": [
+    {
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Israeli startup Zenity bags $125M in funding to build the security layer for AI agents - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5\" target=\"_bl",
+      "author": "",
+      "published": "Tue, 04 Aug 2026 01:23:02 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1785844230.7880745
+    },
+    {
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
+      "title": "Financial Statements Assume Human Customers. What Happens When AI Agents Drive Your Revenue?",
+      "url": "https://www.entrepreneur.com/science-technology/why-the-rise-of-ai-customers-could-force-changes-to-finances/502966",
+      "summary": "The gap between what companies report and what investors need to know is widening.",
+      "author": "Neel Somani",
+      "published": "Mon, 03 Aug 2026 13:00:00 GMT",
+      "score": 0,
+      "category": "Digital Marketing & Growth",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1785844232.2766638
+    }
+  ]
 }
