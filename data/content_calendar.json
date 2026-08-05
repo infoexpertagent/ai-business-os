@@ -1,7 +1,7 @@
 {
-  "last_updated": 1785844391.64827,
-  "last_updated_iso": "2026-08-04T11:53:11Z",
-  "total_records": 23,
+  "last_updated": 1785930492.8188372,
+  "last_updated_iso": "2026-08-05T11:48:12Z",
+  "total_records": 25,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -488,6 +488,48 @@
       },
       "created_at": 1785844391.64239,
       "updated_at": 1785844391.6482313,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "1548682e0504dec1",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI agents are starting to handle real ship operations autonomously**\n\nI came across something interesting this week. ZeroNorth — a maritime tech company — is working with major shipowners to deploy AI agents that automate actual vessel operations. Not just dashboards or recommendations. Actual decision-making and execution.\n\nHere's what stood out:\n\n- **Targeted use cases**: These agents handle things like fuel optimization, route adjustments, and emissions reporting — tasks that previously required constant human oversight.\n- **Real-world integration**: They're not running in isolation. The agents plug into existing ship systems and port logistics tools, acting as autonomous operators rather than passive advisors.\n- **Scale of deployment**: Multiple large shipowners are already testing this across their fleets, which suggests we're past the pilot phase for at least some maritime AI applications.\n\nWhat's notable is how narrow but critical the scope is. These aren't general-purpose AI assistants. They're focused on specific operational loops where speed and accuracy matter more than broad reasoning. That makes them easier to trust and integrate.\n\nThe bigger implication seems to be about how AI agents are entering industries with high-stakes, time-sensitive decisions. Maritime operations involve millions in fuel costs and strict regulatory compliance. If AI can reliably reduce human latency there, it's a strong signal for other operational domains — logistics, energy, manufacturing.\n\nIt also highlights a pattern: successful AI agent adoption isn't about replacing entire roles. It's about automating specific decision points within existing workflows.\n\nHas anyone else seen AI agents deployed for real operational control (not just monitoring) in traditional industries? Curious how the trust and integration challenges compare across sectors.\n\nSource: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSUYyTEI2WmdETEg4eFdqc2I2MjczYWhfZmM2VkJKTjRlOGY0V1ZJYQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "ZeroNorth teams with major owners to launch AI agents for the automation of vessel operations - TradeWinds News",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSUYyTEI2WmdETEg4eFdqc2I2MjczYWhfZmM2VkJKTjRlOGY0V1ZJYQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2226,
+        "word_count": 268,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785930492.8124819,
+      "updated_at": 1785930492.8165824,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "2c6dd1000778595f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "What Building AI Agents Inside a Production Startup Taught Me About the Future of the Web - SD Times",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUVZWEpnQXBmaDFlVWJ3TlRVWW9sU1dMZmdvWkZ4NWlER1RKUzRKTTBOX0x0Q1Vvd08xSlNDaFFzYVFzMXJNQXJJa1ZCWi1NMUM4MGpXZngzbjFDZEJSMkk5SHVzSmhZcU1ZVXpPRHhySUlpTjA5YlJ3UzlUSjYwdGZzaS1PMUF1RmVBcmRPOVkxWXhoWkJvNWRQemFxT0ZnWi1hUXpNQWoyeWREM2lqWHlnQjFyb19zcjdmdQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1785930492.812487,
+      "updated_at": 1785930492.8188043,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

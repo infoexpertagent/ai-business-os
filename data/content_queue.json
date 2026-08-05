@@ -1,17 +1,17 @@
 {
-  "generated_at": 1785844340.5275283,
-  "generated_at_iso": "2026-08-04T11:52:20Z",
-  "total_fetched": 70,
+  "generated_at": 1785930468.3913844,
+  "generated_at_iso": "2026-08-05T11:47:48Z",
+  "total_fetched": 78,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Israeli startup Zenity bags $125M in funding to build the security layer for AI agents - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5\" target=\"_bl",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "ZeroNorth teams with major owners to launch AI agents for the automation of vessel operations - TradeWinds News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSUYyTEI2WmdETEg4eFdqc2I2MjczYWhfZmM2VkJKTjRlOGY0V1ZJYQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSU",
       "author": "",
-      "published": "Tue, 04 Aug 2026 01:23:02 GMT",
+      "published": "Wed, 05 Aug 2026 09:55:59 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785844230.7880745
+      "fetched_at": 1785930342.558865
     },
     {
-      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
-      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
-      "title": "Financial Statements Assume Human Customers. What Happens When AI Agents Drive Your Revenue?",
-      "url": "https://www.entrepreneur.com/science-technology/why-the-rise-of-ai-customers-could-force-changes-to-finances/502966",
-      "summary": "The gap between what companies report and what investors need to know is widening.",
-      "author": "Neel Somani",
-      "published": "Mon, 03 Aug 2026 13:00:00 GMT",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "What Building AI Agents Inside a Production Startup Taught Me About the Future of the Web - SD Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUVZWEpnQXBmaDFlVWJ3TlRVWW9sU1dMZmdvWkZ4NWlER1RKUzRKTTBOX0x0Q1Vvd08xSlNDaFFzYVFzMXJNQXJJa1ZCWi1NMUM4MGpXZngzbjFDZEJSMkk5SHVzSmhZcU1ZVXpPRHhySUlpTjA5YlJ3UzlUSjYwdGZzaS1PMUF1RmVBcmRPOVkxWXhoWkJvNWRQemFxT0ZnWi1hUXpNQWoyeWREM2lqWHlnQjFyb19zcjdmdQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUVZWEpnQXBmaDFlVWJ3TlRVWW9sU1dMZmdvWkZ4NWlER1RKUzRKTTBOX0x0Q1Vvd08xSlNDaFFzYVFzMXJNQXJJa1ZCWi1NMUM4MGpXZngzbjFDZEJSMkk5SHVzSmhZcU1ZVXpPRHhySUlpTjA5YlJ3UzlUSjYwdGZzaS1PMUF1RmVBcmRPOVkxWXhoWkJvNWRQemFxT0ZnWi1hUXpNQWoyeWREM2lqWHlnQjFyb19zcj",
+      "author": "",
+      "published": "Tue, 04 Aug 2026 20:12:17 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1785844232.2766638
+      "fetched_at": 1785930343.1525047
     }
   ]
 }

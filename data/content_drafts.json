@@ -1,44 +1,41 @@
 {
-  "generated_at": 1785844391.641123,
-  "generated_at_iso": "2026-08-04T11:53:11Z",
+  "generated_at": 1785930492.81125,
+  "generated_at_iso": "2026-08-05T11:48:12Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "e21fa7d09d5ea6c5",
+      "id": "1548682e0504dec1",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Israeli startup Zenity bags $125M in funding to build the security layer for AI agents - SiliconANGLE",
-      "source_item_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi1paWdCT1NFY19yc29hckh0bjgwWnZQMk11bUVDck5DQXd3VVVKOU9zYmRlMGRiMzFoOUJOY1lUV2w4NDZ3?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXg1cVpyTm1xeGpKRTBPQm5nV2tSMHBZMWFJd1VkRDYyMDl5Y1ZXaXo1S214YnNIYWVXdkxPNTBURFZNSkFNNEZMM21jU3ZVSEpmbnFFWG1GVlYxTElKZVdQenhpdlROWHJOUlZjRi",
+      "source_item_title": "ZeroNorth teams with major owners to launch AI agents for the automation of vessel operations - TradeWinds News",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSUYyTEI2WmdETEg4eFdqc2I2MjczYWhfZmM2VkJKTjRlOGY0V1ZJYQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeF",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Title:** Israeli startup Zenity raises $125 M to add clear security to AI agents – what can we learn?\n\n---\n\n**Context**\n\n- Zenity is a security‑tech firm from Israel that builds a “guard‑rail” layer for AI agents.\n- They just closed a $125 M round led by a major venture firm.\n- The focus is on preventing malicious or accidental behavior from autonomous agents that can interact with APIs, data, and other software.\n\n**Why it matters**\n\n- **Agent safety is a bottleneck.** 70 % of developers say they’re hesitant to deploy an AI agent that could act without human oversight.\n- **Compliance pressure is tightening.** 2025 regulations in the EU and US will require “explainable” agent decisions.\n- **Operational risk spikes.** A single mis‑behaving agent can cause financial loss or brand damage.\n\n**What Zenity is doing**\n\n- The layer sits between the agent and the downstream services.\n- It monitors every outbound request, validates against a policy set by the owner, and can automatically rollback or block actions.\n- The architecture is modular, so you can plug in new APIs or data sources without rewriting the security logic.\n\n**Takeaways for builders**\n\n- **Invest early in guard‑rails.** If you’re building an agent‑driven product, a dedicated security layer will reduce friction with regulators and customers.\n- **Use policy‑as‑code.** Define what the agent can and can’t do in a declarative file; this keeps compliance audit‑ready.\n- **Start with a sandbox.** Test the guard‑rail in a controlled environment before exposing it to production workloads.\n\n**Question for the community**\n\nHow are you currently handling agent safety and compliance in your products? Are you thinking of adding a dedicated security layer?",
+      "post_body": "**AI agents are starting to handle real ship operations autonomously**\n\nI came across something interesting this week. ZeroNorth — a maritime tech company — is working with major shipowners to deploy AI agents that automate actual vessel operations. Not just dashboards or recommendations. Actual decision-making and execution.\n\nHere's what stood out:\n\n- **Targeted use cases**: These agents handle things like fuel optimization, route adjustments, and emissions reporting — tasks that previously required constant human oversight.\n- **Real-world integration**: They're not running in isolation. The agents plug into existing ship systems and port logistics tools, acting as autonomous operators rather than passive advisors.\n- **Scale of deployment**: Multiple large shipowners are already testing this across their fleets, which suggests we're past the pilot phase for at least some maritime AI applications.\n\nWhat's notable is how narrow but critical the scope is. These aren't general-purpose AI assistants. They're focused on specific operational loops where speed and accuracy matter more than broad reasoning. That makes them easier to trust and integrate.\n\nThe bigger implication seems to be about how AI agents are entering industries with high-stakes, time-sensitive decisions. Maritime operations involve millions in fuel costs and strict regulatory compliance. If AI can reliably reduce human latency there, it's a strong signal for other operational domains — logistics, energy, manufacturing.\n\nIt also highlights a pattern: successful AI agent adoption isn't about replacing entire roles. It's about automating specific decision points within existing workflows.\n\nHas anyone else seen AI agents deployed for real operational control (not just monitoring) in traditional industries? Curious how the trust and integration challenges compare across sectors.\n\nSource: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblFKMXpPaVo4OWtaSXF5RlIxQTc2cF9wNDYxemtqQVdrU0sxYWhILWNwel9ab1dXV1FGX0FQbE95YXZPWDlWbGg2YlJFY1otOUVGNHpva3ZobW1KVHRlMlhhNjlRVF9obFpFd2lZeFRqelRCbFRQNmV2bWEwQlJxaGFrUVFLZ1NhTTVDd2ZNdmh0MUszRFhKSlRoNDBkWkJOWnltSEYwZG9aVXBVaEoxMGRKZi1wa1lzSUYyTEI2WmdETEg4eFdqc2I2MjczYWhfZmM2VkJKTjRlOGY0V1ZJYQ?oc=5",
       "metadata": {
-        "char_count": 1728,
-        "word_count": 275,
+        "char_count": 2226,
+        "word_count": 268,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1785844377.4250705
+      "generated_at": 1785930489.8554156
     },
     {
-      "id": "55715ba18929632c",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Financial Statements Assume Human Customers. What Happens When AI Agents Drive Your Revenue?",
-      "source_item_url": "https://www.entrepreneur.com/science-technology/why-the-rise-of-ai-customers-could-force-changes-to-finances/502966",
-      "source_item_summary": "The gap between what companies report and what investors need to know is widening.",
-      "source_item_category": "Digital Marketing & Growth",
-      "post_body": "AI agents are buying. Companies still report human sales. That mismatch hurts investors. Adjust your metrics now. 🤖 #fintech #AI thoughts?",
+      "id": "2c6dd1000778595f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "What Building AI Agents Inside a Production Startup Taught Me About the Future of the Web - SD Times",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUVZWEpnQXBmaDFlVWJ3TlRVWW9sU1dMZmdvWkZ4NWlER1RKUzRKTTBOX0x0Q1Vvd08xSlNDaFFzYVFzMXJNQXJJa1ZCWi1NMUM4MGpXZngzbjFDZEJSMkk5SHVzSmhZcU1ZVXpPRHhySUlpTjA5YlJ3UzlUSjYwdGZzaS1PMUF1RmVBcmRPOVkxWXhoWkJvNWRQemFxT0ZnWi1hUXpNQWoyeWREM2lqWHlnQjFyb19zcjdmdQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUVZWEpnQXBmaDFlVWJ3TlRVWW9sU1dMZmdvWkZ4NWlER1RKUzRKTTBOX0x0Q1Vvd08xSlNDaFFzYVFzMXJNQXJJa1ZCWi1NMUM4MGpXZngzbjFDZEJSMkk5SHVzSmhZcU1ZVXpPRH",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 138,
-        "word_count": 21,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#fintech",
-          "#AI"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1785844391.6406746
+      "generated_at": 1785930492.8108327
     }
   ]
 }
