@@ -1,17 +1,17 @@
 {
-  "generated_at": 1786017301.2315114,
-  "generated_at_iso": "2026-08-06T11:55:01Z",
-  "total_fetched": 83,
+  "generated_at": 1786090964.1708663,
+  "generated_at_iso": "2026-08-07T08:22:44Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Egnyte Launches AI-Powered Workflow Automation With Built-In Governance to Help Organizations Scale Efficiently and Securely - AiThority",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQnFtT01sWEg3a2s2QUdQeUw4UjNHRTFIRjkyUEF0TnRqYjhHSE1pOF8wU2NzZGJXTXFaUHZsS2kzamxsdXMtd2tDNm14RHBTRlpicEhsb2o5aXN6VXNvNHpuX20tRzk1ek1WcDFFSmY3VHNtamdIdHh6dkEzOWpoZFVjMXBYZWFrWi1zcENReVhTTUd3NjRDX2pzeUxxRHRUTkVDd044VDRZczFWLUwzZ2tuOEw1NGlEa3hDN1hFcTBmTEFNR0l6eFFPcWxDZldVU081NTBPNGdGc3h1NC1tVDJTUGU1S0xhSF9uZklBc1BKY1R4TEJscg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQnFtT01sWEg3a2s2QUdQeUw4UjNHRTFIRjkyUEF0TnRqYjhHSE1pOF8wU2NzZGJXTXFaUHZsS2kzamxsdXMtd2tDNm14RHBTRlpicEhsb2o5aXN6VXNvNHpuX20tRzk1ek1WcDFFSmY3VHNtamdIdHh6dkEzOWpoZFVjMXBYZWFrWi1zcENReVhTTUd3NjRDX2pzeUxxRHRUTkVDd044VDRZczFWLUwzZ2tuOEw1NGlEa3",
+      "title": "Egnyte Launches AI-Powered Workflow Automation for Enterprise Content Management - techafricanews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWYxMGYyOFAtdDlKRzFBOXVCNk5Vdk1OZUxlX19mWnBsWUFuRU1XN0RFaDc3YUdyMmtPbFFrZEdJcnlpaVdNTEY4MW0yUHJPbkh0TlpoLUFPOTgxdkN3Nmthb1ctZ2ZEcGdVVThXZWNnYmlpekdmVWplNDNmTjYzRXBCYTFzdVlJWWZqeEs1OW5NcU9xWVlXMmN4NGN4aEpJQ0xvU1VyQno1Qkd1RkM5QnBSSE1VWndzcUFV?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWYxMGYyOFAtdDlKRzFBOXVCNk5Vdk1OZUxlX19mWnBsWUFuRU1XN0RFaDc3YUdyMmtPbFFrZEdJcnlpaVdNTEY4MW0yUHJPbkh0TlpoLUFPOTgxdkN3Nmthb1ctZ2ZEcGdVVThXZWNnYmlpekdmVWplNDNmTjYzRXBCYTFzdVlJWWZqeEs1OW5NcU9xWVlXMmN4NGN4aEpJQ0xvU1VyQno1Qkd1RkM5QnBSSE1VWndzcU",
       "author": "",
-      "published": "Thu, 06 Aug 2026 08:30:39 GMT",
+      "published": "Thu, 06 Aug 2026 14:59:03 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786017168.2978394
+      "fetched_at": 1786090840.7524104
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Primo AI Agents Are Reshaping Insurance Operations - Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEM1OWF2SDJFdy1BMlRuMTNSeHpmZ1J5V2dvY0p5N0lndjNkYjR5VFNTRnZJUDlJTmZqNl9Zbi05aFpvUEtiYUNoQ2haZFFYSUxwYm81c1dVcGg3LXY3cVFrM3J5Rnhid2JCNFpzaGlwdGJ0SXYwRTFtVzQ2RmZ4MUM4eHV5aFRsYjhnaVhfYnFCVVUzdTJINXBNekY?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxONEM1OWF2SDJFdy1BMlRuMTNSeHpmZ1J5V2dvY0p5N0lndjNkYjR5VFNTRnZJUDlJTmZqNl9Zbi05aFpvUEtiYUNoQ2haZFFYSUxwYm81c1dVcGg3LXY3cVFrM3J5Rnhid2JCNFpzaGlwdGJ0SXYwRTFtVzQ2RmZ4MUM4eHV5aFRsYjhnaVhfYnFCVVUzdTJINXBNekY?oc=5\" target=\"_blank\">Primo AI Agents ",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Berlin Startup Raises $15M to Scale Enterprise AI Customer Agents - The Cryptonomist",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41RTBESFotZUp2LTNQZ2dPLUdyTEc1RFA1UGhMY2tjTFRDMm53X2hYMkp0Tmo3RFlucjMtVTJORzhoekxZNHd4cXlQN0xWYUVuTUN6U19LM0djRTBQb016d2ptckRIUUY3a0stVl9iQ2psWXJJYUJv?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE41RTBESFotZUp2LTNQZ2dPLUdyTEc1RFA1UGhMY2tjTFRDMm53X2hYMkp0Tmo3RFlucjMtVTJORzhoekxZNHd4cXlQN0xWYUVuTUN6U19LM0djRTBQb016d2ptckRIUUY3a0stVl9iQ2psWXJJYUJv?oc=5\" target=\"_blank\">Berlin Startup Raises $15M to Scale Enterprise AI Customer Agents</",
       "author": "",
-      "published": "Wed, 05 Aug 2026 14:30:00 GMT",
+      "published": "Thu, 06 Aug 2026 14:43:50 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786017168.2978883
+      "fetched_at": 1786090841.418929
     }
   ]
 }
