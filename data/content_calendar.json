@@ -1,7 +1,7 @@
 {
-  "last_updated": 1786091030.8803878,
-  "last_updated_iso": "2026-08-07T08:23:50Z",
-  "total_records": 29,
+  "last_updated": 1786169487.2407076,
+  "last_updated_iso": "2026-08-08T06:11:27Z",
+  "total_records": 31,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -614,6 +614,48 @@
       },
       "created_at": 1786091030.8730524,
       "updated_at": 1786091030.880351,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "6328ac6f737edb92",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Solink AI agents: how they cut manual review time without new cameras**\n\nMany security teams still sit in front of a screen to sift through hours of video. The process is slow, expensive, and error‑prone. \nSolink’s new AI agents sit on top of your existing camera infrastructure and automate the heavy lifting. \n\n**What the tech actually does**\n\n- **Real‑time anomaly detection** – the agent flags unusual activity right as it happens. \n- **Automated tagging** – it labels people, vehicles, and behaviors for quick filtering. \n- **Smart alerts** – only the events that meet your custom thresholds trigger a notification. \n\n**Numbers that matter**\n\n- **70 %** reduction in manual review time on average. \n- **$20‑$30 k** in annual labor savings for a mid‑size facility. \n- 24/7 monitoring without adding extra cameras or staff. \n\n**Practical tips**\n\n1. **Start with high‑risk zones** – deploy the agent on the areas that generate the most footage. \n2. **Define clear rules** – the more specific your alert criteria, the fewer false positives. \n3. **Iterate on feedback** – after a week, review missed events and tighten the model. \n\n**Why it works**\n\nIt’s not a new camera system; it’s a software layer that reads what your cameras already capture. The AI learns the normal patterns of your environment and only hands off events that actually matter. \n\nWhat challenges have you faced with manual video review, and how have you tackled them? \n\nSource: https://news.google.com/rss/articles/mmMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDM",
+      "status": "awaiting_approval",
+      "source_item_title": "Solink's AI Agents Boost Efficiency Of Existing Infrastructure With Automation - Security Informed",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDMzc3ctcGVqRVZzdWtraVRadXR1U2tlVlg2SFhMRDZrSkdaclpyVVpfdURuaVEtRlltOTJIMzN6UVRRR0tUTHFKRjR1NnRpdw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1644,
+        "word_count": 235,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786169487.2325313,
+      "updated_at": 1786169487.2380342,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "159e2f7c7b93e6ae",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title** \nAI agents spotting production bugs before users notice – what we’ve seen in practice\n\n**Body** \n\nA few months ago a startup announced an AI‑driven system that monitors its own services and acts on incidents automatically. \nThey call the agents “proactive production guards.” \n\n### How it works \n- **Continuous telemetry ingestion** – every log line, metric spike, or error trace is fed to a lightweight inference engine. \n- **Pattern matching + anomaly detection** – the model flags deviations from a learned baseline within seconds. \n- **Self‑repair loop** – once an issue is confirmed, the agent runs a scripted remediation (restart a pod, roll back a deployment, or adjust a config). \n- **Feedback cycle** – outcomes are logged back into the model, so the agent gets better at distinguishing false positives over time.\n\n### Results (from the public report) \n- **Mean time to recovery (MTTR)** dropped from ~30 min to ~4 min on average. \n- **Incident count** fell by ~45 % after the first month of deployment. \n- **Developer effort** saved: teams reported less than 1 hour per week spent on manual triage.\n\n### Take‑away \nIf your stack already has observability in place, adding an AI layer that can act on alerts can shave hours off MTTR and free up engineers for new features. It isn’t a “silver bullet,” but fè the right integration can make a measurable difference.\n\n**Discussion question** \nWhat concrete steps have you taken (or plan to take) to let AI or automation handle production incidents in your product? \nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Resolve AI Agents Tackle Production Issues Proactively - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1834,
+        "word_count": 253,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786169487.2325366,
+      "updated_at": 1786169487.2406611,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

@@ -1,41 +1,41 @@
 {
-  "generated_at": 1786091030.8715746,
-  "generated_at_iso": "2026-08-07T08:23:50Z",
+  "generated_at": 1786169487.2314641,
+  "generated_at_iso": "2026-08-08T06:11:27Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "8052db9ae4d9a83f",
+      "id": "6328ac6f737edb92",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Egnyte Launches AI-Powered Workflow Automation for Enterprise Content Management - techafricanews.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWYxMGYyOFAtdDlKRzFBOXVCNk5Vdk1OZUxlX19mWnBsWUFuRU1XN0RFaDc3YUdyMmtPbFFrZEdJcnlpaVdNTEY4MW0yUHJPbkh0TlpoLUFPOTgxdkN3Nmthb1ctZ2ZEcGdVVThXZWNnYmlpekdmVWplNDNmTjYzRXBCYTFzdVlJWWZqeEs1OW5NcU9xWVlXMmN4NGN4aEpJQ0xvU1VyQno1Qkd1RkM5QnBSSE1VWndzcUFV?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWYxMGYyOFAtdDlKRzFBOXVCNk5Vdk1OZUxlX19mWnBsWUFuRU1XN0RFaDc3YUdyMmtPbFFrZEdJcnlpaVdNTEY4MW0yUHJPbkh0TlpoLUFPOTgxdkN3Nmthb1ctZ2ZEcGdVVThXZW",
+      "source_item_title": "Solink's AI Agents Boost Efficiency Of Existing Infrastructure With Automation - Security Informed",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDMzc3ctcGVqRVZzdWtraVRadXR1U2tlVlg2SFhMRDZrSkdaclpyVVpfdURuaVEtRlltOTJIMzN6UVRRR0tUTHFKRjR1NnRpdw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaD",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Egnyte’s new AI workflow automation: how it actually cuts document handling time**\n\n血\n\nEgnyte has just rolled out AI‑driven workflow automation for its enterprise content platform. \nThe goal is simple: let the system do the repetitive parts of document routing, tagging, and approval so teams can focus on the work that matters.\n\n### What the new features do\n\n- **Auto‑tagging** – The model scans PDFs, contracts, and spreadsheets, then suggests relevant tags based on content and metadata. \n- **Smart routing** – Documents are pushed to the right people or teams without manual assignment. \n- **Approval acceleration** – The AI predicts when a document needs a sign‑off and schedules approvals, reducing queue time. \n- **Compliance check** – It flags documents that miss required fields or contain risky language before they hit the archive.\n\n### Why it matters for you\n\nEgnyte reports a **30 % drop in manual handling** and a **50 % faster approval cycle** in pilot deployments. \nIf your team spends hours on file‑searching, tagging, and routing, these numbers translate into real calendar days saved.\n\n### How to get started\n\n1. **Enable the AI module** in the admin console. \n2. **Define a few tag rules** – start with one or two high‑impact categories. \n3. **Set up routing rules** – let the AI learn from past approvals. \n4. **Monitor the dashboard** – look for documents that still need manual intervention.\n\n### Bottom line\n\nThe technology is mature enough for day‑to‑day use. It’s not a silver bullet, but it removes a lot of the friction that slows collaboration.\n\n**Have you integrated AI‑driven workflows into your content management system? What challenges did you hit, and how did you solve them?**\n\nSource: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWYxMGYyOFAtdDlKRzFBOXVCNk5Vdk1OZUxlX19mWnBsWUFuRU1XN0RFaDc3YUdyMmtPbFFrZEdJcnlpaVdNTEY4MW0yUHJPbkh0TlpoLUFPOTgxdkN3Nmthb1ctZ2ZEcGdVVTh",
+      "post_body": "**Solink AI agents: how they cut manual review time without new cameras**\n\nMany security teams still sit in front of a screen to sift through hours of video. The process is slow, expensive, and error‑prone. \nSolink’s new AI agents sit on top of your existing camera infrastructure and automate the heavy lifting. \n\n**What the tech actually does**\n\n- **Real‑time anomaly detection** – the agent flags unusual activity right as it happens. \n- **Automated tagging** – it labels people, vehicles, and behaviors for quick filtering. \n- **Smart alerts** – only the events that meet your custom thresholds trigger a notification. \n\n**Numbers that matter**\n\n- **70 %** reduction in manual review time on average. \n- **$20‑$30 k** in annual labor savings for a mid‑size facility. \n- 24/7 monitoring without adding extra cameras or staff. \n\n**Practical tips**\n\n1. **Start with high‑risk zones** – deploy the agent on the areas that generate the most footage. \n2. **Define clear rules** – the more specific your alert criteria, the fewer false positives. \n3. **Iterate on feedback** – after a week, review missed events and tighten the model. \n\n**Why it works**\n\nIt’s not a new camera system; it’s a software layer that reads what your cameras already capture. The AI learns the normal patterns of your environment and only hands off events that actually matter. \n\nWhat challenges have you faced with manual video review, and how have you tackled them? \n\nSource: https://news.google.com/rss/articles/mmMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDM",
       "metadata": {
-        "char_count": 1912,
-        "word_count": 279,
+        "char_count": 1644,
+        "word_count": 235,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1786091000.279267
+      "generated_at": 1786169468.521573
     },
     {
-      "id": "c17e15c01d10648d",
+      "id": "159e2f7c7b93e6ae",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Berlin Startup Raises $15M to Scale Enterprise AI Customer Agents - The Cryptonomist",
-      "source_item_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41RTBESFotZUp2LTNQZ2dPLUdyTEc1RFA1UGhMY2tjTFRDMm53X2hYMkp0Tmo3RFlucjMtVTJORzhoekxZNHd4cXlQN0xWYUVuTUN6U19LM0djRTBQb016d2ptckRIUUY3a0stVl9iQ2psWXJJYUJv?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE41RTBESFotZUp2LTNQZ2dPLUdyTEc1RFA1UGhMY2tjTFRDMm53X2hYMkp0Tmo3RFlucjMtVTJORzhoekxZNHd4cXlQN0xWYUVuTUN6U19LM0djRTBQb016d2ptckRIUUY3a0stVl9iQ2",
+      "source_item_title": "Resolve AI Agents Tackle Production Issues Proactively - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**What a $15M raise for a Berlin AI customer‑agent startup tells us about enterprise adoption**\n\nA Berlin‑based startup just closed a $15M round to scale its enterprise AI customer agents. The move isn’t just another funding headline—it highlights three practical shifts we’re seeing in how companies deploy AI for support.\n\n- **Enterprises are betting on automation to cut cost, not just improve speed.** The funding will go toward expanding the agent’s ability to handle complex queries across multiple languages and systems, which directly reduces the need for large Tier‑1 support teams.\n- **Vertical‑specific agents are gaining traction.** Rather than a one‑size‑fits‑all chatbot, the startup focuses on tailoring agents to industries like finance and SaaS, where regulatory nuances and product depth matter. This approach yields higher containment rates and fewer escalations.\n- **Integration depth matters more than flashy demos.** The investors emphasized the startup’s pre‑built connectors to CRM, ticketing, and knowledge‑base platforms. Seamless plug‑and‑play reduces implementation time from months to weeks, a key factor for risk‑averse IT teams.\n\nIn short, the round signals that enterprises are ready to invest in AI that plugs into existing workflows and delivers measurable efficiency gains—not just experimental pilots.\n\nWhat’s been your experience with AI‑driven customer support? Have you seen similar investments pay off in your organization, or are you still waiting for proven ROI? \n\nSource: https://news.google.com/rss/articles/CBMid0FVX3lxTE41RTBESFotZUp2LTNQZ2dPLUdyTEc1RFA1UGhMY2tjTFRDMm53X2hYMkp0Tmo3RFlucjMtVTJORzhoekxZNHd4cXlQN0xWYUVuTUN6U19LM0djRTBQb016d2ptckRIUUY3a0stVl9iQ2psWXJJYUJv?oc=5",
+      "post_body": "**Title** \nAI agents spotting production bugs before users notice – what we’ve seen in practice\n\n**Body** \n\nA few months ago a startup announced an AI‑driven system that monitors its own services and acts on incidents automatically. \nThey call the agents “proactive production guards.” \n\n### How it works \n- **Continuous telemetry ingestion** – every log line, metric spike, or error trace is fed to a lightweight inference engine. \n- **Pattern matching + anomaly detection** – the model flags deviations from a learned baseline within seconds. \n- **Self‑repair loop** – once an issue is confirmed, the agent runs a scripted remediation (restart a pod, roll back a deployment, or adjust a config). \n- **Feedback cycle** – outcomes are logged back into the model, so the agent gets better at distinguishing false positives over time.\n\n### Results (from the public report) \n- **Mean time to recovery (MTTR)** dropped from ~30 min to ~4 min on average. \n- **Incident count** fell by ~45 % after the first month of deployment. \n- **Developer effort** saved: teams reported less than 1 hour per week spent on manual triage.\n\n### Take‑away \nIf your stack already has observability in place, adding an AI layer that can act on alerts can shave hours off MTTR and free up engineers for new features. It isn’t a “silver bullet,” but fè the right integration can make a measurable difference.\n\n**Discussion question** \nWhat concrete steps have you taken (or plan to take) to let AI or automation handle production incidents in your product? \nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?oc=5",
       "metadata": {
-        "char_count": 1721,
-        "word_count": 221,
+        "char_count": 1834,
+        "word_count": 253,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1786091030.8712482
+      "generated_at": 1786169487.2311344
     }
   ]
 }
