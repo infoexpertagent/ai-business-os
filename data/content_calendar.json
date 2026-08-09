@@ -1,7 +1,7 @@
 {
-  "last_updated": 1786169487.2407076,
-  "last_updated_iso": "2026-08-08T06:11:27Z",
-  "total_records": 31,
+  "last_updated": 1786256074.8527713,
+  "last_updated_iso": "2026-08-09T06:14:34Z",
+  "total_records": 33,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -656,6 +656,48 @@
       },
       "created_at": 1786169487.2325366,
       "updated_at": 1786169487.2406611,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "2cf6e1747cc50df3",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "DeepMind’s hurricane breakthrough has surprised weather scientists",
+      "status": "awaiting_approval",
+      "source_item_title": "DeepMind’s hurricane breakthrough has surprised weather scientists",
+      "source_item_url": "https://arstechnica.com/science/2026/08/deepminds-hurricane-model-bought-forecasters-an-extra-day/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 66,
+        "word_count": 7,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786256074.8472574,
+      "updated_at": 1786256074.8501296,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "9874b4a3db3cf281",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "The first self-driving vehicle on Mars has proven to be a smashing success",
+      "status": "awaiting_approval",
+      "source_item_title": "The first self-driving vehicle on Mars has proven to be a smashing success",
+      "source_item_url": "https://arstechnica.com/space/2026/08/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 74,
+        "word_count": 13,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786256074.8472621,
+      "updated_at": 1786256074.8527331,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

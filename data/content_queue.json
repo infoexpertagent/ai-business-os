@@ -1,17 +1,17 @@
 {
-  "generated_at": 1786169420.9688501,
-  "generated_at_iso": "2026-08-08T06:10:20Z",
-  "total_fetched": 68,
+  "generated_at": 1786255951.8945239,
+  "generated_at_iso": "2026-08-09T06:12:31Z",
+  "total_fetched": 43,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Solink's AI Agents Boost Efficiency Of Existing Infrastructure With Automation - Security Informed",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDMzc3ctcGVqRVZzdWtraVRadXR1U2tlVlg2SFhMRDZrSkdaclpyVVpfdURuaVEtRlltOTJIMzN6UVRRR0tUTHFKRjR1NnRpdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKUzJKQnJoYmk5eGxfazF2dnpFaTRBYWdLMG9LQS1HMWtKNkhuN2sydGlSS1BmYVBpTDdwaEJvZ1pXZ1FjOFRpb0pSMC1nb2VmdzZ6T0FCZlNBYUUtMXljVTdIY2FyUE9XWVVxaDMzc3ctcGVqRVZzdWtraVRadXR1U2tlVlg2SFhMRDZrSkdaclpyVVpfdURuaVEtRlltOTJIMzN6UVRRR0tUTHFKRjR1NnRpdw?oc=",
-      "author": "",
-      "published": "Fri, 07 Aug 2026 08:49:05 GMT",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "DeepMind’s hurricane breakthrough has surprised weather scientists",
+      "url": "https://arstechnica.com/science/2026/08/deepminds-hurricane-model-bought-forecasters-an-extra-day/",
+      "summary": "Open source WeatherNext model can make accurate predictions with lower-resolution weather data.",
+      "author": "Victoria Turk, wired.com",
+      "published": "Sat, 08 Aug 2026 11:05:50 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786169251.7315562
+      "fetched_at": 1786255876.517132
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Resolve AI Agents Tackle Production Issues Proactively - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxod21zQlNBMXhwLWdrbG9VdjlUNXBaQ2hoNm8xZXpGdTJHRDZaN0ZvSFpNeTk3YkpzNjM3bmlJYXRLY3ZYRHNTdTlVVG1NR3lRRm5ia1VDOWw2N1lHc0JyVW96Rmg0RlAzcm03LV9jR05ha3hmSnNsSGtjTFpBdHNtWGpXNVlabl90dUtwSE9pY2czazgzbFZQdjNiUTBDeVlMOFFqeldVOWdMSV9RY01nZHNuczZC?o",
-      "author": "",
-      "published": "Sat, 08 Aug 2026 00:04:34 GMT",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "The first self-driving vehicle on Mars has proven to be a smashing success",
+      "url": "https://arstechnica.com/space/2026/08/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success/",
+      "summary": "About 90 percent of the distance driven by Perseverance has been autonomous.",
+      "author": "Eric Berger",
+      "published": "Sat, 08 Aug 2026 11:30:48 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786169252.3918154
+      "fetched_at": 1786255876.5171204
     }
   ]
 }
