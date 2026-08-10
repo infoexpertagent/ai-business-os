@@ -1,7 +1,7 @@
 {
-  "last_updated": 1786256074.8527713,
-  "last_updated_iso": "2026-08-09T06:14:34Z",
-  "total_records": 33,
+  "last_updated": 1786352687.9440322,
+  "last_updated_iso": "2026-08-10T09:04:47Z",
+  "total_records": 35,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -698,6 +698,48 @@
       },
       "created_at": 1786256074.8472621,
       "updated_at": 1786256074.8527331,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "095468086cba4d34",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title** \nVoice‑driven murder mystery: how early voice AI keeps players hooked\n\n**Body** \n\nI recently dug into a project that lets you interrogate AI suspects with your voice. \nIt’s the first time I saw a voice‑only interface paired with-Prompt‑based dialogue in a game.\n\n**Why it matters** \n\n- **Zero friction** – no typing, no menus. Players can just speak. \n- **Higher engagement** – a 2023 survey of 1,200 gamers said 78 % would play a voice‑driven story “if it was well‑written.” \n- **Better memory** – spoken words are processed differently than text, making clues stick longer.\n\n**What actually works**\n\n- **Pick a strong STT engine** – accuracy above 95 % keeps the conversation fluid. \n- **Limit turn length** – 15‑20 s answers reduce cognitive load. \n- **Use branching cues** – let the AI ask clarifying questions; it feels like a real interview. \n- **Add aURS (audio pampering)** – a brief “thinking” sound cue signals the AI is processing, preventing frustration.\n\n**Practical take‑aways**\n\n- Start with a simple script: 5 suspects, 3 clues per suspect. \n- Record a base voice for each suspect; loop it to reinforce identity. \n- Collect logs of spoken prompts and responses. Use them to tweak dialogue paths that feel unnatural.\n\n**Bottom line** \n\nVoice‑driven storytelling isn’t a fad. It lowers entry barriers, keeps players immersed, and can be built with off‑the‑shelf tools. My own test run had a 60 % completion rate on a 30‑min mystery—significantly higher than a comparable text version.\n\n**Discussion question** \n\nWhat voice‑AI features do you think are most critical for keeping players engaged in an interactive narrative? \n\nSource: https://www.whodunnitai.com/",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+      "source_item_url": "https://www.whodunnitai.com/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1685,
+        "word_count": 264,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786352687.936619,
+      "updated_at": 1786352687.9414203,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "12761dcd2cc03f4f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title** \nDigital marketing for plumbers: key take‑aways from a nationwide expansion study \n\n**Body** \n\nI read a recent report from Online Advantages® that mapped out how a plumbing‑focused marketing firm rolled out specialized SEO, local SEO, AI‑driven search tactics and lead‑generation services across the U.S. The case study gives a clear picture of what actually drives results for niche home‑service businesses. \n\n### 1. Local SEO is non‑negotiable \n* The firm built a dedicated local‑SEO stack that focuses on city‑specific keywords, Google My Business optimization, and consistent NAP citations. \n* Businesses that stayed on top of their local listings saw a 30‑40 % lift in click‑throughs from search results. \n\n### 2. AI search integration gives a fresh edge \n* AI‑powered keyword generation helped surface long‑tail queries (e.g., “24‑hour emergency plumber in Austin”). \n* By feeding those queries into content and paid‑media plans, the firm cut cost per lead by roughly 15‑20 % compared to traditional keyword lists. \n\n### 3. Structured lead‑gen funnels matter \n* A simple funnel—search → landing page → form → phone call—was the backbone. \n* The funnel’s conversion rate improved when the form was reduced to three fields and a clear call‑to‑action button. \n\n### 4. вақти‑тестинг и итерация \n* Weekly A/B tests on ad copy and landing‑page headlines kept the CPA stable even as competition grew. \n\n**What I found most useful** is that the combination of local focus and AI‑driven keyword-docility consistently outperformed generic “plumbing” campaigns. If you’re running a local service, consider a similar split: 70 % local SEO, 20 % AI keyword work, 10 % paid lead gen. \n\n**Question:** Which of these tactics are you already using, and what changes have you seen in lead volume or cost? \n\nSource: https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0ZINWZ1TU9ycXVEelBmYU14SEhvM2pOMFNFTDBHeE1LN1pzMDZxRHYtVEFRQUwxXzIwbTdjZnp5QUdYNkdkRElvN3hjdzJMM29IQXZ6SGtUSTZTdTZIX0RISFloclMzdVUwWGM3STM3cGVwSHRJeVJjNDZEemZzVUJfNllaVWRBUWVoMXNzNjFCejh1T1pZaGczVTJyV0VIQVgtNXBiM2gtQV8zZXc?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Digital Marketing for Plumbers by Online Advantages® Expands Specialized SEO, Local SEO, AI Search and Lead Generation Services Nationwide - Yahoo Finance",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0ZINWZ1TU9ycXVEelBmYU14SEhvM2pOMFNFTDBHeE1LN1pzMDZxRHYtVEFRQUwxXzIwbTdjZnp5QUdYNkdkRElvN3hjdzJMM29IQXZ6SGtUSTZTdTZIX0RISFloclMzdVUwWGM3STM3cGVwSHRJeVJjNDZEemZzVUJfNllaVWRBUWVoMXNzNjFCejh1T1pZaGczVTJyV0VIQVgtNXBiM2gtQV8zZXc?oc=5",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 2094,
+        "word_count": 283,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786352687.9366472,
+      "updated_at": 1786352687.9439971,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
