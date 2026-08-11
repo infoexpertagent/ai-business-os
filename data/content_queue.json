@@ -1,17 +1,17 @@
 {
-  "generated_at": 1786352567.0696633,
-  "generated_at_iso": "2026-08-10T09:02:47Z",
-  "total_fetched": 45,
+  "generated_at": 1786436137.7596338,
+  "generated_at_iso": "2026-08-11T08:15:37Z",
+  "total_fetched": 71,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
-      "url": "https://www.whodunnitai.com/",
-      "summary": "<p>Hey HN!<p>I'm excited to show off this really fun project I put together. I originally built this project 2-3 years ago, AI was already booming at the time, however voice AI agents were still very early. I loved my proof of concept at the time, but wasn't quite happy with it.<p>I recently had the",
-      "author": "MrRowTheBoat",
-      "published": "Mon, 10 Aug 2026 03:18:40 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Why Businesses Are Turning to Managed AI Agents for Workflow Automation - World Business Outlook",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFE3RlFfTDdIU1l6Y2stVTlSbFZaRU5LX0lQalJid3k2MEFYeVZ5R1N1bGFZMHY5NlF0MHZkYXhVemV2UTl3cDkwSXBSZzN1eVVWcmloUGo4M0doYjQ3eDFJa2loeTI2T093dkJhY0ltZkxwd0FFYWduOTFDeU85X1FsNEp5Vzl6UEdYZDZ1aV9RSlR6QU85WDhUMU9mWHAyd3Fxekc2V04?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFE3RlFfTDdIU1l6Y2stVTlSbFZaRU5LX0lQalJid3k2MEFYeVZ5R1N1bGFZMHY5NlF0MHZkYXhVemV2UTl3cDkwSXBSZzN1eVVWcmloUGo4M0doYjQ3eDFJa2loeTI2T093dkJhY0ltZkxwd0FFYWduOTFDeU85X1FsNEp5Vzl6UEdYZDZ1aV9RSlR6QU85WDhUMU9mWHAyd3Fxekc2V04?oc=5\" target=\"_blank\">",
+      "author": "",
+      "published": "Mon, 10 Aug 2026 12:32:41 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786352484.9305017
+      "fetched_at": 1786436015.5392735
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Digital Marketing for Plumbers by Online Advantages® Expands Specialized SEO, Local SEO, AI Search and Lead Generation Services Nationwide - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0ZINWZ1TU9ycXVEelBmYU14SEhvM2pOMFNFTDBHeE1LN1pzMDZxRHYtVEFRQUwxXzIwbTdjZnp5QUdYNkdkRElvN3hjdzJMM29IQXZ6SGtUSTZTdTZIX0RISFloclMzdVUwWGM3STM3cGVwSHRJeVJjNDZEemZzVUJfNllaVWRBUWVoMXNzNjFCejh1T1pZaGczVTJyV0VIQVgtNXBiM2gtQV8zZXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0ZINWZ1TU9ycXVEelBmYU14SEhvM2pOMFNFTDBHeE1LN1pzMDZxRHYtVEFRQUwxXzIwbTdjZnp5QUdYNkdkRElvN3hjdzJMM29IQXZ6SGtUSTZTdTZIX0RISFloclMzdVUwWGM3STM3cGVwSHRJeVJjNDZEemZzVUJfNllaVWRBUWVoMXNzNjFCejh1T1pZaGczVTJyV0VIQVgtNXBiM2gtQV8zZXc?oc=5\" target=\"",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Nutanix Adds MCP Server to Automate Cloud Operations with AI Agents - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV81TlpWd0VUdmMwaUN6T25pTkV6dzAxM3lYYUktbmNScE9oZmF2R2pfZFEtdnMyQ1RVN1hIdjE3VXZNeW9yYTFTSE5IUHkyQzhZMVhybk1SV0Q4OW4wbF93N3lVaEVpSTJ5UDZEbGpSUC0wamxfMUltVWhxMkEzMTJORjlHYUxtX2Zlem1BbFBQQlIwTjdRU3hZb2dXMEp0NjdyeDlaOURXOHlXcnk0eVcyNFRncHRG?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV81TlpWd0VUdmMwaUN6T25pTkV6dzAxM3lYYUktbmNScE9oZmF2R2pfZFEtdnMyQ1RVN1hIdjE3VXZNeW9yYTFTSE5IUHkyQzhZMVhybk1SV0Q4OW4wbF93N3lVaEVpSTJ5UDZEbGpSUC0wamxfMUltVWhxMkEzMTJORjlHYUxtX2Zlem1BbFBQQlIwTjdRU3hZb2dXMEp0NjdyeDlaOURXOHlXcnk0eVcyNFRncHRG?o",
       "author": "",
-      "published": "Mon, 10 Aug 2026 04:27:00 GMT",
+      "published": "Mon, 10 Aug 2026 17:45:30 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786352489.048463
+      "fetched_at": 1786436015.539254
     }
   ]
 }

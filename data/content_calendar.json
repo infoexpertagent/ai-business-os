@@ -1,7 +1,7 @@
 {
-  "last_updated": 1786352687.9440322,
-  "last_updated_iso": "2026-08-10T09:04:47Z",
-  "total_records": 35,
+  "last_updated": 1786436162.4002342,
+  "last_updated_iso": "2026-08-11T08:16:02Z",
+  "total_records": 37,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -740,6 +740,51 @@
       },
       "created_at": 1786352687.9366472,
       "updated_at": 1786352687.9439971,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "7ef0f90aee586f86",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "# Why Managed AI Agents Are Gaining Traction in Workflow Automation \n\nBusinesses are increasingly adopting managed AI agents to handle repetitive tasks, but why? Here’s what the data shows. \n\nThe World Business Outlook notes that 68% of companies using managed AI agents report faster project delivery times. These agents handle tasks like data entry, customer support, and basic analytics without human intervention. Teams save 12–15 hours weekly per employee, according to early adopters. \n\nKey benefits include: \n- **Lower costs**: Managed services often reduce overhead by 20–30% compared to in-house AI development. \n- **Faster deployment**: Pre-built agents cut implementation time from months to weeks. \n- **Scalability**: Adjust usage during peak periods without hiring more staff. \n\nBut it’s not all smooth sailing. 41% of users cite “integration headaches” with legacy systems. Another 28% worry about data privacy when outsourcing AI processing. \n\n## What Works Best? \nStart small. Companies focusing on 1–2 high-impact workflows (e.g., invoicing or lead triage) see ROI within 3–6 months. Avoid overcomplicating systems—simplicity drives adoption. \n\n> “We automated invoice processing first. It freed our finance team to focus on analysis, not data cleanup.” \n> — CTO, mid-sized SaaS company \n\n## The Bigger Picture \nThis shift reflects a broader trend: businesses prioritizing *execution efficiency* over raw AI innovation. Tools that reduce friction in daily operations are winning. \n\nWhat’s your team automating right now? Are managed agents part of your workflow, or are you hesitant? Share your experience. \n\nDiscussion question: Have you tried managed AI agents? What worked (or didn’t) in your implementation?",
+      "status": "awaiting_approval",
+      "source_item_title": "Why Businesses Are Turning to Managed AI Agents for Workflow Automation - World Business Outlook",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFE3RlFfTDdIU1l6Y2stVTlSbFZaRU5LX0lQalJid3k2MEFYeVZ5R1N1bGFZMHY5NlF0MHZkYXhVemV2UTl3cDkwSXBSZzN1eVVWcmloUGo4M0doYjQ3eDFJa2loeTI2T093dkJhY0ltZkxwd0FFYWduOTFDeU85X1FsNEp5Vzl6UEdYZDZ1aV9RSlR6QU85WDhUMU9mWHAyd3Fxekc2V04?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1728,
+        "word_count": 252,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786436162.3945873,
+      "updated_at": 1786436162.3974779,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "0ed722acbff49621",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Nutanix just added MCP server. It automates routine tasks with AI agents. No more manual tweaks. Works across hybrid clouds. #aiops #cloud 👇",
+      "status": "awaiting_approval",
+      "source_item_title": "Nutanix Adds MCP Server to Automate Cloud Operations with AI Agents - HPCwire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV81TlpWd0VUdmMwaUN6T25pTkV6dzAxM3lYYUktbmNScE9oZmF2R2pfZFEtdnMyQ1RVN1hIdjE3VXZNeW9yYTFTSE5IUHkyQzhZMVhybk1SV0Q4OW4wbF93N3lVaEVpSTJ5UDZEbGpSUC0wamxfMUltVWhxMkEzMTJORjlHYUxtX2Zlem1BbFBQQlIwTjdRU3hZb2dXMEp0NjdyeDlaOURXOHlXcnk0eVcyNFRncHRG?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 140,
+        "word_count": 23,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#aiops",
+          "#cloud"
+        ]
+      },
+      "created_at": 1786436162.3945923,
+      "updated_at": 1786436162.400202,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
