@@ -1,17 +1,17 @@
 {
-  "generated_at": 1786436137.7596338,
-  "generated_at_iso": "2026-08-11T08:15:37Z",
-  "total_fetched": 71,
+  "generated_at": 1786524692.6602447,
+  "generated_at_iso": "2026-08-12T08:51:32Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Why Businesses Are Turning to Managed AI Agents for Workflow Automation - World Business Outlook",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFE3RlFfTDdIU1l6Y2stVTlSbFZaRU5LX0lQalJid3k2MEFYeVZ5R1N1bGFZMHY5NlF0MHZkYXhVemV2UTl3cDkwSXBSZzN1eVVWcmloUGo4M0doYjQ3eDFJa2loeTI2T093dkJhY0ltZkxwd0FFYWduOTFDeU85X1FsNEp5Vzl6UEdYZDZ1aV9RSlR6QU85WDhUMU9mWHAyd3Fxekc2V04?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFE3RlFfTDdIU1l6Y2stVTlSbFZaRU5LX0lQalJid3k2MEFYeVZ5R1N1bGFZMHY5NlF0MHZkYXhVemV2UTl3cDkwSXBSZzN1eVVWcmloUGo4M0doYjQ3eDFJa2loeTI2T093dkJhY0ltZkxwd0FFYWduOTFDeU85X1FsNEp5Vzl6UEdYZDZ1aV9RSlR6QU85WDhUMU9mWHAyd3Fxekc2V04?oc=5\" target=\"_blank\">",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Beat Chemical Giants’ Chip-Heat Formulations in 90 Days, Startup Says - techtimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLTM3ckNmNmlYUmJTUFVwZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLT",
       "author": "",
-      "published": "Mon, 10 Aug 2026 12:32:41 GMT",
+      "published": "Tue, 11 Aug 2026 17:54:51 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786436015.5392735
+      "fetched_at": 1786524570.6171417
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nutanix Adds MCP Server to Automate Cloud Operations with AI Agents - HPCwire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV81TlpWd0VUdmMwaUN6T25pTkV6dzAxM3lYYUktbmNScE9oZmF2R2pfZFEtdnMyQ1RVN1hIdjE3VXZNeW9yYTFTSE5IUHkyQzhZMVhybk1SV0Q4OW4wbF93N3lVaEVpSTJ5UDZEbGpSUC0wamxfMUltVWhxMkEzMTJORjlHYUxtX2Zlem1BbFBQQlIwTjdRU3hZb2dXMEp0NjdyeDlaOURXOHlXcnk0eVcyNFRncHRG?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV81TlpWd0VUdmMwaUN6T25pTkV6dzAxM3lYYUktbmNScE9oZmF2R2pfZFEtdnMyQ1RVN1hIdjE3VXZNeW9yYTFTSE5IUHkyQzhZMVhybk1SV0Q4OW4wbF93N3lVaEVpSTJ5UDZEbGpSUC0wamxfMUltVWhxMkEzMTJORjlHYUxtX2Zlem1BbFBQQlIwTjdRU3hZb2dXMEp0NjdyeDlaOURXOHlXcnk0eVcyNFRncHRG?o",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Developers Become Orchestrators with AI Agents - StartupHub.ai",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5\" target=\"",
       "author": "",
-      "published": "Mon, 10 Aug 2026 17:45:30 GMT",
+      "published": "Tue, 11 Aug 2026 20:06:07 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786436015.539254
+      "fetched_at": 1786524570.6171615
     }
   ]
 }

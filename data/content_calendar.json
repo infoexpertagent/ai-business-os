@@ -1,7 +1,7 @@
 {
-  "last_updated": 1786436162.4002342,
-  "last_updated_iso": "2026-08-11T08:16:02Z",
-  "total_records": 37,
+  "last_updated": 1786524826.5187836,
+  "last_updated_iso": "2026-08-12T08:53:46Z",
+  "total_records": 39,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -785,6 +785,48 @@
       },
       "created_at": 1786436162.3945923,
       "updated_at": 1786436162.400202,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "31f15e48cf2a91a9",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title:** \nAI agents beat chemical giants’ chip‑heat formulations in 90 days – what that means for R&D\n\n**Body:** \n\nRecent reports say a startup’s AI agents outperformed major chemical firms Dataset‑based chip‑heat solutions in just 90 days. The key take‑away: a well‑structured automated discovery loop can cut the iteration time from months to weeks.\n\n**Why it matters**\n\n- **Speed:** 90 days vs. 12–18 months for traditional R&D cycles. \n- **Iterative learning:** Agents constantly refine formulations based on real‑time lab data. \n- **Cost:** Fewer wet‑lab runs, less material waste, and lower personnel overhead. \n\n**Practical steps to try**\n\n1. **Define a clear objective** – e.g., target thermal conductivity ↗ belie. \n2. **Build a closed loop** \n - Use a small set of baseline compounds. \n - Feed results into an RL or Bayesian optimizer. \n - Automate synthesis where possible. \n3. **Leverage open‑source toolkits** \n - `scikit‑learn` for baseline models. \n - `optuna` or `cma‑es` for hyper‑parameter search. \n4. **Track everything**焦 \n - Store raw data in a versioned database. \n - Log agent decisions for reproducibility. \n5. **Validate with a small pilot** \n - Run 10–15 cycles, compare with a conventional batch. \n - Use the same metrics (thermal performance, cost per gram). \n\n**Bottom line:** If you can set up a quick data‑feedback loop, the time‑to‑market advantage is real. It’s not about a single “AI breakthrough”; it’s about disciplined automation and continuous learning.\n\n**Discussion question:** \nDo you have experience running AI‑driven material discovery at a small scale? What were the biggest hurdles in building the data pipeline? \n\nSource: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLTM3ckNmNmlYUmJTUFVwZw?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Beat Chemical Giants’ Chip-Heat Formulations in 90 Days, Startup Says - techtimes.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLTM3ckNmNmlYUmJTUFVwZw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1986,
+        "word_count": 248,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786524826.510523,
+      "updated_at": 1786524826.5156965,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "89a4c6d308b6f4ee",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title:** How developers are shifting from coding to orchestrating AI agents\n\n**Body**\n\nI’ve been watching the first wave of AI‑agent projects roll out. The pattern is clear: developers are no longer writing line‑by‑line logic. Instead, they’re building *flows* that stitch together LLMs, APIs, and state‑management tools. \n\n### What that looks like in practice\n\n| Step | What you do🏼 | Why it matters |\n|------|---------------|----------------|\n| **Define the goal** | Write a one‑sentence prompt that describes the final output. | Keeps the agent focused. |\n| **Pick the right LLM** | Choose a model that can handle the complexity (e.g., GPT‑4o for multi‑turn reasoning). | Avoids “model‑overkill” or “under‑power.” |\n| **Create sub‑agents** | Break the task into micro‑tasks: data fetch, data cleaning, analysis, presentation. | Easier to test and replace. |\n| **Orchestrate with a workflow engine** | Use tools like LangChain, AutoGen, or custom state‑graphs. | Gives you a visual, declarative view of the process. |\n| **Iterate on prompts** | Test with a small data set, refine the prompt, and rerun. | Improves accuracy fast. |\n| **Add monitoring** | Log each sub‑agent’s input/output and performance. | Detects drift before it breaks production. |\n\n### Key takeaways\n\n- **Productivity boost:** Early adopters report a 20‑30 % reduction in manual coding time. \n- **Skill shift:** The hardest part is learning to think in *agents* rather than *functions*. \n- **Tooling matters:** A lightweight orchestrator (e.g., a simple state‑machine library) often Seating the LLM at the top level saves a lot of glue code.\n\n### Bottom line\n\nIf you’re still writing monolithic scripts, it’s time to look at how a small team of agents can replace that script. The learning curve is steep, but the payoff is a system that can evolve without rewriting the entire codebase.\n\n**Question:** How are you structuring agent workflows in your projects, and what’s the biggest challenge you’ve faced so far?\n\nSource: https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Developers Become Orchestrators with AI Agents - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2280,
+        "word_count": 318,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1786524826.510528,
+      "updated_at": 1786524826.5187192,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
