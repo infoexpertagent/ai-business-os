@@ -1,17 +1,17 @@
 {
-  "generated_at": 1786524692.6602447,
-  "generated_at_iso": "2026-08-12T08:51:32Z",
-  "total_fetched": 77,
+  "generated_at": 1786611307.7102458,
+  "generated_at_iso": "2026-08-13T08:55:07Z",
+  "total_fetched": 82,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Beat Chemical Giants’ Chip-Heat Formulations in 90 Days, Startup Says - techtimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLTM3ckNmNmlYUmJTUFVwZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXY3X3d6dl9US3F0WHM0RnV4ek1xYnpxS0JQZmotd2ZzQWNiUGFnTU13dFVpN2NnbkJDcURTX3RPODFBOXRocm9QNWF2OGlBa0FOTE1RWjAzeUQ1dE1wMGRJcEhUNzlkaFgxZFN6VUZyZlEzb29Rd3lTd0RvVFlNMnN6RFF5eWhaM3ZhZVhUd3I3VWtpbmlqUE53ZmFydTd1RW9zUUFYT1BTbjlqS1BfUzNYVFBFR29OLT",
+      "title": "OpenAI Presence Launches Enterprise AI Agent Platform - StartupHub.ai",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXZLTnA0X0hWaEU3QVRReS1RY213ZHBVM2d1TkZ1LV9KQXN1M2RkNnBtTk9fODBaVzVTVmJyQzJsQ241WTNleWdxLXdON0oxWVBvRHpOT0RfY2tFNUJ2TTF6SUk2Q2lPazRxaTkteG1UV2J2cUg3a19SNW5UdE1ncXYxODhqWVlQM2taZDNZM0ExN1ltT0ZMbUc1M1ppVmQ3Sjc5a0ozOTVhdGhSRmtsQ2NkTEg1c28?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXZLTnA0X0hWaEU3QVRReS1RY213ZHBVM2d1TkZ1LV9KQXN1M2RkNnBtTk9fODBaVzVTVmJyQzJsQ241WTNleWdxLXdON0oxWVBvRHpOT0RfY2tFNUJ2TTF6SUk2Q2lPazRxaTkteG1UV2J2cUg3a19SNW5UdE1ncXYxODhqWVlQM2taZDNZM0ExN1ltT0ZMbUc1M1ppVmQ3Sjc5a0ozOTVhdGhSRmtsQ2NkTEg1c28?oc",
       "author": "",
-      "published": "Tue, 11 Aug 2026 17:54:51 GMT",
+      "published": "Wed, 12 Aug 2026 12:32:05 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786524570.6171417
+      "fetched_at": 1786611175.8684738
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Developers Become Orchestrators with AI Agents - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUg0U0dfb2VyR1J1eDQweDVtd1NzU3lwbnBJWkJ5dE9IQUFPVkNOWU5ZN0hBREdRc1dUa0Vud2xLcFZlWURzZ2d1SlNRazNLY096aVhhX1YwZ3hId1lwUDNNMVhKX2RWZGdINENGM0RvT09DeGVRdVcxUEZEM0k3dklzczYtVGFNZ2s5Rk96cXFudG5GUktLM1dTMWRmNGRyWlJGUHNlOXNSYVJfLVE?oc=5\" target=\"",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "SEI Partners With Zocks to Deliver AI-Native Workflow Automation for Financial Advisors - ffnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhEQm5lcDJ1SnFjMklpZ0ZHNlFRTFNiU0F3SFRyenhmendoYnptNWx6TkM4T1A1ZHBTUDQ5TkxSWmtKa3VxZFI5UlJsS3dxa19TRF9xeVdjTmllSVU0UGo2dWh1eWlSS3EtdG1vZTZZVDBxbWRwQUxJS1JBZEFzQzNpdFZlOFNY?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhEQm5lcDJ1SnFjMklpZ0ZHNlFRTFNiU0F3SFRyenhmendoYnptNWx6TkM4T1A1ZHBTUDQ5TkxSWmtKa3VxZFI5UlJsS3dxa19TRF9xeVdjTmllSVU0UGo2dWh1eWlSS3EtdG1vZTZZVDBxbWRwQUxJS1JBZEFzQzNpdFZlOFNY?oc=5\" target=\"_blank\">SEI Partners With Zocks to Deliver AI-Nativ",
       "author": "",
-      "published": "Tue, 11 Aug 2026 20:06:07 GMT",
+      "published": "Wed, 12 Aug 2026 15:56:51 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786524570.6171615
+      "fetched_at": 1786611176.4395492
     }
   ]
 }
