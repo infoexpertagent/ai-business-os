@@ -1,48 +1,48 @@
 {
-  "generated_at": 1786611307.7102458,
-  "generated_at_iso": "2026-08-13T08:55:07Z",
-  "total_fetched": 82,
+  "generated_at": 1786697083.9633303,
+  "generated_at_iso": "2026-08-14T08:44:43Z",
+  "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "OpenAI Presence Launches Enterprise AI Agent Platform - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXZLTnA0X0hWaEU3QVRReS1RY213ZHBVM2d1TkZ1LV9KQXN1M2RkNnBtTk9fODBaVzVTVmJyQzJsQ241WTNleWdxLXdON0oxWVBvRHpOT0RfY2tFNUJ2TTF6SUk2Q2lPazRxaTkteG1UV2J2cUg3a19SNW5UdE1ncXYxODhqWVlQM2taZDNZM0ExN1ltT0ZMbUc1M1ppVmQ3Sjc5a0ozOTVhdGhSRmtsQ2NkTEg1c28?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXZLTnA0X0hWaEU3QVRReS1RY213ZHBVM2d1TkZ1LV9KQXN1M2RkNnBtTk9fODBaVzVTVmJyQzJsQ241WTNleWdxLXdON0oxWVBvRHpOT0RfY2tFNUJ2TTF6SUk2Q2lPazRxaTkteG1UV2J2cUg3a19SNW5UdE1ncXYxODhqWVlQM2taZDNZM0ExN1ltT0ZMbUc1M1ppVmQ3Sjc5a0ozOTVhdGhSRmtsQ2NkTEg1c28?oc",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google Brings AI Agents to Ads and Analytics: SEO India Company Highlights the Future of Smarter Digital Marketing - The Daily Tribune News",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQX0h1ZnNXSGxOWmhBY2dHaktrVnpsSkRlSVlYV2RhUVNDTU15NnRpZHpWU3NhMWRETWNVY2Ffb0ZNRnZtTk9qcmh3Z2lUeWZLNTFEaUx1djFDY0FBOW90SFRfa1czWG8zUFY2ZjVDb2o0eklzYm5CaGlocG52V1NhSWxZUWlQcnhXVU52NTZBZ0VrYkJkWlFGWjYtWkN0Y0V6VEd3bjNZS2dFdXdrVWhpTFpJRUpaMDNxTVdJNjlDMnprc2ZFZG9ZY3ZWUVdqQzY0c0Frblc4VnViOTFTcFhyOVZjcF90UzZhX1phcHo1bGx4aHRMMzNNZkI0RHl0aHlhSG9VVG44OU41c1ZHaVpOUENmVG9tLWx0VmNJakxxNGVRby1w?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQX0h1ZnNXSGxOWmhBY2dHaktrVnpsSkRlSVlYV2RhUVNDTU15NnRpZHpWU3NhMWRETWNVY2Ffb0ZNRnZtTk9qcmh3Z2lUeWZLNTFEaUx1djFDY0FBOW90SFRfa1czWG8zUFY2ZjVDb2o0eklzYm5CaGlocG52V1NhSWxZUWlQcnhXVU52NTZBZ0VrYkJkWlFGWjYtWkN0Y0V6VEd3bjNZS2dFdXdrVWhpTFpJRUpaMDNxTV",
       "author": "",
-      "published": "Wed, 12 Aug 2026 12:32:05 GMT",
+      "published": "Thu, 13 Aug 2026 10:19:18 GMT",
+      "score": 0,
+      "category": "Digital Marketing & Growth",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1786696956.5794816
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Ease Simulink Model Adoption Process - Design News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGJQOHNZVGxYeXE3TkNWQ2tfMmdoUERaLXNzVlp6cUtNeGl3emZHbi1Jd0I1cGprQ2M1UHFDQVNrWGNSUmJYZEJBNTZpdGNYRG1LS2tXd0RNUmUyc0d0TC0wLVU3QkZlbVJnMnluX3hrZEZyOHlzdDJhdV9lNmxkcVRxV1ByLWtERm5lUEFtSFp0dS1KcGV4R1h5bk5oYjJQazdxNGlJcURUSzBUREQ5UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGJQOHNZVGxYeXE3TkNWQ2tfMmdoUERaLXNzVlp6cUtNeGl3emZHbi1Jd0I1cGprQ2M1UHFDQVNrWGNSUmJYZEJBNTZpdGNYRG1LS2tXd0RNUmUyc0d0TC0wLVU3QkZlbVJnMnluX3hrZEZyOHlzdDJhdV9lNmxkcVRxV1ByLWtERm5lUEFtSFp0dS1KcGV4R1h5bk5oYjJQazdxNGlJcURUSzBUREQ5UQ?oc=5\" targe",
+      "author": "",
+      "published": "Fri, 14 Aug 2026 07:47:02 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786611175.8684738
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "SEI Partners With Zocks to Deliver AI-Native Workflow Automation for Financial Advisors - ffnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhEQm5lcDJ1SnFjMklpZ0ZHNlFRTFNiU0F3SFRyenhmendoYnptNWx6TkM4T1A1ZHBTUDQ5TkxSWmtKa3VxZFI5UlJsS3dxa19TRF9xeVdjTmllSVU0UGo2dWh1eWlSS3EtdG1vZTZZVDBxbWRwQUxJS1JBZEFzQzNpdFZlOFNY?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhEQm5lcDJ1SnFjMklpZ0ZHNlFRTFNiU0F3SFRyenhmendoYnptNWx6TkM4T1A1ZHBTUDQ5TkxSWmtKa3VxZFI5UlJsS3dxa19TRF9xeVdjTmllSVU0UGo2dWh1eWlSS3EtdG1vZTZZVDBxbWRwQUxJS1JBZEFzQzNpdFZlOFNY?oc=5\" target=\"_blank\">SEI Partners With Zocks to Deliver AI-Nativ",
-      "author": "",
-      "published": "Wed, 12 Aug 2026 15:56:51 GMT",
-      "score": 0,
-      "category": "Workflow Automation",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1786611176.4395492
+      "fetched_at": 1786696952.9309607
     }
   ]
 }
