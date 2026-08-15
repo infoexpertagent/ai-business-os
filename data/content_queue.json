@@ -1,19 +1,19 @@
 {
-  "generated_at": 1786697083.9633303,
-  "generated_at_iso": "2026-08-14T08:44:43Z",
-  "total_fetched": 80,
+  "generated_at": 1786770234.8785899,
+  "generated_at_iso": "2026-08-15T05:03:54Z",
+  "total_fetched": 75,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google Brings AI Agents to Ads and Analytics: SEO India Company Highlights the Future of Smarter Digital Marketing - The Daily Tribune News",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQX0h1ZnNXSGxOWmhBY2dHaktrVnpsSkRlSVlYV2RhUVNDTU15NnRpZHpWU3NhMWRETWNVY2Ffb0ZNRnZtTk9qcmh3Z2lUeWZLNTFEaUx1djFDY0FBOW90SFRfa1czWG8zUFY2ZjVDb2o0eklzYm5CaGlocG52V1NhSWxZUWlQcnhXVU52NTZBZ0VrYkJkWlFGWjYtWkN0Y0V6VEd3bjNZS2dFdXdrVWhpTFpJRUpaMDNxTVdJNjlDMnprc2ZFZG9ZY3ZWUVdqQzY0c0Frblc4VnViOTFTcFhyOVZjcF90UzZhX1phcHo1bGx4aHRMMzNNZkI0RHl0aHlhSG9VVG44OU41c1ZHaVpOUENmVG9tLWx0VmNJakxxNGVRby1w?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQX0h1ZnNXSGxOWmhBY2dHaktrVnpsSkRlSVlYV2RhUVNDTU15NnRpZHpWU3NhMWRETWNVY2Ffb0ZNRnZtTk9qcmh3Z2lUeWZLNTFEaUx1djFDY0FBOW90SFRfa1czWG8zUFY2ZjVDb2o0eklzYm5CaGlocG52V1NhSWxZUWlQcnhXVU52NTZBZ0VrYkJkWlFGWjYtWkN0Y0V6VEd3bjNZS2dFdXdrVWhpTFpJRUpaMDNxTV",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5\" target=\"_bl",
       "author": "",
-      "published": "Thu, 13 Aug 2026 10:19:18 GMT",
+      "published": "Fri, 14 Aug 2026 20:05:56 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786696956.5794816
+      "fetched_at": 1786770107.2158318
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Ease Simulink Model Adoption Process - Design News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGJQOHNZVGxYeXE3TkNWQ2tfMmdoUERaLXNzVlp6cUtNeGl3emZHbi1Jd0I1cGprQ2M1UHFDQVNrWGNSUmJYZEJBNTZpdGNYRG1LS2tXd0RNUmUyc0d0TC0wLVU3QkZlbVJnMnluX3hrZEZyOHlzdDJhdV9lNmxkcVRxV1ByLWtERm5lUEFtSFp0dS1KcGV4R1h5bk5oYjJQazdxNGlJcURUSzBUREQ5UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGJQOHNZVGxYeXE3TkNWQ2tfMmdoUERaLXNzVlp6cUtNeGl3emZHbi1Jd0I1cGprQ2M1UHFDQVNrWGNSUmJYZEJBNTZpdGNYRG1LS2tXd0RNUmUyc0d0TC0wLVU3QkZlbVJnMnluX3hrZEZyOHlzdDJhdV9lNmxkcVRxV1ByLWtERm5lUEFtSFp0dS1KcGV4R1h5bk5oYjJQazdxNGlJcURUSzBUREQ5UQ?oc=5\" targe",
+      "title": "Monday.com Expands AI Agents for Business Workflow Automation - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlpDRmpkZ2Vta1JnTDRjdGltZDVBUkFMV2tocW1Ham5KT3pkLTF1NW9LOUNJNnczd0F0UnI5UWROaUpBenBRRWtCRHVPMGtWaGxFSzZOWmlWc0ZoaVk4d0ZyRDB0cUJkMWNGRGpldVdFZXVfblBQdVhlaFpXbFBMeWwxNEtzR0M2VVVvTUoxdFdYdWhOeXBjZENkYkFKRzVydUpGSg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlpDRmpkZ2Vta1JnTDRjdGltZDVBUkFMV2tocW1Ham5KT3pkLTF1NW9LOUNJNnczd0F0UnI5UWROaUpBenBRRWtCRHVPMGtWaGxFSzZOWmlWc0ZoaVk4d0ZyRDB0cUJkMWNGRGpldVdFZXVfblBQdVhlaFpXbFBMeWwxNEtzR0M2VVVvTUoxdFdYdWhOeXBjZENkYkFKRzVydUpGSg?oc=5\" target=\"_blank\">Monda",
       "author": "",
-      "published": "Fri, 14 Aug 2026 07:47:02 GMT",
+      "published": "Fri, 14 Aug 2026 20:15:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786696952.9309607
+      "fetched_at": 1786770107.2158418
     }
   ]
 }
