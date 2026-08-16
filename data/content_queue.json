@@ -1,48 +1,7 @@
 {
-  "generated_at": 1786770234.8785899,
-  "generated_at_iso": "2026-08-15T05:03:54Z",
-  "total_fetched": 75,
-  "total_enqueued": 2,
-  "items": [
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "From Rule-Based Automation to AI Agents: The Future of Enterprise Applications - Communications of the ACM",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDk2c05MTzFWY2J3cFFwNHhfWmF0TmtMVmdJWm83eVBzU2c5b3l5c3FwX1I5aU95UXpUM3VpMWR0STliRUl1VGd4c01XczRzUmhsbldVaEZvY25COVc3SlNfMnItUG1TQVNrUnBEck91WTFLYU90Wm9NVkkyeUVrS1J4c1dLUVU1cmhFVDBwaFVKakpOZEZxLWI4WnJXT29Bcjhob2E3bU5mM3g0?oc=5\" target=\"_bl",
-      "author": "",
-      "published": "Fri, 14 Aug 2026 20:05:56 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1786770107.2158318
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Monday.com Expands AI Agents for Business Workflow Automation - Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlpDRmpkZ2Vta1JnTDRjdGltZDVBUkFMV2tocW1Ham5KT3pkLTF1NW9LOUNJNnczd0F0UnI5UWROaUpBenBRRWtCRHVPMGtWaGxFSzZOWmlWc0ZoaVk4d0ZyRDB0cUJkMWNGRGpldVdFZXVfblBQdVhlaFpXbFBMeWwxNEtzR0M2VVVvTUoxdFdYdWhOeXBjZENkYkFKRzVydUpGSg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlpDRmpkZ2Vta1JnTDRjdGltZDVBUkFMV2tocW1Ham5KT3pkLTF1NW9LOUNJNnczd0F0UnI5UWROaUpBenBRRWtCRHVPMGtWaGxFSzZOWmlWc0ZoaVk4d0ZyRDB0cUJkMWNGRGpldVdFZXVfblBQdVhlaFpXbFBMeWwxNEtzR0M2VVVvTUoxdFdYdWhOeXBjZENkYkFKRzVydUpGSg?oc=5\" target=\"_blank\">Monda",
-      "author": "",
-      "published": "Fri, 14 Aug 2026 20:15:00 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1786770107.2158418
-    }
-  ]
+  "generated_at": 1786857329.4613295,
+  "generated_at_iso": "2026-08-16T05:15:29Z",
+  "total_fetched": 44,
+  "total_enqueued": 0,
+  "items": []
 }
