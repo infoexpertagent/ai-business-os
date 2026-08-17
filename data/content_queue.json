@@ -1,7 +1,48 @@
 {
-  "generated_at": 1786857329.4613295,
-  "generated_at_iso": "2026-08-16T05:15:29Z",
-  "total_fetched": 44,
-  "total_enqueued": 0,
-  "items": []
+  "generated_at": 1786946148.002671,
+  "generated_at_iso": "2026-08-17T05:55:48Z",
+  "total_fetched": 38,
+  "total_enqueued": 2,
+  "items": [
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Memory-powered Agentic SOCs redefining security operations - EY",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlVmbGJ5elh4WHItRkxiZzdtdDVCUkNMRFgtLUhNcTlkUFpGVWoyampMbV8xVFE4VGpTb1JtX19mRUtGTzdERmFNNXVMU3JSaW5BVzl5Mm04ZkZDQVJHakhPU3BpS1lpNmN5WTJUdVNzQ3FVMllIRXNaRmFHQjE2QjVwOWRmeTkyM3UxME10a1k2aVJJckw0eDR1UzQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlVmbGJ5elh4WHItRkxiZzdtdDVCUkNMRFgtLUhNcTlkUFpGVWoyampMbV8xVFE4VGpTb1JtX19mRUtGTzdERmFNNXVMU3JSaW5BVzl5Mm04ZkZDQVJHakhPU3BpS1lpNmN5WTJUdVNzQ3FVMllIRXNaRmFHQjE2QjVwOWRmeTkyM3UxME10a1k2aVJJckw0eDR1UzQ?oc=5\" target=\"_blank\">Memory-powered A",
+      "author": "",
+      "published": "Mon, 17 Aug 2026 05:19:19 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1786946082.8644915
+    },
+    {
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "Rogue AI aren’t science fiction anymore",
+      "url": "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on AI safety, follow Robert Hart. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started It all started in July, when one of OpenAI's autonomous",
+      "author": "Robert Hart",
+      "published": "2026-08-16T08:00:00-04:00",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1786946076.0871603
+    }
+  ]
 }
