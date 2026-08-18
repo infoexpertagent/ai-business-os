@@ -1,19 +1,19 @@
 {
-  "generated_at": 1786946148.002671,
-  "generated_at_iso": "2026-08-17T05:55:48Z",
-  "total_fetched": 38,
+  "generated_at": 1787030355.881067,
+  "generated_at_iso": "2026-08-18T05:19:15Z",
+  "total_fetched": 79,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Memory-powered Agentic SOCs redefining security operations - EY",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlVmbGJ5elh4WHItRkxiZzdtdDVCUkNMRFgtLUhNcTlkUFpGVWoyampMbV8xVFE4VGpTb1JtX19mRUtGTzdERmFNNXVMU3JSaW5BVzl5Mm04ZkZDQVJHakhPU3BpS1lpNmN5WTJUdVNzQ3FVMllIRXNaRmFHQjE2QjVwOWRmeTkyM3UxME10a1k2aVJJckw0eDR1UzQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlVmbGJ5elh4WHItRkxiZzdtdDVCUkNMRFgtLUhNcTlkUFpGVWoyampMbV8xVFE4VGpTb1JtX19mRUtGTzdERmFNNXVMU3JSaW5BVzl5Mm04ZkZDQVJHakhPU3BpS1lpNmN5WTJUdVNzQ3FVMllIRXNaRmFHQjE2QjVwOWRmeTkyM3UxME10a1k2aVJJckw0eDR1UzQ?oc=5\" target=\"_blank\">Memory-powered A",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "From SEO To AIO: How AI Search Is Changing Digital Marketing. - Insideradio.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0pxdV9RaU8xUU1kTU5LTW1xdkg4cVUySG02WEVlQXRLQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0",
       "author": "",
-      "published": "Mon, 17 Aug 2026 05:19:19 GMT",
+      "published": "Mon, 17 Aug 2026 09:20:00 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Digital Marketing & Growth",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786946082.8644915
+      "fetched_at": 1787030229.7315884
     },
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Rogue AI aren’t science fiction anymore",
-      "url": "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on AI safety, follow Robert Hart. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started It all started in July, when one of OpenAI's autonomous",
-      "author": "Robert Hart",
-      "published": "2026-08-16T08:00:00-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Stripe’s OpenRouter Deal Could Reshape AI Agent Pricing - CX Today",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYXQxSHRpeWZNOWowUmhKT1pscjIzaVNNNmNQcTdzZA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYXQxSHRpeWZNOWowUmhKT1pscjIzaVNNNmNQcTdzZA?oc=5\" target=\"_blank\">Stripe’s OpenRouter Deal Could Reshap",
+      "author": "",
+      "published": "Mon, 17 Aug 2026 14:44:16 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1786946076.0871603
+      "fetched_at": 1787030225.9872417
     }
   ]
 }
