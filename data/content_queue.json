@@ -1,19 +1,19 @@
 {
-  "generated_at": 1787030355.881067,
-  "generated_at_iso": "2026-08-18T05:19:15Z",
-  "total_fetched": 79,
+  "generated_at": 1787116748.985446,
+  "generated_at_iso": "2026-08-19T05:19:08Z",
+  "total_fetched": 71,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "From SEO To AIO: How AI Search Is Changing Digital Marketing. - Insideradio.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0pxdV9RaU8xUU1kTU5LTW1xdkg4cVUySG02WEVlQXRLQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Are Automating SEO Audits, but Human Review Is Still the Bottleneck - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5\" target=\"_blank\">AI Agents A",
       "author": "",
-      "published": "Mon, 17 Aug 2026 09:20:00 GMT",
+      "published": "Tue, 18 Aug 2026 19:50:43 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787030229.7315884
+      "fetched_at": 1787116634.881159
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Stripe’s OpenRouter Deal Could Reshape AI Agent Pricing - CX Today",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYXQxSHRpeWZNOWowUmhKT1pscjIzaVNNNmNQcTdzZA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYXQxSHRpeWZNOWowUmhKT1pscjIzaVNNNmNQcTdzZA?oc=5\" target=\"_blank\">Stripe’s OpenRouter Deal Could Reshap",
+      "title": "Whistic Launches Automation Orchestrator, Handing Vendor Assessments to a Coordinated Team of Four AI Agents - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZXQ3Y1JiMmwxR3BkMkd3eXhVMlRTRGN1dUsyVjBnSDQ5cjV3bmpSRVRVY0ZXaThsV1B6TUFmU2hyemRldXFqV1U1bVdUU1Ztdklnazl0VHdySEszVWd5SGRLQThkT1RMTHRManU5aVlsWXNOMGM4Rkp2SGNlNm45eENpZXpIYkpYbFNpdVBQX3c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZXQ3Y1JiMmwxR3BkMkd3eXhVMlRTRGN1dUsyVjBnSDQ5cjV3bmpSRVRVY0ZXaThsV1B6TUFmU2hyemRldXFqV1U1bVdUU1Ztdklnaz",
       "author": "",
-      "published": "Mon, 17 Aug 2026 14:44:16 GMT",
+      "published": "Tue, 18 Aug 2026 13:00:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787030225.9872417
+      "fetched_at": 1787116634.8811903
     }
   ]
 }

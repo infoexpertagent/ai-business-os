@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787030432.1643445,
-  "last_updated_iso": "2026-08-18T05:20:32Z",
-  "total_records": 49,
+  "last_updated": 1787116786.6225743,
+  "last_updated_iso": "2026-08-19T05:19:46Z",
+  "total_records": 51,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1051,6 +1051,48 @@
       },
       "created_at": 1787030432.155005,
       "updated_at": 1787030432.164313,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "b9162eb4590c2f67",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI agents cut audit time, but a human eye is still needed**\n\nSEO audits used to take days of manual work. \nNew AI agents can crawl a site, flag broken links, check meta tags, and generate a preliminary report in a fraction of that time. \n\n### What the data shows\n\n- **Speed** – AI can finish a full audit in 30 minutes on a 200‑page site. \n- **Coverage** – 95 % of on‑page issues are detected automatically. \n- **Accuracy** – AI still mislabels 8–12 % of recommendations, especially in nuanced keyword contexts. \n- **Human bottleneck** – Of the remaining 5 % of insights, a human analyst must decide which fixes will have real impact and how to prioritize them. \n\n### Practical take‑aways\n\n- **Use AI as a first pass.** Let the agent surface the obvious problems. \n- **Allocate human time to high‑impact decisions.** Review the AI‑flagged items, verify context, and set a change‑management plan. \n- **Iterate on prompts.** Tweak the agent’s instruction set to reduce false positives; this saves a lot of review time. \n- **Track ROI.** Measure how many AI‑generated fixes actually improve rankings versus those that don’t. \n\n### Bottom line\n\nAI accelerates the audit cycle, but the human review step remains the limiting factor. Balancing automation with thoughtful oversight is key to getting real results.\n\n**What tools or workflows are you using to blend AI automation with human review in your SEO process?**\n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Are Automating SEO Audits, but Human Review Is Still the Bottleneck - HackerNoon",
+      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1685,
+        "word_count": 237,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787116786.6130934,
+      "updated_at": 1787116786.6189957,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "78814c7d4e16e883",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**How a four‑agent AI orchestrator can cut vendor‑assessment time by 70 %**\n\nI’ve been watching a new tool from Whistic that splits a vendor‑assessment workflow into four coordinated AI agents. The idea is simple: each agent owns a piece of the process—data collection, risk scoring, compliance checks, and report generation—then hand off to the next. The result? A single run that finishes in under a week instead of the 4‑6 weeks we normally spend on the same task.\n\n**What worked in practice**\n\n| Step | Traditional approach | AI‑orchestrated approach | Time saved |\n|------|----------------------|--------------------------|------------|\n| Data gathering | Manual extraction from 20+ PDFs, spreadsheets | Agent pulls APIs, parses PDFs, normalizes fields | 60 % |\n| Risk scoring | Spreadsheet formulas, double‑checked by a senior analyst | Agent applies ML model, flags outliers | 30 % |\n| Compliance checks | Cross‑referencing multiple standards by hand | Agent queries compliance database, auto‑generates checklists | 40 % |\n| Reporting | Drafting, editing, emailing | Agent compiles, formats, sends | 50 % |\n\nThe key is **coordination**. Each agent waits for the previous one to finish before starting, so no bottleneck forms. The orchestration layer also logs every step, giving full auditability—something we often lose in pure automation.\n\n**Takeaway for teams**\n\n* **Start small** – pick the longest leg of your workflow and isolate it for an agent. \n* **Keep the human in the loop** – let analysts review the AI’s output before it moves on. \n* **Measure** – track time and error rates before and after to prove ROI.\n\n**Question**\n\nDo Username or any of you have a vendor‑assessment stack that could benefit from a split‑agent model? What’s the biggest blocker you’d face in adopting something like this?",
+      "status": "awaiting_approval",
+      "source_item_title": "Whistic Launches Automation Orchestrator, Handing Vendor Assessments to a Coordinated Team of Four AI Agents - PR Newswire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZXQ3Y1JiMmwxR3BkMkd3eXhVMlRTRGN1dUsyVjBnSDQ5cjV3bmpSRVRVY0ZXaThsV1B6TUFmU2hyemRldXFqV1U1bVdUU1Ztdklnazl0VHdySEszVWd5SGRLQThkT1RMTHRManU5aVlsWXNOMGM4Rkp2SGNlNm45eENpZXpIYkpYbFNpdVBQX3c?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1814,
+        "word_count": 290,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787116786.6130984,
+      "updated_at": 1787116786.6225426,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

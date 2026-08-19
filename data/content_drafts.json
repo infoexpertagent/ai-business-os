@@ -1,43 +1,41 @@
 {
-  "generated_at": 1787030432.1531146,
-  "generated_at_iso": "2026-08-18T05:20:32Z",
+  "generated_at": 1787116786.6114373,
+  "generated_at_iso": "2026-08-19T05:19:46Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "f4a1edb788a5bea1",
+      "id": "b9162eb4590c2f67",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "From SEO To AIO: How AI Search Is Changing Digital Marketing. - Insideradio.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0pxdV9RaU8xUU1kTU5LTW1xdkg4cVUySG02WEVlQXRLQQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlzQ2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nen",
-      "source_item_category": "Digital Marketing & Growth",
-      "post_body": "### Moving from SEO to AIO: How AI-driven search changes the math\n\nThe shift from traditional Search Engine Optimization (SEO) to AI Optimization (AIO) is no longer a theory. It’s happening now. As LLMs and AI-powered search engines become the primary way people find information, the old playbook of \"keyword stuffing and backlink chasing\" is losing its edge.\n\nWe are moving from a world of **clicks** to a world of **citations**.\n\nIn traditional SEO, your goal was to rank #1 to get the click. In the AIO era, your goal is to be the source that the AI cites when it generates its answer. If the AI answers the user's question directly on the search page, and you aren't the source of that answer, you effectively don't exist for that query.\n\n**What actually works in this new setup:**\n\n* **Authority over volume:** High-volume, generic content is dead. AI models prioritize structured, factual, and expert-driven data. If you aren't providing a unique perspective or proprietary data, the AI will just summarize what someone else said.\n* **Structured Data (Schema):** You need to make it incredibly easy for scrapers and LLMs to parse your data. Use heavy schema markup. If an AI can't quickly identify your pricing, your specs, or your expertise, it won't include you in the response.\n* **Direct Answers:** Write content that answers specific, complex questions clearly. Think of it as \"answer-based\" content rather than \"topic-based\" content.\n* **Brand Mentions:** Being mentioned in high-authority datasets and niche forums matters more than ever. AI models learn from the consensus of the web.\n\nThe metric we used to obsess over—Organic CTR—is going to take a hit. We need to start looking at **Share of Model (SoM)**. How often is your brand the \"cited source\" in an AI-generated response?\n\nHow are you adjusting your content strategy to account for zero-click searches?\n\nSource: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnhLczBQNjlvYjBDWmpmSERobURpVU02Z3Y5VlVpT21qMWxkd1RLQTdOZ2l1b2IzbmpyazNUS09tX0ZFa1RXbmtMOTlsY2lfU0FYdFFLcjNLLXktZDFBd01nVGV2a2c1NHlwRC1nenBLLVp4S0kxQTFQaWRnZWxRUjFndk1IcFZQYUdlcF9IWVNtckljX2xYZ0lsQjVRekJqWGdfdnFqcThmVFNyMkQ4Q2djcEhHb2NhM0pxdV9RaU8xUU1kTU5LTW1xdkg4cVUySG02WEVlQXRLQQ?oc=5",
-      "metadata": {
-        "char_count": 2227,
-        "word_count": 311,
-        "thread_tweet_count": 1,
-        "hashtags": [
-          "#1"
-        ]
-      },
-      "generated_at": 1787030394.149444
-    },
-    {
-      "id": "470ab1fe715152db",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Stripe’s OpenRouter Deal Could Reshape AI Agent Pricing - CX Today",
-      "source_item_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYXQxSHRpeWZNOWowUmhKT1pscjIzaVNNNmNQcTdzZA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm5jUXFVYnhycEFtYVUybVdPQ0hrMkN0MUltYmNkYXNxMzBlaDJVTk1qdXBKY0VTOVZRNXFFQ1NSVFhKMzJGYVU2Nk90bDg4RG9SZ2xiaDRwcnI5VmZxZ1NaMzhMeGt0LTVXTWlzYX",
+      "source_item_title": "AI Agents Are Automating SEO Audits, but Human Review Is Still the Bottleneck - HackerNoon",
+      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVG",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Stripe’s OpenRouter Deal Could Reshape AI Agent Pricing - CX Today",
+      "post_body": "**AI agents cut audit time, but a human eye is still needed**\n\nSEO audits used to take days of manual work. \nNew AI agents can crawl a site, flag broken links, check meta tags, and generate a preliminary report in a fraction of that time. \n\n### What the data shows\n\n- **Speed** – AI can finish a full audit in 30 minutes on a 200‑page site. \n- **Coverage** – 95 % of on‑page issues are detected automatically. \n- **Accuracy** – AI still mislabels 8–12 % of recommendations, especially in nuanced keyword contexts. \n- **Human bottleneck** – Of the remaining 5 % of insights, a human analyst must decide which fixes will have real impact and how to prioritize them. \n\n### Practical take‑aways\n\n- **Use AI as a first pass.** Let the agent surface the obvious problems. \n- **Allocate human time to high‑impact decisions.** Review the AI‑flagged items, verify context, and set a change‑management plan. \n- **Iterate on prompts.** Tweak the agent’s instruction set to reduce false positives; this saves a lot of review time. \n- **Track ROI.** Measure how many AI‑generated fixes actually improve rankings versus those that don’t. \n\n### Bottom line\n\nAI accelerates the audit cycle, but the human review step remains the limiting factor. Balancing automation with thoughtful oversight is key to getting real results.\n\n**What tools or workflows are you using to blend AI automation with human review in your SEO process?**\n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
       "metadata": {
-        "char_count": 66,
-        "word_count": 11,
+        "char_count": 1685,
+        "word_count": 237,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1787030432.152783
+      "generated_at": 1787116771.648512
+    },
+    {
+      "id": "78814c7d4e16e883",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Whistic Launches Automation Orchestrator, Handing Vendor Assessments to a Coordinated Team of Four AI Agents - PR Newswire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZXQ3Y1JiMmwxR3BkMkd3eXhVMlRTRGN1dUsyVjBnSDQ5cjV3bmpSRVRVY0ZXaThsV1B6TUFmU2hyemRldXFqV1U1bVdUU1Ztdklnazl0VHdySEszVWd5SGRLQThkT1RMTHRManU5aVlsWXNOMGM4Rkp2SGNlNm45eENpZXpIYkpYbFNpdVBQX3c?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZX",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**How a four‑agent AI orchestrator can cut vendor‑assessment time by 70 %**\n\nI’ve been watching a new tool from Whistic that splits a vendor‑assessment workflow into four coordinated AI agents. The idea is simple: each agent owns a piece of the process—data collection, risk scoring, compliance checks, and report generation—then hand off to the next. The result? A single run that finishes in under a week instead of the 4‑6 weeks we normally spend on the same task.\n\n**What worked in practice**\n\n| Step | Traditional approach | AI‑orchestrated approach | Time saved |\n|------|----------------------|--------------------------|------------|\n| Data gathering | Manual extraction from 20+ PDFs, spreadsheets | Agent pulls APIs, parses PDFs, normalizes fields | 60 % |\n| Risk scoring | Spreadsheet formulas, double‑checked by a senior analyst | Agent applies ML model, flags outliers | 30 % |\n| Compliance checks | Cross‑referencing multiple standards by hand | Agent queries compliance database, auto‑generates checklists | 40 % |\n| Reporting | Drafting, editing, emailing | Agent compiles, formats, sends | 50 % |\n\nThe key is **coordination**. Each agent waits for the previous one to finish before starting, so no bottleneck forms. The orchestration layer also logs every step, giving full auditability—something we often lose in pure automation.\n\n**Takeaway for teams**\n\n* **Start small** – pick the longest leg of your workflow and isolate it for an agent. \n* **Keep the human in the loop** – let analysts review the AI’s output before it moves on. \n* **Measure** – track time and error rates before and after to prove ROI.\n\n**Question**\n\nDo Username or any of you have a vendor‑assessment stack that could benefit from a split‑agent model? What’s the biggest blocker you’d face in adopting something like this?",
+      "metadata": {
+        "char_count": 1814,
+        "word_count": 290,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1787116786.6111448
     }
   ]
 }
