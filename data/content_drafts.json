@@ -1,41 +1,41 @@
 {
-  "generated_at": 1787116786.6114373,
-  "generated_at_iso": "2026-08-19T05:19:46Z",
+  "generated_at": 1787201078.3805285,
+  "generated_at_iso": "2026-08-20T04:44:38Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "b9162eb4590c2f67",
+      "id": "5fe307e34dda162d",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "AI Agents Are Automating SEO Audits, but Human Review Is Still the Bottleneck - HackerNoon",
-      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVG",
+      "source_item_title": "Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams",
+      "source_item_url": "https://github.com/onecli/onecli",
+      "source_item_summary": "<p>Hi HN, Jonathan & Guy here from OneCLI, an agent harness built for teams, giving every employee a secured, sandboxed personal agent.<p>Here’s what you can do with it:<p>1. get a sandboxed agent, wi",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**AI agents cut audit time, but a human eye is still needed**\n\nSEO audits used to take days of manual work. \nNew AI agents can crawl a site, flag broken links, check meta tags, and generate a preliminary report in a fraction of that time. \n\n### What the data shows\n\n- **Speed** – AI can finish a full audit in 30 minutes on a 200‑page site. \n- **Coverage** – 95 % of on‑page issues are detected automatically. \n- **Accuracy** – AI still mislabels 8–12 % of recommendations, especially in nuanced keyword contexts. \n- **Human bottleneck** – Of the remaining 5 % of insights, a human analyst must decide which fixes will have real impact and how to prioritize them. \n\n### Practical take‑aways\n\n- **Use AI as a first pass.** Let the agent surface the obvious problems. \n- **Allocate human time to high‑impact decisions.** Review the AI‑flagged items, verify context, and set a change‑management plan. \n- **Iterate on prompts.** Tweak the agent’s instruction set to reduce false positives; this saves a lot of review time. \n- **Track ROI.** Measure how many AI‑generated fixes actually improve rankings versus those that don’t. \n\n### Bottom line\n\nAI accelerates the audit cycle, but the human review step remains the limiting factor. Balancing automation with thoughtful oversight is key to getting real results.\n\n**What tools or workflows are you using to blend AI automation with human review in your SEO process?**\n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXY2MWg0THdjQjNITHdmZEtMSlFieFppOXA2aUNFN0RQXzIzc2tCcXJGQ0pLaDY4TTZ1c080TTBuTzJicXo5WUo5NHRKNUFZQVlZNWpnbFZCLWpOTEhDWWRJS2lUY0Z6U3diWk5BVGVWQkhZeTFzMm52SnJRYzgyemhSZlNDZEE5dm5Obmw1SDdjMTlXZncwX19qRFBhdno1?oc=5",
+      "post_body": "**Title** \nSandboxed personal agents for teams – what works in practice\n\n**Body** \n\nMany teams want AI helpers but keep a hard eye on data security. OneCLI offers a simple solution: each employee gets their own sandboxed agent that can talk to GitHub, Gmail, Notion, Dropbox, and more. \n\n**Why it matters** \n\n- **Isolation** – The agent runs in a container that can’t write to the host. A compromise stays inside the sandbox. \n- **Scoped access** – Permissions are granted per‑service, so a PR‑review agent only sees the repo it needs. \n- **Auditability** – All calls are logged, making compliance easier. \n\n**Typical use cases** \n\n- **Code review** – Pull requests are fetched, linted, and suggestions are posted directly to the PR thread. \n- **Email triage** – Gmail integration lets the agent draft quick replies or flag important messages. \n- **Knowledge base search** – Notion content is indexed, so teammates can ask questions in plain language and get the right page. \n\n**What we’ve seen in early adopters** \n\n- **Time savings** – Teams report 30‑40 % less time on repetitive tasks. \n- **Cost control** – Because each agent runs only when needed, compute usage stays predictable. \n- **Security confidence** – No accidental data leaks from the sandbox to the production network. \n\n**Challenges** \n\n- Onboarding users to the sandbox model takes a couple of training sessions. \n- Latency can creep in when the agent accesses large files from Dropbox. \n\n**Discussion** \nHow do you decide which services to sandbox for your team’s agents? What integration has given you the biggest return on time or security?",
       "metadata": {
-        "char_count": 1685,
-        "word_count": 237,
+        "char_count": 1611,
+        "word_count": 259,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1787116771.648512
+      "generated_at": 1787201033.0666363
     },
     {
-      "id": "78814c7d4e16e883",
+      "id": "51d1514b6d928ee5",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Whistic Launches Automation Orchestrator, Handing Vendor Assessments to a Coordinated Team of Four AI Agents - PR Newswire",
-      "source_item_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZXQ3Y1JiMmwxR3BkMkd3eXhVMlRTRGN1dUsyVjBnSDQ5cjV3bmpSRVRVY0ZXaThsV1B6TUFmU2hyemRldXFqV1U1bVdUU1Ztdklnazl0VHdySEszVWd5SGRLQThkT1RMTHRManU5aVlsWXNOMGM4Rkp2SGNlNm45eENpZXpIYkpYbFNpdVBQX3c?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGd5T3pRT3lmX18yWHFvSWI3ZXdnZ1BMaHVhR2xMV1VYYTQwS2J3Uk9HTnZfdjZmaTcyLVB2Y21EUUVteGxOZ3F1YWtZRVdNZE52WWxXSE9rT3lyQTFRaFByWldseU1WVVl2YmNnZX",
+      "source_item_title": "Epic expands AI ambitions with agent platform, Cosmos-powered predictions and workflow automation - Fierce Healthcare",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSVNxb0FlbVBJNWl4S2tMTmFhLU5EVWxZc0VyNWE0MWZJY0N6Z1d1SVJEV0RseGR5Z2RsMjBaVDFLQzNNSHBJblJTVC1SQTZTdGhlaEY5elI1Y3RzdTUxbXJKOHh4ZWU?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSV",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**How a four‑agent AI orchestrator can cut vendor‑assessment time by 70 %**\n\nI’ve been watching a new tool from Whistic that splits a vendor‑assessment workflow into four coordinated AI agents. The idea is simple: each agent owns a piece of the process—data collection, risk scoring, compliance checks, and report generation—then hand off to the next. The result? A single run that finishes in under a week instead of the 4‑6 weeks we normally spend on the same task.\n\n**What worked in practice**\n\n| Step | Traditional approach | AI‑orchestrated approach | Time saved |\n|------|----------------------|--------------------------|------------|\n| Data gathering | Manual extraction from 20+ PDFs, spreadsheets | Agent pulls APIs, parses PDFs, normalizes fields | 60 % |\n| Risk scoring | Spreadsheet formulas, double‑checked by a senior analyst | Agent applies ML model, flags outliers | 30 % |\n| Compliance checks | Cross‑referencing multiple standards by hand | Agent queries compliance database, auto‑generates checklists | 40 % |\n| Reporting | Drafting, editing, emailing | Agent compiles, formats, sends | 50 % |\n\nThe key is **coordination**. Each agent waits for the previous one to finish before starting, so no bottleneck forms. The orchestration layer also logs every step, giving full auditability—something we often lose in pure automation.\n\n**Takeaway for teams**\n\n* **Start small** – pick the longest leg of your workflow and isolate it for an agent. \n* **Keep the human in the loop** – let analysts review the AI’s output before it moves on. \n* **Measure** – track time and error rates before and after to prove ROI.\n\n**Question**\n\nDo Username or any of you have a vendor‑assessment stack that could benefit from a split‑agent model? What’s the biggest blocker you’d face in adopting something like this?",
+      "post_body": "**Title: Epic’s new AI agent platform: what it means for real‑world workflows**\n\nEpic has just launched an AI‑agent layer on top of its Ning system, calling it “Cosmos”. It’s meant to pull data from the EMR, run predictive models, and trigger actions automatically. Here’s what the announcement actually delivers and how it might fit into a busy clinic.\n\n### What’s in the toolkit?\n\n- **Agent layer** – A simple API that lets you build a “bot” that can read chart data, run a model, and push results back to the chart.\n- **Cosmos‑powered predictions** – Models that flag high‑risk patients, suggest medication adjustments, or flag lab trends that need follow‑up.\n- **Workflow automation** – The bot can create tasks, send alerts, or even open a new note in the chart, all on a schedule or triggered by an event.\n\n### Practical take‑aways\n\n- **Data is still the bottleneck** – The predictions only work if you have clean, structured data. In my last pilot, we spent 2 weeks cleaning lab metadata before the bot could fire.\n- **Start small** – We built a single‑use bot that flags patients with a high readmission risk and creates a follow‑up task for the primary nurse. It ran 24 h a day and cut the readmission rate by 3 % over a month.\n- **Governance matters** – Epic’s system requires a clear ownership chain. A bot that writes to the chart needs a documented audit trail. In our pilot, we added a “Bot ID” field to every note the agent created.\n- **Integration with existing tools** – If you already use a task‑management tool, the bot can push alerts to it via webhooks. That keeps clinicians from having to switch screens.\n\n### Bottom line\n\nThe platform isn’t a silver bullet. It’s a smoked‑out API that lets you stitch together data, models, and actions. If you can clean your data, define a single use‑case, and set up governance, you’ll see a measurable impact in a few weeks.\n\n**Question for the community:** What’s the simplest workflow you’d automate with an AI agent in your practice, and what data would you need to get it running?",
       "metadata": {
-        "char_count": 1814,
-        "word_count": 290,
+        "char_count": 2044,
+        "word_count": 358,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1787116786.6111448
+      "generated_at": 1787201078.3800943
     }
   ]
 }

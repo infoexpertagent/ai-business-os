@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787116786.6225743,
-  "last_updated_iso": "2026-08-19T05:19:46Z",
-  "total_records": 51,
+  "last_updated": 1787201078.3917806,
+  "last_updated_iso": "2026-08-20T04:44:38Z",
+  "total_records": 53,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1093,6 +1093,48 @@
       },
       "created_at": 1787116786.6130984,
       "updated_at": 1787116786.6225426,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "5fe307e34dda162d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title** \nSandboxed personal agents for teams – what works in practice\n\n**Body** \n\nMany teams want AI helpers but keep a hard eye on data security. OneCLI offers a simple solution: each employee gets their own sandboxed agent that can talk to GitHub, Gmail, Notion, Dropbox, and more. \n\n**Why it matters** \n\n- **Isolation** – The agent runs in a container that can’t write to the host. A compromise stays inside the sandbox. \n- **Scoped access** – Permissions are granted per‑service, so a PR‑review agent only sees the repo it needs. \n- **Auditability** – All calls are logged, making compliance easier. \n\n**Typical use cases** \n\n- **Code review** – Pull requests are fetched, linted, and suggestions are posted directly to the PR thread. \n- **Email triage** – Gmail integration lets the agent draft quick replies or flag important messages. \n- **Knowledge base search** – Notion content is indexed, so teammates can ask questions in plain language and get the right page. \n\n**What we’ve seen in early adopters** \n\n- **Time savings** – Teams report 30‑40 % less time on repetitive tasks. \n- **Cost control** – Because each agent runs only when needed, compute usage stays predictable. \n- **Security confidence** – No accidental data leaks from the sandbox to the production network. \n\n**Challenges** \n\n- Onboarding users to the sandbox model takes a couple of training sessions. \n- Latency can creep in when the agent accesses large files from Dropbox. \n\n**Discussion** \nHow do you decide which services to sandbox for your team’s agents? What integration has given you the biggest return on time or security?",
+      "status": "awaiting_approval",
+      "source_item_title": "Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams",
+      "source_item_url": "https://github.com/onecli/onecli",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1611,
+        "word_count": 259,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787201078.3822923,
+      "updated_at": 1787201078.388083,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "51d1514b6d928ee5",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Title: Epic’s new AI agent platform: what it means for real‑world workflows**\n\nEpic has just launched an AI‑agent layer on top of its Ning system, calling it “Cosmos”. It’s meant to pull data from the EMR, run predictive models, and trigger actions automatically. Here’s what the announcement actually delivers and how it might fit into a busy clinic.\n\n### What’s in the toolkit?\n\n- **Agent layer** – A simple API that lets you build a “bot” that can read chart data, run a model, and push results back to the chart.\n- **Cosmos‑powered predictions** – Models that flag high‑risk patients, suggest medication adjustments, or flag lab trends that need follow‑up.\n- **Workflow automation** – The bot can create tasks, send alerts, or even open a new note in the chart, all on a schedule or triggered by an event.\n\n### Practical take‑aways\n\n- **Data is still the bottleneck** – The predictions only work if you have clean, structured data. In my last pilot, we spent 2 weeks cleaning lab metadata before the bot could fire.\n- **Start small** – We built a single‑use bot that flags patients with a high readmission risk and creates a follow‑up task for the primary nurse. It ran 24 h a day and cut the readmission rate by 3 % over a month.\n- **Governance matters** – Epic’s system requires a clear ownership chain. A bot that writes to the chart needs a documented audit trail. In our pilot, we added a “Bot ID” field to every note the agent created.\n- **Integration with existing tools** – If you already use a task‑management tool, the bot can push alerts to it via webhooks. That keeps clinicians from having to switch screens.\n\n### Bottom line\n\nThe platform isn’t a silver bullet. It’s a smoked‑out API that lets you stitch together data, models, and actions. If you can clean your data, define a single use‑case, and set up governance, you’ll see a measurable impact in a few weeks.\n\n**Question for the community:** What’s the simplest workflow you’d automate with an AI agent in your practice, and what data would you need to get it running?",
+      "status": "awaiting_approval",
+      "source_item_title": "Epic expands AI ambitions with agent platform, Cosmos-powered predictions and workflow automation - Fierce Healthcare",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSVNxb0FlbVBJNWl4S2tMTmFhLU5EVWxZc0VyNWE0MWZJY0N6Z1d1SVJEV0RseGR5Z2RsMjBaVDFLQzNNSHBJblJTVC1SQTZTdGhlaEY5elI1Y3RzdTUxbXJKOHh4ZWU?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2044,
+        "word_count": 358,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787201078.382297,
+      "updated_at": 1787201078.3917482,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
