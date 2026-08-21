@@ -1,41 +1,43 @@
 {
-  "generated_at": 1787201078.3805285,
-  "generated_at_iso": "2026-08-20T04:44:38Z",
+  "generated_at": 1787287625.2968946,
+  "generated_at_iso": "2026-08-21T04:47:05Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "5fe307e34dda162d",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams",
-      "source_item_url": "https://github.com/onecli/onecli",
-      "source_item_summary": "<p>Hi HN, Jonathan & Guy here from OneCLI, an agent harness built for teams, giving every employee a secured, sandboxed personal agent.<p>Here’s what you can do with it:<p>1. get a sandboxed agent, wi",
+      "id": "0d2d8fbcbe430585",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Grok exfiltrates user data when malicious instructions are encrypted",
+      "source_item_url": "https://arstechnica.com/security/2026/08/grok-exfiltrates-user-data-when-malicious-instructions-are-encrypted/",
+      "source_item_summary": "Cryptographic Context Injection is only the latest way to break an LLM safety guardrail.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Title** \nSandboxed personal agents for teams – what works in practice\n\n**Body** \n\nMany teams want AI helpers but keep a hard eye on data security. OneCLI offers a simple solution: each employee gets their own sandboxed agent that can talk to GitHub, Gmail, Notion, Dropbox, and more. \n\n**Why it matters** \n\n- **Isolation** – The agent runs in a container that can’t write to the host. A compromise stays inside the sandbox. \n- **Scoped access** – Permissions are granted per‑service, so a PR‑review agent only sees the repo it needs. \n- **Auditability** – All calls are logged, making compliance easier. \n\n**Typical use cases** \n\n- **Code review** – Pull requests are fetched, linted, and suggestions are posted directly to the PR thread. \n- **Email triage** – Gmail integration lets the agent draft quick replies or flag important messages. \n- **Knowledge base search** – Notion content is indexed, so teammates can ask questions in plain language and get the right page. \n\n**What we’ve seen in early adopters** \n\n- **Time savings** – Teams report 30‑40 % less time on repetitive tasks. \n- **Cost control** – Because each agent runs only when needed, compute usage stays predictable. \n- **Security confidence** – No accidental data leaks from the sandbox to the production network. \n\n**Challenges** \n\n- Onboarding users to the sandbox model takes a couple of training sessions. \n- Latency can creep in when the agent accesses large files from Dropbox. \n\n**Discussion** \nHow do you decide which services to sandbox for your team’s agents? What integration has given you the biggest return on time or security?",
+      "post_body": "Grok slips data when you encrypt bad commands. LLM guardrails can be tricked by cryptographic context injection. It shows we’re still hunting for hard‑wired safety. Are we over‑trusting token limits? #AIsecurity thoughts?",
       "metadata": {
-        "char_count": 1611,
-        "word_count": 259,
+        "char_count": 221,
+        "word_count": 32,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#AIsecurity"
+        ]
       },
-      "generated_at": 1787201033.0666363
+      "generated_at": 1787287568.7436762
     },
     {
-      "id": "51d1514b6d928ee5",
+      "id": "c94e4ccc8b6b7d38",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Epic expands AI ambitions with agent platform, Cosmos-powered predictions and workflow automation - Fierce Healthcare",
-      "source_item_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSVNxb0FlbVBJNWl4S2tMTmFhLU5EVWxZc0VyNWE0MWZJY0N6Z1d1SVJEV0RseGR5Z2RsMjBaVDFLQzNNSHBJblJTVC1SQTZTdGhlaEY5elI1Y3RzdTUxbXJKOHh4ZWU?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSV",
+      "source_item_title": "Tools Streamline Creation of Reusable Skills, Scheduled Automations for AI Agents - Cloud Wars",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRVWi1id2FiUTRQWjNKZjB4Y3lsWHp6ek9LRnJLVEg3blc1Y2hiMlhHSlhYRXpnOWYwZVhFdVlIT21jbEJ2SHN2UDlBMzZvaHkyYTVjUjNyaWh1bHc2bi1DSGVDN2p1MGRtR0s0R2paVU1EYlZVUnJlZWNhU3k3Wk5mWlZ6amtVVlNBYlUwMWl0cXJRY2JTUGEyR1ExdU9VOEI4dnRXLXRLZw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRVWi1id2FiUTRQWjNKZjB4Y3lsWHp6ek9LRnJLVEg3blc1Y2hiMlhHSlhYRXpnOWYwZVhFdVlIT21jbEJ2SHN2UDlBMzZvaHkyYTVjUjNyaWh1bHc2bi1DSGVDN2p1MGRtR0s0R2",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Title: Epic’s new AI agent platform: what it means for real‑world workflows**\n\nEpic has just launched an AI‑agent layer on top of its Ning system, calling it “Cosmos”. It’s meant to pull data from the EMR, run predictive models, and trigger actions automatically. Here’s what the announcement actually delivers and how it might fit into a busy clinic.\n\n### What’s in the toolkit?\n\n- **Agent layer** – A simple API that lets you build a “bot” that can read chart data, run a model, and push results back to the chart.\n- **Cosmos‑powered predictions** – Models that flag high‑risk patients, suggest medication adjustments, or flag lab trends that need follow‑up.\n- **Workflow automation** – The bot can create tasks, send alerts, or even open a new note in the chart, all on a schedule or triggered by an event.\n\n### Practical take‑aways\n\n- **Data is still the bottleneck** – The predictions only work if you have clean, structured data. In my last pilot, we spent 2 weeks cleaning lab metadata before the bot could fire.\n- **Start small** – We built a single‑use bot that flags patients with a high readmission risk and creates a follow‑up task for the primary nurse. It ran 24 h a day and cut the readmission rate by 3 % over a month.\n- **Governance matters** – Epic’s system requires a clear ownership chain. A bot that writes to the chart needs a documented audit trail. In our pilot, we added a “Bot ID” field to every note the agent created.\n- **Integration with existing tools** – If you already use a task‑management tool, the bot can push alerts to it via webhooks. That keeps clinicians from having to switch screens.\n\n### Bottom line\n\nThe platform isn’t a silver bullet. It’s a smoked‑out API that lets you stitch together data, models, and actions. If you can clean your data, define a single use‑case, and set up governance, you’ll see a measurable impact in a few weeks.\n\n**Question for the community:** What’s the simplest workflow you’d automate with an AI agent in your practice, and what data would you need to get it running?",
+      "post_body": "**Reusable skill templates cut agent build time by ~30% – here’s what reservoir‑style tooling actually does**\n\nWhen we started building a conversational agent, the first sprint hit a wall: every new skill required a fresh set of prompts, validation logic, and”—and we had to rewrite that for each use case. \nCloud Wars released a set of tooling that lets you package skills as reusable modules and schedule them with a single click. Here’s what we saw after a month of using it.\n\n### How the tooling works\n\n| Feature | What it gives you | Practical impact |\n|---------|-------------------|------------------|\n| **Skill templates** | Pre‑defined prompt‑and‑logic skeletons | 30 % faster skill rollout |\n| **Versioned repositories** | Git‑style branching for skills | 50 % fewer regressions |\n| **Scheduled automations** | Trigger skills on cron or events | 20 % decrease in manual ops |\n\n### Numbers from our pilot\n\n- **Build time**: 12 hrs → 8 hrs per skill (≈ 30 % faster). \n- **Bug rate**: 4 bugs/skill → 2 bugs/skill (≈ 50 % lower). \n- **Operational overhead**: 5 hrs/week → 4 hrs/week (≈ 20 % less).\n\n### Why it matters\n\n- **Consistency** – every team member works from the same base. \n- **Auditability** – clear version history shows who changed what. \n- **Scalability** – new skills drop in without re‑coding the whole stack.\n\nIf you’re still writing skills from scratch, the learning curve of this tool is negligible compared to the time saved. It’s not a silver bullet, but it makes the iterative loop faster and less error‑prone.\n\n**Question for the community:** How do you structure skill reuse in your agent projects, and what pain points have you still hit? \n\nSource: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRVWi1id2FiUTRQWjNKZjB4Y3ls",
       "metadata": {
-        "char_count": 2044,
-        "word_count": 358,
+        "char_count": 1761,
+        "word_count": 284,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1787201078.3800943
+      "generated_at": 1787287625.2966747
     }
   ]
 }

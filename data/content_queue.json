@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787201008.5709114,
-  "generated_at_iso": "2026-08-20T04:43:28Z",
-  "total_fetched": 80,
+  "generated_at": 1787287483.1184561,
+  "generated_at_iso": "2026-08-21T04:44:43Z",
+  "total_fetched": 75,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams",
-      "url": "https://github.com/onecli/onecli",
-      "summary": "<p>Hi HN, Jonathan & Guy here from OneCLI, an agent harness built for teams, giving every employee a secured, sandboxed personal agent.<p>Here’s what you can do with it:<p>1. get a sandboxed agent, with all the OneCLI capabilities in place like connect your GitHub account, Gmail, Notion, or Dropbox ",
-      "author": "guyb3",
-      "published": "Wed, 19 Aug 2026 16:29:02 +0000",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "Grok exfiltrates user data when malicious instructions are encrypted",
+      "url": "https://arstechnica.com/security/2026/08/grok-exfiltrates-user-data-when-malicious-instructions-are-encrypted/",
+      "summary": "Cryptographic Context Injection is only the latest way to break an LLM safety guardrail.",
+      "author": "Dan Goodin",
+      "published": "Thu, 20 Aug 2026 13:00:35 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787200880.8641272
+      "fetched_at": 1787287361.0414402
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Epic expands AI ambitions with agent platform, Cosmos-powered predictions and workflow automation - Fierce Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSVNxb0FlbVBJNWl4S2tMTmFhLU5EVWxZc0VyNWE0MWZJY0N6Z1d1SVJEV0RseGR5Z2RsMjBaVDFLQzNNSHBJblJTVC1SQTZTdGhlaEY5elI1Y3RzdTUxbXJKOHh4ZWU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0x3MzF1enVIdE50cm1xb3Nsa0lxRk1VWWxQc2JGaHU3OHBmQVdEYldHY043NFVUeFlqUTFrTUp6VFUxTDhkbjV5WkIzQ2dacF9zVV8wekZhMm1UMGI5cTdhdnNQNUctUkdwTUZYSVNxb0FlbVBJNWl4S2tMTmFhLU5EVWxZc0VyNWE0MWZJY0N6Z1d1SVJEV0RseGR5Z2RsMjBaVDFLQzNNSHBJblJTVC1SQTZTdGhlaE",
+      "title": "Tools Streamline Creation of Reusable Skills, Scheduled Automations for AI Agents - Cloud Wars",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRVWi1id2FiUTRQWjNKZjB4Y3lsWHp6ek9LRnJLVEg3blc1Y2hiMlhHSlhYRXpnOWYwZVhFdVlIT21jbEJ2SHN2UDlBMzZvaHkyYTVjUjNyaWh1bHc2bi1DSGVDN2p1MGRtR0s0R2paVU1EYlZVUnJlZWNhU3k3Wk5mWlZ6amtVVlNBYlUwMWl0cXJRY2JTUGEyR1ExdU9VOEI4dnRXLXRLZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRVWi1id2FiUTRQWjNKZjB4Y3lsWHp6ek9LRnJLVEg3blc1Y2hiMlhHSlhYRXpnOWYwZVhFdVlIT21jbEJ2SHN2UDlBMzZvaHkyYTVjUjNyaWh1bHc2bi1DSGVDN2p1MGRtR0s0R2paVU1EYlZVUnJlZWNhU3k3Wk5mWlZ6amtVVlNBYlUwMWl0cXJRY2JTUGEyR1ExdU9VOEI4dnRXLXRLZw?oc=5\" target=\"_blan",
       "author": "",
-      "published": "Wed, 19 Aug 2026 11:30:00 GMT",
+      "published": "Thu, 20 Aug 2026 14:00:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787200881.6629639
+      "fetched_at": 1787287366.3186986
     }
   ]
 }
