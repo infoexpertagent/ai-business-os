@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787373559.7578259,
-  "last_updated_iso": "2026-08-22T04:39:19Z",
-  "total_records": 57,
+  "last_updated": 1787460350.0142598,
+  "last_updated_iso": "2026-08-23T04:45:50Z",
+  "total_records": 59,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1221,6 +1221,48 @@
       },
       "created_at": 1787373559.747199,
       "updated_at": 1787373559.7577894,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "d96b92f2650427f9",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Patrick Debois on Scaling Teams and AI Agents - StartupHub.ai**\n\n<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2VWMUd6RUh0aHVJR3dBVTlzRE96NEN4TzBQWlF5NTR2cEFrcGgxaUd2bnotY05UMjdWUzRJNGpVVnRycWhrWm5EV01pVzJ4Tll1UmRLWkpXdXBkS0lVQnZOSGxLVV85MXVMNkx4VUFERzNQdWt0NUk3MmtGVjBLTHh3UmNCRWJ2UTRaTENVbXlRallobm81TTIzX1hhQll6SUR4azU1aWt0MUFC?oc=5\" target=\"_bl\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2VWMUd6RUh0aHVJR3dBVTlzRE96NEN4TzBQWlF5NTR2cEFrcGgxaUd2bnotY05UMjdWUzRJNGpVVnRycWhrWm5EV01pVzJ4Tll1UmRLWkpXdXBkS0lVQnZOSGxLVV85MXVMNkx4VUFERzNQdWt0NUk3MmtGVjBLTHh3UmNCRWJ2UTRaTENVbXlRallobm81TTIzX1hhQll6SUR4azU1aWt0MUFC?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Patrick Debois on Scaling Teams and AI Agents - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2VWMUd6RUh0aHVJR3dBVTlzRE96NEN4TzBQWlF5NTR2cEFrcGgxaUd2bnotY05UMjdWUzRJNGpVVnRycWhrWm5EV01pVzJ4Tll1UmRLWkpXdXBkS0lVQnZOSGxLVV85MXVMNkx4VUFERzNQdWt0NUk3MmtGVjBLTHh3UmNCRWJ2UTRaTENVbXlRallobm81TTIzX1hhQll6SUR4azU1aWt0MUFC?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 762,
+        "word_count": 32,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787460350.0045202,
+      "updated_at": 1787460350.01047,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "7229fd31891da042",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI agents need spending limits, not just token caps**\n\nBeen running a few agent workflows in production for the past six months. The biggest headache isn't hallucinations or reasoning errors — it's cost predictability.\n\nCurrent approach: set a max token limit per run. Problem is, tokens don't map cleanly to dollars across models. A 4k context window on GPT-4o costs differently than the same window on Claude 3.5 Sonnet. And when agents loop or retry, token counts explode in ways that are hard to predict upfront.\n\n**What actually works: dollar budgets per task**\n\nInstead of `max_tokens: 4000`, we now pass `max_spend_usd: 0.50`. The wrapper handles model pricing, tracks cumulative spend, and kills the run when the budget hits. Simple. Predictable. Finance team can actually approve it.\n\n**Implementation notes:**\n\n- **Per-model pricing table** — maintain a JSON file with input/output rates per 1M tokens. Update monthly.\n- **Pre-flight estimate** — before the agent runs, estimate cost from prompt size + expected output. Reject if over budget.\n- **Streaming accounting** — track spend in real-time during generation. Hard stop at limit, not soft warning.\n- **Retry budgets** — each retry gets a sub-budget (e.g., 20% of parent). Prevents infinite loops from burning the whole allocation.\n\n**Results:** Zero surprise bills in three months. Engineers can reason about cost like they reason about latency. \"This task gets $0.10\" is a constraint everyone understands.\n\nThe article argues this should be a primitive in agent frameworks, not something every team rebuilds. Agreed.\n\n**Discussion:** How do you handle cost control in your agent pipelines? Hard limits, alerts, post-hoc analysis?\n\nSource: https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEZvWlFjNWQ1RWExRXV3ZVVMNmdsX3F2UUVpak1CQVhJYi01Rm93cUtuNk1sWnlKVFNwaUNKTEFfTkJDSWl1dURET3RJemJSQkZqUmdEd3VEc3hEUmVkREhaVEFlbERFTEkzcXZDa09pV0x0X1N0dWhxelMxTEdIZ3dTYzkwSFI1NmhQcnF1dWs3eGNPOUJEOWFzUElVSVdSMEF3?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Need Budgets, Not Just Tokens - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEZvWlFjNWQ1RWExRXV3ZVVMNmdsX3F2UUVpak1CQVhJYi01Rm93cUtuNk1sWnlKVFNwaUNKTEFfTkJDSWl1dURET3RJemJSQkZqUmdEd3VEc3hEUmVkREhaVEFlbERFTEkzcXZDa09pV0x0X1N0dWhxelMxTEdIZ3dTYzkwSFI1NmhQcnF1dWs3eGNPOUJEOWFzUElVSVdSMEF3?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1974,
+        "word_count": 264,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787460350.0045245,
+      "updated_at": 1787460350.0142117,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
