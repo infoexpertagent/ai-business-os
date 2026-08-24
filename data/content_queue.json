@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787460166.6840076,
-  "generated_at_iso": "2026-08-23T04:42:46Z",
-  "total_fetched": 37,
+  "generated_at": 1787547097.9317713,
+  "generated_at_iso": "2026-08-24T04:51:37Z",
+  "total_fetched": 35,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Patrick Debois on Scaling Teams and AI Agents - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2VWMUd6RUh0aHVJR3dBVTlzRE96NEN4TzBQWlF5NTR2cEFrcGgxaUd2bnotY05UMjdWUzRJNGpVVnRycWhrWm5EV01pVzJ4Tll1UmRLWkpXdXBkS0lVQnZOSGxLVV85MXVMNkx4VUFERzNQdWt0NUk3MmtGVjBLTHh3UmNCRWJ2UTRaTENVbXlRallobm81TTIzX1hhQll6SUR4azU1aWt0MUFC?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2VWMUd6RUh0aHVJR3dBVTlzRE96NEN4TzBQWlF5NTR2cEFrcGgxaUd2bnotY05UMjdWUzRJNGpVVnRycWhrWm5EV01pVzJ4Tll1UmRLWkpXdXBkS0lVQnZOSGxLVV85MXVMNkx4VUFERzNQdWt0NUk3MmtGVjBLTHh3UmNCRWJ2UTRaTENVbXlRallobm81TTIzX1hhQll6SUR4azU1aWt0MUFC?oc=5\" target=\"_bl",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRKUTFqMVR1Ymp4aGdaMExKNlF4LUhCd2xGZEd1S05Wd1hnM1VHdW1VR2lWSUNfV1U5WEdoNmFVcnlTLWNJMC1kYUtRNG15VTlPNmY2bnZTNmNLcnRQQ3FyMDR1OG1rVWgyRmpnUzhQLUtJZnR6OWRKRFhSRXlJTDhvTjZZc0FsQUdsYWhybWJJbFRPWWdXaHJ0MGtXZDV2R294ZjNNM1hfN3ZkNDVmZWZfU2JmUTM4bXVzSktCdWE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRKUTFqMVR1Ymp4aGdaMExKNlF4LUhCd2xGZEd1S05Wd1hnM1VHdW1VR2lWSUNfV1U5WEdoNmFVcnlTLWNJMC1kYUtRNG15VTlPNmY2bnZTNmNLcnRQQ3FyMDR1OG1rVWgyRmpnUzhQLUtJZnR6OWRKRFhSRXlJTDhvTjZZc0FsQUdsYWhybWJJbFRPWWdXaHJ0MGtXZDV2R294ZjNNM1hfN3ZkNDVmZWZfU2JmUTM4bX",
       "author": "",
-      "published": "Sat, 22 Aug 2026 16:16:55 GMT",
+      "published": "Mon, 24 Aug 2026 04:00:47 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787460102.3287437
+      "fetched_at": 1787547034.7256396
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Need Budgets, Not Just Tokens - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEZvWlFjNWQ1RWExRXV3ZVVMNmdsX3F2UUVpak1CQVhJYi01Rm93cUtuNk1sWnlKVFNwaUNKTEFfTkJDSWl1dURET3RJemJSQkZqUmdEd3VEc3hEUmVkREhaVEFlbERFTEkzcXZDa09pV0x0X1N0dWhxelMxTEdIZ3dTYzkwSFI1NmhQcnF1dWs3eGNPOUJEOWFzUElVSVdSMEF3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEZvWlFjNWQ1RWExRXV3ZVVMNmdsX3F2UUVpak1CQVhJYi01Rm93cUtuNk1sWnlKVFNwaUNKTEFfTkJDSWl1dURET3RJemJSQkZqUmdEd3VEc3hEUmVkREhaVEFlbERFTEkzcXZDa09pV0x0X1N0dWhxelMxTEdIZ3dTYzkwSFI1NmhQcnF1dWs3eGNPOUJEOWFzUElVSVdSMEF3?oc=5\" target=\"_blank\">AI Agen",
+      "title": "AI Agent Deployment: From Local Success to Production Pains - StartupHub.ai",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVm14R0J3Y21tS1lXNmVDZ1lTeFU2ZFFGMWFQTnhSTVZhTnEzRGJuTHdqclpRWWRlUDBBcUNqZVNEN3BsUnk0MUFGU2ZmOFhrUEs0TG5IWUF0QWtFcVpEd29IdUg2NkowOGhQX2tKZTdPY080YjRIVm9zdmhFMHAzeFN4U1NNcUo2eHBLQi1BM1ROank2SE84bUd3ZFdHQUtGNUhnX0hmdkpQT1Nud3NnWDdXT0pDQVdwVHpqd0xn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVm14R0J3Y21tS1lXNmVDZ1lTeFU2ZFFGMWFQTnhSTVZhTnEzRGJuTHdqclpRWWRlUDBBcUNqZVNEN3BsUnk0MUFGU2ZmOFhrUEs0TG5IWUF0QWtFcVpEd29IdUg2NkowOGhQX2tKZTdPY080YjRIVm9zdmhFMHAzeFN4U1NNcUo2eHBLQi1BM1ROank2SE84bUd3ZFdHQUtGNUhnX0hmdkpQT1Nud3NnWDdXT0pDQVdwVH",
       "author": "",
-      "published": "Sat, 22 Aug 2026 16:08:03 GMT",
+      "published": "Sun, 23 Aug 2026 17:31:44 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787460102.3287911
+      "fetched_at": 1787547035.4259443
     }
   ]
 }
