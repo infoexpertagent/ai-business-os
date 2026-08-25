@@ -1,37 +1,17 @@
 {
-  "generated_at": 1787547097.9317713,
-  "generated_at_iso": "2026-08-24T04:51:37Z",
-  "total_fetched": 35,
+  "generated_at": 1787633078.9464717,
+  "generated_at_iso": "2026-08-25T04:44:38Z",
+  "total_fetched": 76,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRKUTFqMVR1Ymp4aGdaMExKNlF4LUhCd2xGZEd1S05Wd1hnM1VHdW1VR2lWSUNfV1U5WEdoNmFVcnlTLWNJMC1kYUtRNG15VTlPNmY2bnZTNmNLcnRQQ3FyMDR1OG1rVWgyRmpnUzhQLUtJZnR6OWRKRFhSRXlJTDhvTjZZc0FsQUdsYWhybWJJbFRPWWdXaHJ0MGtXZDV2R294ZjNNM1hfN3ZkNDVmZWZfU2JmUTM4bXVzSktCdWE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRKUTFqMVR1Ymp4aGdaMExKNlF4LUhCd2xGZEd1S05Wd1hnM1VHdW1VR2lWSUNfV1U5WEdoNmFVcnlTLWNJMC1kYUtRNG15VTlPNmY2bnZTNmNLcnRQQ3FyMDR1OG1rVWgyRmpnUzhQLUtJZnR6OWRKRFhSRXlJTDhvTjZZc0FsQUdsYWhybWJJbFRPWWdXaHJ0MGtXZDV2R294ZjNNM1hfN3ZkNDVmZWZfU2JmUTM4bX",
-      "author": "",
-      "published": "Mon, 24 Aug 2026 04:00:47 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1787547034.7256396
-    },
-    {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agent Deployment: From Local Success to Production Pains - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVm14R0J3Y21tS1lXNmVDZ1lTeFU2ZFFGMWFQTnhSTVZhTnEzRGJuTHdqclpRWWRlUDBBcUNqZVNEN3BsUnk0MUFGU2ZmOFhrUEs0TG5IWUF0QWtFcVpEd29IdUg2NkowOGhQX2tKZTdPY080YjRIVm9zdmhFMHAzeFN4U1NNcUo2eHBLQi1BM1ROank2SE84bUd3ZFdHQUtGNUhnX0hmdkpQT1Nud3NnWDdXT0pDQVdwVHpqd0xn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVm14R0J3Y21tS1lXNmVDZ1lTeFU2ZFFGMWFQTnhSTVZhTnEzRGJuTHdqclpRWWRlUDBBcUNqZVNEN3BsUnk0MUFGU2ZmOFhrUEs0TG5IWUF0QWtFcVpEd29IdUg2NkowOGhQX2tKZTdPY080YjRIVm9zdmhFMHAzeFN4U1NNcUo2eHBLQi1BM1ROank2SE84bUd3ZFdHQUtGNUhnX0hmdkpQT1Nud3NnWDdXT0pDQVdwVH",
+      "title": "NVIDIA Vera Rubin NVL72 Sets New AI Agent Efficienc… - StartupHub.ai",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5\" target=\"_blank\">NVIDIA Vera R",
       "author": "",
-      "published": "Sun, 23 Aug 2026 17:31:44 GMT",
+      "published": "Mon, 24 Aug 2026 16:04:54 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787547035.4259443
+      "fetched_at": 1787632957.7923014
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Feathery raises $30 million for its AI workflow automation and account opening tools - InvestmentNews",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2JmNXVDZklNWkhNeXJNZEhwcXdHajA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2",
+      "author": "",
+      "published": "Mon, 24 Aug 2026 14:24:29 GMT",
+      "score": 0,
+      "category": "Workflow Automation",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1787632958.3420982
     }
   ]
 }

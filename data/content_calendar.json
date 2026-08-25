@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787547182.4080694,
-  "last_updated_iso": "2026-08-24T04:53:02Z",
-  "total_records": 61,
+  "last_updated": 1787633115.7240388,
+  "last_updated_iso": "2026-08-25T04:45:15Z",
+  "total_records": 63,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1305,6 +1305,48 @@
       },
       "created_at": 1787547182.3987086,
       "updated_at": 1787547182.4080324,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "dd083ef8c1a91da3",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**NVIDIA Vera Rubin NVL72 Sets New AI Agent Efficienc… - StartupHub.ai**\n\n<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5\" target=\"_blank\">NVIDIA Vera R\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "NVIDIA Vera Rubin NVL72 Sets New AI Agent Efficienc… - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 751,
+        "word_count": 35,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787633115.7126555,
+      "updated_at": 1787633115.7194202,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "69ff7d5a519020be",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Feathery secures $30 million for AI workflow automation and account opening tools**\n\nFeathery, a fintech startup, just closed a $30 million funding round. The money will be used to expand its AI‑driven platform that automates repetitive tasks and streamlines the account opening process for banks and other financial firms.\n\n**What the product does**\n- Uses AI to handle data entry, identity verification, and compliance checks. \n- Connects via APIs to existing core banking systems, so integration is relatively quick. \n- Automates the end‑to‑end onboarding flow, from application to account activation.\n\n**Why it matters**\n- Traditional onboarding can take several days and relies heavily on manual review. \n- Errors and delays increase operational costs and can frustrate customers. \n- AI automation promises faster cycle times, fewer mistakes, and lower staff workload.\n\n**Key takeaways**\n- **$30 million** raised to scale engineering, sales, and compliance support. \n- **AI workflow automation** reduces manual effort by up to 70 % in early tests (company claim). \n- **Account opening** reportedly completed in under an hour, compared with the typical multi‑day process. \n- Designed for regulated environments, so it already aligns with KYC and AML requirements.\n\n**What works well**\n- The plug‑and‑play API approach lets banks add the tool without overhauling their tech stack. \n- Early adopters report faster cycle times and a smoother customer experience. \n- The focus on compliance means less extra effort to meet regulatory standards.\n\n**Discussion**\nHow realistic is a one‑hour account opening for most banks? What challenges remain in integration, data security, and handling edge cases? \n\nSource: https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2JmNXVDZklNWkhNeXJNZEhwcXdHajA?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Feathery raises $30 million for its AI workflow automation and account opening tools - InvestmentNews",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2JmNXVDZklNWkhNeXJNZEhwcXdHajA?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 2037,
+        "word_count": 256,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787633115.7126606,
+      "updated_at": 1787633115.7240062,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
