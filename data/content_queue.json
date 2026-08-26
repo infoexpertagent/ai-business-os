@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787633078.9464717,
-  "generated_at_iso": "2026-08-25T04:44:38Z",
+  "generated_at": 1787719565.1362822,
+  "generated_at_iso": "2026-08-26T04:46:05Z",
   "total_fetched": 76,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "NVIDIA Vera Rubin NVL72 Sets New AI Agent Efficienc… - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FKMy0tX0RabVJVdTdxcmZ4RzhjTFhUWmdkc082TDJQNXZCaERuN1lyVnZibEh1algweEo1dUIxQmcyTXh6QnAzSXp1aW45aFhmcS02NlEyYXZWSDg0T19WVFh6WVRleWFHeTRhSDJqdTUwQTV4WXZNbHBUamxDTWxpai1zX09jUmZFRnVQTERrUmZIQjNXblpjaWhlZw?oc=5\" target=\"_blank\">NVIDIA Vera R",
-      "author": "",
-      "published": "Mon, 24 Aug 2026 16:04:54 GMT",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+      "url": "https://github.com/swimmingbrain/texbrain",
+      "summary": "<p>I'm a master's engineering student and a big fan of LaTeX, which I used for my thesis and research articles. I have used Overleaf and that was fine until I wanted to git sync, which unfortunately sits behind a paywall. Since I didn't want to pay subscriptions for things that should simply just wo",
+      "author": "swimmingbrain",
+      "published": "Tue, 25 Aug 2026 22:08:50 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787632957.7923014
+      "fetched_at": 1787719442.2029388
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Feathery raises $30 million for its AI workflow automation and account opening tools - InvestmentNews",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2JmNXVDZklNWkhNeXJNZEhwcXdHajA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNMmpxT0E0Y0c3U0dEOF93U3VlOF9ZeEUxM2hJQ1dlNVgtdnAzNThFNlAzX182WWdBZU5uTEdJT3R6WFcwLTJCYkE5SDBZWnJKR0JMSzhrSjE2UWNfM19yTGZWSjB2SG1wZm5pMlhuSmM1VWIwb0hGS1ozdDU3NHI4VkxLWjI4ZFhjajVZSER1TGdBV3VFbk5nTjc3eGE0RTg0bjR1dGRXT21tVXFGZ01fVW9wZC1ZWHQzR2",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agent Startup Liner Raises USD 38M in Series C Funding - Wowtale",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5\" target=\"_blank\">AI Agent Startup Liner Raises USD 38M in Series C Funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wowtale</font>",
       "author": "",
-      "published": "Mon, 24 Aug 2026 14:24:29 GMT",
+      "published": "Tue, 25 Aug 2026 13:03:44 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787632958.3420982
+      "fetched_at": 1787719443.6637995
     }
   ]
 }

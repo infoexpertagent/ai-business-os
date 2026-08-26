@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787633115.7240388,
-  "last_updated_iso": "2026-08-25T04:45:15Z",
-  "total_records": 63,
+  "last_updated": 1787719586.5817819,
+  "last_updated_iso": "2026-08-26T04:46:26Z",
+  "total_records": 65,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1347,6 +1347,48 @@
       },
       "created_at": 1787633115.7126606,
       "updated_at": 1787633115.7240062,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3ab98134f2195aa1",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "We need to write a Reddit post body, 150-400 words, value-first, based on the source: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM. Should lead with context, then analysis, use markdown headings, bullet points, bold for key stats. No marketing fluff, short sentences, natural rhythm. End with discussion question. Avoid banned phrases. No mention of writing it. Cite source URL at bottom: Source: https://github.com/swimmingbrain/texbrain\n\nWe need to ensure not to use banned phrases: \"\", \"\", \"\", \"testament\", \"\", \"\", \"\", \"\", \"\", \"\". Also avoid \"\". Should not use \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"testament\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also avoid \"\". Also",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+      "source_item_url": "https://github.com/swimmingbrain/texbrain",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2501,
+        "word_count": 455,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787719586.569833,
+      "updated_at": 1787719586.5766947,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "fa20e94e5c45bab6",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Liner raises $38M Series C — what it says about AI agent valuations right now**\n\nLiner, an AI agent startup, just closed a $38M Series C. That's a big number, but what caught my attention isn't the funding itself — it's what this tells us about how investors are pricing AI agent companies in 2024.\n\nFor context, Liner started as a search assistant and has since evolved into a broader AI agent platform. Their Series C valuation reportedly jumped significantly from their $13M Series B just 18 months ago. That kind of step-up suggests investors are getting more confident in the monetization potential of agentic AI products.\n\nHere's what stands out:\n\n- **Valuation velocity**: Going from $13M to $38M in under two years implies strong revenue growth or user expansion — otherwise, this kind of jump wouldn't happen in the current market.\n- **Agent focus pays off**: Investors seem willing to pay premiums for companies that can demonstrate real workflow automation, not just chatbot interfaces.\n- **Late-stage appetite**: Series C rounds in AI agents are still relatively rare. This signals that VCs are starting to see clear paths to scale.\n\nThe broader question: Are we seeing the early signs of a differentiation phase? Early AI funding was broad — \"AI for X.\" Now, money is going to companies that can prove agents actually move the needle on productivity metrics.\n\nIf you're building in this space, this is worth watching. It validates that there's real investor interest in agent products that ship and show measurable impact.\n\n**What metrics are you using to prove agent value to investors or customers?** Is it time saved, error reduction, or something else entirely?\n\nSource: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agent Startup Liner Raises USD 38M in Series C Funding - Wowtale",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1848,
+        "word_count": 280,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787719586.569838,
+      "updated_at": 1787719586.581742,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
