@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787719565.1362822,
-  "generated_at_iso": "2026-08-26T04:46:05Z",
-  "total_fetched": 76,
+  "generated_at": 1787843197.5948126,
+  "generated_at_iso": "2026-08-27T15:06:37Z",
+  "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
-      "url": "https://github.com/swimmingbrain/texbrain",
-      "summary": "<p>I'm a master's engineering student and a big fan of LaTeX, which I used for my thesis and research articles. I have used Overleaf and that was fine until I wanted to git sync, which unfortunately sits behind a paywall. Since I didn't want to pay subscriptions for things that should simply just wo",
-      "author": "swimmingbrain",
-      "published": "Tue, 25 Aug 2026 22:08:50 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Beyond Automation: Rethinking Banking Transformation with AI Agents - GovInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE50M3ZCbjNzMEdQaDBhdXZoRjdWVUt3c0FPTHJaM3hfR21tODBKNks4czBBN0JJcy00bXpydmFVUlpSQnBFLUx6UDVveFBtR3JjQ25CMDVtd281bHZHcWYySGoybW9PV0p5UGgzaEpXOGVwY04wUXdjVnZabGFPMzBob1M2QlZncmxYNHRITmdLOGRtN1lUNVpSRmM3ZE5PVmdn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE50M3ZCbjNzMEdQaDBhdXZoRjdWVUt3c0FPTHJaM3hfR21tODBKNks4czBBN0JJcy00bXpydmFVUlpSQnBFLUx6UDVveFBtR3JjQ25CMDVtd281bHZHcWYySGoybW9PV0p5UGgzaEpXOGVwY04wUXdjVnZabGFPMzBob1M2QlZncmxYNHRITmdLOGRtN1lUNVpSRmM3ZE5PVmdn?oc=5\" target=\"_blank\">Beyond ",
+      "author": "",
+      "published": "Wed, 26 Aug 2026 22:38:37 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787719442.2029388
+      "fetched_at": 1787843063.6697638
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agent Startup Liner Raises USD 38M in Series C Funding - Wowtale",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtU0FLOFVoR0tqMEtfazRyOW5mOFdlTlhlX3oyZXN6ZFpyT01Fb0F5cUwyeWh5dWk5c1gyX0ZJeWtfUXhSeHpfc0ZXbnl6ZzJha2cw?oc=5\" target=\"_blank\">AI Agent Startup Liner Raises USD 38M in Series C Funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wowtale</font>",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "CNBC Africa AI Summit 2026: Autonomous AI agents & next-gen automation - CNBC Africa",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnJMeFlQQThNaTdod245blZMeDAwV2N0SjRKQmxITERicExHQUF6NWwydTlfYWE1TFhZWFhaemw3RWR2T0JlQWNCUUFmZFQ0eHZEQzl2MWtPai1ycnM3TEp0b1RSLUFOMUJ1U2haU1BSOEdUNjFvb3R3dE9HQ1kxQ3UzRXdiTmM2QjliWTd6Z0M3Z2JxWG02bjNvaUZXWVlxdW9nTk4wNzVST3BaVmNWSkJFZDQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnJMeFlQQThNaTdod245blZMeDAwV2N0SjRKQmxITERicExHQUF6NWwydTlfYWE1TFhZWFhaemw3RWR2T0JlQWNCUUFmZFQ0eHZEQzl2MWtPai1ycnM3TEp0b1RSLUFOMUJ1U2haU1BSOEdUNjFvb3R3dE9HQ1kxQ3UzRXdiTmM2QjliWTd6Z0M3Z2JxWG02bjNvaUZXWVlxdW9nTk4wNzVST3BaVmNWSkJFZDQ?oc=5\" ",
       "author": "",
-      "published": "Tue, 25 Aug 2026 13:03:44 GMT",
+      "published": "Thu, 27 Aug 2026 10:48:42 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787719443.6637995
+      "fetched_at": 1787843063.6697834
     }
   ]
 }
