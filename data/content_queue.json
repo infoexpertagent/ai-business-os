@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787843197.5948126,
-  "generated_at_iso": "2026-08-27T15:06:37Z",
-  "total_fetched": 80,
+  "generated_at": 1787934574.927111,
+  "generated_at_iso": "2026-08-28T16:29:34Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Beyond Automation: Rethinking Banking Transformation with AI Agents - GovInfoSecurity",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE50M3ZCbjNzMEdQaDBhdXZoRjdWVUt3c0FPTHJaM3hfR21tODBKNks4czBBN0JJcy00bXpydmFVUlpSQnBFLUx6UDVveFBtR3JjQ25CMDVtd281bHZHcWYySGoybW9PV0p5UGgzaEpXOGVwY04wUXdjVnZabGFPMzBob1M2QlZncmxYNHRITmdLOGRtN1lUNVpSRmM3ZE5PVmdn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE50M3ZCbjNzMEdQaDBhdXZoRjdWVUt3c0FPTHJaM3hfR21tODBKNks4czBBN0JJcy00bXpydmFVUlpSQnBFLUx6UDVveFBtR3JjQ25CMDVtd281bHZHcWYySGoybW9PV0p5UGgzaEpXOGVwY04wUXdjVnZabGFPMzBob1M2QlZncmxYNHRITmdLOGRtN1lUNVpSRmM3ZE5PVmdn?oc=5\" target=\"_blank\">Beyond ",
+      "title": "Why AI Agents Fail in Messy CRMs: A Four-Layer Readiness Test for Revenue Teams - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5\" target=\"_blank\">Why AI ",
       "author": "",
-      "published": "Wed, 26 Aug 2026 22:38:37 GMT",
+      "published": "Fri, 28 Aug 2026 06:48:58 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787843063.6697638
+      "fetched_at": 1787934445.139581
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "CNBC Africa AI Summit 2026: Autonomous AI agents & next-gen automation - CNBC Africa",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnJMeFlQQThNaTdod245blZMeDAwV2N0SjRKQmxITERicExHQUF6NWwydTlfYWE1TFhZWFhaemw3RWR2T0JlQWNCUUFmZFQ0eHZEQzl2MWtPai1ycnM3TEp0b1RSLUFOMUJ1U2haU1BSOEdUNjFvb3R3dE9HQ1kxQ3UzRXdiTmM2QjliWTd6Z0M3Z2JxWG02bjNvaUZXWVlxdW9nTk4wNzVST3BaVmNWSkJFZDQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnJMeFlQQThNaTdod245blZMeDAwV2N0SjRKQmxITERicExHQUF6NWwydTlfYWE1TFhZWFhaemw3RWR2T0JlQWNCUUFmZFQ0eHZEQzl2MWtPai1ycnM3TEp0b1RSLUFOMUJ1U2haU1BSOEdUNjFvb3R3dE9HQ1kxQ3UzRXdiTmM2QjliWTd6Z0M3Z2JxWG02bjNvaUZXWVlxdW9nTk4wNzVST3BaVmNWSkJFZDQ?oc=5\" ",
-      "author": "",
-      "published": "Thu, 27 Aug 2026 10:48:42 GMT",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "Anthropic's new hardware standard lets AI agents control the physical world",
+      "url": "https://arstechnica.com/ai/2026/08/anthropics-new-hardware-standard-lets-ai-agents-control-the-physical-world/",
+      "summary": "Standardized driver interface aims to let devices talk to AI and each other.",
+      "author": "Kyle Orland",
+      "published": "Thu, 27 Aug 2026 22:15:43 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787843063.6697834
+      "fetched_at": 1787934443.0488517
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787843222.2802277,
-  "last_updated_iso": "2026-08-27T15:07:02Z",
-  "total_records": 67,
+  "last_updated": 1787934587.5577495,
+  "last_updated_iso": "2026-08-28T16:29:47Z",
+  "total_records": 69,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1431,6 +1431,51 @@
       },
       "created_at": 1787843222.2679913,
       "updated_at": 1787843222.2801943,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "0eea7f402ddec398",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Why AI Agents Fail in Messy CRMs: A Four-Layer Readiness Test for Revenue Teams - HackerNoon",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1787934587.5424333,
+      "updated_at": 1787934587.5513194,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "759cb0f49a034ba9",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Anthropic just opened a physical API.\n\nInstead of AI being stuck in screens, this standard lets agents talk directly to lights, locks, thermostats—any device.\n\nThis is the moment IoT actually becomes useful for AI.\n\n#aiagents #anthropic\n\nthoughts?",
+      "status": "awaiting_approval",
+      "source_item_title": "Anthropic's new hardware standard lets AI agents control the physical world",
+      "source_item_url": "https://arstechnica.com/ai/2026/08/anthropics-new-hardware-standard-lets-ai-agents-control-the-physical-world/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 247,
+        "word_count": 37,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#aiagents",
+          "#anthropic"
+        ]
+      },
+      "created_at": 1787934587.542439,
+      "updated_at": 1787934587.5577145,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
