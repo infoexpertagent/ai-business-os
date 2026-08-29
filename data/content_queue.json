@@ -1,17 +1,17 @@
 {
-  "generated_at": 1787934574.927111,
-  "generated_at_iso": "2026-08-28T16:29:34Z",
-  "total_fetched": 77,
+  "generated_at": 1788001076.7752507,
+  "generated_at_iso": "2026-08-29T10:57:56Z",
+  "total_fetched": 56,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Why AI Agents Fail in Messy CRMs: A Four-Layer Readiness Test for Revenue Teams - HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5\" target=\"_blank\">Why AI ",
+      "title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYjdjTEpxd2hxbm9obERma05yekMtY0UzS0JwUTBpVVViZkwxN1EzYWJWby04clNLUnFZVElTSjAyVzllZUtFcWdPMjFDRjhCNlNFTmxTVkw1M1M?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYjdjTEpxd2hxbm9obERma05yekMtY0UzS0JwUTBpVVViZkwxN1EzYWJWby04clNLUnFZVElTSjAyVzllZUtFcWdPMjFDRjhCNlNFTm",
       "author": "",
-      "published": "Fri, 28 Aug 2026 06:48:58 GMT",
+      "published": "Fri, 28 Aug 2026 19:00:27 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787934445.139581
+      "fetched_at": 1788000981.7062933
     },
     {
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "title": "Anthropic's new hardware standard lets AI agents control the physical world",
-      "url": "https://arstechnica.com/ai/2026/08/anthropics-new-hardware-standard-lets-ai-agents-control-the-physical-world/",
-      "summary": "Standardized driver interface aims to let devices talk to AI and each other.",
-      "author": "Kyle Orland",
-      "published": "Thu, 27 Aug 2026 22:15:43 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5\" target=\"_blank\">Russian Hacke",
+      "author": "",
+      "published": "Sat, 29 Aug 2026 01:14:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1787934443.0488517
+      "fetched_at": 1788000982.4004774
     }
   ]
 }

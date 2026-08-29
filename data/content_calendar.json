@@ -1,7 +1,7 @@
 {
-  "last_updated": 1787934587.5577495,
-  "last_updated_iso": "2026-08-28T16:29:47Z",
-  "total_records": 69,
+  "last_updated": 1788001093.4607673,
+  "last_updated_iso": "2026-08-29T10:58:13Z",
+  "total_records": 71,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1476,6 +1476,48 @@
       },
       "created_at": 1787934587.542439,
       "updated_at": 1787934587.5577145,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3186b0b2d2b5d077",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYjdjTEpxd2hxbm9obERma05yekMtY0UzS0JwUTBpVVViZkwxN1EzYWJWby04clNLUnFZVElTSjAyVzllZUtFcWdPMjFDRjhCNlNFTmxTVkw1M1M?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788001093.4475996,
+      "updated_at": 1788001093.4547307,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "6722ac9e0640212a",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune**\n\n<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5\" target=\"_blank\">Russian Hacke\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 771,
+        "word_count": 36,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788001093.4476047,
+      "updated_at": 1788001093.4607332,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

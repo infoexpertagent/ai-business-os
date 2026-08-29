@@ -1,15 +1,15 @@
 {
-  "generated_at": 1787934587.540121,
-  "generated_at_iso": "2026-08-28T16:29:47Z",
+  "generated_at": 1788001093.4453902,
+  "generated_at_iso": "2026-08-29T10:58:13Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "0eea7f402ddec398",
+      "id": "3186b0b2d2b5d077",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Why AI Agents Fail in Messy CRMs: A Four-Layer Readiness Test for Revenue Teams - HackerNoon",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0RBQThaQVBMVEl2SGtuS01LNjlMd3VodTRMclhkMTM3eDV2aVl0YXJZWENGS1ROQm5QYzFn?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUpCSUV6OVo2TFJfbk1hUGk1ZVBjOUdzSXJpWk84aGZWeEMwUFhkNktmWHY0ZzBWcjZPUjJQY29WSDNlUzFwRVhieWVONjJNa1p1QjVrWXlLdVVYYmw1QTVYX29hZzlZRktSVVhTY0",
+      "source_item_title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYjdjTEpxd2hxbm9obERma05yekMtY0UzS0JwUTBpVVViZkwxN1EzYWJWby04clNLUnFZVElTSjAyVzllZUtFcWdPMjFDRjhCNlNFTmxTVkw1M1M?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYj",
       "source_item_category": "AI & AI Agents",
       "post_body": "User Safety: safe",
       "metadata": {
@@ -18,27 +18,24 @@
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1787934580.6170516
+      "generated_at": 1788001083.8440268
     },
     {
-      "id": "759cb0f49a034ba9",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Anthropic's new hardware standard lets AI agents control the physical world",
-      "source_item_url": "https://arstechnica.com/ai/2026/08/anthropics-new-hardware-standard-lets-ai-agents-control-the-physical-world/",
-      "source_item_summary": "Standardized driver interface aims to let devices talk to AI and each other.",
+      "id": "6722ac9e0640212a",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Anthropic just opened a physical API.\n\nInstead of AI being stuck in screens, this standard lets agents talk directly to lights, locks, thermostats—any device.\n\nThis is the moment IoT actually becomes useful for AI.\n\n#aiagents #anthropic\n\nthoughts?",
+      "post_body": "**Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune**\n\n<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5\" target=\"_blank\">Russian Hacke\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
       "metadata": {
-        "char_count": 247,
-        "word_count": 37,
+        "char_count": 771,
+        "word_count": 36,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#aiagents",
-          "#anthropic"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1787934587.5396066
+      "generated_at": 1788001093.4450197
     }
   ]
 }
