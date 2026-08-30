@@ -13463,7 +13463,229 @@
       "title": "Oracle Stock Price Forecast: Wins Citi Bullish Call After 50% Pullback, Can the Stock Recover? - TradingKey",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1788000985.8954442
+    },
+    "c897b95815464804c79ae4caf61c3c9a13caa20566207eee374992e6a199e4af": {
+      "url": "https://www.theverge.com/entertainment/986461/hike-appalachian-trail-pixel-art-a-trail-tale",
+      "title": "Vicariously hike the Appalachian in the gorgeous A Trail Tale",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.1150086
+    },
+    "bad2401076211f28c1d4e96d2307be1355c9a3a9a8d565a14f3346ad00671c51": {
+      "url": "https://www.theverge.com/policy/986456/milo-yiannopoulos-deported-ice",
+      "title": "Alt-right troll Milo Yiannopoulos has been deported",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.141954
+    },
+    "22e1a1e3acf39bc1ce4b13e74355de0d2b65c7d1998edeb0ccf8cc3e12283f21": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/986438/sony-music-warner-chappell-anthropic-lawsuit-copyright",
+      "title": "Sony Music and Warner Chappell are suing Anthropic",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.1687484
+    },
+    "5b48eb89f7316504c06af33cc231b4498f26d4e2f8a1d727367efe7786868df0": {
+      "url": "https://www.theverge.com/gadgets/986427/distraction-free-writing-gadget-byok-scripts-extensions",
+      "title": "Distraction-free writing gadget BYOK is adding custom extensions",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.1958685
+    },
+    "b065a98406f198036b40789fe49c1e182039ab7f33080ed068e27bde2726fe8d": {
+      "url": "https://www.theverge.com/entertainment/983448/welcome-to-night-vale-cocreator-joseph-fink-learned-storytelling-from-grim-fandango",
+      "title": "Welcome to Night Vale cocreator Joseph Fink learned storytelling from Grim Fandango",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.222889
+    },
+    "39f8dbf1f50af10e77b791801aa6bdbe801a80df639488a82e2505127a5b5062": {
+      "url": "https://www.theverge.com/tech/986033/samsung-galaxy-z-flip-8-review",
+      "title": "The Galaxy Z Flip 8 is at its best when there’s friction",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.2503834
+    },
+    "e05ae25d6caac86e5df1a10c7e258eac32571c1617c5a50e4fa7431655a7a74e": {
+      "url": "https://www.theverge.com/entertainment/985866/h4rris-nihil-young-edm-suno-ai",
+      "title": "Musicians-turned-detectives are hunting for AI grifters",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788083432.2763612
+    },
+    "120e2ca310f27eea8f6654f74526e58abf385806e49e8a1a531ddd970a7da9e4": {
+      "url": "https://www.wired.com/story/scientists-create-littlest-big-bang-to-study-universe-origins/",
+      "title": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788083432.456502
+    },
+    "c65902b69bbb8de23f05954cf98394a097887962ead9b359eff236fe63fa1c07": {
+      "url": "https://www.wired.com/review/soundcore-liberty-5-pro/",
+      "title": "Soundcore Liberty 5 Pro Review: Master of Phone Calls",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788083432.4833338
+    },
+    "27aea845b96e4800adc9a9a527efbf6e966820d25efa5dc9529b89a2c7b886e8": {
+      "url": "https://arstechnica.com/tech-policy/2026/08/i-asked-100-companies-for-my-data-some-deleted-it-instead/",
+      "title": "I asked 100 companies for my data. Some deleted it instead.",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1788083432.6939363
+    },
+    "0f51bc18c57228108ec464f6debe4f8bb1abd5ca69aea0c515f67f88187e2bc9": {
+      "url": "https://www.theregister.com/security/2026/08/30/turns-out-brits-would-quite-like-their-private-messages-to-stay-private/5292994",
+      "title": "Brits would quite like their private messages to stay private",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083432.9470096
+    },
+    "847758b35aba2705f66af2526af2f7531cae17d60ef57a54eb35ef357dc35532": {
+      "url": "https://www.qubes-os.org/news/2026/08/29/qsb-118/",
+      "title": "Arbitrary code execution in QubesOS via copy-to-VM error reporting backchannel",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083432.9742002
+    },
+    "063532d46f9c4b06809da38048f75243ccf34fe5c551613a674ab59dd3d4a7fa": {
+      "url": "https://arxiv.org/abs/1804.07389",
+      "title": "Longest Straight Line Paths on Water or Land on the Earth (2018)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.0014174
+    },
+    "a78edf2348e3ee0e3b573c7861cfca3271ae624846d427a0eae3b60e90d3dd55": {
+      "url": "https://www.ft.com/content/53b5abd8-2919-4dc6-8dd6-81fc054e8b6f",
+      "title": "Iceland rejects reopening talks on EU entry",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.02824
+    },
+    "fbe476bb1c03faeab825c1f573751e3f46b40f221cb942e00796267ea80caa08": {
+      "url": "https://chipsandcheese.com/p/hot-chips-2026-xcena-and-samsungs",
+      "title": "Xcena and Samsung's Near Memory Compute CXL Device",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.0556903
+    },
+    "62c8c60b02eccad2fa3fad3be4882372d98d0af73f80e1bd58560d977971417e": {
+      "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
+      "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.0833173
+    },
+    "ab7408364c9c62941b625ff06a44d712dd4e7528c61d80710c2f8587b29507b1": {
+      "url": "https://www.morganlewis.com/pubs/2026/08/algorithmic-rent-pricing-litigation-expands-under-new-state-and-local-laws",
+      "title": "Algorithmic rent-pricing litigation expands under new state and local laws",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.1100187
+    },
+    "992772d450ef03a7fd0d35cf4b290ede7cb1e6656107b62d582ab9cf9b8132df": {
+      "url": "https://freecore.org/",
+      "title": "FreeCORE TrueNAS Core – Continued",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.137082
+    },
+    "42dcb97c08acd54b13c3e46e2ae9e1a7c9b885efcdb9572aa386caf1f97c6b05": {
+      "url": "https://www.smithsonianmag.com/history/among-all-great-things-benjamin-franklin-invented-discovered-alter-egos-gave-him-most-freedom-180988824/",
+      "title": "Benjamin Franklin's Alter Egos Gave Him the Most Freedom",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.1634102
+    },
+    "8b95c5dcb1ba0a3c8f3d5303c8a8450be70d389905669f68e45b4b69d209fda3": {
+      "url": "https://github.com/mk6i/open-oscar-server",
+      "title": "Open Oscar Server: open-source server compatible with AIM and ICQ clients",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.1900673
+    },
+    "017d8e15c5bede2d9aaf82defe4effac48f264170c8f91f606ae1406c8351ab4": {
+      "url": "https://danluu.com/bug-blind/",
+      "title": "Bug Blindness",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.2165895
+    },
+    "58d22ead361c56ff93f8e441942e052b8429ed34dc2025ebc44aa1a1a427b5f7": {
+      "url": "https://www.dwarkesh.com/p/openai-huggingface",
+      "title": "The Rise and Fall of Agent Civilizations",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.2438557
+    },
+    "4ce99337889c34d3b2dc0e74c5e19c820deb5b54d967d5cad84d91fe0be7b8c2": {
+      "url": "https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/",
+      "title": "Lawmakers added $1 to car insurance policies. That money paid for Flock cameras",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.2705386
+    },
+    "49558c7e55d1374c7697d8892f5c9a2d7c4b81a9a507f33c95da92efc0ad98bd": {
+      "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
+      "title": "Hy4 preview",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.297348
+    },
+    "ff35afb9954728747bdba384565a24256cbbf9a07d16af9b5ce2761ce1d8a530": {
+      "url": "https://dl.acm.org/doi/10.1145/3830438.3830958",
+      "title": "Functional State Machines in Rust: Typestate and Newtype Patterns",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788083433.3243153
+    },
+    "db80e5029db7bde918f6d7088e163e0371cc6509ec55c65380a003dd9c56e5de": {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTmhfYUpnSXBlT1VDZzNBcE9adTEwbENZQ2dmQ3hrTWdTZmdqdl8wUGRhY0c3em04elNJbk1mSXJPQk9QVmxibXc?oc=5",
+      "title": "AI Agents at Global Scale Meet Tribal Dungeons - StartupHub.ai",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083434.4354692
+    },
+    "791b69bb66d2653b5b89f7236da3fea5cf7bc959b3a92e64db5c47ed5e2be9ed": {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzVvSjN6ekFrTXIwZVJCYXVYcFpEcWNYaDZCb0pzR1lSYmFrd0tuc3o4QmdLbko4RFhaN1IzWW40TEd6VDBtRUlZeTNITXNsbVQ2MXdRQ3RYdUVRMzVDY3paTmNxdXZPTGtPRk16b1IyWHFqX2Zzc1kzVEhOUlhIdkNGUFgzckdRa1hILTZEX2ZfYW95czlrUElPaGxjZw?oc=5",
+      "title": "ERP.io Launches AI-Native ERP & CRM Platform Built for Modern Businesses - Macau Business",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083434.889228
+    },
+    "8de4b417c51f955fe261dd1b3634af417b70311052bd6630ba83cfcb666ea0bb": {
+      "url": "https://www.entrepreneur.com/building-a-business/how-a-brain-tumor-and-piling-medical-bills-forced-my-career-change-and-now-im-a-verified-7-figure-day-trader",
+      "title": "How a Brain Tumor and Piling Medical Bills Forced My Career Change — and Now I’m a Verified 7-Figure Day Trader",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1788083435.5341363
+    },
+    "1acad0b2c0cbbb0ef47fcb3f79232aa7e15b34a581c2111a55e4d2263b2efb03": {
+      "url": "https://www.entrepreneur.com/building-a-business/business-ideas/why-the-future-of-electric-vehicles-is-being-built-on-the-racetrack",
+      "title": "Why The Future of Electric Vehicles Is Being Built on the Racetrack",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1788083435.5616732
+    },
+    "c853823c435523db0294a4de0be8d096747d98b8061581930c978e5ca12e92b8": {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUFqMWdvSndXUHppOHo5YzgyWGhNWDJQbHFRWVRsUlpBUWVWbHlWRGtBdG9OanM4X19Nc0lOMndMbFNBcGNHamlST2tiTks4Vk0xV1d4NXdZVUR1XzR0MU1SejV0S3Z5c2pnbGQtVUxwcGhvRkRIa2Y5aTk1SWNuZWJ2TS10ZmZ0VVpjR2FTbVhwUW1Xb1RN?oc=5",
+      "title": "Cox Media Group faces 20 years of FTC oversight over fake AI listening ads - PPC Land",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083436.4316287
+    },
+    "09110cb966dc9067956940a29c336c888e2f93dbfabb5ac1c302de5e20c5822a": {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTBRMWdsa0FhT0FMU0wyeFp4Q05XVzhPcGdxM0ZaUkJ5VFdKc1ZnbWpDaEl3N2NiQ3l5SjNOMlZTcnQzZTF2UGRndGpFVWJMUGx0a1IyQnkxYTVDLUdvZF9TY3ZnZTdNY2Z5bmJNYldkUE9GQW9JSGRyREU2aDVUOHF2dk1wdjNBM2hkYlNjcDFvQQ?oc=5",
+      "title": "(ZPW.U) Strategic Market Analysis (ZPW.U:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.7068396
+    },
+    "1cbb3e43dac25b2d3a728a44fefce4577673143639331f44deec565f5895a873": {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYzk3NnU2eE5Vam1ubFpTeVBmekl2QXJMUVNud0RGN0ZZY0FnMTl3QVVuNWVtWGk1V0laYjEtWFRsMmdmN093SldqTm9uZzg4eXlVdDR1cHctdm1qaFUxTkZqNmVPU3F3b2V0ZGZkZUF6bWR1ZWRFNkpaVFJMOExQMW5TZlJnOXlJQ3RrNXJxRzNLSmEyaENvRjU4dzBnOUhRdGl4VHNvNkp5Z3I3ZEQ4?oc=5",
+      "title": "Stock Market Week Ahead: Chips, Cybersecurity And Jobs - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.7337744
+    },
+    "780541b514aba0f5a4ec9f590ef28de6957b38f55e7099ef5b8c7fd662a47d64": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHkzOXBPZ1BXRDF4OUpsdTFkUEtlNGZocjBuM1UxMThXMHdVelYtRFprcC1HcFRGMUpYUlJueHlwVFdjeE9YclBMUjYxN1M4TGFYTVFwNHNtRV9pSWNtSVRBX0JKcHJjaGxGVVVxZ05zRkF5R2VBTjVMM243Wnp3NEY0azJ5dHZqYjN3?oc=5",
+      "title": "Next week on the stock market - Hargreaves Lansdown",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.7620435
+    },
+    "f33195d649bfcab2721c3a8e29af1f419a5d411876b9e35bf56bd5ed690a3c2f": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWxMS3FidHE0eG9jTVRkTGVIMWNLR1RYZzFCckFzM2l0UkdlNUxOWEJiczNseGN3bXFQTUhiQ3E3dzJKbEo0SlVhRFJ3T3JXR1JjOGFrNEVXakpyQkVzX3hVODZDYkhzUm1GdnBtSnNRNnRqZms2MlpJdVJYeEJ6RVR0TXotejR5cnVV?oc=5",
+      "title": "(CPD) Stock Market Analysis (CPD:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.7884483
+    },
+    "3ffea2f1f3d29433cb3303b616585e413efb3426ec9414f169df80206ce3eb29": {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2FkMG42Rmh3aXFzM0xLX2hESGVCcnR6NW1MWjhiaFZjNGtST2pXOGY4dzVnUzFnQy13dHY5OGh0QzlnRjlxcmZrbEhEcGFtc00xWjY3S2g2NGZzTllfMzNMaGdWTmNfUEgyTEVRekF6aWZNLTRUOGNzcTRQVjdBb2M1c0Fia21VUTM1QWw2UXRodw?oc=5",
+      "title": "These 7 Stocks Are Analyst Favorites For Magnificent Earnings Growth; Amazon Holds Key Level - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.8149176
+    },
+    "904a791c0c0511e7bff59d1c4c25e58d3ada5fb03e24742d48510688f8562cc2": {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQldzc2JORE9NUVRMVWdiWU5vZEw4TmZDMkNNVlFYbHRWVjBmdVV2cmZqNEZWRkhVNXUydlIzekpEQzZVcGl6dTFmd2pZcW9zRHR5VzhiYzBmQk5DNm5MWXdiZkNBa2tGRDZxc2RKeWszbzc4aXRyMlpqTXhfb1R5WVh1TDVzUG1YQnIzWWhzajJfZ1E?oc=5",
+      "title": "(VAB) Market Performance Analysis (VAB:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.841406
+    },
+    "e2caf1d1ae944dc0c5a0105836b8380995a84205b9a55643edc1d4e290461f6f": {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY29DbFZjQ2U2cDZYWnctbXQ2al9aWGs2ZHRQSmhGdzU5NmdhVjhodzVOMEVhRUJwaG5JcFd2U1hRUllBa2NPLUxCSjYtcXRqVEwtUkQzSmNnSmo1aklZZGlaM3RDSGF4ZEZjM0dqRmV0UkNRX3RBUzN5MmpxeWxqT0RzSWxzLW5JOTFvTWkzNjFtLXNx?oc=5",
+      "title": "(MEQT) Market Performance Analysis (MEQT:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788083437.8674147
     }
   },
-  "last_updated": 1788000985.8954904
+  "last_updated": 1788083437.867482
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788001093.4607673,
-  "last_updated_iso": "2026-08-29T10:58:13Z",
-  "total_records": 71,
+  "last_updated": 1788083514.677368,
+  "last_updated_iso": "2026-08-30T09:51:54Z",
+  "total_records": 73,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1518,6 +1518,48 @@
       },
       "created_at": 1788001093.4476047,
       "updated_at": 1788001093.4607332,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "559cd61d861cc2f2",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Large‑scale AI agents explore a tribal dungeon environment**\n\n## Context \nA recent piece from **StartupHub.ai** describes an experiment where dozens of AI agents were dropped into a “tribal dungeon” – a simulated, multi‑layered environment that mimics a primitive settlement with interconnected caves, resource nodes, and hidden passages. The goal was to see how the agents would coordinate, compete, and adapt when faced with a shared, complex space.\n\n## Key observations \n- **Emergent cooperation** – Rather than acting purely selfishly, many agents began sharing information about resource locations and defensive positions. \n- **Dynamic hierarchy** – A small subset of agents quickly took on leadership roles, guiding others through safe routes and negotiating access to scarce supplies. \n- **Scalability strain** – As the number of agents grew, communication overhead increased sharply, requiring more efficient messaging protocols to avoid bottlenecks. \n- **Learning curves** – Agents that survived the first cycles showed improved path‑finding and faster decision‑making in subsequent runs, indicating a form of collective memory.\n\n## What it means for product teams \n- **Multi‑agent coordination** is already proving viable at large numbers, but you’ll need robust communication layers to keep performance steady. \n- **Environment design** matters – open, well‑structured spaces encourage collaboration, while chaotic layouts push agents toward isolated strategies. \n- **Observability** is critical; tracking emergent behaviors early can help you steer the system toward desired outcomes.\n\n## Practical take",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents at Global Scale Meet Tribal Dungeons - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTmhfYUpnSXBlT1VDZzNBcE9adTEwbENZQ2dmQ3hrTWdTZmdqdl8wUGRhY0c3em04elNJbk1mSXJPQk9QVmxibXc?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1617,
+        "word_count": 227,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788083514.6638663,
+      "updated_at": 1788083514.6719272,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "1d02091adfb0c5e6",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
+      "status": "awaiting_approval",
+      "source_item_title": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
+      "source_item_url": "https://www.wired.com/story/scientists-create-littlest-big-bang-to-study-universe-origins/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 71,
+        "word_count": 11,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788083514.6638718,
+      "updated_at": 1788083514.6773136,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

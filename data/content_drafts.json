@@ -1,41 +1,41 @@
 {
-  "generated_at": 1788001093.4453902,
-  "generated_at_iso": "2026-08-29T10:58:13Z",
+  "generated_at": 1788083514.6615627,
+  "generated_at_iso": "2026-08-30T09:51:54Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "3186b0b2d2b5d077",
+      "id": "559cd61d861cc2f2",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "When AI Agents Cross Borders: Rogue Automation Is the New Test of Digital Sovereignty - Modern Diplomacy",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYjdjTEpxd2hxbm9obERma05yekMtY0UzS0JwUTBpVVViZkwxN1EzYWJWby04clNLUnFZVElTSjAyVzllZUtFcWdPMjFDRjhCNlNFTmxTVkw1M1M?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXU4cHljOEpyUXVybHFndkluNXhPXzlTcmllS0NVWFVFQkpKaUZLaVZyM3ZlZ0pvMnFveWFFUEtkWFFMd3JYZ1ROclp4ZjVQTDBSZ3JCcl9ycUJQWTJUaWpmZmdOYTFpeTY2ZklGYj",
+      "source_item_title": "AI Agents at Global Scale Meet Tribal Dungeons - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTmhfYUpnSXBlT1VDZzNBcE9adTEwbENZQ2dmQ3hrTWdTZmdqdl8wUGRhY0c3em04elNJbk1mSXJPQk9QVmxibXc?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTm",
       "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "post_body": "**Large‑scale AI agents explore a tribal dungeon environment**\n\n## Context \nA recent piece from **StartupHub.ai** describes an experiment where dozens of AI agents were dropped into a “tribal dungeon” – a simulated, multi‑layered environment that mimics a primitive settlement with interconnected caves, resource nodes, and hidden passages. The goal was to see how the agents would coordinate, compete, and adapt when faced with a shared, complex space.\n\n## Key observations \n- **Emergent cooperation** – Rather than acting purely selfishly, many agents began sharing information about resource locations and defensive positions. \n- **Dynamic hierarchy** – A small subset of agents quickly took on leadership roles, guiding others through safe routes and negotiating access to scarce supplies. \n- **Scalability strain** – As the number of agents grew, communication overhead increased sharply, requiring more efficient messaging protocols to avoid bottlenecks. \n- **Learning curves** – Agents that survived the first cycles showed improved path‑finding and faster decision‑making in subsequent runs, indicating a form of collective memory.\n\n## What it means for product teams \n- **Multi‑agent coordination** is already proving viable at large numbers, but you’ll need robust communication layers to keep performance steady. \n- **Environment design** matters – open, well‑structured spaces encourage collaboration, while chaotic layouts push agents toward isolated strategies. \n- **Observability** is critical; tracking emergent behaviors early can help you steer the system toward desired outcomes.\n\n## Practical take",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 1617,
+        "word_count": 227,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788001083.8440268
+      "generated_at": 1788083508.7875645
     },
     {
-      "id": "6722ac9e0640212a",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1",
+      "id": "1d02091adfb0c5e6",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
+      "source_item_url": "https://www.wired.com/story/scientists-create-littlest-big-bang-to-study-universe-origins/",
+      "source_item_summary": "The discovery redefines how large atoms need to be to produce the extreme state of matter found in the early universe.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Russian Hackers Tricked Cursor's AI Agent Into Breaching Six Companies - Startup Fortune**\n\n<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5\" target=\"_blank\">Russian Hacke\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMingFBVV95cUxOMzlIQ24wYk5aUzFqaU1kTFVTb2NtOVpOSW9ZcGpBbEZKbEdvVV8zMlRjeHRLVGk5R0trcU1HTVU0OGF3V0M4bVZhNTdGQnV4Ny1kQnhyampGWmgxc3VNeFZKc2JTdkhkR1J5d0lrb1oyUHJHZC0wUy1uV0ZwQm1QM24tT29lYzlGbkRDNnJwUjlSM3dxYzg0d2hVSWo0QQ?oc=5",
+      "post_body": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
       "metadata": {
-        "char_count": 771,
-        "word_count": 36,
+        "char_count": 71,
+        "word_count": 11,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788001093.4450197
+      "generated_at": 1788083514.6612277
     }
   ]
 }
