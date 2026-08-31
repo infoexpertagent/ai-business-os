@@ -1,17 +1,17 @@
 {
-  "generated_at": 1788083498.260039,
-  "generated_at_iso": "2026-08-30T09:51:38Z",
-  "total_fetched": 37,
+  "generated_at": 1788173005.9710574,
+  "generated_at_iso": "2026-08-31T10:43:25Z",
+  "total_fetched": 42,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents at Global Scale Meet Tribal Dungeons - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTmhfYUpnSXBlT1VDZzNBcE9adTEwbENZQ2dmQ3hrTWdTZmdqdl8wUGRhY0c3em04elNJbk1mSXJPQk9QVmxibXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnQyV2NpUU8yVHNvb2RRanJnX2lkalFkd1dyZV9nc08zSUpBck9kZnNlWC1fdzNnWUxjTEdlNE5hY0wycEpZWjBELS1ZRkozLTU0aXVmZUt5aXQ0bUhlVUpvLVpDbVJaVzc3XzlkTmhfYUpnSXBlT1VDZzNBcE9adTEwbENZQ2dmQ3hrTWdTZmdqdl8wUGRhY0c3em04elNJbk1mSXJPQk9QVmxibXc?oc=5\" target=\"",
+      "title": "AI Agents Are Where Microservices Were in 2015 - StartupHub.ai",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5\" target=\"",
       "author": "",
-      "published": "Sat, 29 Aug 2026 18:04:37 GMT",
+      "published": "Sun, 30 Aug 2026 12:44:22 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788083434.4272919
+      "fetched_at": 1788172931.195734
     },
     {
-      "source": "rss:https://www.wired.com/feed/rss",
-      "source_url": "https://www.wired.com/feed/rss",
-      "title": "Scientists Create the Littlest Big Bang to Study the Universe's Origins",
-      "url": "https://www.wired.com/story/scientists-create-littlest-big-bang-to-study-universe-origins/",
-      "summary": "The discovery redefines how large atoms need to be to produce the extreme state of matter found in the early universe.",
-      "author": "Jorge Garay",
-      "published": "Sun, 30 Aug 2026 09:00:00 +0000",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Meta Security Researcher's AI Agent Accidentally Deleted Her Emails",
+      "url": "https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails",
+      "summary": "<p>Article URL: <a href=\"https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails\">https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=4950665",
+      "author": "Bluestein",
+      "published": "Mon, 31 Aug 2026 07:23:47 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788083432.4491587
+      "fetched_at": 1788172929.3554492
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788083514.677368,
-  "last_updated_iso": "2026-08-30T09:51:54Z",
-  "total_records": 73,
+  "last_updated": 1788173030.9726317,
+  "last_updated_iso": "2026-08-31T10:43:50Z",
+  "total_records": 75,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1560,6 +1560,65 @@
       },
       "created_at": 1788083514.6638718,
       "updated_at": 1788083514.6773136,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "50256d024a1c4066",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Are Where Microservices Were in 2015 - StartupHub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788173030.9590833,
+      "updated_at": 1788173030.9672215,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "18efff6d560a3d00",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "We need to produce a single tweet under 280 characters, following guidelines. Must hook first 5 words. Short sentences, natural rhythm, no fluff. Include 1-2 relevant hashtags lowercase, max 2. End with soft CTA like \"thoughts?\" or \"details below 👇\" (but only max 1-2 emojis total). Avoid emoji clusters, only max 1-2 emojis total. Must not use banned phrases. No AI clichés. Must not use emojis clusters. Provide only the tweet body.\n\nWe need to incorporate the story: Meta security researcher's AI agent accidentally deleted her emails. Hook first 5 words: maybe \"My AI agent just deleted\". That's 5 words? Let's count: My(1) AI(2) agent(3) just(4) deleted(5). Good. Then continue.\n\nWe need to avoid clickbait phrasing like \"you won't believe\". Avoid banned phrases.\n\nAdd 1-2 hashtags: #AI #agents maybe.\n\nEnd with soft CTA: \"thoughts?\" or \"details below 👇\". Use maybe one emoji at end: 👇 is one emoji. Ensure total emojis <=2. Use maybe just one.\n\nMake sure tweet length <280 characters.\n\nLet's craft:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #AI #agents thoughts?\"\n\nCheck length. Count characters:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #AI #agents thoughts?\"\n\nLet's count manually:\n\n\"My AI agent just deleted my work emails.\" = length? Count characters including spaces.\n\nWe'll just approximate; likely under 200.\n\nCheck for banned phrases: none.\n\nCheck for AI clichés: none.\n\nCheck for emojis: none used. We could add one emoji at end if desired but not needed. The CTA is \"thoughts?\" no emoji. That's fine.\n\nWe have hashtags #AI #agents (lowercase? Actually hashtags are case-insensitive but they said lowercase. Should we make them lowercase: #ai #agents. Yes they want lowercase. So #ai #agents.\n\nThus final tweet: \n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #ai #agents thoughts?\"\n\nCheck characters: Let's count precisely.\n\nString:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #ai #agents thoughts?\"\n\nCount:\n\nI'll count using rough.\n\nSegment1: \"My AI agent just deleted my work emails.\"\nCharacters: M(1) y2 space3 A4 I5 space6 a7 g8 e9 n10 t11 space12 j13 u14 s15 t16 space17 d18 e19 l20 e21 t22 e23 d24 space25 m26 y27 space28 w29 o30 r31 k32 space33 e34 m35 a36 i37 l38 s39 .40\n\nSo 40 characters.\n\nSpace after? Actually there is a space after period before next sentence. So add 1 =41.\n\nSegment2: \" A reminder that even security experts need guardrails on autonomous tools.\"\nLet's count including leading space we already counted? We added the space. Now count the sentence characters.\n\n\"A reminder that even security experts need guardrails on autonomous tools.\"\nCount: A1 space2 r3 e4 m5 i6 n7 d8 e9 r10 space11 t12 h13 a14 t15 space16 e17 v18 e19 n20 space21 s22 e23 c24 u25 r26 i27 t28 y29 space30 e31 x32 p33 e34 r35 t36 s37 space38 n39 e40 e41 d42 space43 g44 u45 a46 r47 d48 r49 a50 i51 l52 s53 space54 o55 n56 space57 a58 u59 t60 o61 n62 o6",
+      "status": "awaiting_approval",
+      "source_item_title": "Meta Security Researcher's AI Agent Accidentally Deleted Her Emails",
+      "source_item_url": "https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 3424,
+        "word_count": 574,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#AI",
+          "#agents",
+          "#AI",
+          "#agents",
+          "#AI",
+          "#agents",
+          "#AI",
+          "#agents",
+          "#ai",
+          "#agents",
+          "#ai",
+          "#agents",
+          "#ai",
+          "#agents",
+          "#ai",
+          "#agents"
+        ]
+      },
+      "created_at": 1788173030.959091,
+      "updated_at": 1788173030.9725914,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
