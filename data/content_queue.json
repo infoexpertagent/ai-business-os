@@ -1,37 +1,17 @@
 {
-  "generated_at": 1788173005.9710574,
-  "generated_at_iso": "2026-08-31T10:43:25Z",
-  "total_fetched": 42,
+  "generated_at": 1788254376.4309747,
+  "generated_at_iso": "2026-09-01T09:19:36Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Are Where Microservices Were in 2015 - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5\" target=\"",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "LogicGate Bets on AI Agents to Automate GRC Workflows - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5\" target=\"_blank\">LogicGate Bets on A",
       "author": "",
-      "published": "Sun, 30 Aug 2026 12:44:22 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1788172931.195734
-    },
-    {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Meta Security Researcher's AI Agent Accidentally Deleted Her Emails",
-      "url": "https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails",
-      "summary": "<p>Article URL: <a href=\"https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails\">https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=4950665",
-      "author": "Bluestein",
-      "published": "Mon, 31 Aug 2026 07:23:47 +0000",
+      "published": "Mon, 31 Aug 2026 22:05:37 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788172929.3554492
+      "fetched_at": 1788254252.8102975
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight… - Trend Hunter",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5\" target=\"_blank\">Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight…</a>&n",
+      "author": "",
+      "published": "Mon, 31 Aug 2026 23:35:40 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1788254252.81034
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788173030.9726317,
-  "last_updated_iso": "2026-08-31T10:43:50Z",
-  "total_records": 75,
+  "last_updated": 1788254415.47852,
+  "last_updated_iso": "2026-09-01T09:20:15Z",
+  "total_records": 77,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1619,6 +1619,54 @@
       },
       "created_at": 1788173030.959091,
       "updated_at": 1788173030.9725914,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "4ffe67e0a7032276",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Stop buying GRC tools that just talk. LogicGate’s AI agents start doing the work. #grc #aiagents thoughts?",
+      "status": "awaiting_approval",
+      "source_item_title": "LogicGate Bets on AI Agents to Automate GRC Workflows - BankInfoSecurity",
+      "source_item_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 106,
+        "word_count": 17,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#grc",
+          "#aiagents"
+        ]
+      },
+      "created_at": 1788254415.464883,
+      "updated_at": 1788254415.472875,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "2f4dcaa8756b996f",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "AI agents just moved freight. Alvys Foundry now plugs custom AI into load booking, cutting manual steps and speeding up matches. Real time adjustments, fewer errors. #freighttech #aiagents thoughts?",
+      "status": "awaiting_approval",
+      "source_item_title": "Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight… - Trend Hunter",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 198,
+        "word_count": 29,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#freighttech",
+          "#aiagents"
+        ]
+      },
+      "created_at": 1788254415.4648883,
+      "updated_at": 1788254415.4784825,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

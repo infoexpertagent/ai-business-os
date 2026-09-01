@@ -1,58 +1,47 @@
 {
-  "generated_at": 1788173030.9564116,
-  "generated_at_iso": "2026-08-31T10:43:50Z",
+  "generated_at": 1788254415.4625096,
+  "generated_at_iso": "2026-09-01T09:20:15Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "50256d024a1c4066",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "AI Agents Are Where Microservices Were in 2015 - StartupHub.ai",
-      "source_item_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1QkF1V251TGxGSU0yVUg0WmhWalBYRDdfTzVDbUR3ZnhpdHJCbWdoU2dJUlQ3V2dFN3NVRlBwYzY4STN6N3VJbWc?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTZaRVFxUVZvRjhRNjY5TmxlTFFvOVhKM3dUTkxaVXpwQ2dfZkhZVmNwUDVhY0lkV3NWSkdMVnNfRy1ONnlDNkFKa2JrY3k1eUdnSkY2eGJQc19DZ1g2VF9NZ1JTbFQ3cHNmN2U1Qk",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
-      "metadata": {
-        "char_count": 17,
-        "word_count": 3,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1788173012.37312
-    },
-    {
-      "id": "18efff6d560a3d00",
+      "id": "4ffe67e0a7032276",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Meta Security Researcher's AI Agent Accidentally Deleted Her Emails",
-      "source_item_url": "https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails",
-      "source_item_summary": "<p>Article URL: <a href=\"https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidentally-deleted-her-emails\">https://au.pcmag.com/ai/116091/meta-security-researchers-ai-agent-accidental",
+      "source_item_title": "LogicGate Bets on AI Agents to Automate GRC Workflows - BankInfoSecurity",
+      "source_item_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTW",
       "source_item_category": "AI & AI Agents",
-      "post_body": "We need to produce a single tweet under 280 characters, following guidelines. Must hook first 5 words. Short sentences, natural rhythm, no fluff. Include 1-2 relevant hashtags lowercase, max 2. End with soft CTA like \"thoughts?\" or \"details below 👇\" (but only max 1-2 emojis total). Avoid emoji clusters, only max 1-2 emojis total. Must not use banned phrases. No AI clichés. Must not use emojis clusters. Provide only the tweet body.\n\nWe need to incorporate the story: Meta security researcher's AI agent accidentally deleted her emails. Hook first 5 words: maybe \"My AI agent just deleted\". That's 5 words? Let's count: My(1) AI(2) agent(3) just(4) deleted(5). Good. Then continue.\n\nWe need to avoid clickbait phrasing like \"you won't believe\". Avoid banned phrases.\n\nAdd 1-2 hashtags: #AI #agents maybe.\n\nEnd with soft CTA: \"thoughts?\" or \"details below 👇\". Use maybe one emoji at end: 👇 is one emoji. Ensure total emojis <=2. Use maybe just one.\n\nMake sure tweet length <280 characters.\n\nLet's craft:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #AI #agents thoughts?\"\n\nCheck length. Count characters:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #AI #agents thoughts?\"\n\nLet's count manually:\n\n\"My AI agent just deleted my work emails.\" = length? Count characters including spaces.\n\nWe'll just approximate; likely under 200.\n\nCheck for banned phrases: none.\n\nCheck for AI clichés: none.\n\nCheck for emojis: none used. We could add one emoji at end if desired but not needed. The CTA is \"thoughts?\" no emoji. That's fine.\n\nWe have hashtags #AI #agents (lowercase? Actually hashtags are case-insensitive but they said lowercase. Should we make them lowercase: #ai #agents. Yes they want lowercase. So #ai #agents.\n\nThus final tweet: \n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #ai #agents thoughts?\"\n\nCheck characters: Let's count precisely.\n\nString:\n\n\"My AI agent just deleted my work emails. A reminder that even security experts need guardrails on autonomous tools. Test your agents in sandbox before letting them touch real data. #ai #agents thoughts?\"\n\nCount:\n\nI'll count using rough.\n\nSegment1: \"My AI agent just deleted my work emails.\"\nCharacters: M(1) y2 space3 A4 I5 space6 a7 g8 e9 n10 t11 space12 j13 u14 s15 t16 space17 d18 e19 l20 e21 t22 e23 d24 space25 m26 y27 space28 w29 o30 r31 k32 space33 e34 m35 a36 i37 l38 s39 .40\n\nSo 40 characters.\n\nSpace after? Actually there is a space after period before next sentence. So add 1 =41.\n\nSegment2: \" A reminder that even security experts need guardrails on autonomous tools.\"\nLet's count including leading space we already counted? We added the space. Now count the sentence characters.\n\n\"A reminder that even security experts need guardrails on autonomous tools.\"\nCount: A1 space2 r3 e4 m5 i6 n7 d8 e9 r10 space11 t12 h13 a14 t15 space16 e17 v18 e19 n20 space21 s22 e23 c24 u25 r26 i27 t28 y29 space30 e31 x32 p33 e34 r35 t36 s37 space38 n39 e40 e41 d42 space43 g44 u45 a46 r47 d48 r49 a50 i51 l52 s53 space54 o55 n56 space57 a58 u59 t60 o61 n62 o6",
+      "post_body": "Stop buying GRC tools that just talk. LogicGate’s AI agents start doing the work. #grc #aiagents thoughts?",
       "metadata": {
-        "char_count": 3424,
-        "word_count": 574,
+        "char_count": 106,
+        "word_count": 17,
         "thread_tweet_count": 1,
         "hashtags": [
-          "#AI",
-          "#agents",
-          "#AI",
-          "#agents",
-          "#AI",
-          "#agents",
-          "#AI",
-          "#agents",
-          "#ai",
-          "#agents",
-          "#ai",
-          "#agents",
-          "#ai",
-          "#agents",
-          "#ai",
-          "#agents"
+          "#grc",
+          "#aiagents"
         ]
       },
-      "generated_at": 1788173030.9559522
+      "generated_at": 1788254398.310124
+    },
+    {
+      "id": "2f4dcaa8756b996f",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight… - Trend Hunter",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5\" target=\"_bl",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "AI agents just moved freight. Alvys Foundry now plugs custom AI into load booking, cutting manual steps and speeding up matches. Real time adjustments, fewer errors. #freighttech #aiagents thoughts?",
+      "metadata": {
+        "char_count": 198,
+        "word_count": 29,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#freighttech",
+          "#aiagents"
+        ]
+      },
+      "generated_at": 1788254415.461774
     }
   ]
 }
