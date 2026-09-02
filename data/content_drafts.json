@@ -1,47 +1,41 @@
 {
-  "generated_at": 1788254415.4625096,
-  "generated_at_iso": "2026-09-01T09:20:15Z",
+  "generated_at": 1788338432.3098254,
+  "generated_at_iso": "2026-09-02T08:40:32Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "4ffe67e0a7032276",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "LogicGate Bets on AI Agents to Automate GRC Workflows - BankInfoSecurity",
-      "source_item_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTW",
+      "id": "2ed56f97637dfbe7",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "AI Agent Security Startup AIR Raises $50 Million to Guard Enterprise Supply Chains - PYMNTS.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOH",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Stop buying GRC tools that just talk. LogicGate’s AI agents start doing the work. #grc #aiagents thoughts?",
+      "post_body": "**What a $50 M raise tells us about AI agent security in supply chains**\n\nAIR just closed a $50 million round to build security controls for AI agents that run inside enterprise supply‑chain workflows. The move signals where investors see real pain points today.\n\n**Why the money is flowing**\n- **Supply‑chain attacks are rising** – compromised agents can inject bad data or trigger unauthorized actions across vendors.\n- **AI agents act autonomously** – they make decisions without constant human oversight, so traditional perimeter tools miss risky behavior.\n- **Regulators are watching** – new guidance expects firms to prove they can monitor and limit agent activity.\n\n**What this means for teams using AI agents**\n- **Runtime monitoring matters** – look for solutions that log agent calls, inputs, and outputs in real time.\n- **Policy‑as‑code helps** – define what agents can and cannot do (e.g., no writes to production databases) and enforce it automatically.\n- **Vendor‑level controls** – treat each third‑party agent as a micro‑service; apply the same zero‑trust checks you’d use for any API.\n\n**Practical steps you can take now**\n1. Inventory every AI agent in your stack and note its data sources and destinations.\n2. Set up lightweight audit trails (e.g., cloud‑trail style logs) for agent invocations.\n3. Draft a simple allow/deny list for API endpoints each agent may hit.\n4. Review your incident‑response playbook to include agent‑specific scenarios (e.g., unexpected data exfiltration).\n\nThe funding shows that securing autonomous agents isn’t a theoretical concern—it’s becoming a budget line for many enterprises. \n\n**How are you handling security for the AI agents you run in production?** \n\nSource: https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
       "metadata": {
-        "char_count": 106,
-        "word_count": 17,
+        "char_count": 2044,
+        "word_count": 266,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#grc",
-          "#aiagents"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1788254398.310124
+      "generated_at": 1788338424.1472101
     },
     {
-      "id": "2f4dcaa8756b996f",
+      "id": "e2caf3b19f31758c",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight… - Trend Hunter",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5\" target=\"_bl",
+      "source_item_title": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYXBFV2dvSE4zVVE?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eG",
       "source_item_category": "AI & AI Agents",
-      "post_body": "AI agents just moved freight. Alvys Foundry now plugs custom AI into load booking, cutting manual steps and speeding up matches. Real time adjustments, fewer errors. #freighttech #aiagents thoughts?",
+      "post_body": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
       "metadata": {
-        "char_count": 198,
-        "word_count": 29,
+        "char_count": 109,
+        "word_count": 17,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#freighttech",
-          "#aiagents"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1788254415.461774
+      "generated_at": 1788338432.3095975
     }
   ]
 }

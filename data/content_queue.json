@@ -1,48 +1,48 @@
 {
-  "generated_at": 1788254376.4309747,
-  "generated_at_iso": "2026-09-01T09:19:36Z",
-  "total_fetched": 77,
+  "generated_at": 1788338369.0511894,
+  "generated_at_iso": "2026-09-02T08:39:29Z",
+  "total_fetched": 69,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "LogicGate Bets on AI Agents to Automate GRC Workflows - BankInfoSecurity",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObVpKd2s4Qkltc2ExbE9peEFBcmFiQ2RKdlBjUVc0VjZwVEU1OHhSM1I0MWZXRDhGZmNjRFJpX1VRMzYtQ2dFLUlrYXVxdjVrVDA4QVpSUGxCbDUtbEg0SFhOTjFiYUF0a3Y0dzZOTWl1UE1BS3FiN2ZNTzlvQ1E5Z1UzeWVocXV2TlV1X0V5TGNZempSNkliSlpn?oc=5\" target=\"_blank\">LogicGate Bets on A",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agent Security Startup AIR Raises $50 Million to Guard Enterprise Supply Chains - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR2",
       "author": "",
-      "published": "Mon, 31 Aug 2026 22:05:37 GMT",
+      "published": "Tue, 01 Sep 2026 22:40:16 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788254252.8102975
+      "fetched_at": 1788338260.5829637
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight… - Trend Hunter",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTjdfWHc1Qi1KZTBoVXpBbnpBSUlSTU11OGw4Y3FHdm91TFRWa2xqeWhtS1R4NkZOd1llUGc5aXg3ZVNZZGdsT2psdjQ2eW1jZDJqdmJmWm53djNIOUozZVB3?oc=5\" target=\"_blank\">Agentic Freight Management Platforms: Alvys Foundry Embeds Custom AI Agents into Freight…</a>&n",
+      "title": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYXBFV2dvSE4zVVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYX",
       "author": "",
-      "published": "Mon, 31 Aug 2026 23:35:40 GMT",
+      "published": "Tue, 01 Sep 2026 11:08:16 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.6,
+        "virality": 0.6,
+        "authority": 0.6,
+        "composite": 0.6,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788254252.81034
+      "fetched_at": 1788338259.8593943
     }
   ]
 }
