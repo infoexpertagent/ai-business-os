@@ -1,17 +1,17 @@
 {
-  "generated_at": 1788338369.0511894,
-  "generated_at_iso": "2026-09-02T08:39:29Z",
-  "total_fetched": 69,
+  "generated_at": 1788425301.99896,
+  "generated_at_iso": "2026-09-03T08:48:21Z",
+  "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agent Security Startup AIR Raises $50 Million to Guard Enterprise Supply Chains - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR2",
-      "author": "",
-      "published": "Tue, 01 Sep 2026 22:40:16 GMT",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Launch HN: RonanRX (YC S26) – Personalized Peptides and GLP-1s",
+      "url": "https://news.ycombinator.com/item?id=49543530",
+      "summary": "<p>Hi HN,<p>I’m Lloyd, one of two founders of RonanRx (<a href=\"https://ronanrx.com/\">https://ronanrx.com/</a>). We are building a vertically integrated pharmaceutical company with software for prescribing, telehealth, compounding, manufacturing, and delivery. We are starting with GLP-1s and peptide",
+      "author": "lloydarmbrust",
+      "published": "Wed, 02 Sep 2026 22:36:04 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788338260.5829637
+      "fetched_at": 1788425167.475901
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYXBFV2dvSE4zVVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYX",
+      "title": "Test Phenom AI Agents for Hiring, Development and Retention at HR’s Biggest Fall Events - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQnBlY3pnVmVtbm5HSjl2LUMxRGdEYjd1cVd0RkNKMHNTelNpelB5dkVRSGU2Tzl0SlZtMnJOY0J4VGRyTnlYSkxzZENqZGRjVlJVa0otOXBJX1hDTGlvTmFIeFpBMXFUZW9WdDlxaXNBeHFvZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQnBlY3pnVmVtbm5HSjl2LUMxRGdEYjd1cVd0RkNKMHNTelNpelB5dkVRSGU2Tzl0SlZtMnJOY0J4VGRyTnlYSkxzZENqZGRjVlJVa0",
       "author": "",
-      "published": "Tue, 01 Sep 2026 11:08:16 GMT",
+      "published": "Wed, 02 Sep 2026 13:30:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788338259.8593943
+      "fetched_at": 1788425168.747085
     }
   ]
 }

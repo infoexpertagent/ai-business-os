@@ -1,41 +1,44 @@
 {
-  "generated_at": 1788338432.3098254,
-  "generated_at_iso": "2026-09-02T08:40:32Z",
+  "generated_at": 1788425334.4605296,
+  "generated_at_iso": "2026-09-03T08:48:54Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "2ed56f97637dfbe7",
+      "id": "28828dc0dbcee440",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "AI Agent Security Startup AIR Raises $50 Million to Guard Enterprise Supply Chains - PYMNTS.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOH",
+      "source_item_title": "Launch HN: RonanRX (YC S26) – Personalized Peptides and GLP-1s",
+      "source_item_url": "https://news.ycombinator.com/item?id=49543530",
+      "source_item_summary": "<p>Hi HN,<p>I’m Lloyd, one of two founders of RonanRx (<a href=\"https://ronanrx.com/\">https://ronanrx.com/</a>). We are building a vertically integrated pharmaceutical company with software for prescr",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**What a $50 M raise tells us about AI agent security in supply chains**\n\nAIR just closed a $50 million round to build security controls for AI agents that run inside enterprise supply‑chain workflows. The move signals where investors see real pain points today.\n\n**Why the money is flowing**\n- **Supply‑chain attacks are rising** – compromised agents can inject bad data or trigger unauthorized actions across vendors.\n- **AI agents act autonomously** – they make decisions without constant human oversight, so traditional perimeter tools miss risky behavior.\n- **Regulators are watching** – new guidance expects firms to prove they can monitor and limit agent activity.\n\n**What this means for teams using AI agents**\n- **Runtime monitoring matters** – look for solutions that log agent calls, inputs, and outputs in real time.\n- **Policy‑as‑code helps** – define what agents can and cannot do (e.g., no writes to production databases) and enforce it automatically.\n- **Vendor‑level controls** – treat each third‑party agent as a micro‑service; apply the same zero‑trust checks you’d use for any API.\n\n**Practical steps you can take now**\n1. Inventory every AI agent in your stack and note its data sources and destinations.\n2. Set up lightweight audit trails (e.g., cloud‑trail style logs) for agent invocations.\n3. Draft a simple allow/deny list for API endpoints each agent may hit.\n4. Review your incident‑response playbook to include agent‑specific scenarios (e.g., unexpected data exfiltration).\n\nThe funding shows that securing autonomous agents isn’t a theoretical concern—it’s becoming a budget line for many enterprises. \n\n**How are you handling security for the AI agents you run in production?** \n\nSource: https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0pRcDBRUXhPRVNVRVJYZi1nU0ZhSVYtY0hKT3BFNHdZYnBNN0JZR042NXFkT3E4THg3bE8tcmU0QURqczByTXlLNUplOFB5aUsxQnpuNXdvQnd3SGplSE9wekc1Zy11THg0NG5rOHNCNEZxai1ibGhkN1MxZzVKRlNkeG9kV3Z5Qm0wWkd4RlY5d0E4TzB4bVB6QVNGUGtJZnp5LWhaclBib1V6bm5kTHlrUEdBNWRwR29fNzMxVUcwZzBHWVlSZDZYOVh4M2s?oc=5",
+      "post_body": "RonanRX just launched on HN as a YC S26 startup that wants to own the whole stack for GLP‑1 and peptide therapies — from prescribing software to telehealth, compounding, manufacturing, and last‑mile delivery.\n\nWhy does vertical integration matter here?\n\n- Prescribing software captures real‑time patient data, which feeds directly into compounding formulas, cutting the lag between decision and dose. \n- Telehealth visits can be scheduled inside the same platform, reducing no‑shows and letting clinicians adjust prescriptions on the fly. \n- In‑house compounding means batch sizes can match demand, lowering waste and avoiding the markup of third‑party labs. \n- Owning the fill‑finish and delivery steps lets them control temperature‑sensitive logistics, a known pain point for peptides. \n- Early metrics from their pilot show a 30 % reduction in time from prescription to patient receipt and a 15",
       "metadata": {
-        "char_count": 2044,
-        "word_count": 266,
+        "char_count": 897,
+        "word_count": 136,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788338424.1472101
+      "generated_at": 1788425320.0770364
     },
     {
-      "id": "e2caf3b19f31758c",
+      "id": "13d3463c7083cc94",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eGdWVzMteVJyNmJUV0kyUkJ4WU1tNldoeElQTEd2blZpY2RoZWJnbGpjb0R1RWI4Tzd0X0JaalNsVmNQMGJMU2ppN0pNT2Nrb0tTYXBFV2dvSE4zVVE?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkxXQ1NGMWRkVm9KYXRLMVFVb29WZFB3cEp3YjQ1eDR5ZlZsVkdBX2ZjSTZPQzUyaFVPaU5HUFYtQlN0UTI4QU0yT2RQVkt1X0h6OWo1ZUtVMVpfWXNNMHBFdVR2M1AtUTE1STR1eG",
+      "source_item_title": "Test Phenom AI Agents for Hiring, Development and Retention at HR’s Biggest Fall Events - Business Wire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQnBlY3pnVmVtbm5HSjl2LUMxRGdEYjd1cVd0RkNKMHNTelNpelB5dkVRSGU2Tzl0SlZtMnJOY0J4VGRyTnlYSkxzZENqZGRjVlJVa0otOXBJX1hDTGlvTmFIeFpBMXFUZW9WdDlxaXNBeHFvZw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQn",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Cooper Launches AI-Native Hiring Platform to Help Companies Build Teams Faster with AI Agents - HRTech Series",
+      "post_body": "Watch AI agents hire live at HR fall events — real candidates, real feedback. No slides, just working code. See what actually sticks. #hrtech #aiagents thoughts?",
       "metadata": {
-        "char_count": 109,
-        "word_count": 17,
+        "char_count": 161,
+        "word_count": 26,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#hrtech",
+          "#aiagents"
+        ]
       },
-      "generated_at": 1788338432.3095975
+      "generated_at": 1788425334.4600978
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788338432.3260398,
-  "last_updated_iso": "2026-09-02T08:40:32Z",
-  "total_records": 79,
+  "last_updated": 1788425334.4775412,
+  "last_updated_iso": "2026-09-03T08:48:54Z",
+  "total_records": 81,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1709,6 +1709,51 @@
       },
       "created_at": 1788338432.312576,
       "updated_at": 1788338432.326007,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "28828dc0dbcee440",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "RonanRX just launched on HN as a YC S26 startup that wants to own the whole stack for GLP‑1 and peptide therapies — from prescribing software to telehealth, compounding, manufacturing, and last‑mile delivery.\n\nWhy does vertical integration matter here?\n\n- Prescribing software captures real‑time patient data, which feeds directly into compounding formulas, cutting the lag between decision and dose. \n- Telehealth visits can be scheduled inside the same platform, reducing no‑shows and letting clinicians adjust prescriptions on the fly. \n- In‑house compounding means batch sizes can match demand, lowering waste and avoiding the markup of third‑party labs. \n- Owning the fill‑finish and delivery steps lets them control temperature‑sensitive logistics, a known pain point for peptides. \n- Early metrics from their pilot show a 30 % reduction in time from prescription to patient receipt and a 15",
+      "status": "awaiting_approval",
+      "source_item_title": "Launch HN: RonanRX (YC S26) – Personalized Peptides and GLP-1s",
+      "source_item_url": "https://news.ycombinator.com/item?id=49543530",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 897,
+        "word_count": 136,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788425334.463147,
+      "updated_at": 1788425334.4715524,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "13d3463c7083cc94",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Watch AI agents hire live at HR fall events — real candidates, real feedback. No slides, just working code. See what actually sticks. #hrtech #aiagents thoughts?",
+      "status": "awaiting_approval",
+      "source_item_title": "Test Phenom AI Agents for Hiring, Development and Retention at HR’s Biggest Fall Events - Business Wire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQnBlY3pnVmVtbm5HSjl2LUMxRGdEYjd1cVd0RkNKMHNTelNpelB5dkVRSGU2Tzl0SlZtMnJOY0J4VGRyTnlYSkxzZENqZGRjVlJVa0otOXBJX1hDTGlvTmFIeFpBMXFUZW9WdDlxaXNBeHFvZw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 161,
+        "word_count": 26,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#hrtech",
+          "#aiagents"
+        ]
+      },
+      "created_at": 1788425334.463153,
+      "updated_at": 1788425334.477494,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
