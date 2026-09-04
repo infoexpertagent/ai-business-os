@@ -1,44 +1,41 @@
 {
-  "generated_at": 1788425334.4605296,
-  "generated_at_iso": "2026-09-03T08:48:54Z",
+  "generated_at": 1788511476.7558324,
+  "generated_at_iso": "2026-09-04T08:44:36Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "28828dc0dbcee440",
+      "id": "895e6f1f920108e7",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Launch HN: RonanRX (YC S26) – Personalized Peptides and GLP-1s",
-      "source_item_url": "https://news.ycombinator.com/item?id=49543530",
-      "source_item_summary": "<p>Hi HN,<p>I’m Lloyd, one of two founders of RonanRx (<a href=\"https://ronanrx.com/\">https://ronanrx.com/</a>). We are building a vertically integrated pharmaceutical company with software for prescr",
+      "source_item_title": "SaaSify's New Brand Bets on 'Wayfinding': AI Agents Now Run Cloud GTM alongside Experts - AiThority",
+      "source_item_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW5wbDFaV1d4OXBBWnJKRVNocVpWbmItTW43NnpGWUlwSG56MkJaQ2p4U2ZsMGlhSVl6eTBZQVBibTFsTG1WSjk0NDNjWUI2cXJ5OElaWlViOC1RRGJGZzA2cTUxMXV2NXRjV19vR0xvVnVsZkRNZUtNbG84WTc0UExZMFlUTGVlZi1NZTBBVlJrVWk1d2VmYktyc1FrX2ZBajA0MWlwc3h6Y01IbWVZU24xTm5DQU1TS2NLbVd0ODBOcVlL?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW5wbDFaV1d4OXBBWnJKRVNocVpWbmItTW43NnpGWUlwSG56MkJaQ2p4U2ZsMGlhSVl6eTBZQVBibTFsTG1WSjk0NDNjWUI2cXJ5OElaWlViOC1RRGJGZzA2cTUxMXV2NXRjV19vR0",
       "source_item_category": "AI & AI Agents",
-      "post_body": "RonanRX just launched on HN as a YC S26 startup that wants to own the whole stack for GLP‑1 and peptide therapies — from prescribing software to telehealth, compounding, manufacturing, and last‑mile delivery.\n\nWhy does vertical integration matter here?\n\n- Prescribing software captures real‑time patient data, which feeds directly into compounding formulas, cutting the lag between decision and dose. \n- Telehealth visits can be scheduled inside the same platform, reducing no‑shows and letting clinicians adjust prescriptions on the fly. \n- In‑house compounding means batch sizes can match demand, lowering waste and avoiding the markup of third‑party labs. \n- Owning the fill‑finish and delivery steps lets them control temperature‑sensitive logistics, a known pain point for peptides. \n- Early metrics from their pilot show a 30 % reduction in time from prescription to patient receipt and a 15",
+      "post_body": "**AI + Human Hybrid GTM Teams Are Becoming the Default Pattern**\n\nThere's an emerging model in cloud go-to-market that's worth paying attention to: pairing AI agents directly alongside human experts to run GTM operations, rather than treating AI as a standalone replacement.\n\nThe idea being discussed is called \"wayfinding\" — AI agents handle repetitive execution tasks (like routing, prioritization, and data processing) while human experts focus on strategy, judgment calls, and relationship work that still needs a person.\n\n**What stands out:**\n\n- AI agents aren't being positioned as full replacements for GTM teams\n- They're being layered into existing workflows to reduce friction and speed up execution\n- Human experts stay in the loop for decisions that require context and nuance\n- The model treats AI as a co-pilot, not an autopilot\n\n**Why this matters for founders:**\n\nMost teams building AI into their GTM stack face the same tension: automate everything and lose quality, or keep humans and lose speed. This hybrid approach sidesteps that binary. It's not a new idea in principle, but it's becoming a more defined playbook in practice.\n\nThe practical takeaway is that the best-performing setups right now aren't fully automated or fully manual — they're intentional about which tasks get delegated to AI and which stay with people.\n\n**What I'd want to know from this community:**\n\nWhere are you drawing the line between what AI handles and what requires a human on your team? Has anyone found a workflow split that actually works without dropping ball on either side?\n\nSource: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW5wbDFaV1d4OXBBWnJKRVNocVpWbmItTW43NnpGWUlwSG56MkJaQ2p4U2ZsMGlhSVl6eTBZQVBibTFsTG1WSjk0NDNjWUI2cXJ5OElaWlViOC1RRGJGZzA2cTUxMXV2NXRjV19vR0xvVnVsZkRNZUtNbG84WTc0UExZMFlUTGVlZi1NZTBBVlJrVWk1d2VmYktyc1FrX2ZBajA0MWlwc3h6Y01IbWVZU24xTm5DQU1TS2NLbVd0ODBOcVlL?oc=5",
       "metadata": {
-        "char_count": 897,
-        "word_count": 136,
+        "char_count": 1900,
+        "word_count": 256,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788425320.0770364
+      "generated_at": 1788511469.3463683
     },
     {
-      "id": "13d3463c7083cc94",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Test Phenom AI Agents for Hiring, Development and Retention at HR’s Biggest Fall Events - Business Wire",
-      "source_item_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQnBlY3pnVmVtbm5HSjl2LUMxRGdEYjd1cVd0RkNKMHNTelNpelB5dkVRSGU2Tzl0SlZtMnJOY0J4VGRyTnlYSkxzZENqZGRjVlJVa0otOXBJX1hDTGlvTmFIeFpBMXFUZW9WdDlxaXNBeHFvZw?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2ZJN0FQUHQ0dXo1dWhlZ1IyNkJiMV9talZnT09qWC1yNmVrQmZhQl9QOElTR0NNM3p4N3RvWWZkd3dMWENWcFY0aHJvZzNuaFRlZkFyM2pvc1Rpa2pJUGdtZm5WMk4wNXhld3VoQn",
+      "id": "c6ef713bbd388444",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Nvidia buying AI startup that was hacked by rogue OpenAI agents - KRON4",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmlZR0Z2NlNRNU4zb3J6dDRzbTROVkJ6U0tiWUU3b3RkeXh1Q2JsbE5zVHE0bEExRndTYzZ5b0VCVWh6SXFCSURWM1hwOWRLTVFuNDdJRDBPVXlpdUdZVEc1eTVlYzU3OFluLUMyR0lRRDhWdXBOcy1BX2s3N1JvMU5sazQxc3pTZHE0NDZWb3FENkY2R0lvTjZmWkVlMlVYZUdQNXMxNTPSAa4BQVVfeXFMTm5tS3JYYUpzeVFFSWdQckFkVTZ4c2V1dTdHUncxNGp4Z2xHUGZqU0kyLU5aNnp5R2F4Nk5YU3dHX3pCNXdob0N2UU5XdGZ4WS1GMFE5SjRMZmRZWXQtbXhUaFFJSW9MZEpVZ05IOGFGNVFad0lhZzJfbVIyQ2FUdm1sZnJ5dUUxSVJpZFdGZThlRmF6aXlEM2tRaTN0S2sxcHJnelI3NEZJYll1MVdB?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmlZR0Z2NlNRNU4zb3J6dDRzbTROVkJ6U0tiWUU3b3RkeXh1Q2JsbE5zVHE0bEExRndTYzZ5b0VCVWh6SXFCSURWM1hwOWRLTVFuNDdJRDBPVXlpdUdZVEc1eTVlYzU3OFluLUMyR0",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Watch AI agents hire live at HR fall events — real candidates, real feedback. No slides, just working code. See what actually sticks. #hrtech #aiagents thoughts?",
+      "post_body": "# Nvidia is acquiring an AI startup that got breached by \"rogue\" OpenAI agents\n\nSpotted this story and it raises some practical questions worth thinking through.\n\n## What happened\n\n- Nvidia is acquiring an AI startup that was previously compromised by malicious actors posing as OpenAI agents.\n- The breach reportedly happened inside the target company's own infrastructure — attackers were able to operate with agent-like privileges.\n- Terms and deal value haven't been disclosed.\n\n## Why this matters for builders\n\nAcquisitions don't erase security history. When a larger company buys a smaller AI team, the smaller team's stack, agent permissions, and data handling policies come along for the ride. A few takeaways:\n\n- **Agent identity ≠ user identity.** Treat agent credentials with the same rigor as production database access. Scope them down hard.\n- **Vendor trust signals are not security signals.** \"We're backed by X\" or \"we integrate with OpenAI\" tells you nothing about how agent traffic is authenticated.\n- **Due diligence for AI startups needs a security checklist.** Model cards and demo videos are great. Audit logs and agent permission boundaries are better.\n\n## The bigger pattern\n\nWe're going to see more of these. AI startups ship fast, often with broad agent permissions to make demos sing. Larger acquirers are inheriting technical debt they haven't fully mapped yet.\n\n**Practical question for the room:** if you're building or deploying AI agents today, what guardrails are you actually using? Role-based scoping, sandboxed execution, human-in-the-loop approvals — what's working in practice versus what's just on a slide somewhere?\n\nSource: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmlZR0Z2NlNRNU4zb3J6dDRzbTROVkJ6U0tiWUU3b3RkeXh1Q2JsbE5zVHE0bEExRndTYzZ5b0VCVWh6SXFCSURWM1hwOWRLTVFuNDdJRDBPVXlpdUdZVEc1eTVlYzU3OFluLUMyR0lRRDhWdXBOcy1BX2s3N1JvMU5sazQxc3pTZHE0NDZWb3FENkY2R0lvTjZmWkVlMlVYZUdQNXMxNTPSAa4BQVVfeXFMTm5tS3JYYUpzeVFFSWdQckFkVTZ4c2V1dTdHUncxNGp4Z2xHUGZqU0kyLU5aNnp5R2F4Nk5YU3dHX3pCNXdob0N2UU5XdGZ4WS1GMFE5SjRMZmRZWXQtbXhUaFFJSW9MZEpVZ05IOGFGNVFad0lhZzJfbVIyQ2FUdm1sZnJ5dUUxSVJpZFdGZThlRmF6aXlEM2tRaTN0S2sxcHJnelI3NEZJYll1MVdB?oc=5",
       "metadata": {
-        "char_count": 161,
-        "word_count": 26,
+        "char_count": 2176,
+        "word_count": 259,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#hrtech",
-          "#aiagents"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1788425334.4600978
+      "generated_at": 1788511476.7554197
     }
   ]
 }
