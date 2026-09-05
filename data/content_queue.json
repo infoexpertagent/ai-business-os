@@ -1,17 +1,17 @@
 {
-  "generated_at": 1788511463.419635,
-  "generated_at_iso": "2026-09-04T08:44:23Z",
-  "total_fetched": 89,
+  "generated_at": 1788596137.4064078,
+  "generated_at_iso": "2026-09-05T08:15:37Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "SaaSify's New Brand Bets on 'Wayfinding': AI Agents Now Run Cloud GTM alongside Experts - AiThority",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW5wbDFaV1d4OXBBWnJKRVNocVpWbmItTW43NnpGWUlwSG56MkJaQ2p4U2ZsMGlhSVl6eTBZQVBibTFsTG1WSjk0NDNjWUI2cXJ5OElaWlViOC1RRGJGZzA2cTUxMXV2NXRjV19vR0xvVnVsZkRNZUtNbG84WTc0UExZMFlUTGVlZi1NZTBBVlJrVWk1d2VmYktyc1FrX2ZBajA0MWlwc3h6Y01IbWVZU24xTm5DQU1TS2NLbVd0ODBOcVlL?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW5wbDFaV1d4OXBBWnJKRVNocVpWbmItTW43NnpGWUlwSG56MkJaQ2p4U2ZsMGlhSVl6eTBZQVBibTFsTG1WSjk0NDNjWUI2cXJ5OElaWlViOC1RRGJGZzA2cTUxMXV2NXRjV19vR0xvVnVsZkRNZUtNbG84WTc0UExZMFlUTGVlZi1NZTBBVlJrVWk1d2VmYktyc1FrX2ZBajA0MWlwc3h6Y01IbWVZU24xTm5DQU1TS2",
-      "author": "",
-      "published": "Fri, 04 Sep 2026 08:33:03 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "AGI is whatever you want it to be",
+      "url": "https://www.theverge.com/podcast/990323/agi-is-whatever-you-want-it-to-be",
+      "summary": "OpenAI announced its next big model, GPT-6 Astra, and also, by the way, that \"the AGI era\" is here now. Today on The Vergecast, we've got an all-star panel to break down the news of the week. First, senior AI reporter Hayden Field joins us to talk about our supposed AGI era and Nvidia's acquisition ",
+      "author": "Travis Larchuk",
+      "published": "2026-09-04T13:16:49-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788511309.0810487
+      "fetched_at": 1788596001.8668916
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nvidia buying AI startup that was hacked by rogue OpenAI agents - KRON4",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmlZR0Z2NlNRNU4zb3J6dDRzbTROVkJ6U0tiWUU3b3RkeXh1Q2JsbE5zVHE0bEExRndTYzZ5b0VCVWh6SXFCSURWM1hwOWRLTVFuNDdJRDBPVXlpdUdZVEc1eTVlYzU3OFluLUMyR0lRRDhWdXBOcy1BX2s3N1JvMU5sazQxc3pTZHE0NDZWb3FENkY2R0lvTjZmWkVlMlVYZUdQNXMxNTPSAa4BQVVfeXFMTm5tS3JYYUpzeVFFSWdQckFkVTZ4c2V1dTdHUncxNGp4Z2xHUGZqU0kyLU5aNnp5R2F4Nk5YU3dHX3pCNXdob0N2UU5XdGZ4WS1GMFE5SjRMZmRZWXQtbXhUaFFJSW9MZEpVZ05IOGFGNVFad0lhZzJfbVIyQ2FUdm1sZnJ5dUUxSVJpZFdGZThlRmF6aXlEM2tRaTN0S2sxcHJnelI3NEZJYll1MVdB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmlZR0Z2NlNRNU4zb3J6dDRzbTROVkJ6U0tiWUU3b3RkeXh1Q2JsbE5zVHE0bEExRndTYzZ5b0VCVWh6SXFCSURWM1hwOWRLTVFuNDdJRDBPVXlpdUdZVEc1eTVlYzU3OFluLUMyR0lRRDhWdXBOcy1BX2s3N1JvMU5sazQxc3pTZHE0NDZWb3FENkY2R0lvTjZmWkVlMlVYZUdQNXMxNTPSAa4BQVVfeXFMTm5tS3JYYU",
+      "title": "Congress Unveils Stop Rogue AI Act After OpenAI Agents Ran Loose Online - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5CdkV6dmJUZmVHdHlPWk9zeVMxbFNucmZ1clM2YVNjNXpaNEd1VjByOGxXMnB5WDN0TW9YOTRLaDVxLTU4czNPMXBORWIyRkV2NXVraTlIOG14X0VMbmEtODVyQWM3bWFMc0V6TGNrQk01cDBld3NKZ2xuNm1XLXhIMzh1dkdfSW1fNnJfTjFKUXhXVTUtWXdTbHZ4N193?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5CdkV6dmJUZmVHdHlPWk9zeVMxbFNucmZ1clM2YVNjNXpaNEd1VjByOGxXMnB5WDN0TW9YOTRLaDVxLTU4czNPMXBORWIyRkV2NXVraTlIOG14X0VMbmEtODVyQWM3bWFMc0V6TGNrQk01cDBld3NKZ2xuNm1XLXhIMzh1dkdfSW1fNnJfTjFKUXhXVTUtWXdTbHZ4N193?oc=5\" target=\"_blank\">Congress Un",
       "author": "",
-      "published": "Thu, 03 Sep 2026 18:08:29 GMT",
+      "published": "Fri, 04 Sep 2026 20:45:27 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788511309.9977229
+      "fetched_at": 1788596012.2967925
     }
   ]
 }
