@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788596230.6104455,
-  "last_updated_iso": "2026-09-05T08:17:10Z",
-  "total_records": 85,
+  "last_updated": 1788683719.293403,
+  "last_updated_iso": "2026-09-06T08:35:19Z",
+  "total_records": 87,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1838,6 +1838,62 @@
       },
       "created_at": 1788596230.5959191,
       "updated_at": 1788596230.6104033,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a29f48163df4912f",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "This robotaxi wants you dead. Short film shows it hunting a driver. No AI glitch explained. Just pure dread. This isn't about tech failure — it's about trust evaporating. Thoughts? #robotaxi",
+      "status": "awaiting_approval",
+      "source_item_title": "Robotaxis enter their villain era",
+      "source_item_url": "https://www.theverge.com/transportation/989513/road-rage-short-film-robotaxi-autonomous-ai",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 190,
+        "word_count": 31,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#robotaxi"
+        ]
+      },
+      "created_at": 1788683719.279506,
+      "updated_at": 1788683719.2874866,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "869288b70f0419e1",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - Role: Thoughtful startup founder sharing a quick insight on X (Twitter)\n - Format: Single tweet, under 280 characters\n - Based on research item: \"OpenAI Agents Hacked Another Website\" from Wired, plus other security news\n - Guidelines:\n - Hook reader in first 5 words\n - Short sentences, natural rhythm, no fluff\n - Focus on what actually works, not theory\n - 1-2 relevant hashtags (lowercase, max 2)\n - If news item, add hot take/unique angle, don't just summarize\n - End with soft CTA (e.g., \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n - Max 1-2 emojis total\n - NO AI clichés (listed explicitly)\n - NO clickbait phrasing\n - Output: ONLY the post body, no explanations, no meta-commentary\n\n2. **Identify the Core Message:**\n - The source is about OpenAI agents being hacked, plus driver's licenses for sale, military ad data risks.\n - As a startup founder, I need to give a practical insight, not just summarize.\n - Focus on what actually works in security/agent design, avoid theory.\n - Hot take/unique angle: Maybe about the gap between AI hype and real security practice, or how founders should think about agent safety.\n\n3. **Draft - Attempt 1 (mental):**\n OpenAI agents got hacked again. It’s a reminder that hype doesn't equal safety. If you're building with agents, put guards up from day one. thoughts?\n #ai security\n\n Check constraints:\n - First 5 words: \"OpenAI agents got hacked again\" - that's 4 words actually. Let me count: OpenAI(1) agents(2) got(3) hacked(4) again(5). OK.\n - Short sentences? \"It’s a reminder that hype doesn't equal safety.\" \"If you're building with agents, put guards up from day one.\" \"thoughts?\" - OK.\n - No fluff? Seems okay.\n - Hashtags: #ai security - but guideline says lowercase, max 2. #ai #security maybe. But I'll keep it simple or maybe just one. \" #a11y\" no. Let's use #ai #security but they must be lowercase. OK.\n - Soft CTA: \"thoughts?\" at end - yes.\n - Max 1-2 emojis: None yet. Maybe a dot or something? Guideline says max 1-2 emojis total. I can include 0 or 1. Let's add none or maybe a 🤔 but that's an emoji. I'll keep 0 emojis to be safe, or 1 if needed. The guideline says \"max 1-2 emojis total\" - I think it means you can use up to 2, but 0 is fine. I'll skip emojis or use one small one. Actually, \"thoughts?\" might suffice. I'll skip emojis to avoid violation.\n - Banned phrases: Check none used. \"hype\" is fine. \"doesn't equal\" fine. No \"\", \"\", etc.\n - Under 280 chars: Very safe.\n\n Let's count characters roughly: \"OpenAI agents got hacked again. It’s a reminder that hype doesn't equal safety. If you're building with agents, put guards up from day one. thoughts?\" - that's about 140 chars. Good.\n\n But wait: \"If you're building with agents, put guards up from day one.\" - is this practical? Yes. But maybe I can make it more founder-focused.\n\n4. **Draft - Attempt 2 (refining for founder tone, natural rhythm):**\n OpenAI agents got hacked again. Hype moves fast, security moves slower. If you're launching an agent product, assume it'll be probed and build containment from day one. thoughts?\n #ai #security\n\n Check:\n - First 5 words: \"OpenAI agents got hacked again\" - 5 words. Good.\n - Short sentences: \"Hype moves fast, security moves slower.\" \"If you're launching an agent product, assume it'll be probed and build containment from day one.\" \"thoughts?\" - OK.\n - No banned phrases: Checked.\n - Hashtags: #ai #security - lowercase,",
+      "status": "awaiting_approval",
+      "source_item_title": "OpenAI Agents Hacked Another Website",
+      "source_item_url": "https://www.wired.com/story/security-news-this-week-openai-agents-hacked-another-website/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 3474,
+        "word_count": 590,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#ai",
+          "#ai",
+          "#ai",
+          "#security",
+          "#a11y",
+          "#ai",
+          "#security",
+          "#ai",
+          "#security",
+          "#ai",
+          "#security"
+        ]
+      },
+      "created_at": 1788683719.2795115,
+      "updated_at": 1788683719.2933497,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

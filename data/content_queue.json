@@ -1,48 +1,48 @@
 {
-  "generated_at": 1788596137.4064078,
-  "generated_at_iso": "2026-09-05T08:15:37Z",
-  "total_fetched": 77,
+  "generated_at": 1788683568.5937302,
+  "generated_at_iso": "2026-09-06T08:32:48Z",
+  "total_fetched": 34,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://www.theverge.com/rss/index.xml",
       "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "AGI is whatever you want it to be",
-      "url": "https://www.theverge.com/podcast/990323/agi-is-whatever-you-want-it-to-be",
-      "summary": "OpenAI announced its next big model, GPT-6 Astra, and also, by the way, that \"the AGI era\" is here now. Today on The Vergecast, we've got an all-star panel to break down the news of the week. First, senior AI reporter Hayden Field joins us to talk about our supposed AGI era and Nvidia's acquisition ",
-      "author": "Travis Larchuk",
-      "published": "2026-09-04T13:16:49-04:00",
+      "title": "Robotaxis enter their villain era",
+      "url": "https://www.theverge.com/transportation/989513/road-rage-short-film-robotaxi-autonomous-ai",
+      "summary": "It's Bullitt meets Christine meets Waymo. A new short film imagines a San Francisco car chase where the other driver isn't human - and the car may be trying to kill you. That a robotaxi can now be cast as the villain with almost no explanation says something about the present moment. Autonomous cars",
+      "author": "Rani Molla",
+      "published": "2026-09-05T07:00:00-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788596001.8668916
+      "fetched_at": 1788683499.1101494
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Congress Unveils Stop Rogue AI Act After OpenAI Agents Ran Loose Online - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5CdkV6dmJUZmVHdHlPWk9zeVMxbFNucmZ1clM2YVNjNXpaNEd1VjByOGxXMnB5WDN0TW9YOTRLaDVxLTU4czNPMXBORWIyRkV2NXVraTlIOG14X0VMbmEtODVyQWM3bWFMc0V6TGNrQk01cDBld3NKZ2xuNm1XLXhIMzh1dkdfSW1fNnJfTjFKUXhXVTUtWXdTbHZ4N193?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5CdkV6dmJUZmVHdHlPWk9zeVMxbFNucmZ1clM2YVNjNXpaNEd1VjByOGxXMnB5WDN0TW9YOTRLaDVxLTU4czNPMXBORWIyRkV2NXVraTlIOG14X0VMbmEtODVyQWM3bWFMc0V6TGNrQk01cDBld3NKZ2xuNm1XLXhIMzh1dkdfSW1fNnJfTjFKUXhXVTUtWXdTbHZ4N193?oc=5\" target=\"_blank\">Congress Un",
-      "author": "",
-      "published": "Fri, 04 Sep 2026 20:45:27 GMT",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "source_url": "https://www.wired.com/feed/rss",
+      "title": "OpenAI Agents Hacked Another Website",
+      "url": "https://www.wired.com/story/security-news-this-week-openai-agents-hacked-another-website/",
+      "summary": "Plus: Tens of millions of US and Canadian drivers’ licenses go up for sale on the dark web, the US military finally tries to tackle the risk online ad data poses to troops, and more.",
+      "author": "Lily Hay Newman, Matt Burgess, Dhruv Mehrotra",
+      "published": "Sat, 05 Sep 2026 10:30:00 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788596012.2967925
+      "fetched_at": 1788683499.5283806
     }
   ]
 }
