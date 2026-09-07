@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788683719.293403,
-  "last_updated_iso": "2026-09-06T08:35:19Z",
-  "total_records": 87,
+  "last_updated": 1788772219.8631372,
+  "last_updated_iso": "2026-09-07T09:10:19Z",
+  "total_records": 89,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1894,6 +1894,48 @@
       },
       "created_at": 1788683719.2795115,
       "updated_at": 1788683719.2933497,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "ae5809844ddba918",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "# What AI Agent Liability Insurance Actually Covers (And What It Doesn't)\n\nWe've been hearing a lot about AI agent liability recently. Founders are scrambling to understand whether their existing policies protect them when an autonomous system makes a mistake. But the reality is more complicated than most press releases suggest.\n\n## The Core Gap\n\nTraditional general liability policies were designed for human operators and manual processes. They assume predictable outcomes and clear lines of responsibility. AI agents break those assumptions. They act without pause, without understanding, sometimes outside their training bounds.\n\n## What Insurers Actually Cover\n\nA recent industry deep dive reveals several important distinctions:\n\n- **Operational errors** — If your agent misinterprets a prompt or fails to follow safety protocols, standard policies *may* cover damages caused by that specific action.\n- **Third-party harm** — Injuries or property damage directly attributable to an agent's output could be covered under product liability extensions.\n- **Algorithmic bias claims** — Some carriers offer narrower coverage here, treating biased outputs as negligence rather than insurance events.\n- **Data privacy breaches** — If an agent accesses sensitive data without authorization, breach-specific policies may apply.\n\n## What Falls Through the Cracks\n\n- **Intentional misconduct** — When an agent deliberately violates rules, most policies exclude such cases.\n- **Strategic decisions** — If an agent pursues a path that leads to harm despite following instructions, the insurer may deny coverage.\n- **Regulatory violations** — Failure to comply with emerging AI governance laws often isn't covered by standard policies.\n\n## What You Can Do\n\nStart by mapping every customer-facing workflow to its potential failure modes. Then talk to underwriters who actually handle AI risk—not just general insurers. Build cap tables that include \"agent error\" line items if you're taking calculated risk on autonomy.\n\nThe insurance",
+      "status": "awaiting_approval",
+      "source_item_title": "How Does AI Agent Liability Insurance Actually Work? - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2027,
+        "word_count": 297,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788772219.8480752,
+      "updated_at": 1788772219.8567808,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "e5ed84270130b36c",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents could help Ransomware hackers move through networks in just 10 Hours - Cybersecurity Insiders",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdHc?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788772219.8480806,
+      "updated_at": 1788772219.8630874,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

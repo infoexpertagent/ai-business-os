@@ -16493,7 +16493,283 @@
       "title": "(FMAX) Long Term Investment Analysis (FMAX:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1788683506.200335
+    },
+    "8d7d8c09c5c4412b902d092c317ae82a1146af9c4d17424e0873daacc4d24a8f": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/990932/seattle-times-newsday-lawsuit-openai-microsoft",
+      "title": "Seattle Times and Newsday sue OpenAI and Microsoft for infringement",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.6731005
+    },
+    "ac55609b12dc5e3c25717a0553021940dbdc51488c348a6dcbc6951b4f9778a7": {
+      "url": "https://www.theverge.com/tech/990918/amazon-cargo-plane-crashed-miami",
+      "title": "An Amazon cargo plane crashed at Miami International Airport",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.7088432
+    },
+    "2b5eb4eb2cf94fb9ba915cc7bbfba5c8bfe39a358d5961b391bae05863c45a18": {
+      "url": "https://www.theverge.com/science/990906/isar-aerospace-europe-orbital-rocket-launch",
+      "title": "Europe has its first commercial orbital rocket",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.74306
+    },
+    "f8fc4054e76731e02f266940a24d35557bee5a0c1a35616af93c12d4942a65dc": {
+      "url": "https://www.theverge.com/tech/990895/boox-picco-tiny-e-reader-november-ifa",
+      "title": "Boox’s tiny Picco e-reader should land in November",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.776438
+    },
+    "01212a47bce851cdea821d4a3e0bf639b94ac1786f0ac39b5baeeb252db2f6f5": {
+      "url": "https://www.theverge.com/tech/990436/fairphone-6-plus-review",
+      "title": "The Fairphone 6 Plus is the midrange phone we desperately needed",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.8096871
+    },
+    "a752a786efd2b9b828064210cfdcf899dfae535e4826cad6339ee8677ec53541": {
+      "url": "https://www.theverge.com/games/990691/competitive-pokemon-champions-mobile-tournament-accessibility",
+      "title": "Competitive Pokémon is on phones now, but you still need a Switch to become a champion",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.8428273
+    },
+    "91e641b58e5cd9256968a2ede52f3305dad5db3bb15e59537492b41233c3987c": {
+      "url": "https://www.theverge.com/column/990183/diy-plug-in-solar-us",
+      "title": "DIY plug-in solar gains momentum in the US",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1788772123.8759503
+    },
+    "4053d373394030970efb28feb7ac81c511f83fd58cfb9297c29e0cf9dc0926e6": {
+      "url": "https://www.wired.com/story/plastics-companies-writing-lesson-plans-what-could-go-wrong/",
+      "title": "Plastics Companies Are Writing Lesson Plans. What Could Go Wrong?",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.076582
+    },
+    "e72c5edbcbf0b0c64b1238367f94a5f0b563c2227a4db5a788cbcecfaa459fa9": {
+      "url": "https://www.wired.com/story/best-laptop-backpacks/",
+      "title": "The Best Laptop Backpacks for Work, Travel, and Everything Between (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.1098788
+    },
+    "290f265276258f9f6e79465405db8767dcfecb40d0f09e418b677e0b00d0a3ca": {
+      "url": "https://www.wired.com/story/create-custom-windows-11-notifications-to-remind-yourself-of-anything/",
+      "title": "Create Custom Windows 11 Notifications to Remind Yourself of Anything",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.143208
+    },
+    "3d356feeca18b850a313f0bec0c52d59885de9761a5c88179a25febddeae926f": {
+      "url": "https://www.wired.com/story/cyborg-cockroaches-disaster-response/",
+      "title": "These Cyborg Cockroaches Could Save Your Life",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.1762311
+    },
+    "1ff14f097c12db6a6310136860755e0c80573a7fdafb4a6dfadbc566c05fa334": {
+      "url": "https://www.wired.com/story/my-brief-summer-fling-with-siri-ai/",
+      "title": "My Brief Summer Fling With Siri AI",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.2091866
+    },
+    "409b580afc81d074b72ab4a5a9a8eb522985e54b695581461df071f6ac50610b": {
+      "url": "https://www.wired.com/gallery/best-water-leak-detector/",
+      "title": "Best Water Leak Detectors (2026): Moen, Phyn, TP-Link",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.243362
+    },
+    "071341ab4b0a0332b21e4cd1e0504a18269c8bc508d10a88af90167f2743196c": {
+      "url": "https://www.wired.com/story/why-china-is-still-the-bogeyman-for-data-center-enthusiasts/",
+      "title": "Why China Is the Bogeyman Data Center Enthusiasts Just Can't Quit",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.276323
+    },
+    "3cd540c5fb0a7f5d5a3a8650433f2b51d6722cf6475a2989e516722442a03228": {
+      "url": "https://www.wired.com/gallery/best-gaming-chairs/",
+      "title": "The Best Gaming Chairs (2026): Are They Worth It?",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1788772124.3096752
+    },
+    "50617484b26f4ab54db00caee668ffea82cbc2107a2006fce03fe71d8d56899d": {
+      "url": "https://arstechnica.com/space/2026/09/german-company-becomes-first-in-europe-to-launch-fully-commercial-orbital-rocket/",
+      "title": "German company becomes first in Europe to launch fully commercial orbital rocket",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1788772124.4475715
+    },
+    "e878b74e4af9843615828c4c82f3ba908e9e2443540088ddef1a34ab072f220c": {
+      "url": "https://arstechnica.com/science/2026/09/farmed-salmon-may-not-be-as-nutritious-as-it-once-was-new-research-suggests/",
+      "title": "Farmed salmon may not be as nutritious as it once was, new research suggests",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1788772124.4827147
+    },
+    "664c38836a313892970aa6fd56460b8f0cb670fb3526c6dd24bc252d0788361c": {
+      "url": "https://orchidfiles.com/programming-is-art/",
+      "title": "Programming is Art",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.7362127
+    },
+    "a23e4bc75376527f94ef919dd9f55b59f2f8279b88ee53628e266632f28a1345": {
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/sep/04/mark-zuckerberg-resign-meta",
+      "title": "It's time for Mark Zuckerberg to resign from Meta",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.769546
+    },
+    "780c062f0b99a86640277da7cd7e31271aa1eec62a4adb353ef75be9ddc34efd": {
+      "url": "https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html",
+      "title": "LG smart TVs caught logging audio with screen off and snooping on local devices",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.8032377
+    },
+    "de7f0e6a96a43723af1aa8f990b230b96cccb7b141ee0565fcca1648fb555d92": {
+      "url": "https://itsfoss.com/news/switzerland-replace-microssoft-pilot/",
+      "title": "Switzerland's Federal Government Is Replacing Microsoft on 3k Computers",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.836319
+    },
+    "ed03b597dfaf723b64fd3cdb8adea222f2537825aa390b024344e0bc14189da2": {
+      "url": "https://github.com/timgordontg/engrim",
+      "title": "Show HN: Engrim – A universal, local-first SQLite memory engine for AI CLIs",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.8693452
+    },
+    "67fcc7a0a69cfe86ef4ec178f0b40e63441f12d4734f2a8f3176b138ab3b2bb3": {
+      "url": "https://cordcuttersnews.com/tivo-plans-to-end-free-automatic-commercial-skipping-in-november-tests-paid-premium-replacement-service/",
+      "title": "TiVo to charge money for skipping commercials in your own recordings",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.9027407
+    },
+    "abc0d6f63dc31e8bb184d1d32d43b6c96ec2b1d809dd477ed9b537e8d6203083": {
+      "url": "https://blog.archive.org/2026/09/01/keep-our-servers-running-your-recurring-donation-goes-3x-this-september/",
+      "title": "Keep Our Servers Running",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.9364684
+    },
+    "8c858a3b6ec4f8ebad932e39a4619131e5c524b6cde54e38b1dd6e31fa918b93": {
+      "url": "https://rfd.shared.oxide.computer/rfd/0301",
+      "title": "Has anybody seen my keys? A key-hierarchy strategy for rack-level security",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772125.969883
+    },
+    "f15a7e183e1da82ee94fba8af27ff58a65534bfac87599560bbf0f2afa35343c": {
+      "url": "https://gettogether.dev",
+      "title": "Show HN: GET Together – A social network where you don't need POST to Post",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.0031135
+    },
+    "f4064bf1b8f44dc5a2eea4b9bc703b34b15488f9b52290b9bd1801046cf1978d": {
+      "url": "https://austinhenley.com/blog/python1024.html",
+      "title": "Making a Python interpreter in 1024 bytes",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.0361414
+    },
+    "6b1f1ea44ccb78d796665d7c133aae10586931b41aafdb493209b2ce3ed7132c": {
+      "url": "https://mbmccoy.dev/posts/mathematical-conservatory/",
+      "title": "Is mathematics about to enter the conservatory?",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.0692267
+    },
+    "db4d3e68752a2406eb4c97da2f8e30936dc8270126ccdf72890043d293b12ae0": {
+      "url": "https://bschaatsbergen.com/posts/go-tpm-tls/",
+      "title": "Signing TLS handshakes inside a TPM",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.1023486
+    },
+    "94de0055f83654c179f1b96d2d74f34b297baed39f38b7b694611061ca0750c8": {
+      "url": "https://github.com/marsbos/mador",
+      "title": "Show HN: Mador – Make any DOM reactive with a tiny 80-line Proxy state tuple",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.1357462
+    },
+    "fc628c4661b347ec2d45d8caba9313583baa547ecb079a6a2801e6b430d98baf": {
+      "url": "https://anubis.techaro.lol/blog/2026/anubis-wasm/",
+      "title": "It took a year to ship WebAssembly in Anubis",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.168872
+    },
+    "be69c0e85fa088ca79422ab76f8b232771e244f99186c42dd4c67e7aa4bb6820": {
+      "url": "https://arxiv.org/abs/2505.12540",
+      "title": "Harnessing the Universal Geometry of Embeddings",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1788772126.2020295
+    },
+    "99e57ef9f190a963bfb7b85382c1fcc7a9ca8c7266d1313f6d63449c7312ad40": {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdHc?oc=5",
+      "title": "AI Agents could help Ransomware hackers move through networks in just 10 Hours - Cybersecurity Insiders",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772126.660166
+    },
+    "bb672fc1df97c11e5b0097fe34c919ef1701b0e8eb44854238240e80a0c765e7": {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5",
+      "title": "How Does AI Agent Liability Insurance Actually Work? - Startup Fortune",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772127.268029
+    },
+    "6b3b197dd9a79ef2c5b16574d1ad84bd4d08678a61dc99187629d2d4107326c4": {
+      "url": "https://www.entrepreneur.com/building-a-business/a-bad-registered-agent-can-cost-you-hundreds-of-dollars-or-your-entire-business-heres-how-to-find-a-good-one",
+      "title": "A Bad Registered Agent Can Cost You Hundreds of Dollars — or Your Entire Business. Here’s How to Find a Good One.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1788772128.338295
+    },
+    "117f6b3f21e54ffd23845279165c32607bab54180c497bccc240c00176182a56": {
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SZktYbHR5NmNQYmlpam5RcTMtYm1KY1FPa3JLM2FpRk9ka2VmNzRqNDNwWEhieldaaDlTWGYydzgwcElH?oc=5",
+      "title": "Explaining AI marketing - PPC Land",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772129.247996
+    },
+    "08a2cb4c81fde4ad5adad7b0e9f19b0130f3cac34d3ce3a6ff695541d05325ce": {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGo1VGtUZU15QkhXSjJhdGU3WkpkZUc4c1pPc2gyY1A4RTlWeGRFZzd6bFlxaUxrQ3FaTWxCZFpuZFBvVFdsSURFVUdQWnQ5QWVHSVBBZzFxcG9CWk1uT0RWbl9JdE9XSGhEWlhmbVZOaXBleFJwUFV5Mm1wOXMzZTFTaDhtUGRTQ3M0TGNkbzBzV3c5NzRGbk9IU3RUXzQ4eTRqVW4zdzhQSmVqSUE?oc=5",
+      "title": "ReBid adds ChatGPT Ads activation and analytics to Agentic AI marketing platform - medianews4u.com",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772129.2805803
+    },
+    "2a50511cd027bd25e61e34d9052dd952105ebf87d13a6eb33261cf2bf04c9548": {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSm4yWXZGR2RabnN2aWw1QlI5elRYQkxXRnFvX1pVZ3hlTzNUOG1fZ0dkRGx2SF9WdVQ2SDRfOVdMcUphRmpiSlZrUlF6WDhxZURneUo4S1RraGpQVURiMVpFZjAtRUVoNTZWS2NjTUpMOFp3azNhdmZ2VHYzemNBQ0l4MENnN1BWX1hvTEgtenVaSEs3UUVvMDEtcDdQU2E1QWE3cW9mUHVDMThGSWptRldBOXU3VEFxZ3BDdGQ5blNGRzh4UFhZNFk1M3lrQnRWOEZJNUEtMNIB3AFBVV95cUxOYmI0Y0Zubkdtd2xFS2ozNzhnMU14YUJxa3FURzRsdG81T0ViU1k5ellIMlZtWHh2VmRQRFU2M3JkXzE1VlNwWXRQMEpUeUYxUG1yY1VPazhBako2Nkd6TlF5T1FsZ01UUmlJSWJUcWVRb1JOZS1xcVdXLXZ",
+      "title": "ReBid adds ChatGPT Ads activation and analytics to its agentic AI marketing platform - Storyboard18",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772129.3130157
+    },
+    "a32d93836f4690f1a389f23b75cbc6968d83d3b4e17dd9fc7e59323e0ee6404a": {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3N5Tjdqa0c5YkotMVBlTV9rd3Q3c2xaQTJwZnZjTzdBT1JhTnBDeUhvcVNYTVZUaTJCcmpXWnpVQkdqeUV6cnpKM2lURl9RVzRQU2NSUEFueGZzVC1kMzA3NnM4dF9oTE9mN2Y5WUg4YXJzc0F3SjVsNlVYZzVjMk4xT0pQQnV2N2p4Tk1qckE3SzJsVjJhQ2RjMXBia3NyYTMyWmplQThYTXNvY1I1dlU5dmZYNVlhcWZj?oc=5",
+      "title": "ReBid adds ChatGPT ads activation and analytics to its agentic AI marketing platform - Adgully.com",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772129.3454432
+    },
+    "3c0367a9a8d2b2f09c25d1b7e0f59be2e0b1c5e2246bf926e3cdcdc2dfdb3fe8": {
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTzViWGdtY1hrYzFSeXNhX1I5OXpSUWwtVWxOTnc4bXhNRW5wdmFjMlVkMW5Xa1NKYWx6ekktOElqcnViTmRlaDlXM08yQnZ6SW0xWEhPQnpKcFBFMm94cVVXcTAzQi04WkdOYWdha2NtNnJYMmp5N3k4NGxtcC1Xbkxrdm1CU2MtVG9sVFNTT25yTTBmR3J3em5mV25jN3dmUkV5Wnozc2d6RTMwbDRLdHU5Z1FwVG91NHlSSDhvUE1leUxzZFNPQjlDLU4zUFRzSkpVamxNVlcxT1BUaDN3cjNOSkZwcHRTQVE?oc=5",
+      "title": "Dukascopy Bank Unveils AI-Powered Trading, 25,000+ Stock CFDs and a New Flagship E-Banking App - TradingView",
+      "source": "rss:https://news.google.com/rss/search?q=forex+trading+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772129.8765745
+    },
+    "a8fc4862153eca53fbd3367995eac866d1028ab93050aa833a0b95284984abb0": {
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONnVmdkRaNDVMaV96YWJ1eGMzRlFGUTRMeDVfSlotMHFRaGJlN2VMTFpGVzQtM2JDVndXazFpY3VVajNBdG9BemQzZ0xKV1d2ejJkVVAzbWlOUGQwLVB1dU0tWnNuM2t1WEhaSlBwbDlmd1BDM3BaUU1od242RXhEanBPeEJJUF9LQS1GVzZwQTV3Q0c3bkVMN3lLbDhHU0tPY2xYc1p6NWRMMVBKTTF2dHJqNm8wR0NEMllEWkpLN0hmMEU1Y1ZhXzlQNDRYemM?oc=5",
+      "title": "Dow Jones Futures Fall With Iran, Apple, Inflation In Focus; Nvidia, Micron, Sandisk Flash Buy Signals - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.4864213
+    },
+    "6ef0d02568584963df2b531024aea019e5aca00d608393315727402d6696e163": {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUxvZjUxMEJ2RVl0LW5xM2JDTVkwNG5pZnJDWmtkbl9hazhuaWxnUG1LbndZalZyLV9Mc0JmVEhYV2VkdWJyLUlXZ0dvbE9RYnEtYklUVlBRQjRUSDVEMld6ZG9IRDZiTUNiaHVnZjd0SmhBNFEwSko5LVEzalJOREs2ZDRqVjBOWFZCRjM5NFo1eVFEdFdWV3BieXdGSm1GYVlwb1EzNVZETDJVbzVLV0JMQVpfOFlubkRaSndkckdCMy1YRWVr?oc=5",
+      "title": "China insurer capital injections could boost stock investments, analysts say - Reuters",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.519328
+    },
+    "e4e7c4620f3d193dd3a875b5dd29fa11b64e7d9c1a2926fe776662865c44b25d": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0lrS1NCdVdjc0ItVTE4VWN5dEg1RFZZcnBBWmZVY2JDajctbmM3LXBkOGw0Y1dhalJvYUs5REtCdWU3akhEaVlPZl9GNDNjY1o2aGgtUzRtcS1qYzhmbmhmT1h0Ylo5c2xRckpiaWk4RFR1SlRFRURTNVlTb3NUdlc1Rl90NEFqaE5weA?oc=5",
+      "title": "(IIAE) Stock Market Analysis (IIAE:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.5520363
+    },
+    "8c47c74395b60cb95d53fbf60d7a6c54454fb92a3fd214ea5aa55bcb2057fa0b": {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pTzNRQ3JEakJPWWRUVzdtby1SZ0lDbktyeEFsWFpNakVFaVBjU0lXdHIteFByRXRJMHNjNGh3dDRWVHpIVHp4V1YzZFJ4c2VtSWl6TGgtZ3hqaHVXTDgwaEllUTV0bEZhdHV1di1yTQ?oc=5",
+      "title": "Analysis: Chance of powerful Nordic stock exchange greater than ever, but much could go wrong - AMWatch",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.5845602
+    },
+    "d38e54c6c51b83723f245d05da1810a5c2f5dd083c8a2673f470698c303fe3ac": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZlhDeER6cXFCTE1rX2F4elRpeG5RU0hadmNoMjlnTXBxSjdqZlhYSVlJZjNQMElxQlVhb1d1T3l3emRVWUdvMDVWTDBkTS00Wk9Za3dVQjlmdXpPQ2o2SmdmTmNOSnpleUY0R3ZXM1ZzSnQ3QlhNVlp0U1gtbzRUd2FjUmZzUVI0azRHaQ?oc=5",
+      "title": "(HXCN) Stock Market Analysis (HXCN:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.6170526
+    },
+    "64740b8aeee77b6a5e8f9fed8c3e4446da62459ad43b37991c272867d3d071b0": {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2ljMUV1Y2NncklrblU3UkxGRGZKanQ3UjVKTEJJbGhCSko1Z1BhUUtWbFFBZEIwUFNiOHdDaEdHbFhKWUs3OTVpcFo4OVJoNlFLV2dENUphMk85MHg5cV9JTWZwZmJqSmRvZ09qOXdpQWZTRlpxTFFMdFRBMjN2XzdzOG5EVVhReFd1MUw2TU9CZ3cxYnR1X0NyMA?oc=5",
+      "title": "Robinhood Stock Fell 2% Despite Cathie Wood’s $3.6M Purchase - CryptoRank",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1788772130.6497118
     }
   },
-  "last_updated": 1788683506.2004085
+  "last_updated": 1788772130.6497562
 }

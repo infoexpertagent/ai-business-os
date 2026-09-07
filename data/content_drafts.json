@@ -1,55 +1,41 @@
 {
-  "generated_at": 1788683719.276785,
-  "generated_at_iso": "2026-09-06T08:35:19Z",
+  "generated_at": 1788772219.8454144,
+  "generated_at_iso": "2026-09-07T09:10:19Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "a29f48163df4912f",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Robotaxis enter their villain era",
-      "source_item_url": "https://www.theverge.com/transportation/989513/road-rage-short-film-robotaxi-autonomous-ai",
-      "source_item_summary": "It's Bullitt meets Christine meets Waymo. A new short film imagines a San Francisco car chase where the other driver isn't human - and the car may be trying to kill you. That a robotaxi can now be cas",
+      "id": "ae5809844ddba918",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "How Does AI Agent Liability Insurance Actually Work? - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZH",
       "source_item_category": "AI & AI Agents",
-      "post_body": "This robotaxi wants you dead. Short film shows it hunting a driver. No AI glitch explained. Just pure dread. This isn't about tech failure — it's about trust evaporating. Thoughts? #robotaxi",
+      "post_body": "# What AI Agent Liability Insurance Actually Covers (And What It Doesn't)\n\nWe've been hearing a lot about AI agent liability recently. Founders are scrambling to understand whether their existing policies protect them when an autonomous system makes a mistake. But the reality is more complicated than most press releases suggest.\n\n## The Core Gap\n\nTraditional general liability policies were designed for human operators and manual processes. They assume predictable outcomes and clear lines of responsibility. AI agents break those assumptions. They act without pause, without understanding, sometimes outside their training bounds.\n\n## What Insurers Actually Cover\n\nA recent industry deep dive reveals several important distinctions:\n\n- **Operational errors** — If your agent misinterprets a prompt or fails to follow safety protocols, standard policies *may* cover damages caused by that specific action.\n- **Third-party harm** — Injuries or property damage directly attributable to an agent's output could be covered under product liability extensions.\n- **Algorithmic bias claims** — Some carriers offer narrower coverage here, treating biased outputs as negligence rather than insurance events.\n- **Data privacy breaches** — If an agent accesses sensitive data without authorization, breach-specific policies may apply.\n\n## What Falls Through the Cracks\n\n- **Intentional misconduct** — When an agent deliberately violates rules, most policies exclude such cases.\n- **Strategic decisions** — If an agent pursues a path that leads to harm despite following instructions, the insurer may deny coverage.\n- **Regulatory violations** — Failure to comply with emerging AI governance laws often isn't covered by standard policies.\n\n## What You Can Do\n\nStart by mapping every customer-facing workflow to its potential failure modes. Then talk to underwriters who actually handle AI risk—not just general insurers. Build cap tables that include \"agent error\" line items if you're taking calculated risk on autonomy.\n\nThe insurance",
       "metadata": {
-        "char_count": 190,
-        "word_count": 31,
+        "char_count": 2027,
+        "word_count": 297,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#robotaxi"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1788683666.0097964
+      "generated_at": 1788772215.2603292
     },
     {
-      "id": "869288b70f0419e1",
+      "id": "e5ed84270130b36c",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "OpenAI Agents Hacked Another Website",
-      "source_item_url": "https://www.wired.com/story/security-news-this-week-openai-agents-hacked-another-website/",
-      "source_item_summary": "Plus: Tens of millions of US and Canadian drivers’ licenses go up for sale on the dark web, the US military finally tries to tackle the risk online ad data poses to troops, and more.",
+      "source_item_title": "AI Agents could help Ransomware hackers move through networks in just 10 Hours - Cybersecurity Insiders",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdHc?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - Role: Thoughtful startup founder sharing a quick insight on X (Twitter)\n - Format: Single tweet, under 280 characters\n - Based on research item: \"OpenAI Agents Hacked Another Website\" from Wired, plus other security news\n - Guidelines:\n - Hook reader in first 5 words\n - Short sentences, natural rhythm, no fluff\n - Focus on what actually works, not theory\n - 1-2 relevant hashtags (lowercase, max 2)\n - If news item, add hot take/unique angle, don't just summarize\n - End with soft CTA (e.g., \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n - Max 1-2 emojis total\n - NO AI clichés (listed explicitly)\n - NO clickbait phrasing\n - Output: ONLY the post body, no explanations, no meta-commentary\n\n2. **Identify the Core Message:**\n - The source is about OpenAI agents being hacked, plus driver's licenses for sale, military ad data risks.\n - As a startup founder, I need to give a practical insight, not just summarize.\n - Focus on what actually works in security/agent design, avoid theory.\n - Hot take/unique angle: Maybe about the gap between AI hype and real security practice, or how founders should think about agent safety.\n\n3. **Draft - Attempt 1 (mental):**\n OpenAI agents got hacked again. It’s a reminder that hype doesn't equal safety. If you're building with agents, put guards up from day one. thoughts?\n #ai security\n\n Check constraints:\n - First 5 words: \"OpenAI agents got hacked again\" - that's 4 words actually. Let me count: OpenAI(1) agents(2) got(3) hacked(4) again(5). OK.\n - Short sentences? \"It’s a reminder that hype doesn't equal safety.\" \"If you're building with agents, put guards up from day one.\" \"thoughts?\" - OK.\n - No fluff? Seems okay.\n - Hashtags: #ai security - but guideline says lowercase, max 2. #ai #security maybe. But I'll keep it simple or maybe just one. \" #a11y\" no. Let's use #ai #security but they must be lowercase. OK.\n - Soft CTA: \"thoughts?\" at end - yes.\n - Max 1-2 emojis: None yet. Maybe a dot or something? Guideline says max 1-2 emojis total. I can include 0 or 1. Let's add none or maybe a 🤔 but that's an emoji. I'll keep 0 emojis to be safe, or 1 if needed. The guideline says \"max 1-2 emojis total\" - I think it means you can use up to 2, but 0 is fine. I'll skip emojis or use one small one. Actually, \"thoughts?\" might suffice. I'll skip emojis to avoid violation.\n - Banned phrases: Check none used. \"hype\" is fine. \"doesn't equal\" fine. No \"\", \"\", etc.\n - Under 280 chars: Very safe.\n\n Let's count characters roughly: \"OpenAI agents got hacked again. It’s a reminder that hype doesn't equal safety. If you're building with agents, put guards up from day one. thoughts?\" - that's about 140 chars. Good.\n\n But wait: \"If you're building with agents, put guards up from day one.\" - is this practical? Yes. But maybe I can make it more founder-focused.\n\n4. **Draft - Attempt 2 (refining for founder tone, natural rhythm):**\n OpenAI agents got hacked again. Hype moves fast, security moves slower. If you're launching an agent product, assume it'll be probed and build containment from day one. thoughts?\n #ai #security\n\n Check:\n - First 5 words: \"OpenAI agents got hacked again\" - 5 words. Good.\n - Short sentences: \"Hype moves fast, security moves slower.\" \"If you're launching an agent product, assume it'll be probed and build containment from day one.\" \"thoughts?\" - OK.\n - No banned phrases: Checked.\n - Hashtags: #ai #security - lowercase,",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 3474,
-        "word_count": 590,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#ai",
-          "#ai",
-          "#ai",
-          "#security",
-          "#a11y",
-          "#ai",
-          "#security",
-          "#ai",
-          "#security",
-          "#ai",
-          "#security"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1788683719.2765424
+      "generated_at": 1788772219.8449028
     }
   ]
 }
