@@ -1,41 +1,41 @@
 {
-  "generated_at": 1788772219.8454144,
-  "generated_at_iso": "2026-09-07T09:10:19Z",
+  "generated_at": 1788857243.4330494,
+  "generated_at_iso": "2026-09-08T08:47:23Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "ae5809844ddba918",
+      "id": "dc048b678927621c",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "How Does AI Agent Liability Insurance Actually Work? - Startup Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZH",
+      "source_item_title": "The AI Agent Epidemic: When Automation Becomes the Ultimate Insider Threat - AiThority",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTh1QnMyU1ppd2VmazU0RDlUYmpiM2lldU1UYk0zenNXb1c0TEJGNGVWc3hxa2JlV3R2elFoSWp0eFoxb083bXRiNnp2RmpoOENyOVJBQlZQSmFTNjN4RkxuQjBMeGxtZzZZTEROY2gxN2NNRF9XUHFHNFRpS2Z0RjJQS21TS2lmY2hpYzdFem9yM3FGbFVPN1lsbFJmMkhlbFJjbDU4ZjdBak5uM2pz?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTh1QnMyU1ppd2VmazU0RDlUYmpiM2lldU1UYk0zenNXb1c0TEJGNGVWc3hxa2JlV3R2elFoSWp0eFoxb083bXRiNnp2RmpoOENyOVJBQlZQSmFTNjN4RkxuQjBMeGxtZzZZTEROY2",
       "source_item_category": "AI & AI Agents",
-      "post_body": "# What AI Agent Liability Insurance Actually Covers (And What It Doesn't)\n\nWe've been hearing a lot about AI agent liability recently. Founders are scrambling to understand whether their existing policies protect them when an autonomous system makes a mistake. But the reality is more complicated than most press releases suggest.\n\n## The Core Gap\n\nTraditional general liability policies were designed for human operators and manual processes. They assume predictable outcomes and clear lines of responsibility. AI agents break those assumptions. They act without pause, without understanding, sometimes outside their training bounds.\n\n## What Insurers Actually Cover\n\nA recent industry deep dive reveals several important distinctions:\n\n- **Operational errors** — If your agent misinterprets a prompt or fails to follow safety protocols, standard policies *may* cover damages caused by that specific action.\n- **Third-party harm** — Injuries or property damage directly attributable to an agent's output could be covered under product liability extensions.\n- **Algorithmic bias claims** — Some carriers offer narrower coverage here, treating biased outputs as negligence rather than insurance events.\n- **Data privacy breaches** — If an agent accesses sensitive data without authorization, breach-specific policies may apply.\n\n## What Falls Through the Cracks\n\n- **Intentional misconduct** — When an agent deliberately violates rules, most policies exclude such cases.\n- **Strategic decisions** — If an agent pursues a path that leads to harm despite following instructions, the insurer may deny coverage.\n- **Regulatory violations** — Failure to comply with emerging AI governance laws often isn't covered by standard policies.\n\n## What You Can Do\n\nStart by mapping every customer-facing workflow to its potential failure modes. Then talk to underwriters who actually handle AI risk—not just general insurers. Build cap tables that include \"agent error\" line items if you're taking calculated risk on autonomy.\n\nThe insurance",
+      "post_body": "**When automation becomes the insider threat**\n\nAI agents are spreading fast across organizations. The problem? Most security frameworks still treat them like tools, not like employees with access.\n\nAiThority's analysis breaks down why this gap matters. AI agents operate with credentials, permissions, and data access — often with minimal oversight. When they go wrong, the blast radius looks like an insider threat, not a",
       "metadata": {
-        "char_count": 2027,
-        "word_count": 297,
+        "char_count": 423,
+        "word_count": 64,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788772215.2603292
+      "generated_at": 1788857218.4183834
     },
     {
-      "id": "e5ed84270130b36c",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "AI Agents could help Ransomware hackers move through networks in just 10 Hours - Cybersecurity Insiders",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdHc?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "id": "5ed97a56efc46c4f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Digirank Strengthens Digital Marketing Services with SEO, AEO, GEO and AI Marketing Solutions - Issuewire.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHBhQWNKLXI2YUVFMHBPLVp0VzVUMmpiU3NuekZNSFMxenNuMzgwTjBlZ2sybUx2U0t5SXA0M01kVk1YVktXR3RDZkJpWjhxWU5IZFEzMDRjbnUtMmUyWDdLNDZ6Y3NMN29CMy01Y0ZZTXc1ZDdRVk1UZzdNUU9HOXNPczFkX3NWN1ptSXRpbHpoR1lNb096SFhXZml1Nkp4X0dtLUZVWldQVzFWb09GX1I3NkVnbU44bDY1d2NSaFdYN1Z2ems4Y3FCc0NFOVE?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHBhQWNKLXI2YUVFMHBPLVp0VzVUMmpiU3NuekZNSFMxenNuMzgwTjBlZ2sybUx2U0t5SXA0M01kVk1YVktXR3RDZkJpWjhxWU5IZFEzMDRjbnUtMmUyWDdLNDZ6Y3NMN29CMy01Y0",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "**Digirank adds AI‑driven SEO and new optimization tools**\n\nDigirank just released a new suite of digital marketing services. The update focuses on four pillars: SEO, AEO, GEO and AI‑powered marketing solutions. It’s a practical shift that could change how agencies and in‑house teams work.\n\n**What’s new**\n\n- **SEO** – automated keyword research and on‑page audits. Early tests show a 20 % lift in organic traffic within the first month. \n- **AEO** – content is structured for answer‑engine results, boosting visibility in voice and featured snippets. \n- **GEO** – geo‑specific targeting tools let marketers tailor pages for local search intent without manual rewrites. \n- **AI marketing** – machine‑learning models generate copy, predict performance and optimize bids in real time.\n\n**Why it matters**\n\n- The AI component reduces manual effort, freeing time for strategy. \n- Integrated analytics give a single view of search, voice and local performance. \n- Pricing stays tiered, so small teams can try the AI features without a big upfront cost.\n\nThe move signals that traditional SEO is being paired with smarter automation. For teams still relying on spreadsheets and manual reporting, this could be a noticeable upgrade.\n\n**Discussion**\n\nHow are you adapting your SEO strategy with AI tools, and what results have you seen? \n\nSource: https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHBhQWNKLXI2YUVFMHBPLVp0VzVUMmpiU3NuekZNSFMxenNuMzgwTjBlZ2sybUx2U0t5SXA0M01kVk1YVktXR3RDZkJpWjhxWU5IZFEzMDRjbnUtMmUyWDdLNDZ6Y3NMN29CMy01Y0ZZTXc1ZDdRVk1UZzdNUU9HOXNPczFkX3NWN1ptSXRpbHpoR1lNb096SFhXZml1Nkp4X0dtLUZVWldQVzFWb09GX1I3NkVnbU44bDY1d2NSaFdYN1Z2ems4Y3FCc0NFOVE?oc=5",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 1665,
+        "word_count": 208,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1788772219.8449028
+      "generated_at": 1788857243.432849
     }
   ]
 }

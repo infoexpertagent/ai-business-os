@@ -1,17 +1,17 @@
 {
-  "generated_at": 1788772204.0793066,
-  "generated_at_iso": "2026-09-07T09:10:04Z",
-  "total_fetched": 46,
+  "generated_at": 1788857212.019847,
+  "generated_at_iso": "2026-09-08T08:46:52Z",
+  "total_fetched": 54,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "How Does AI Agent Liability Insurance Actually Work? - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW96S2FxWW9IRGt0b0M4cWhDUDJkeDZyUndVbEtoN1NzUVZkLW9yZnZIdE5xNnZSbDF2OWxuRnM5LV9RLXd2dmFoWmdGSS0zQnJROFp2MS10MnZLMlBkbFpTaDJLM0NFMWZXRDZLZHkyQXgzblJvRVdzV0xVWDEzbEVJR1Fsdw?oc=5\" target=\"_blank\">How Does AI Agent Liability Insurance Actuall",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "The AI Agent Epidemic: When Automation Becomes the Ultimate Insider Threat - AiThority",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTh1QnMyU1ppd2VmazU0RDlUYmpiM2lldU1UYk0zenNXb1c0TEJGNGVWc3hxa2JlV3R2elFoSWp0eFoxb083bXRiNnp2RmpoOENyOVJBQlZQSmFTNjN4RkxuQjBMeGxtZzZZTEROY2gxN2NNRF9XUHFHNFRpS2Z0RjJQS21TS2lmY2hpYzdFem9yM3FGbFVPN1lsbFJmMkhlbFJjbDU4ZjdBak5uM2pz?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTh1QnMyU1ppd2VmazU0RDlUYmpiM2lldU1UYk0zenNXb1c0TEJGNGVWc3hxa2JlV3R2elFoSWp0eFoxb083bXRiNnp2RmpoOENyOVJBQlZQSmFTNjN4RkxuQjBMeGxtZzZZTEROY2gxN2NNRF9XUHFHNFRpS2Z0RjJQS21TS2lmY2hpYzdFem9yM3FGbFVPN1lsbFJmMkhlbFJjbDU4ZjdBak5uM2pz?oc=5\" target=",
       "author": "",
-      "published": "Sun, 06 Sep 2026 14:43:20 GMT",
+      "published": "Tue, 08 Sep 2026 07:33:28 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788772127.2593694
+      "fetched_at": 1788857119.7886531
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents could help Ransomware hackers move through networks in just 10 Hours - Cybersecurity Insiders",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdHc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDJBLW9kS1VTYkwtMkNMVmRqNklvNUJoSmM0MmdiZFVEb3dobHdVazJxbXpwUDk5WjdvNjl2Ry1nT3FRUnpDd1Y4X1ZlNFZuMnFrRkZrWUhRMG1oS0FZZmdKT3V5UEZrUTUzelN3b1ZVOEU1eTJwUG9Cck9EdmRYcTl0eFNmY0hkYjdBUVNZd3dyd005VGxMeGk4cFlteUtVMkxDcFdjQlRCYkNRMGpXQWQwMmk1T2NwdH",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Digirank Strengthens Digital Marketing Services with SEO, AEO, GEO and AI Marketing Solutions - Issuewire.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHBhQWNKLXI2YUVFMHBPLVp0VzVUMmpiU3NuekZNSFMxenNuMzgwTjBlZ2sybUx2U0t5SXA0M01kVk1YVktXR3RDZkJpWjhxWU5IZFEzMDRjbnUtMmUyWDdLNDZ6Y3NMN29CMy01Y0ZZTXc1ZDdRVk1UZzdNUU9HOXNPczFkX3NWN1ptSXRpbHpoR1lNb096SFhXZml1Nkp4X0dtLUZVWldQVzFWb09GX1I3NkVnbU44bDY1d2NSaFdYN1Z2ems4Y3FCc0NFOVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHBhQWNKLXI2YUVFMHBPLVp0VzVUMmpiU3NuekZNSFMxenNuMzgwTjBlZ2sybUx2U0t5SXA0M01kVk1YVktXR3RDZkJpWjhxWU5IZFEzMDRjbnUtMmUyWDdLNDZ6Y3NMN29CMy01Y0ZZTXc1ZDdRVk1UZzdNUU9HOXNPczFkX3NWN1ptSXRpbHpoR1lNb096SFhXZml1Nkp4X0dtLUZVWldQVzFWb09GX1I3NkVnbU44bD",
       "author": "",
-      "published": "Mon, 07 Sep 2026 06:03:58 GMT",
+      "published": "Tue, 08 Sep 2026 08:27:40 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Digital Marketing & Growth",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788772126.6514866
+      "fetched_at": 1788857123.674144
     }
   ]
 }
