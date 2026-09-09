@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788857243.4482365,
-  "last_updated_iso": "2026-09-08T08:47:23Z",
-  "total_records": 91,
+  "last_updated": 1788944035.504808,
+  "last_updated_iso": "2026-09-09T08:53:55Z",
+  "total_records": 93,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -1978,6 +1978,48 @@
       },
       "created_at": 1788857243.4356682,
       "updated_at": 1788857243.4482043,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "4aad85d2d40e094b",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**A $20 AI Agent and Automation Training Bundle Hits the Market**\n\nPCMag just listed an 8‑course program that covers AI agents, workflow automation, and related tools for only $20. The price point is striking, especially compared to typical subscription rates for similar content.\n\n**What’s in the bundle**\n- **8 focused courses** on building AI agents, automating repetitive tasks, and integrating tools like Zapier or n8n. \n- **Practical projects** you can add to a portfolio right away. \n- **Lifetime access** once purchased, with no monthly fees.\n\n**Why this matters**\n- **Cost efficiency**: $20 is roughly the price of a single workshop. For developers, marketers, or small‑business owners, that’s a low risk way to get hands‑on experience. \n- **Speed of learning**: The courses are designed to be completed in a few weeks, so you can start applying what you learn quickly. \n- **Market relevance**: AI agents and automation are growing fields. A concrete skill set can differentiate a resume in a crowded job market.\n\n**Potential downsides to consider**\n- The depth of each course may be limited compared to a full‑stack bootcamp. \n- No official certification is mentioned, so the credential might be self‑valued.\n\n**Takeaway**\nIf you’ve been looking for an affordable way to dip your toes into AI agent development, this bundle could be a solid entry point. The real test is whether the hands‑on projects translate into real‑world results.\n\n**What part of an AI agent workflow are you most interested in mastering?** \n\nSource: https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEZHazhMNkFwNDZWUGIzeVo3aXRSZFZqWGxKZ3lMVzdEa0FGakx2NnQxQjdTRlAwcDRnWXR0VVE1UkdUZnNra1N5c0I0SUtjQnFELW1DbnRoQ1g4amE2eUEtdldvX1pmcXhIR2EzN1BwTldXS1NTT05RbmI3cDhEc",
+      "status": "awaiting_approval",
+      "source_item_title": "Own an 8-Course AI Agent and Automation Training Program for Only $20 - pcmag.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEZHazhMNkFwNDZWUGIzeVo3aXRSZFZqWGxKZ3lMVzdEa0FGakx2NnQxQjdTRlAwcDRnWXR0VVE1UkdUZnNra1N5c0I0SUtjQnFELW1DbnRoQ1g4amE2eUEtdldvX1pmcXhIR2EzN1BwTldXS1NTT05RbmI3cDhEcFktNmJDbVJPQ0VGcWhKTTZxUVBONjJad0RZQXA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1747,
+        "word_count": 244,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788944035.489176,
+      "updated_at": 1788944035.4981546,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "c16082c1afac5d7e",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "## AI SEO services are multiplying. The useful question is what the AI actually does.\n\nTechwalk Solutions recently announced AI-driven SEO and digital marketing services, according to an Issuewire release. The announcement is a good reminder that “AI-powered” is becoming a common label. It does not say much on its own.\n\nFor buyers, the practical test is simple: **which specific tasks improve, and how are results measured?**\n\nUseful applications include:\n\n- **Technical audits:** Finding crawl errors, slow pages, broken links, and indexation issues faster.\n- **Keyword clustering:** Grouping search intent without manually sorting thousands of terms.\n- **Content briefs:** Creating outlines based on ranking pages, customer questions, and product knowledge.\n- **Internal linking:** Identifying relevant pages that should support one another.\n- **SERP monitoring:** Spotting ranking changes and new competitors quickly.\n- **Reporting:** Connecting traffic changes to leads, signups, or revenue.\n\nThe weak version of this service is generic content production. That can create more pages without creating more demand. The stronger version uses AI to reduce manual research and execution time, while people handle strategy, editing, product accuracy, and prioritization.\n\nWhen evaluating an AI SEO provider, ask for:\n\n1. A sample audit with prioritized fixes.\n2. The tools and data sources used.\n3. How content quality is reviewed.\n4. Which KPIs are tracked beyond rankings.\n5. A clear reporting schedule.\n6. Examples of work tied to business outcomes.\n\nAI can make SEO teams faster. It cannot replace customer research, technical judgment, or a clear commercial strategy.\n\nWhat part of SEO has AI made most useful for your team so far?\n\nSource: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUFVX3UtODhmb0tfRVVIOE5ndWJzWFF6TF9GQkhWM1diRC1ZSGRXXzlYMXZMYmR6aHJRa0VSZmV3VUtkSHd0M3pjNndjeXZwWmxtZzNy",
+      "status": "awaiting_approval",
+      "source_item_title": "Techwalk Solutions Launches AI-Driven SEO & Digital Marketing Services to Help Businesses Grow Online - Issuewire.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUFVX3UtODhmb0tfRVVIOE5ndWJzWFF6TF9GQkhWM1diRC1ZSGRXXzlYMXZMYmR6aHJRa0VSZmV3VUtkSHd0M3pjNndjeXZwWmxtZzNyUnBpSjNYaTdodXh1RG1jN1EzZHZJTGEyWVo1WjdPenFwSnZfeTJDV2VqNndJYkJZS2YxMkprVkZLTUhrZUs4TGo3NWgySmNZR0trZUNPNUhaTXo0V3JYS2xrZ3pGT3J2b2NQZ0FoZV9LTUgySnJNVnlLMTk2Y2ZuSU9nOUU2bDIzQzVCQQ?oc=5",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 1904,
+        "word_count": 263,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1788944035.4891818,
+      "updated_at": 1788944035.5047688,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
