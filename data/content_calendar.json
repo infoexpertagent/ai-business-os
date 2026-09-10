@@ -1,7 +1,7 @@
 {
-  "last_updated": 1788944035.504808,
-  "last_updated_iso": "2026-09-09T08:53:55Z",
-  "total_records": 93,
+  "last_updated": 1789030361.2448792,
+  "last_updated_iso": "2026-09-10T08:52:41Z",
+  "total_records": 95,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2020,6 +2020,48 @@
       },
       "created_at": 1788944035.4891818,
       "updated_at": 1788944035.5047688,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "34fcf7c96d3702c5",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**OpenAI’s claim on a Millennium Prize problem sparks debate**\n\nOpenAI announced Tuesday that it has solved the Navier‑Stokes Millennium Prize problem. The news feels like a milestone, but it also raises questions about what this means for researchers, developers, and startups.\n\n### Why it matters\n\n- **Proof generation** – The model can now produce mathematical proofs at a speed humans can’t match. \n- **Research acceleration** – Teams can feed complex equations into AI and get first‑draft solutions in minutes. \n- **Quality checks** – Human experts still need to verify the AI’s work, keeping the peer‑review process alive. \n\n### Practical take‑aways for builders\n\n- **Prototype faster** – Use AI‑driven math tools to test hypotheses before writing code. \n- **Reduce R&D cost** – Less time spent on manual calculations means smaller budgets for pure research. \n- **Stay skeptical** – The solution isn’t peer‑reviewed yet, so treat AI outputs as drafts, not final answers. \n\n### Risks to keep in mind\n\n- **Reliance trap** – Over‑depending on AI for critical calculations could hide hidden errors. \n- **Credit issues** – Who owns the proof? The model, the researchers, or OpenAI? \n- **Regulatory gray area** –",
+      "status": "awaiting_approval",
+      "source_item_title": "OpenAI’s sly mathematical breakthrough sends a chill through academia",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1212,
+        "word_count": 190,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789030361.2254853,
+      "updated_at": 1789030361.236812,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "93ab54cb46158448",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Lightfield raises $47M for an AI‑first CRM to rival Salesforce**\n\n## Context \nLightfield, an AI‑native CRM startup, just closed a $47 million funding round. The company says it’s building a platform designed from the ground up for AI agents, positioning itself as a potential alternative to Salesforce. The round was led by existing investors, and the capital will go toward product development and customer acquisition.\n\n## Analysis \nThe move signals growing confidence that traditional CRM models can’t keep pace with AI‑driven workflows. Lightfield’s focus on “agent‑ready” architecture suggests the platform will expose APIs and data models that allow external AI bots to act directly within sales and service processes. \n\nKey points to consider: \n- **Funding size** – $47 M gives Lightfield runway to compete in a crowded market. \n- **AI integration** – Early adopters may see faster automation than retrofitting legacy systems. \n- **Market positioning** – Directly challenging Salesforce could shake up pricing and feature expectations. \n- **Investor interest** – The round’s composition hints at institutional belief in AI‑first CRM concepts.\n\nFor existing CRM users, the announcement raises a practical question: what parts of your current stack are most cumbersome to automate, and how much would a purpose‑built AI interface actually speed up those tasks?\n\nWhat features do you think are missing from today’s CRMs that an AI‑first approach could finally deliver?",
+      "status": "awaiting_approval",
+      "source_item_title": "AI-native CRM startup Lightfield raises $47M to build an AI agent-ready replacement for Salesforce - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WUQtZVVqR3AybTVvdlAtNk9aMUtPeTg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1474,
+        "word_count": 222,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789030361.2254937,
+      "updated_at": 1789030361.244787,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

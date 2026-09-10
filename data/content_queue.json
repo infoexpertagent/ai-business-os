@@ -1,17 +1,17 @@
 {
-  "generated_at": 1788944005.4872253,
-  "generated_at_iso": "2026-09-09T08:53:25Z",
-  "total_fetched": 78,
+  "generated_at": 1789030345.07298,
+  "generated_at_iso": "2026-09-10T08:52:25Z",
+  "total_fetched": 75,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Own an 8-Course AI Agent and Automation Training Program for Only $20 - pcmag.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEZHazhMNkFwNDZWUGIzeVo3aXRSZFZqWGxKZ3lMVzdEa0FGakx2NnQxQjdTRlAwcDRnWXR0VVE1UkdUZnNra1N5c0I0SUtjQnFELW1DbnRoQ1g4amE2eUEtdldvX1pmcXhIR2EzN1BwTldXS1NTT05RbmI3cDhEcFktNmJDbVJPQ0VGcWhKTTZxUVBONjJad0RZQXA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEZHazhMNkFwNDZWUGIzeVo3aXRSZFZqWGxKZ3lMVzdEa0FGakx2NnQxQjdTRlAwcDRnWXR0VVE1UkdUZnNra1N5c0I0SUtjQnFELW1DbnRoQ1g4amE2eUEtdldvX1pmcXhIR2EzN1BwTldXS1NTT05RbmI3cDhEcFktNmJDbVJPQ0VGcWhKTTZxUVBONjJad0RZQXA?oc=5\" target=\"_blank\">Own an 8-Course ",
-      "author": "",
-      "published": "Tue, 08 Sep 2026 15:22:46 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "OpenAI’s sly mathematical breakthrough sends a chill through academia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
+      "summary": "OpenAI's announcement Tuesday that it has solved one of mathematics' legendary Millennium Prize problems should have been a moment of triumph. The result is both an undeniable achievement and a striking demonstration of just how rapidly AI is transforming mathematics. But before it was even formally",
+      "author": "Robert Hart",
+      "published": "2026-09-09T17:16:34-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788943874.6637008
+      "fetched_at": 1789030217.1422284
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Techwalk Solutions Launches AI-Driven SEO & Digital Marketing Services to Help Businesses Grow Online - Issuewire.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUFVX3UtODhmb0tfRVVIOE5ndWJzWFF6TF9GQkhWM1diRC1ZSGRXXzlYMXZMYmR6aHJRa0VSZmV3VUtkSHd0M3pjNndjeXZwWmxtZzNyUnBpSjNYaTdodXh1RG1jN1EzZHZJTGEyWVo1WjdPenFwSnZfeTJDV2VqNndJYkJZS2YxMkprVkZLTUhrZUs4TGo3NWgySmNZR0trZUNPNUhaTXo0V3JYS2xrZ3pGT3J2b2NQZ0FoZV9LTUgySnJNVnlLMTk2Y2ZuSU9nOUU2bDIzQzVCQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUFVX3UtODhmb0tfRVVIOE5ndWJzWFF6TF9GQkhWM1diRC1ZSGRXXzlYMXZMYmR6aHJRa0VSZmV3VUtkSHd0M3pjNndjeXZwWmxtZzNyUnBpSjNYaTdodXh1RG1jN1EzZHZJTGEyWVo1WjdPenFwSnZfeTJDV2VqNndJYkJZS2YxMkprVkZLTUhrZUs4TGo3NWgySmNZR0trZUNPNUhaTXo0V3JYS2xrZ3pGT3J2b2NQZ0",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI-native CRM startup Lightfield raises $47M to build an AI agent-ready replacement for Salesforce - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WUQtZVVqR3AybTVvdlAtNk9aMUtPeTg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WU",
       "author": "",
-      "published": "Tue, 08 Sep 2026 14:24:34 GMT",
+      "published": "Wed, 09 Sep 2026 23:44:00 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1788943878.1742322
+      "fetched_at": 1789030221.653455
     }
   ]
 }
