@@ -1,41 +1,41 @@
 {
-  "generated_at": 1789030361.2223978,
-  "generated_at_iso": "2026-09-10T08:52:41Z",
+  "generated_at": 1789116559.4514563,
+  "generated_at_iso": "2026-09-11T08:49:19Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "34fcf7c96d3702c5",
+      "id": "40b42e6fec066cfb",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "OpenAI’s sly mathematical breakthrough sends a chill through academia",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
-      "source_item_summary": "OpenAI's announcement Tuesday that it has solved one of mathematics' legendary Millennium Prize problems should have been a moment of triumph. The result is both an undeniable achievement and a striki",
+      "source_item_title": "OpenAI Agents API",
+      "source_item_url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "source_item_summary": "<p>Article URL: <a href=\"https://developers.openai.com/api/docs/guides/agents-api/overview\">https://developers.openai.com/api/docs/guides/agents-api/overview</a></p>\n<p>Comments URL: <a href=\"https://",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**OpenAI’s claim on a Millennium Prize problem sparks debate**\n\nOpenAI announced Tuesday that it has solved the Navier‑Stokes Millennium Prize problem. The news feels like a milestone, but it also raises questions about what this means for researchers, developers, and startups.\n\n### Why it matters\n\n- **Proof generation** – The model can now produce mathematical proofs at a speed humans can’t match. \n- **Research acceleration** – Teams can feed complex equations into AI and get first‑draft solutions in minutes. \n- **Quality checks** – Human experts still need to verify the AI’s work, keeping the peer‑review process alive. \n\n### Practical take‑aways for builders\n\n- **Prototype faster** – Use AI‑driven math tools to test hypotheses before writing code. \n- **Reduce R&D cost** – Less time spent on manual calculations means smaller budgets for pure research. \n- **Stay skeptical** – The solution isn’t peer‑reviewed yet, so treat AI outputs as drafts, not final answers. \n\n### Risks to keep in mind\n\n- **Reliance trap** – Over‑depending on AI for critical calculations could hide hidden errors. \n- **Credit issues** – Who owns the proof? The model, the researchers, or OpenAI? \n- **Regulatory gray area** –",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 1212,
-        "word_count": 190,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789030355.374216
+      "generated_at": 1789116553.282573
     },
     {
-      "id": "93ab54cb46158448",
+      "id": "870dc25e8e178bcd",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "AI-native CRM startup Lightfield raises $47M to build an AI agent-ready replacement for Salesforce - SiliconANGLE",
-      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WUQtZVVqR3AybTVvdlAtNk9aMUtPeTg?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWX",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**Lightfield raises $47M for an AI‑first CRM to rival Salesforce**\n\n## Context \nLightfield, an AI‑native CRM startup, just closed a $47 million funding round. The company says it’s building a platform designed from the ground up for AI agents, positioning itself as a potential alternative to Salesforce. The round was led by existing investors, and the capital will go toward product development and customer acquisition.\n\n## Analysis \nThe move signals growing confidence that traditional CRM models can’t keep pace with AI‑driven workflows. Lightfield’s focus on “agent‑ready” architecture suggests the platform will expose APIs and data models that allow external AI bots to act directly within sales and service processes. \n\nKey points to consider: \n- **Funding size** – $47 M gives Lightfield runway to compete in a crowded market. \n- **AI integration** – Early adopters may see faster automation than retrofitting legacy systems. \n- **Market positioning** – Directly challenging Salesforce could shake up pricing and feature expectations. \n- **Investor interest** – The round’s composition hints at institutional belief in AI‑first CRM concepts.\n\nFor existing CRM users, the announcement raises a practical question: what parts of your current stack are most cumbersome to automate, and how much would a purpose‑built AI interface actually speed up those tasks?\n\nWhat features do you think are missing from today’s CRMs that an AI‑first approach could finally deliver?",
+      "source_item_title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZLTDVpWGx3dlFURUdQdFJMcllDN2xSTjA3bVFlajBiX0g0ZS11T0lrTkc0UQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQm",
+      "source_item_category": "Workflow Automation",
+      "post_body": "## I compared Zapier, Make, n8n, and Pipedream for real workflows — here's what I found\n\nAfter running actual production workflows across all four tools, the \"best\" option depends entirely on who's building and where it lives.\n\n### Zapier\nBest for non-technical teams that need something working **today**. The app ecosystem is massive — probably 7,000+ integrations. But pricing scales aggressively. What starts cheap at 100 tasks/month gets expensive fast once you're processing thousands.\n\n### Make\nStrong pick when you need **visual complexity** without writing code. The builder is more flexible than Zapier's for branching logic and data parsing. Pricing is more generous at higher volumes. Downside: the learning curve is real. The visual approach becomes a bottleneck for advanced use cases.\n\n### n8n\nThis is the one people overlook. It's **open-source** and can self-host. If your workflows handle sensitive data or you need full control over execution, that matters. The code editor is solid for developers. But it needs maintenance — you own the infrastructure.\n\n### Pipedream\nBuilt for **developers**. Code-first, not code-free. If your team already writes Node.js, this feels natural. The event-driven model works well for API-heavy chains. Less polished UI, but more power per workflow.\n\n### What actually matters when choosing\n\n- **Team skill level** — non-technical? Zapier or Make. Developers? n8n or Pipedream.\n- **Volume** — pricing models differ wildly past 1,000 tasks/month.\n- **Data sensitivity** — self-hosting changes the calculus entirely.\n- **Maintenance appetite** — open-source saves money but costs time.\n\nNo single tool wins every category. The right fit is the one your team will actually keep using.\n\nWhat workflow tools has your team settled on, and what drove that decision?\n\nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25K...",
       "metadata": {
-        "char_count": 1474,
-        "word_count": 222,
+        "char_count": 2055,
+        "word_count": 280,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789030361.2220416
+      "generated_at": 1789116559.4510567
     }
   ]
 }

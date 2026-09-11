@@ -18011,7 +18011,427 @@
       "title": "(QQU) Strategic Market Analysis (QQU:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1789030225.8800638
+    },
+    "c4c30886a9ed9e86b29068afea2a093f8d402acc8ca667001a4f581ee72846ba": {
+      "url": "https://www.theverge.com/tech/989853/slackforce-surfaces-launch",
+      "title": "Slack can now vibe-code interactive charts and reports inside chats",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.6583934
+    },
+    "c565afc924364bf3789f42521c28f8580cdb94beb95bb2cd2b7f6383d8c3f705": {
+      "url": "https://www.theverge.com/policy/993308/computer-science-ai-education-coding-kids",
+      "title": "Schools are catching on to Big Tech’s playbook",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.692387
+    },
+    "09084ff682869401cf6b1036fa3b69136601e63cc9bcb917e0b0c4b6ed73cb82": {
+      "url": "https://www.theverge.com/gadgets/993455/fire-tv-stick-4k-resident-evil-requiem-deal-sale",
+      "title": "Amazon’s Fire TV Stick 4K is over half off at under $20",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.7295516
+    },
+    "edc6750df74084096a14da28bffee79934776c5614caccb3eccb97dc1b275e8f": {
+      "url": "https://www.theverge.com/transportation/993341/evtol-air-taxi-aviation-eipp-texas",
+      "title": "Electric air taxis get the green light for test flights in Texas",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.761172
+    },
+    "b3e3a2bc277bedfb4ff6247f2614ab1d3c1555a25a3f049bdc05996f008b9d8c": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/993465/universal-music-elevenlabs-ai",
+      "title": "Universal Music is launching an AI music platform with ElevenLabs",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.792908
+    },
+    "45b9d56804ab99845f203265e0fccc8111ce8760ff7108a91784d347fb47a799": {
+      "url": "https://www.theverge.com/gadgets/988579/apple-watch-series-12-5g-ultra-4-preorder-buy",
+      "title": "Where to preorder the new Apple Watch Series 12 and Ultra 4",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.825702
+    },
+    "1cdcec10dbd7c8591a84c3a0920f27cdef9ac1b9dcb5f790d1dc132007907df4": {
+      "url": "https://www.theverge.com/games/992937/wolverine-review-ps5",
+      "title": "Wolverine on the PS5 goes back to a simpler (and bloodier) style of action game",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.858669
+    },
+    "1d31e18db8475b412e48d3946f62c0605fd0d51f920c590ac740335ad14eaf5d": {
+      "url": "https://www.theverge.com/tech/993391/meta-muse-ai-hands-on",
+      "title": "Meta’s Muse AI works and creeps me out",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.891984
+    },
+    "c6492dba62b9a511fddedf9dd86ba8f53f0469ab0793414e9967ca7952b7cfdc": {
+      "url": "https://www.theverge.com/policy/993383/jimmy-kimmel-fcc-brendan-carr-james-talarico",
+      "title": "Another big James Talarico interview is punted to YouTube due to FCC threats",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.9253314
+    },
+    "7b8b07e039363dcd16d87b637bd78af7265c1f6764b3301d7bc02bdb12fb6392": {
+      "url": "https://www.theverge.com/tech/993300/iphone-duo-hardware-software-android-samsung-oppo",
+      "title": "The iPhone Duo’s hardware doesn’t look special, but its software might be",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789116424.9588583
+    },
+    "77011666a0316a22af1c1dea284424c69cfb040479a801fb9b93075ab7c2a58a": {
+      "url": "https://www.wired.com/story/surfshark-coupon/",
+      "title": "Surfshark Promo Codes: 87% Off | September 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789116425.1402144
+    },
+    "9639029983ff5a2a9876c3022d24b4df4c136593777def27b7124d30f4fd31c0": {
+      "url": "https://www.wired.com/story/ulta-coupon/",
+      "title": "Ulta Promo Codes: Up to 20% Off in September 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789116425.1798234
+    },
+    "abd97b9a9f9d028f19ca376cb7a6e556dc1d4c6eefd3a972b3248c29ba545e54": {
+      "url": "https://www.wired.com/story/lenovo-coupon-code/",
+      "title": "Lenovo Coupon Codes: 15% Off in September 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789116425.2142944
+    },
+    "5688c8a4dc8867b9973a6c339017ba8575e476aab86a1c45bfa8c648616b9a7e": {
+      "url": "https://www.wired.com/story/corsair-coupon/",
+      "title": "Corsair Discount Code: Up to 50% Off for September 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789116425.2475
+    },
+    "cbd4b197f257b964f1dab2368d1bd0ab906500fc8ddd907e290b44743b91f963": {
+      "url": "https://www.wired.com/story/stearns-and-foster-promo-code/",
+      "title": "Stearns and Foster Promo Codes: $300 Off in September 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789116425.2796814
+    },
+    "3ffbb7d29e175eb4145b6e433bed0cef5a79a1b8cfc36728cd309aeecf573cc8": {
+      "url": "https://arstechnica.com/health/2026/09/boy-developed-toasted-skin-condition-from-using-a-laptop-every-day/",
+      "title": "Boy developed \"toasted skin\" condition from using a laptop every day",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.510714
+    },
+    "aec16ef35bcf06d7a0642ad03745e08d71e4fc53569d4ac23ef14cf4305e8fee": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/linkedin-beats-browsergate-lawsuits-over-scanning-users-chrome-extensions/",
+      "title": "LinkedIn beats \"BrowserGate\" lawsuits over scanning users' Chrome extensions",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.5442355
+    },
+    "8218dbd3804681e67d5fe1f8e1eb5efbace92b621cb85967f6f8e8c89aec1198": {
+      "url": "https://arstechnica.com/space/2026/09/europe-will-go-it-alone-on-venus-mission-after-nasa-yanks-radar-instrument/",
+      "title": "Europe will go it alone on Venus mission after NASA yanks radar instrument",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.5780818
+    },
+    "df0529409d99a79b834bc605bba7349e00bd4805f8f4d7862ff1fe26a1b1541c": {
+      "url": "https://arstechnica.com/gadgets/2026/09/android-can-now-securely-migrate-your-logins-between-password-managers/",
+      "title": "Android can now securely migrate your logins between password managers",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.612064
+    },
+    "20a9e2372598544c58d31c1bd99b71406fc79715b9fdc6654e712966d8e40cf0": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/panic-builds-over-bankrupt-spirits-looming-data-sale-to-google/",
+      "title": "Panic builds over bankrupt Spirit’s looming data sale to Google",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.6455746
+    },
+    "0705a06a5181dc4a6b8886fe98958de1b3879176db37b51391d970689edb3344": {
+      "url": "https://arstechnica.com/science/2026/09/physicist-does-the-math-on-star-treks-picard-maneuver/",
+      "title": "Physicist does the math on Star Trek’s “Picard maneuver”",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.6786678
+    },
+    "7936e3159e718d526d278c03b9269ba40364fba147c7c4314ab9e6a3c53bd67e": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/kimmels-abc-show-wont-air-interview-with-democrat-because-of-trump-fcc-threats/",
+      "title": "Kimmel's ABC show won't air interview with Democrat because of Trump FCC threats",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.7114608
+    },
+    "874457bfc6cdfc117688da90b62b3b02d48eb8e2c7f26acb529a847ce6cd9e1f": {
+      "url": "https://arstechnica.com/gadgets/2026/09/drones-deliver-food-and-remove-bodies-after-nepals-flood-disaster/",
+      "title": "China’s drone supremacy shows in airlifting bodies and food after Nepal flood disaster",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.744439
+    },
+    "84e76edb971e16941a10835579e149d3d5a4b20e15fb20f88eef06ad8ae18449": {
+      "url": "https://arstechnica.com/space/2026/09/artemis-ii-commander-and-pilot-become-nasas-first-astronaut-emeriti/",
+      "title": "Artemis II commander and pilot become NASA's first astronaut emeriti",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789116425.7780428
+    },
+    "cbe153418f23ec93b92377826506a32982301e571eb88253047c60502448b0ad": {
+      "url": "https://lucumr.pocoo.org/2026/9/7/astra-why/",
+      "title": "Astra for Coding: Why Are We Doing This Again?",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116425.9852517
+    },
+    "de4d32d2a0efb9b222bd808cb605c1fd616e78f9eb9fd048d5951c57cf6b9c47": {
+      "url": "https://www.conviva.ai/resource/we-replaced-mmap-with-io_uring-in-our-rust-query-engine-it-got-slower/",
+      "title": "We Replaced MMAP with Io_uring in Our Rust Query Engine. It Got Slower",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.0189304
+    },
+    "8d2a567232a55f771c717ee5a86711f6131de45da8fc3b7ba496087a8bef9321": {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows/",
+      "title": "The Gemini app is now available for Windows",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.051737
+    },
+    "86bb38553e650ac91ab2ead96c78b574371fa39d082aa74232fb611d82fa8dd5": {
+      "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00405-2",
+      "title": "Exercise intensity is associated with cardiometabolic health",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.0848901
+    },
+    "600f334b1a2459675e09cd664a7d7ca0653585e2109a937276db82a1b5dd0583": {
+      "url": "https://ersc.io/blog/what-comes-after-git",
+      "title": "What Comes After Git",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.118755
+    },
+    "4b103c09c9c8a5dc8a78d1084565848af7135606599de9cb2e981f4e8d897f97": {
+      "url": "https://www.upsocl.com/en/16-year-old-mexican-student-creates-an-acoustic-fire-extinguisher-that-uses-sound-waves-to-put-out-fires-in-seconds/",
+      "title": "Mexican student creates an acoustic fire extinguisher to put out fire in seconds",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.1522396
+    },
+    "351e96ad8f0747d91fe0b4a880350e76a9ef4776669e2034020ca25d07506286": {
+      "url": "https://map-yue2.github.io/",
+      "title": "YuE2 · Frontier Music with Symbolic Planning",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.1852744
+    },
+    "988b92c1f3846f97d525d362f62cb1c0b341cbd5f2432cad3bbaff9358c6946d": {
+      "url": "https://system76.com/workstations/thelio-mira-ai",
+      "title": "Thelio Mira AI Linux Workstation: 192 GB GPU Memory",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.218907
+    },
+    "aa4841355fb48d2d8f7635745ffc4153774be9b457603de5ef5e899a39646e2b": {
+      "url": "https://nasutton.notion.site/Nine-coding-harnesses-vs-your-laptop-3d139990182b80d59fa3cf500f0450ba?pvs=74",
+      "title": "Nine coding harnesses vs. your laptop",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.2520878
+    },
+    "1aed93cf4926452893e6558b5d64a0b2fbc126e4d80bc57b8a2686d01021ea99": {
+      "url": "https://www.ntsb.gov:443/news/press-releases/Pages/NR20260909.aspx",
+      "title": "NTSB issues investigative update on B-767 runway excursion accident in Miami",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.2847927
+    },
+    "af3872a5a0900f65cb8c9bdf8723283b2e47a699080bbd501e2ddb29e97d028b": {
+      "url": "https://merybenavente.me/blog/proof-of-capture",
+      "title": "Proof of Capture: Apple Reference Image, but open source and using steganography",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.3186083
+    },
+    "74a7efdff391d1c44aaf57ecf5f27ddb399b0d27c6ec292f501c6b7c68ee6f64": {
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "title": "OpenAI Agents API",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.3526049
+    },
+    "2b3afba4410c3e4ea28b6d26db5f7822f66d90e6fbd7e4af0804b09d690f7741": {
+      "url": "https://auberon.xyz/blog/posts/deathray/",
+      "title": "The Deathray: A simple way for an untrusted site to freeze a Mac",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.3869996
+    },
+    "3de1cf5d849e7c7ccff9e29167ef9472e5204adf8e238a025b4f255babe33604": {
+      "url": "https://openjdk.org/jeps/544",
+      "title": "JEP 544: Ahead-of-Time Code Compilation",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.4214697
+    },
+    "977a9c0a13a36730324991e576dd43f73a2e5dbc6c5a3c957c79e6c06aed3008": {
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "title": "Detecting and countering misuse of AI: September 2026",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789116426.455835
+    },
+    "826b8e6a27a6f203a4ea1f28ec7fe9cb8f2c74eaa4da0b14832fb27c916344bf": {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSjlVQVYwNURZOEVfWjl3Yjl6Q25aMVZKUDJ6ZnpDdFlpeUtaX1d1alZabkR3LUh3clBHZVQxSG1DaGJ1SEFpUUlvYlNqZmxFUlNwNkhLMXRaTEI4eWx2aERzTmR0ZXlmMlBwY1lIMEtSRjBDaDBTWW16eTEwSW1UUk02em9PaVloTkZTSlN1Ni0xZy0yTnRIcGFnamhZaHUwTzg2eUFaZF95YTQ?oc=5",
+      "title": "How Thunai automates customer support with AI agents and IBM Confluent - IBM",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.2343023
+    },
+    "2a29fb68a5e35ff3456237c5d72a75eb172830911b50b5f4bc39eae3117a4957": {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Yd3FPbWtKbW4yVUhSdlpaZmxMUVNwcHZXMUFLUnFJVTVsWUd5elJYdjdmRmItdTNEVVV2VWM1bXdzV3Q5OF9ucm9Lbmxyblh5TlowOWphM2trUW1ZWTJobHdoRWVjazc3bGlwS2F4OUstcEhV?oc=5",
+      "title": "6 ways AI affects modern CX - No Jitter",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.2693563
+    },
+    "ebb6c45cdbe3678e22f86f6f10abd2a14e95f00ed83ee8c0ae35c6f2363917bc": {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVFabnJYYkY5YkRwLUloNU5HbjRtUWVyOVNMWUdhS2NOTzg1OGh3czR0dDZxRm1ONGlHeG5qdE1MRzVEY2Rjb2FLQUVacEM5MEpKaE0ybUNjb1RPdmcxOHZhWDZlVWZVdFd1b3J4ZmtQOU5RX28zQTFBd0R3eHoxMVFhY9IBiAFBVV95cUxOMTZjN0RlUzdqTWdvM21FNUpKNHkxMlRMYm1fNzdaaG9OUTBqT3RVU1hSV0lSQ2lpOEVkN01oWlNzWTFreVQ4SEYtVXlmalFxXy1XT2ZSdkppTDBfaXdGMDE2ZTBSRjk0MzFxMndlTVF0elhUbWdOdFQzN3BFUTFBY0hfVk1ObHZz?oc=5",
+      "title": "Hackers Use Claude AI Agents to Automate Cyberattacks, Develop 0-Days and Evade Detection - CyberSecurityNews",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.3040712
+    },
+    "2c24980da5b6a682e2c0078c32765f5381bf282462ca06a5da635a6bc0e6a024": {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0lra0tFUFV3Nmo4NUFZWjYzeTVpdjlRaXpodVZidEJKQjRMbUZjZkpuZXVqTnZjLU1Ub3pEZUJpZmFldENIRDY4ZFNRZXh3R3pVSkhGU18xUFBGTkxYQ20tTUNxd3AtbWl1SUxoOG5QN21tQU5tRHlQa2s2ZVcwMGVpTFA3a2VIRzU5eUVod0RTcWhKTXl5WDJqOEdnTzFMM1hhX3MwTWg?oc=5",
+      "title": "Pipefy Launches AI Agent Gallery With Ready-to-Deploy Agents For HR - HRTech Series",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.338562
+    },
+    "c222a263bf2fa6644e49df81ca58d024900068e63495b738c972babecc7fc38e": {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGp0TlVlSlQzajFSTnNURmNJWUdld1pRTldXd1BLaHpWeGtISmc0UVJqN2VzaTNCU3NiajBwd2JCLXFzSkFHdjNZaXdTSnUzQkZDZUFvUXlVSzRzSnZvUTlCdEltQnRndDNMeExkd0ZLX0dWQXQ4QWJrb3hYeV9xZnRrenJhMi11bGlEYWZEV0hBa0pjd0ZBeUZIbk9CT1ctc0NZUG9wOEJLV1ZPdHBiZHV3SERENHBxenJMUV91R08?oc=5",
+      "title": "‘If you can write an email, you can build an AI agent’ - Think Business",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.372883
+    },
+    "72812a65fe8b3e56ccdb0ab96349e46db73d66259879acfd42a606e8b62dedce": {
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGZZTGlmRTNIRjFGVmktR1cxTUhqYzk4NjlCQ0duQUppeGgwS041TElOMXZ6bmNIYlFzYkF4VVFXNDNZX3RCSmx4b2QwcVNLc1k4TVNtMUp1QXh4dGtMeHR5ajB6MFUyNWNxT1VwSHNqQkVPYl9aRFJhUGtyQTBCdHQ4dExDVUlKNDlwY1k5SFhoVEp2cW41R2xxUVNaZnVVVUZNdXNNZy12U2Y2UElFdXExY3VBcTl6TW96anp1UmlfUFA4cEcwYmxrQzM5YlBxamRF?oc=5",
+      "title": "Evans Transportation says AI agents answered 100,000+ inbound carrier calls in months - MarketScale",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.4075413
+    },
+    "3f7632ca0c1a33f0deedd5e63d9264be8b23f53d769532fab466d5fb00b3b5a6": {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeG9GSFJtQUx6dnUtNUt3NFVsbnctaVE2N2tTa1lvYnJDc2Z5WHlTMHRieFlWR0E3NDd4SzFfby1WSVhZVVBlOE1RakR4dGh4cHhNeEtUODBMY2h6elA2cDdpdDhQZU5PcFFuN085YkVSeDQ0VVFwMjVpX2E4TW90SE1yNkpaV1lLb3VoSWVuQ0Jpdl9MQWQ0SFNXNWJiUXdIN2JCNG02bFdSUWhsYW5wSXRDQVM?oc=5",
+      "title": "Exclusive | Wall Street’s Favorite AI Startup Sets Its Sights on Wealth Management - WSJ",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116427.9904635
+    },
+    "041fbaf77811d80b0b6b371c355d65999add1c8042c5110303a1e53c6c08fa6f": {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGNpT0dGRjdiVWtRY2VZTG9xUnM1dGFmblZmS01jRGpndGRpS2FyNGNqdmpqLUhrbE9jV2tPUklzZkd1Q2tES2hUTzE2cnczalFUV0p6anh2SU5haVo5QTBBS29MUlZ1MFRscjA0Q292TzkwQUFaY3RlN2Y2UHFLbk1ra1hkNVE?oc=5",
+      "title": "Your Operating Model Wasn’t Built for AI. Neither Was Your Vendor’s. - Concentrix",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116428.6049995
+    },
+    "32646684618e2da5dc0120c72b5ba1a2e595405f09c6a72994d74b29d39fcb0c": {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2NXOUR5SllkZ2VfUER6a0NEbTFVZGJKQ2JtdkJMX3BtSnpfdjZvLWxNYXVYbHlnclNaYnNEd3VYaUNtMWxob04tLW8xaDFzWnMwTmpUdkFfeFFqYXZDMlJMelRTaDFmNHk5ckFvMklPb2xIUW9NYTU3elJQTVYwTUU3MA?oc=5",
+      "title": "AI Automation Can Encode the Wrong Workflow Before the First Model Runs - KoreaTechDesk",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116428.638207
+    },
+    "a3fdce9fd996b24a245b724b1ed8312084550b4547e67540d8ad67c09ec87667": {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbi1DMEFMNm12c1ZaU1BZS1VFbVBJOUQzM0hRcVNEdzhieVBOcTFUNG1Xajl5Ymx4WWcySlFIdVVsZzBXTFNxS01SbER5ZGhWZG9YS0xSS3Q2bDg5NjFFQzBsOTI2dzJhYmJHa1RmVEE1Z0x3X3ZNUFFjUzFUTi1Sc29PR1h0UXVyZjlReU5oM1Y4YmxmT3BfanViZGJPSi1wM3NjLVFCRVIybW9ndG44akVuRmZRY0pmUmdWVmViMVZ1QlNUWmtrY0VoS0M2UQ?oc=5",
+      "title": "Peace of Growth Adds Quartate as AI Implementation Partner - FinancialContent",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116428.6719637
+    },
+    "60a5b2fd18fa81b7951e613cf6963478cd1adee774f33fafedb4698c4f146c77": {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZ",
+      "title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116428.706251
+    },
+    "ee096fe36eba42c04f9b07e31d8cdd199e210a21f124247080a5a627dc143d61": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakIwWW81cXZaSWt0a0ptc3lpb1lhOVBoUVRqYkFYZ2RQTEF3ZkFWcXBjZldQenB3Q1BSSlB5REhCSkQ2OUtDS0FtSmdmQnZjelQtUFlFYi15YXdlMlN5Y0h0M3BlNWFTTkF0UHdxanNNV3ZNVklKWmRjXzh0dzB3cDJFZlZ1Z0pPQUFGdQ?oc=5",
+      "title": "PaperCut MF/NG flaws attacked with hundreds of AI agents - SC Media",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116428.7402198
+    },
+    "75ee27c23398a9dbe20407a388ff367aa96fd3fe2d0155738984e92508362668": {
+      "url": "https://www.entrepreneur.com/building-a-business/a-client-put-30k-into-a-managed-amazon-storefront-she-hardly-logged-into-it-now-clears-6-figures-a-month",
+      "title": "A Client Put $30K Into a Managed Amazon Storefront She Hardly Logged Into. It Now Clears 6 Figures a Month.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.5457509
+    },
+    "e6df445026ba19f0172db4a9fc7f1854064a2a8e22d1190434f647f8c2d189e7": {
+      "url": "https://www.entrepreneur.com/building-a-business/he-built-apple-music-now-he-leads-a-startup-sold-over-8-million-security-devices",
+      "title": "He Built Products at Beats, Apple and LVMH. Here’s How He Ended Up at a $1.5 Billion Startup That’s Making Your Data Safer.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.5839243
+    },
+    "c7265f2223ea746fb5af90bcc95ae75631a62aa21af338e7a9e2fa0ab0bc5b8c": {
+      "url": "https://www.entrepreneur.com/business-news/she-has-2-million-followers-and-quit-her-job-to-start-her-own-media-company",
+      "title": "She Has 2 Million Followers and Quit Her High-Profile Job to Start Her Own Business. She Says This Is When to Leave.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.646696
+    },
+    "62216f443d830e727eae9ae866198596b5d7ad26ee67c5c72bd926582dc618a1": {
+      "url": "https://www.entrepreneur.com/building-a-business/marketing/stop-treating-marketing-like-a-vending-machine-youre-wasting-your-budget-heres-what-to-do-instead",
+      "title": "Stop Treating Marketing Like a Vending Machine — You’re Wasting Your Budget. Here’s What to Do Instead.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.6975849
+    },
+    "95aa6a48583a85f75cab32db2da08793745e1eafc2d8e219e53e6ef8a5b0f7cc": {
+      "url": "https://www.entrepreneur.com/building-a-business/the-era-of-the-faceless-executive-is-over-heres-how-visibility-builds-lasting-trust",
+      "title": "The Era of the Faceless Executive Is Over. Here’s How Visibility Builds Lasting Trust.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.8008504
+    },
+    "045b69138e3f5601f34da6c90ef9e7bd4bd3039123f151b354bf82f971acfb18": {
+      "url": "https://www.entrepreneur.com/building-a-business/marketing/why-leading-with-value-is-the-best-marketing-strategy-in-2026",
+      "title": "Why Leading With Value Is the Best Marketing Strategy in 2026",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.8934612
+    },
+    "80e45c0349d4af8c0021f941c2824d8a3a74ce168f72360237afe0b8017cab1e": {
+      "url": "https://www.entrepreneur.com/building-a-business/pretty-doesnt-pay-heres-how-to-build-a-website-that-actually-converts",
+      "title": "Pretty Doesn’t Pay. Here’s How to Build a Website That Actually Converts.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116429.9935708
+    },
+    "31bff09e0f86c8363b0e9655252b2b1b161cac62a67ffb8bbe20a4b5ae5560db": {
+      "url": "https://www.entrepreneur.com/buying-a-franchise/he-took-a-part-time-job-at-mcdonalds-50-years-ago-now-he-owns-six-of-them",
+      "title": "He Took a Part-Time Job at McDonald’s 50 Years Ago. Now He Owns Six of Them: ‘I Never Could Have Imagined the Journey Ahead of Me’",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116430.041995
+    },
+    "bbd68a8165598f24eb0aba3a5b1dd99472017bb74cb46a11cda6229b735aa350": {
+      "url": "https://www.entrepreneur.com/business-news/steve-jobs-taught-kevin-oleary-a-simple-strategy-to-make-the-most-of-his-day",
+      "title": "Kevin O’Leary Still Uses the Simple Productivity Strategy Steve Jobs Taught Him",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116430.0919387
+    },
+    "65d18bb26b5eceb0111da5023745a96ee2a0f19f7a56b3787e00a8a9c1fd3bee": {
+      "url": "https://www.entrepreneur.com/business-news/anthropic-researcher-quit-his-job-over-out-of-control-ai-fears",
+      "title": "The Anthropic Researcher Who Quit Over AI Fears Isn’t the Only One Sounding Alarm Bells: ‘Things Could Be Out of Control Next Year’",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789116430.1306102
+    },
+    "7e16aed0d085ac75de9da695fca27af92c8495203e2c644dca10574bac4fb6ea": {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOElvNTR6ckJteUYtSng3REFpdG1xMXVfRWs1bVBXUW1FNXo4S3ZOX2NfYVFPRjNsbl8zdGZvd2VNZG1Xb0syZ1pPbEgwazFiVUt5d3E5bUtpWEdKZzUtSVlfZWh0TUNXbnNuNFdKeXlYWlp2SW5OOHVtRmVlRC1jVkk2Nmk5WU3SAZcBQVVfeXFMUEc1Sk5uMU1kZjl4QkVZY2ZNbWZSUm5RZ3YwSUdHTzNNZTBNU2hFR0RzVmtBVGpkUl94VjdtSGNJNUx4SzB1S3c0RzNUeENCTHNsQUJZNlU1akttRTBuWWpvaGpla1ZwVzZuREJHSnBaZzB4SVJFWThpQl90ZDZCMjVVMVdEbXBNTkhnU3ZPYWxweUZmZGZZaw?oc=5",
+      "title": "23 Marketing AI Platforms Marketers Should Know About - marketingaiinstitute.com",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116431.5398405
+    },
+    "ae1a5055d32ed7f0e0dc95b1acb4528b1e8e85ce7ce7fd630a8916726025043b": {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mTFZ5VTdLNUEtWjRIemVTQzRWZ2pNN044Y0tPWm5Ydnd4ZUlKT3Y0MnktU0twR210emN2SG5QVmlMVFZleWdOSHV0RUprNHlwbllvUHlXclFIMDRZRU9jS2pMc2VNN2tDdHdPWWc4UjNnNEl5MUlsRFk1TnM?oc=5",
+      "title": "AI is putting marketing’s in-house model to the test - MarTech",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116431.5734215
+    },
+    "8e59cfc8534f3219fa8d9caf6bd2f4e3618fbee704994b1454403d5dfd7a8815": {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNGFDN2dYa0xvOG0zdnNOZmtwNTJ4bUhnOEJhY21GRGFudE84VWxTZmk1UXVaMjRuellyTHp1UURPUlJETnhfenBzMXJaaUFVbDJCMWlSSElKY2MwM0IyTEcxOXl0Nms2bzFHeTc0TW9SSUF0UTkydjJfOWMzTXJnaUl1RjlSamUyRDljMEJmOUVia2hNLWF3TXVYaFg4LVNOZzJNTjM1ZzBOX2pUWEdKSThzVnNXNWlFbTVQMm1NNDVjOERUdUduRF9fRHFaSXRqQ3poTEJyVnlKOWI0T1Rn?oc=5",
+      "title": "Magister Digital AI Launches Full-Stack Marketing Agency in San Diego - FinancialContent",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116431.6072237
+    },
+    "65f40ab99410a660c5310600ebe5364f3c5b7f5e40519cedd9e9a75f7ce44bba": {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDdwek1fNXRocE52TXVMOW01NXgzdFdhdnZTa3VEeDdhSHN2RFFBT3BXdjZ6UFdQMEMtcjVCSDlRUmdxZnlKY3doOHQwdUlSZ29reVpYN2QyX1BUZDhiUUpsSWZidGZjeldVQndFak1aWl9HeldBQ00xU2VyVTN0aGxrVWVCRFhWb1RyS2Jmdi1QSU9Ma1I0cGZ6X2Rra0NLRVNMXzVXeFhGTDNTYlFNWklQN2xYVld2VVEycA?oc=5",
+      "title": "SBC’s Digital Marketing & CRM Academy to explore AI, brand and platform strategy - Asia Gaming Brief (AGB)",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116431.6390955
+    },
+    "e9be1f777fabe43a40cd9cd6af4b89cf68e89a22a21e41bb4d5e85b60ed7937e": {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUERxbXd0MXdXY0pqNnpMYTdKdjhySUZGaGl6Mk1faUdNNHkwNl9sVzY5ZjZhVlZZOUJucHJncWZ1THJzTklsb2I3b2xaaEdPTzRrRjg3dzBZLS1ZWWRnSURIb05hQjdqT3hpRHpBZWhfaUlTN3NYSFZRczlKZndyUmNVVklkeENtZ2Etbi1xdjB5a0hVSi1Oc3dSNGhtZFpWZmhPZmZHaw?oc=5",
+      "title": "Intuit Slashed Its Long-Term Guidance. Here’s Where the Stock Could Go From Here - TIKR.com",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116432.8050745
+    },
+    "c60f112f5ffece7ad17cae53eecef73207be7b3bcbfd27748270a8def42ede6d": {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGdpMlBVbExibHozSndzcGVmRE9SOVdnMnJDbmFSX2NSbjRQamJhd3R6dEkxX2tlaTkwdWRjVlplWkpsQTJoamljRzhQcXZkUmhDTmgtRWY0U1RwRUlEYUdoRmVmVkktM3FDNWpyVXRFNkpEWGl5ZlhHaGNadmVKTUx5NlhlQXE1ejdTUlowM0dGM1lPRkdTb2xRV2pKczR6aWtoLXRMWG11RDlUaXRuZDc3eUh1SDBmQ2NZQ2laTzBXMGtVQ0NpVjNhU2FvZ1ItWDhQWV9n?oc=5",
+      "title": "Dow Jones Futures Rise, Oil Prices Fall, Oracle Jumps; CPI Inflation Data To Inform Fed - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116432.8379536
+    },
+    "ec71f23edee1d941de23716184cc63214746145c2bfd1f11a1b0d3a271c5a3f4": {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV3J3c3NrZWVZMmVka3J0THlRWWFHazhqU0lPY0pvSXV6M1h5OFFZRWZPdndKN1NhREhmeUc5WTQ1dC1TMWhYM0RvVl8tRTJQendFZ3g5bUM2QTJDMXZFSW5pVGZQWTZ1QlNtRnZ1bjhHVVZVeWdsb0VhLTFOVzVscWRqZUZVb2lkRi1vSFhPUFpFTmV0b0E?oc=5",
+      "title": "(AD.DB.A) Market Performance Analysis (AD.DB.A:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116432.8762324
+    },
+    "35ba39f7b2a9b9e6e7fb0fcd6ea16b426d30380f5beefccca61f1f1dce6f8e93": {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVo3cXFKN1JhazlWLWlvV0M5TnlaODExS0syMWVtVHRKbTlid08tcHlzM25KQmR2azQ1amw3elBxaEdad0o2djNuNGpWY0g0cFdDdHh4VThDT1Jfc3lZYzlNMFlsMG5VUXpncExXV0FBRlVSZTJHRzZmZW1jcFhPcDc4X1RVb2lRTjNLZ2c0SjlPQms?oc=5",
+      "title": "(FDL) Market Performance Analysis (FDL:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116432.9091325
+    },
+    "8beef100ed912f1959b2169b9f6fdf3645b305412862b4e9c99b77766ed16981": {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2c2d0dXeFNFZUpwY0liSjBSTV9WcU1Zem5jcnh6MTlpeDJxMWRPa0xJeTNXSzdTbEdyRkl2cnpsMXhPVEdJTG1RUzkwbnVIUUVveWN3dkk0ejFmWlNVTTd3dzJMUGdxdEpJSlFVcmRZbldJVE0zYXFDQm1NZEQ0Mlh2dkZROTA?oc=5",
+      "title": "Microsoft Rises, Defying Weak Market; Leads 17 To Top Growth Stock Lists - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789116432.9432108
     }
   },
-  "last_updated": 1789030225.8801696
+  "last_updated": 1789116432.943243
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": 1789030345.07298,
-  "generated_at_iso": "2026-09-10T08:52:25Z",
-  "total_fetched": 75,
+  "generated_at": 1789116549.0678837,
+  "generated_at_iso": "2026-09-11T08:49:09Z",
+  "total_fetched": 70,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "OpenAI’s sly mathematical breakthrough sends a chill through academia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes",
-      "summary": "OpenAI's announcement Tuesday that it has solved one of mathematics' legendary Millennium Prize problems should have been a moment of triumph. The result is both an undeniable achievement and a striking demonstration of just how rapidly AI is transforming mathematics. But before it was even formally",
-      "author": "Robert Hart",
-      "published": "2026-09-09T17:16:34-04:00",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "OpenAI Agents API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "summary": "<p>Article URL: <a href=\"https://developers.openai.com/api/docs/guides/agents-api/overview\">https://developers.openai.com/api/docs/guides/agents-api/overview</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49649213\">https://news.ycombinator.com/item?id=49649213</a></p>\n<p>Poin",
+      "author": "aquir",
+      "published": "Thu, 10 Sep 2026 19:43:22 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789030217.1422284
+      "fetched_at": 1789116425.9771116
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI-native CRM startup Lightfield raises $47M to build an AI agent-ready replacement for Salesforce - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WUQtZVVqR3AybTVvdlAtNk9aMUtPeTg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2M5MXVIS1AtS3lDVlF0bFdLQ3pnbWhaZUs3NUFKQTg0TkRlZ2x1T21JOUJkaDJYalV4dmNjZWtxdEFEUWRTcVdtdlVvbjZCV0pDQVNPN3dVdTF0VjZWNkI3RDA1VlNsTU8xN1FpWXllZUpJVnB0MDR3TldqeVhiUkd5dTBOZFZhYTBNQjJnMzZReVcyZmdhZDZPT1VxVGxGZGY5M1dUeloyY1pfa0kzSjhVLUpUVU04WU",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZLTDVpWGx3dlFURUdQdFJMcllDN2xSTjA3bVFlajBiX0g0ZS11T0lrTkc0UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0g",
       "author": "",
-      "published": "Wed, 09 Sep 2026 23:44:00 GMT",
+      "published": "Fri, 11 Sep 2026 04:30:00 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789030221.653455
+      "fetched_at": 1789116428.5967586
     }
   ]
 }

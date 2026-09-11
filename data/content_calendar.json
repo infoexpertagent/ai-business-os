@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789030361.2448792,
-  "last_updated_iso": "2026-09-10T08:52:41Z",
-  "total_records": 95,
+  "last_updated": 1789116559.4694123,
+  "last_updated_iso": "2026-09-11T08:49:19Z",
+  "total_records": 97,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2062,6 +2062,48 @@
       },
       "created_at": 1789030361.2254937,
       "updated_at": 1789030361.244787,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "40b42e6fec066cfb",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "OpenAI Agents API",
+      "source_item_url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789116559.454051,
+      "updated_at": 1789116559.4629076,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "870dc25e8e178bcd",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "## I compared Zapier, Make, n8n, and Pipedream for real workflows — here's what I found\n\nAfter running actual production workflows across all four tools, the \"best\" option depends entirely on who's building and where it lives.\n\n### Zapier\nBest for non-technical teams that need something working **today**. The app ecosystem is massive — probably 7,000+ integrations. But pricing scales aggressively. What starts cheap at 100 tasks/month gets expensive fast once you're processing thousands.\n\n### Make\nStrong pick when you need **visual complexity** without writing code. The builder is more flexible than Zapier's for branching logic and data parsing. Pricing is more generous at higher volumes. Downside: the learning curve is real. The visual approach becomes a bottleneck for advanced use cases.\n\n### n8n\nThis is the one people overlook. It's **open-source** and can self-host. If your workflows handle sensitive data or you need full control over execution, that matters. The code editor is solid for developers. But it needs maintenance — you own the infrastructure.\n\n### Pipedream\nBuilt for **developers**. Code-first, not code-free. If your team already writes Node.js, this feels natural. The event-driven model works well for API-heavy chains. Less polished UI, but more power per workflow.\n\n### What actually matters when choosing\n\n- **Team skill level** — non-technical? Zapier or Make. Developers? n8n or Pipedream.\n- **Volume** — pricing models differ wildly past 1,000 tasks/month.\n- **Data sensitivity** — self-hosting changes the calculus entirely.\n- **Maintenance appetite** — open-source saves money but costs time.\n\nNo single tool wins every category. The right fit is the one your team will actually keep using.\n\nWhat workflow tools has your team settled on, and what drove that decision?\n\nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25K...",
+      "status": "awaiting_approval",
+      "source_item_title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZLTDVpWGx3dlFURUdQdFJMcllDN2xSTjA3bVFlajBiX0g0ZS11T0lrTkc0UQ?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 2055,
+        "word_count": 280,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789116559.4540567,
+      "updated_at": 1789116559.469378,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
