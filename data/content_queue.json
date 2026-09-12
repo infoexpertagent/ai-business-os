@@ -1,48 +1,48 @@
 {
-  "generated_at": 1789116549.0678837,
-  "generated_at_iso": "2026-09-11T08:49:09Z",
-  "total_fetched": 70,
+  "generated_at": 1789202047.2742875,
+  "generated_at_iso": "2026-09-12T08:34:07Z",
+  "total_fetched": 69,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "OpenAI Agents API",
-      "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
-      "summary": "<p>Article URL: <a href=\"https://developers.openai.com/api/docs/guides/agents-api/overview\">https://developers.openai.com/api/docs/guides/agents-api/overview</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49649213\">https://news.ycombinator.com/item?id=49649213</a></p>\n<p>Poin",
-      "author": "aquir",
-      "published": "Thu, 10 Sep 2026 19:43:22 +0000",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "source_url": "https://www.wired.com/feed/rss",
+      "title": "One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’",
+      "url": "https://www.wired.com/story/one-of-ais-fiercest-critics-says-all-the-doom-talk-is-meant-to-distract-us/",
+      "summary": "Timnit Gebru argues that AI companies are stoking fears of extinction to avoid discussing actual harms, like autonomous weapons.",
+      "author": "Lauren Goode",
+      "published": "Fri, 11 Sep 2026 15:00:00 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789116425.9771116
+      "fetched_at": 1789201887.769879
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZLTDVpWGx3dlFURUdQdFJMcllDN2xSTjA3bVFlajBiX0g0ZS11T0lrTkc0UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0g",
-      "author": "",
-      "published": "Fri, 11 Sep 2026 04:30:00 GMT",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "OpenAI agents carried out an undisclosed attack on RubyGems",
+      "url": "https://www.rubyhack.ai/",
+      "summary": "<p><a href=\"https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/\" rel=\"nofollow\">https://simonwillison.net/2026/Sep/12/openai-agents-rubygems...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49666735\">https://news.ycombinator.com/item?id=49666735</a></p>\n<p>P",
+      "author": "chao-",
+      "published": "Fri, 11 Sep 2026 23:17:42 +0000",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789116428.5967586
+      "fetched_at": 1789201925.0407014
     }
   ]
 }

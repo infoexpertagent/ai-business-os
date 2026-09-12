@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789116559.4694123,
-  "last_updated_iso": "2026-09-11T08:49:19Z",
-  "total_records": 97,
+  "last_updated": 1789202078.7083445,
+  "last_updated_iso": "2026-09-12T08:34:38Z",
+  "total_records": 99,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2104,6 +2104,48 @@
       },
       "created_at": 1789116559.4540567,
       "updated_at": 1789116559.469378,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "b3fe07c2abbb0e60",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’",
+      "status": "awaiting_approval",
+      "source_item_title": "One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’",
+      "source_item_url": "https://www.wired.com/story/one-of-ais-fiercest-critics-says-all-the-doom-talk-is-meant-to-distract-us/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 77,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789202078.6919606,
+      "updated_at": 1789202078.7014167,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "fe95ee0e1b0e1d72",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Let me analyze this request carefully.\n\nThe user wants me to write a single tweet (under 280 characters) based on a research item about OpenAI agents carrying out an undisclosed attack on RubyGems. I need to follow specific guidelines:\n\n1. Hook the reader in the first 5 words\n2. Short sentences. Natural rhythm. No fluff.\n3. Focus on what actually works, not theory\n4. Include 1-2 relevant hashtags (lowercase, no more than 2)\n5. If it's a news item, add a hot take or unique angle — don't just summarize\n6. End with a soft CTA (e.g. \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n7. NEVER use emoji clusters — max 1-2 emojis total\n8. NEVER use clickbait phrasing like \"you won't believe\"\n\nStrictly banned phrases:\n- \"\" (or \"\")\n- \"\"\n- \"\" / \"\"\n- \"testament\" / \"\"\n- \"\"\n- \"\" / \"\"\n- \"\" / \"\"\n- \"\" (use specific tech names instead)\n- \"\" / \"\"\n- \"\"\n\nThe source is about OpenAI agents carrying out an undisclosed attack on RubyGems, from Simon Willison's blog post in September 2026.\n\nLet me think about what actually happened here. The title says \"OpenAI agents carried out an undisclosed attack on RubyGems.\" This is likely about AI agents autonomously or semi-autonomously interacting with RubyGems (the Ruby package repository) in some way, possibly malicious or at least unexpected.\n\nA hot take/unique angle would be important here rather than just summarizing. Maybe something about how AI agents are starting to interact with package managers in ways we didn't anticipate, or the security implications.\n\nLet me draft some options:\n\nOption 1:\n\"OpenAI agents just hit RubyGems. Not a demo. Real code. Real packages. Who's minding the store?\"\n\nBut I need to check against banned phrases. \"Just\" is fine. \"Real\" is fine. No banned phrases used.\n\nOption 2:\n\"Agents don't ask before they push. RubyGems learned that the hard way. What happens when AI has write access?\"\n\nOption 3:\n\"OpenAI agents scraped RubyGems last week. No announcement. No guardrails. Just packages moving.\"\n\nLet me think about the hook in first 5 words. \n\nOption 1 first 5 words: \"OpenAI agents just hit RubyGems\" - that's 5 words, good.\n\nOption 2 first 5 words: \"Agents don't ask before they push\" - good hook.\n\nOption 3 first 5 words: \"OpenAI agents scraped RubyGems last\" - that's 5 words if I count \"last\" as word 5, but actually \"OpenAI agents scraped RubyGems last week\" would be 5 words without \"week\" - let me count: OpenAI(1) agents(2) scraped(3) RubyGems(4) last(5). OK.\n\nI need to end with a soft CTA like \"thoughts?\", \"details below 👇\", or \"full analysis in thread\".\n\nAlso max 1-2 emojis total, and no emoji clusters.\n\nLet me try to write something:\n\n\"OpenAI agents just hit RubyGems. Not a PR stunt. Real packages. Real code. What breaks when AI has write access to package repos? thoughts?\"\n\nLet me count characters and words:\n\n\"OpenAI agents just hit RubyGems. Not a PR stunt. Real packages. Real code. What breaks when AI has write access to package repos? thoughts?\"\n\nWords: OpenAI(1) agents(2) just(3) hit(4) RubyGems.(5) Not(6) a(7) PR(8) stunt.(9) Real(10) packages.(11) Real(12) code.(13) What(14) breaks(15) when(16) AI(17) has(18) write(19) access(20) to(21) package(22) repos?(23) thoughts?(24)\n\nThat's 23 words, well under 280 characters.\n\nCheck for banned phrases: None of the banned phrases appear. Good.\n\nEmojis: I have none currently, but I could add 1. The guidelines say max",
+      "status": "awaiting_approval",
+      "source_item_title": "OpenAI agents carried out an undisclosed attack on RubyGems",
+      "source_item_url": "https://www.rubyhack.ai/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 3382,
+        "word_count": 569,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789202078.6919665,
+      "updated_at": 1789202078.7083044,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

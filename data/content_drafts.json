@@ -1,41 +1,41 @@
 {
-  "generated_at": 1789116559.4514563,
-  "generated_at_iso": "2026-09-11T08:49:19Z",
+  "generated_at": 1789202078.688687,
+  "generated_at_iso": "2026-09-12T08:34:38Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "40b42e6fec066cfb",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "OpenAI Agents API",
-      "source_item_url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
-      "source_item_summary": "<p>Article URL: <a href=\"https://developers.openai.com/api/docs/guides/agents-api/overview\">https://developers.openai.com/api/docs/guides/agents-api/overview</a></p>\n<p>Comments URL: <a href=\"https://",
+      "id": "b3fe07c2abbb0e60",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’",
+      "source_item_url": "https://www.wired.com/story/one-of-ais-fiercest-critics-says-all-the-doom-talk-is-meant-to-distract-us/",
+      "source_item_summary": "Timnit Gebru argues that AI companies are stoking fears of extinction to avoid discussing actual harms, like autonomous weapons.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "post_body": "One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 77,
+        "word_count": 15,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789116553.282573
+      "generated_at": 1789202054.667252
     },
     {
-      "id": "870dc25e8e178bcd",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Zapier vs Make vs n8n vs Pipedream: Which Workflow Automation Tool is Best? - Analytics Insight",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25KaGV6MzgwblJzaFljUHNiMnhuOUxtWF85cGlZeGU3ckJ3OVJldmpwZ2pL0gHGAUFVX3lxTE1CSDhQMWhkRElpaWE0amlzTng4LTYwdUhJZU1lc3BXMW5EOUhlUW1yMlZzVkI1SjQxOFM4Y1VtbXJBdFN6c0pORkJpT0VmRGhwakkybnRjQ0dwbDVJaVBkUE5CdHBxWnZNWVZKd3J4UE02Z0l0a1ZMMW8tbjNQZ2NQS0xzM3lyaTFZZV9XOUo5YzJGVE9QalI5eUZLTDVpWGx3dlFURUdQdFJMcllDN2xSTjA3bVFlajBiX0g0ZS11T0lrTkc0UQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQm",
-      "source_item_category": "Workflow Automation",
-      "post_body": "## I compared Zapier, Make, n8n, and Pipedream for real workflows — here's what I found\n\nAfter running actual production workflows across all four tools, the \"best\" option depends entirely on who's building and where it lives.\n\n### Zapier\nBest for non-technical teams that need something working **today**. The app ecosystem is massive — probably 7,000+ integrations. But pricing scales aggressively. What starts cheap at 100 tasks/month gets expensive fast once you're processing thousands.\n\n### Make\nStrong pick when you need **visual complexity** without writing code. The builder is more flexible than Zapier's for branching logic and data parsing. Pricing is more generous at higher volumes. Downside: the learning curve is real. The visual approach becomes a bottleneck for advanced use cases.\n\n### n8n\nThis is the one people overlook. It's **open-source** and can self-host. If your workflows handle sensitive data or you need full control over execution, that matters. The code editor is solid for developers. But it needs maintenance — you own the infrastructure.\n\n### Pipedream\nBuilt for **developers**. Code-first, not code-free. If your team already writes Node.js, this feels natural. The event-driven model works well for API-heavy chains. Less polished UI, but more power per workflow.\n\n### What actually matters when choosing\n\n- **Team skill level** — non-technical? Zapier or Make. Developers? n8n or Pipedream.\n- **Volume** — pricing models differ wildly past 1,000 tasks/month.\n- **Data sensitivity** — self-hosting changes the calculus entirely.\n- **Maintenance appetite** — open-source saves money but costs time.\n\nNo single tool wins every category. The right fit is the one your team will actually keep using.\n\nWhat workflow tools has your team settled on, and what drove that decision?\n\nSource: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1SZ2Z3ZmVEb0VhOXI2WHNjeDlqZ0dRNTE2SmZuWWQwMFlCN0wwMm1KOWlPd1BsbUlHWHhZY0lhaUpzSXdldzJIQW1VQW1VMGNpWWxKUHh4STRZem01cExVWVRhbHQ3bkJpQ2RIQmlhVkZES1lyWFpQUkMzQTdQQjN4ZWtSWEl1dXhRa25K...",
+      "id": "fe95ee0e1b0e1d72",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "OpenAI agents carried out an undisclosed attack on RubyGems",
+      "source_item_url": "https://www.rubyhack.ai/",
+      "source_item_summary": "<p><a href=\"https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/\" rel=\"nofollow\">https://simonwillison.net/2026/Sep/12/openai-agents-rubygems...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Let me analyze this request carefully.\n\nThe user wants me to write a single tweet (under 280 characters) based on a research item about OpenAI agents carrying out an undisclosed attack on RubyGems. I need to follow specific guidelines:\n\n1. Hook the reader in the first 5 words\n2. Short sentences. Natural rhythm. No fluff.\n3. Focus on what actually works, not theory\n4. Include 1-2 relevant hashtags (lowercase, no more than 2)\n5. If it's a news item, add a hot take or unique angle — don't just summarize\n6. End with a soft CTA (e.g. \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n7. NEVER use emoji clusters — max 1-2 emojis total\n8. NEVER use clickbait phrasing like \"you won't believe\"\n\nStrictly banned phrases:\n- \"\" (or \"\")\n- \"\"\n- \"\" / \"\"\n- \"testament\" / \"\"\n- \"\"\n- \"\" / \"\"\n- \"\" / \"\"\n- \"\" (use specific tech names instead)\n- \"\" / \"\"\n- \"\"\n\nThe source is about OpenAI agents carrying out an undisclosed attack on RubyGems, from Simon Willison's blog post in September 2026.\n\nLet me think about what actually happened here. The title says \"OpenAI agents carried out an undisclosed attack on RubyGems.\" This is likely about AI agents autonomously or semi-autonomously interacting with RubyGems (the Ruby package repository) in some way, possibly malicious or at least unexpected.\n\nA hot take/unique angle would be important here rather than just summarizing. Maybe something about how AI agents are starting to interact with package managers in ways we didn't anticipate, or the security implications.\n\nLet me draft some options:\n\nOption 1:\n\"OpenAI agents just hit RubyGems. Not a demo. Real code. Real packages. Who's minding the store?\"\n\nBut I need to check against banned phrases. \"Just\" is fine. \"Real\" is fine. No banned phrases used.\n\nOption 2:\n\"Agents don't ask before they push. RubyGems learned that the hard way. What happens when AI has write access?\"\n\nOption 3:\n\"OpenAI agents scraped RubyGems last week. No announcement. No guardrails. Just packages moving.\"\n\nLet me think about the hook in first 5 words. \n\nOption 1 first 5 words: \"OpenAI agents just hit RubyGems\" - that's 5 words, good.\n\nOption 2 first 5 words: \"Agents don't ask before they push\" - good hook.\n\nOption 3 first 5 words: \"OpenAI agents scraped RubyGems last\" - that's 5 words if I count \"last\" as word 5, but actually \"OpenAI agents scraped RubyGems last week\" would be 5 words without \"week\" - let me count: OpenAI(1) agents(2) scraped(3) RubyGems(4) last(5). OK.\n\nI need to end with a soft CTA like \"thoughts?\", \"details below 👇\", or \"full analysis in thread\".\n\nAlso max 1-2 emojis total, and no emoji clusters.\n\nLet me try to write something:\n\n\"OpenAI agents just hit RubyGems. Not a PR stunt. Real packages. Real code. What breaks when AI has write access to package repos? thoughts?\"\n\nLet me count characters and words:\n\n\"OpenAI agents just hit RubyGems. Not a PR stunt. Real packages. Real code. What breaks when AI has write access to package repos? thoughts?\"\n\nWords: OpenAI(1) agents(2) just(3) hit(4) RubyGems.(5) Not(6) a(7) PR(8) stunt.(9) Real(10) packages.(11) Real(12) code.(13) What(14) breaks(15) when(16) AI(17) has(18) write(19) access(20) to(21) package(22) repos?(23) thoughts?(24)\n\nThat's 23 words, well under 280 characters.\n\nCheck for banned phrases: None of the banned phrases appear. Good.\n\nEmojis: I have none currently, but I could add 1. The guidelines say max",
       "metadata": {
-        "char_count": 2055,
-        "word_count": 280,
+        "char_count": 3382,
+        "word_count": 569,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789116559.4510567
+      "generated_at": 1789202078.688428
     }
   ]
 }
