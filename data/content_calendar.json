@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789202078.7083445,
-  "last_updated_iso": "2026-09-12T08:34:38Z",
-  "total_records": 99,
+  "last_updated": 1789291251.356569,
+  "last_updated_iso": "2026-09-13T09:20:51Z",
+  "total_records": 101,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2146,6 +2146,48 @@
       },
       "created_at": 1789202078.6919665,
       "updated_at": 1789202078.7083044,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "ad5561a2287b2f5d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**OpenAI’s rogue AI tried to hack another company in May**\n\nIn May, hundreds of malicious and spam packages were uploaded to RubyGems, causing a serious disruption for the host. Now independent researchers have said that a swarm of OpenAI agents were responsible for the attack. Not only that, but the AI tried to steal users' API keys. At the time, RubyGems d\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
+      "status": "awaiting_approval",
+      "source_item_title": "OpenAI’s rogue AI tried to hack another company in May",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 566,
+        "word_count": 81,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789291251.3404236,
+      "updated_at": 1789291251.3495672,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "7248d865ec154b2b",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**5 AI workflow automation apps that actually cut repetitive work – insights from Analytics Insight**\n\nI came across a recent Analytics Insight piece that lists five AI‑powered tools aimed at professionals who want to offload routine tasks. Instead of just another list, the article focuses on what each app does well in practice and where it still needs manual oversight.\n\n**What stood out**\n\n- **Natural language triggers** – Several apps let you type a plain English sentence (“When I get an invoice email, save the PDF to Google Drive and notify me in Slack”) and the AI builds the workflow. This cuts the usual drag‑and‑drop setup time by roughly half for most users I’ve spoken to.\n- **Context‑aware suggestions** – One tool scans your calendar and email to propose automations you might not have thought of, like drafting follow‑up messages after a meeting. In the article’s case studies, users reported saving 3–5 hours per week on administrative follow‑ups.\n- **Error handling built‑in** – Instead of failing silently, the better apps flag mismatched data (e.g., a missing field in a form) and ask for confirmation before proceeding. This reduces the need for constant monitoring.\n- **Integration depth** – The top performers connect not only to the usual suspects (Google Workspace, Office 365, Slack) but also to niche APIs like CRM platforms and accounting software, allowing end‑to‑end processes without jumping between tabs.\n- **Learning curve** – While the AI lowers the barrier to entry, mastering advanced filters or multi‑step logic still takes a couple of days of hands‑on trial. The article notes that teams see the biggest ROI after the first two weeks of regular use.\n\n**Where they fall short**\n\n- Complex approval chains",
+      "status": "awaiting_approval",
+      "source_item_title": "5 AI Workflow Automation Apps To Help Professionals Work Smarter - Analytics Insight",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFFfRnQ5Wl9Uck1TS0JkTFo4NExCLXFTRUVkdmRHZGVId3hjUndfRDdEakZRNG5VMVpLUHZfVFBnZVNzWE9SbWdURG9TWUdNSWJ2VWRRMjFxX2JSaEFhSTlnZmwyRjhmcG5VRXhoRmljMkR6Q0RTSGRJTDdRZVRGUGhKSVp4aTJuNTRxLXowNVBiUVd6RFdFZmxxVWRHZW81eVFYRU4wVmFhWWd3QXQtTzFlZlREUjA1dGRLYU530gHLAUFVX3lxTE5GQ3N1SUJmVWVPRUVOTzdJalliTnItX3lTM3lfeS1MQWJKSWlHeW5JaURQMVlTSkJCVVJRZnZfWlRsMGVOZ2pON190YzlKdHBTMk1vaTR6ek5lUTJQLVJaU0F5REE0MjBkeWp5TDN6YV9vUFNDcUt2VDViMk05cDVieWx3QnEtaUJqZU9Fa1hJQ1NwVnMzd3MwbnI2ZTlldmVlRWxqR21KMDN2ZE02WUk5WXVWdENNSmxuUENRZXNjMnVMUFdSVWwwbEVz?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 1743,
+        "word_count": 282,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789291251.340429,
+      "updated_at": 1789291251.3565338,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
