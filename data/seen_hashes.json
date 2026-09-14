@@ -19073,7 +19073,277 @@
       "title": "(SPXD) Market Performance Analysis (SPXD:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1789291131.4636824
+    },
+    "a36d25db1d35ca5ac6eccd47c3d4f6d918044e0490347f6a9b7d84619fea3a51": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting",
+      "title": "Trump and Mike Johnson think the AI industry is overreacting",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.0679295
+    },
+    "54502b11053eed07c2937e35b21b1edaf9a00869256e799e4a8bc62c60b5191b": {
+      "url": "https://www.theverge.com/tech/994426/apple-iphone-game-controllers",
+      "title": "Apple is reportedly working on iPhone game controllers",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.0927255
+    },
+    "096511353b64f2ac62ed9ff00289cd6a50f4232a8d0d8affdc9e58b8ee5e37b7": {
+      "url": "https://www.theverge.com/entertainment/994415/the-units-digital-stimulation-synthpunk-review",
+      "title": "The Units’ Digital Stimulation is synthpunk perfection",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.1407406
+    },
+    "bf436fd94e31f868f6d07eed013477fecc4bd28b53d0f20c6381981cad9ed07a": {
+      "url": "https://www.theverge.com/transportation/994405/waymo-pulls-over-calls-cops-on-riders-with-a-ghost-gun",
+      "title": "Waymo pulls over, calls cops on riders with a ghost gun",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.179344
+    },
+    "bbce0322a8c0db312c003602e33a3563eb333f5e84f8471001832d698d5dfb9c": {
+      "url": "https://www.theverge.com/entertainment/994393/your-mother-your-mother-your-mother-review-tiff-2026",
+      "title": "Your Mother Your Mother Your Mother will make you forget all about Marvel’s Blade disaster",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.213027
+    },
+    "199d7fcb50b6f833719b1cb2831c7de0552e202b887e9d9bb00368fe94dfddab": {
+      "url": "https://www.theverge.com/column/994172/your-car-is-selling-your-data",
+      "title": "Your car is selling your data",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.3513505
+    },
+    "91911afc07c00707632757d330c831a8a956cfe96efdaacc677b4b6ec1218d80": {
+      "url": "https://www.theverge.com/tech/994218/apple-iphone-18-pro-airpods-5-meta-muse-ai-sony-headphones",
+      "title": "Apple’s new phones are here",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1789378974.5571733
+    },
+    "5b82f2909b06d1f88ada7f9dd0c3c917670fd971e2b7181775c8b03ec7f0b898": {
+      "url": "https://www.wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-wife/",
+      "title": "‘I Like My Big Rat Wife’: Meet the People Using Chatbots to Write Custom Fiction",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.030038
+    },
+    "a8935c860b69834935a614784c9fdfdafd4a6bb06cbda47fde600cebecc1ebdf": {
+      "url": "https://www.wired.com/story/best-smart-bird-feeders/",
+      "title": "The Smart Bird Feeders Everyone’s Talking About (and Actually Buying) (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.0544384
+    },
+    "57e304182fbe2a0acd29102aa29c274b4ff9027ebdc50f16cc23ff351a6a1ce2": {
+      "url": "https://www.wired.com/story/iphone-settings-ios-27-safari-browser/",
+      "title": "Try These 3 iOS 27 Safari Settings to Get More Out of Apple’s Browser",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.0816665
+    },
+    "ef5ecbe5c6e9384b34de1a389aefe0a504ff6bea6ecb4dc4c7682919a1c04723": {
+      "url": "https://www.wired.com/gallery/best-indoor-gardening-systems/",
+      "title": "Best Indoor Garden Systems I’ve Been Testing All Year (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.1057801
+    },
+    "3e4b38c655898d9ecd824cc6e17fde7e22f589c91230f55c91e902cf844ca83c": {
+      "url": "https://www.wired.com/review/coway-airmega-halo/",
+      "title": "Coway Airmega Halo Review: Is Your Air Really Clean?",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.1317463
+    },
+    "997cbad59c4b1cda65d6d6b965d0b5af6dbe0452bf2d630633901778f38e2d3d": {
+      "url": "https://www.wired.com/story/ai-agents-are-thirsty-for-power/",
+      "title": "AI Agents Are Thirsty for Power",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1789378975.1900604
+    },
+    "8b54784faeee276294ea1a5d1989349cf26e305cf1f4b2698518bf58ef582e17": {
+      "url": "https://arstechnica.com/health/2026/09/unvaccinated-pennsylvania-woman-died-of-measles-complications-coroner-says/",
+      "title": "Unvaccinated Pennsylvania woman died of measles complications, coroner says",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789378975.433113
+    },
+    "49487077c445e8c7bd51dbeb53d8ea4cb4f80eb045da5aa6fd32bf50ba38317d": {
+      "url": "https://arstechnica.com/gadgets/2026/09/i-fixed-a-tractor-using-john-deeres-self-repair-service-farmers-arent-sold-on-it/",
+      "title": "I fixed a tractor using John Deere’s self-repair service. Farmers aren’t sold on it.",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1789378975.4576259
+    },
+    "99c24bfd53d46ab0986b9fa459692efb797f4874aae9d33c863a124c27ae4a5c": {
+      "url": "https://github.com/rh1tech/frank-386",
+      "title": "A 386 PC for Your RP2350",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.7985895
+    },
+    "bfe683e1c5c79a441f609cacec9847c2657ef05378e3eda86636cb346856bf04": {
+      "url": "https://www.eurobirdportal.org/ebp/en/",
+      "title": "EuroBirdPortal – Live bird movements across Europe",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.8224857
+    },
+    "621fc95fd862eae871e933312c389b78945706255a9b59dfc2b5100440831294": {
+      "url": "https://screensize.net/reports/viewport-stats",
+      "title": "Show HN: 1080p is 920px tall – 1k real browser viewports",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.8498173
+    },
+    "fdc8f4adc68d6a1859aea9eb40d90ec224060f12ff7f32f9de4ff58c0513055a": {
+      "url": "https://lareviewofbooks.org/article/of-gods-and-languages-on-when-god-spoke-greek/",
+      "title": "Of Gods and Languages: On \"When God Spoke Greek\" (2013)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.873313
+    },
+    "a83ffb3ac9739e8180a862f65177aaed5f7bd955c1082e367c5e476be4fa6614": {
+      "url": "https://fortune.com/2026/09/08/nike-stock-plummets-sp500-market-cap-index/",
+      "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.901393
+    },
+    "bbb3c9e933e8143e96b40e64453f9e3de7d5f4d60aadb2ab9f6d80ea0e8aef0d": {
+      "url": "https://calif.io/research/oempocalypse",
+      "title": "OEMpocalypse: Unprivileged Android app to root on Samsung, Xiaomi, others",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.9304104
+    },
+    "ff5cffa773a283602d70c370b78b6b5e7f507c46a44679c84531243e6b870aac": {
+      "url": "https://arxiv.org/abs/1802.07228",
+      "title": "The Malicious Use of Artificial Intelligence",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.95408
+    },
+    "d6e249eaf178f3885da1d010160acbc668d54889bca50bbdf4cc1ba5ce391d31": {
+      "url": "https://giannirosato.com/blog/post/case-against-jxl/",
+      "title": "The case against JPEG XL",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378976.9821618
+    },
+    "56faca3d5b2b78f9401ff3fcfd032bdf2cff34fa4ee88983589cefa95256f680": {
+      "url": "https://spectrum.ieee.org/ai-robots",
+      "title": "AI Robots – When will they be in our homes",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.0441382
+    },
+    "24d2fb4234e9d2ef0c1bc7c39a3bc1328e40369b813b1b5fae1d1abd6096a62d": {
+      "url": "https://www.interconnects.ai/p/open-source-ai-reading-list",
+      "title": "Open-source AI and open models reading list",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.072282
+    },
+    "4646650056a36e6f3b52a2071f2a462b334a901125ebfea530b2b54a80629b88": {
+      "url": "https://developer.apple.com/accessories/dimensional-drawings/",
+      "title": "Apple's Dimensional Drawings",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.1861916
+    },
+    "e41953bc953c4f7c64dcd2b7f39e0c1313beb31ce78d77321d0a3364c2ac63c2": {
+      "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
+      "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.292555
+    },
+    "78d4e0c60f9ee12622ae6cd1a24bc0f358b88aa6f63f897b4d268684c2d9a4e1": {
+      "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
+      "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.3208482
+    },
+    "23287a908216c18dfbdfacf92239924507e9f8273f293f64a2d88734ca5f28ec": {
+      "url": "https://pages.cs.wisc.edu/~plonka/netgear-sntp/",
+      "title": "Flawed routers flood University of Wisconsin internet time server (2003)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.3446295
+    },
+    "a0c0335d14d920c62e8afe656d853643ff73a9c13241ab12e0f22fac597ec602": {
+      "url": "https://techcrunch.com/2026/09/12/automattic-confirms-mullenweg-has-returned-as-ceo-after-attempted-ouster-by-board/",
+      "title": "Mullenweg has returned as CEO after attempted board ouster",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1789378977.3717506
+    },
+    "52d608556c1a7f61a4e0c0d4280901567dd0484333592a05e4af0de194465782": {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3ROazRCMlZWRjVMU1ZkdnozRmJMcmtJZUw0SkJWOVEwcXFMQ3FCZHRuN19ONkIwUG42c0hPWGt3N29iVkJiNmVmS0w1SHdKbWI5U2oxTjRFNmxhZzZ4X25jXzBxRHYtOWNJZUlENHNEVnZ6b01xYy1pUG9FSDVESUNOci11SWhSM2E4UjRnQjAtdHFaVlQ5bWxsUk1nLTNLSExBYWNJNE5QbzJZWFhtWXBjcW1XMHVjczU2dXR1RHBRU21O0gHKAUFVX3lxTE1SNGhQWlFzeUFZQWFFc1pRVzNmN2VlNTJzWE9SQV9sNXRuQlJWRHlYUUpTQTJNWFZpdlV0Rno2ZjRySGp6dGRaTXFoX1VHYUJxZjBFUGNEcmk2dGNRR3p5SUtneElyV0tua2VPT2QxaUhTZjRiZHF6dWlsT1NYMWMyZldQc0Q1SWp6clBYR1F",
+      "title": "Salesforce (CRM) Closes Early AI Customer Agent Deal, Adding 30,000 Customers - simplywall.st",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378978.3268087
+    },
+    "121d03e6f58215d30e271065241041fff984ec623530bf7b1997620fc2dcbfae": {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMndoQ0Q4a0JFY3pQc3VaS3d3QXlmZjJWdm44Z2NmbWVBTk01cHg4VVliXzFSd3RXemswdGZFclQ5SVFBdXdPaDVCQldUR1lQSTV1RXNSR3RqNEFQYWdPWHpnRXc?oc=5",
+      "title": "How to Build AI Agents for Startups in 2026: Complete Guide to Deploy & Scale - techpluto.com",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378978.3511307
+    },
+    "b871b76de133ce68ad1c980021f83830d7615a57b297636059e3a897d323c185": {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHY5R3hzT1FMQWZMSHhFZzZHU0U3UV91eEtwcTVkbGYtcG1JSFlCYkFTTms4WU5hOHdlbEdYSG9jTW9lU3ZBUTJGUm16ZVFxZGpGYWQ0SXdnUjdJd1FOc21paTI2ejhvN2RnamFUOFJPbzJyOXIxZ3hleDNZRlZLZDBLbnphWGJLaFZhLUJhTVk5emZleV9XRm1ObU5ONWtaZS1xU0ZWSWI3UHRBel81TVRTQkRwVE1PSXlkQ0ZQQmVYV1VValE?oc=5",
+      "title": "AI Agent Startups in 2026: The Companies Building the Next Generation of Autonomous Software - BBN Times",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378979.05816
+    },
+    "077aea8dd25065a07bf74a6b3e2e616b2a13b000060d2150678dfc30123945b7": {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSFJRYkNqcHpXWXE5RU5FNVVzb0FYemY2Q3FrY0ZYZkZVV3lqcTQtM3F2d2VMN0dvWTJ5eWFuc2xzYUE5N2hpc0hHZjdqbjYyQXdOWA?oc=5",
+      "title": "Korean Startup Fluiz Achieves 100% on AndroidWorld Mobile AI Benchmark - DongA Science",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378979.0823107
+    },
+    "d3e3a61cac3e119f45e130b1f579f2dc78d8ebc427119d1944589beb87ff5475": {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQkxLeTdGYUg3THd6MXVFd04xd2F6cFlwNGUySWVvMGNhNE05WS1HZzB4eEppNUg5WHVWSXNVcEtCcm5GaXJ6d2dlLXRBalhfX2FvaXhYOHhyMnBNZ01yRnRVc3dhRTMyTjV1RERnSG94WmtLeUh3WGFXM0g2ZktwdndFRmM1cmJ2OG9rX1BRSUhKbnNOOW1DSmJXcXVBQ1hnR3ZZRy02aVh4LXVCTElZZThFck9GVXdxMU9xRGVkNjdNcXpFbWkxWUhJaUI2RUd1b0ppSA?oc=5",
+      "title": "AI Workflow Automation (AI 업무 자동화 폴더) - Microsoft",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378979.773938
+    },
+    "7f881ed7dd1edddd2ca0bc5293e13023ba3a06895fcab3a7169ad14d9ad71b9f": {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2hneU1tRGRPUmsxOVQ0UEdOVDZzakxYYnlSSFRSMEFueDFoWjQ2LUVZV2s1Sm90cGVmSG5UTWVScU55bUlCWTNVMkdhTEVFU0VNbGVmT0R3TXd6ei1Oc2VEbkRLX1ZQOUdLZWFjZzVMN0djYVlvNUtTbndvVnA1WHBDd1Z2djJQVGNMTzJuejNxS2ZJUWZtZ05YSWk?oc=5",
+      "title": "UiPath Targets AI-Powered Growth Reacceleration as ARR Hits $1.94B - Yahoo Finance",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378979.7982838
+    },
+    "0c1b584e02c40618be699b648f929a556e6a84c040e9e490a4e0f7e441d68652": {
+      "url": "https://www.entrepreneur.com/business-news/your-ai-strategy-is-only-as-strong-as-your-leadership-3-ways-to-turn-executive-vision-into-employee-adoption",
+      "title": "Your AI Strategy Is Only as Strong as Your Leadership — 3 Ways to Turn Executive Vision Into Employee Adoption",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789378980.6038876
+    },
+    "7237ba563fc9719a54cc3ba8efd220d78570ed6c9eb6c3dd6f2da4778db559db": {
+      "url": "https://www.entrepreneur.com/building-a-business/heres-what-science-says-about-peak-performance-times",
+      "title": "You Might Be Scheduling Meetings at the Wrong Time. Here’s What Science Says to Do Instead.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1789378980.8456
+    },
+    "c17eb94fdae8682dbfe7df71b1a1dbb23a937b36ac4511a93bd46fb859ef62ef": {
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWlFTZjhudUhsWnR3T3hGdk8zbWhWLUt0d3NOOFZBRTQ3U1JpRUlxcVVmbE9JM0xMcE5uNWlDbHJZM3U5NnR6LVVuZE1wOGRkMkdXSjgxU0VjR2RoeWMxZUxhd2Q2U3c0NWFUMWtoTENCTG5MWE5yQl9BUEw4SG9GMzBCSW81bnhHTE9YcXFmQVY2WUxrN1JwbHczMXp4Z3NBRUQzZEViUXljSEh4N3NnX2V1LVNaUk9mcXNLNzFWOVktZmNUSGR4NnNwZ29GS3VwS25jQk0wOGhtOXQtY0FkdGtYMGlFNkJ6N1dKS09rbjVDaS10ajJGYkFOSmpNVDNESXJlZnZSYnZLUUwyVTVHZXZsY0FlWFpO?oc=5",
+      "title": "Workaholic Unifies Its AI Marketing Tools Into a Single All-in-One Platform for Digital Businesses - WBOC TV",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378982.4146118
+    },
+    "184faeb3b908dc558469f5b75ac2353a9eacb9d6e53814414c7c7d5ed4efaf0a": {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3pNUDRDa3hWZU54Z1NudFJsTjRLYlFzbnF2Wk5kbWxUc0l5UTQ0ZnpLLXIzYlIzMWgteVhZLVE1OUI1RmwzU2JuSTdNQlVlcjB2alZ2RzhTXzJmYmpoTERpNlV6YmhqU1JWMjN4TUFlUzFoR1FSQjdmczBMOUpGb2I1QmVWc1dkWnN6Z015TUw4THlRN2ZYbUxvbThlMGk1cmw4?oc=5",
+      "title": "Digital AI SEO Helps Businesses Worldwide Grow With AI SEO - Issuewire",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378982.439032
+    },
+    "0cd7c911c820d12ea08fd5c567ca488425f0265f37ee4c43dc03427413232296": {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTEzWGNob2xlSTlLSTc1MklNT1d1bjVhalZvSUxEbHR2em9PaDloMVBVYXVvX2x3RFlnUThqTS1QQTJVOUxJZURrWndTaW4tNXZnczZjc1o4TTd3NF8tSFFnYmFGVTZqT2MwbC1DSV95eHY3czZTMm1RZ2JKbndpNGhwV3prTkNyTmNJNURuREF5NmNRbHloTTBXemM1c1JwVFE?oc=5",
+      "title": "As Google’s ad tech case nears its end, the antitrust fight moves to AI - Digiday",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378982.5119836
+    },
+    "c0c80efd32e88c14c32c3fac582b8a45eac6d376e50eabb01f2489d0c1d5067f": {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTTgxYjBHZXNGVFRDVXdTdGJBQ3ZUaXB3Q2RvdFB5aHIydVdRLWdBUXRiSzJTZ3p5dVdnTi1zUlhLVEtJeVJpUEhWakw1d2FralNhdktDUEhQYWVhdC0wQzRrYkFjR1VxYkkwODFwTjBHelZDVzdxX2JzNnl0OUIzclVkY2JXQWl6TTF3TjJKZ1RYLUozTUZCTEZzVUJOMmEyRDJpNkpiNUs3STVVMEppZlVzQ1ZUb2xNN2o5VzNtcy1BbnljczFFb0dITHJtYUxnRm9nUTY2SVROZ0RXcTltNTdlOA?oc=5",
+      "title": "Futures Fall; AI Leaders' Call For Slowdown Hits These Stocks - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378983.7683208
+    },
+    "f2d26ed1f89171ca881712364dc463d45a296ef890e9cdd8c5df5ba1275cb414": {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3RyajE5aXdlQTN5UEtwYzRCWG1xRXBxT2pMQzY1YjQzZThDdzBCdjE3NkVmVTJkeG5rSEltNTQ5d0kwWmlzNkJUV3dBLWd6MzNQVE5XVjIwQjZfQkFtOXpQNDhZUnRNTWE3VWNiYlptb2djdHR0SHhPLTJpOTlEcnhXbnBiaHFFYU5KQUF1dVBIVWNaenNBaV9RWUluZw?oc=5",
+      "title": "Stocks are in a late-stage bubble and poised to crash 21% next year, while Treasury yields above 5% will signal a new era of tight money, analysts say - Yahoo Finance",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378983.7927716
+    },
+    "d12ae6de79049665e96c404af93831c66d14adaaa20a512246bcfffab3e2ec85": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1RKdy1zXzVTQmpLa2U3ZWZndjIxMFB1cERVV1VWQVphblR2bXRKX3ZmMFBGMS1TSVVpcjNVaFcxNlNTVEZZZE5MYzR0aHR1ekhVY2V2TWJwblp0d0RMa3EySGlwSm5PNU9EX0FyZU1xdUhHd3daTGo2TEhIaDhhOTZHaDJLbDkwd3pR?oc=5",
+      "title": "(XHB) Stock Market Analysis (XHB:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378983.8218377
+    },
+    "831b21dadb602347fcf9542d22f596b0761a7eccec5580e7d83a9a08bbbd295f": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORW1Mdkk4UHNNVUlLc1ZmRTV0VXZIVVoyLTdDc2RQMU5XXzhQZ0p6LXVUbjlXM2hFTzFueEVTSEZTWFdVOThTZFNwS0pTRXluMkN0TUg0S0dwQVhSTWswNzNvcW1XakhRV09BR2s2aGdjbHhCdmNfQlc1M0JYNWg5UktpamVrZ0JON0Fv?oc=5",
+      "title": "(ACQ) Stock Market Analysis (ACQ:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1789378983.8588896
     }
   },
-  "last_updated": 1789291131.4637306
+  "last_updated": 1789378983.8589375
 }

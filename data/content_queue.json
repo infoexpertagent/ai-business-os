@@ -1,17 +1,17 @@
 {
-  "generated_at": 1789291199.5751278,
-  "generated_at_iso": "2026-09-13T09:19:59Z",
-  "total_fetched": 38,
+  "generated_at": 1789379061.2010527,
+  "generated_at_iso": "2026-09-14T09:44:21Z",
+  "total_fetched": 45,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "OpenAI’s rogue AI tried to hack another company in May",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
-      "summary": "In May, hundreds of malicious and spam packages were uploaded to RubyGems, causing a serious disruption for the host. Now independent researchers have said that a swarm of OpenAI agents were responsible for the attack. Not only that, but the AI tried to steal users' API keys. At the time, RubyGems d",
-      "author": "Terrence O’Brien",
-      "published": "2026-09-12T17:41:36-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "How to Build AI Agents for Startups in 2026: Complete Guide to Deploy & Scale - techpluto.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMndoQ0Q4a0JFY3pQc3VaS3d3QXlmZjJWdm44Z2NmbWVBTk01cHg4VVliXzFSd3RXemswdGZFclQ5SVFBdXdPaDVCQldUR1lQSTV1RXNSR3RqNEFQYWdPWHpnRXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMndoQ0Q4a0JFY3pQc3VaS3d3QXlmZjJWdm44Z2NmbWVBTk01cHg4VVliXzFSd3RXemswdGZFclQ5SVFBdXdPaDVCQldUR1lQSTV1RXNSR3RqNEFQYWdPWHpnRXc?oc=5\" target=\"_blank\">How to Build AI Agents for Startups in 2026: Complete Guide to Deploy & Scale</a>&nbsp;&nbsp",
+      "author": "",
+      "published": "Mon, 14 Sep 2026 05:05:48 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789291121.028006
+      "fetched_at": 1789378978.319895
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "5 AI Workflow Automation Apps To Help Professionals Work Smarter - Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFFfRnQ5Wl9Uck1TS0JkTFo4NExCLXFTRUVkdmRHZGVId3hjUndfRDdEakZRNG5VMVpLUHZfVFBnZVNzWE9SbWdURG9TWUdNSWJ2VWRRMjFxX2JSaEFhSTlnZmwyRjhmcG5VRXhoRmljMkR6Q0RTSGRJTDdRZVRGUGhKSVp4aTJuNTRxLXowNVBiUVd6RFdFZmxxVWRHZW81eVFYRU4wVmFhWWd3QXQtTzFlZlREUjA1dGRLYU530gHLAUFVX3lxTE5GQ3N1SUJmVWVPRUVOTzdJalliTnItX3lTM3lfeS1MQWJKSWlHeW5JaURQMVlTSkJCVVJRZnZfWlRsMGVOZ2pON190YzlKdHBTMk1vaTR6ek5lUTJQLVJaU0F5REE0MjBkeWp5TDN6YV9vUFNDcUt2VDViMk05cDVieWx3QnEtaUJqZU9Fa1hJQ1NwVnMzd3MwbnI2ZTlldmVlRWxqR21KMDN2ZE02WUk5WXVWdENNSmxuUENRZXNjMnVMUFdSVWwwbEVz?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFFfRnQ5Wl9Uck1TS0JkTFo4NExCLXFTRUVkdmRHZGVId3hjUndfRDdEakZRNG5VMVpLUHZfVFBnZVNzWE9SbWdURG9TWUdNSWJ2VWRRMjFxX2JSaEFhSTlnZmwyRjhmcG5VRXhoRmljMkR6Q0RTSGRJTDdRZVRGUGhKSVp4aTJuNTRxLXowNVBiUVd6RFdFZmxxVWRHZW81eVFYRU4wVmFhWWd3QXQtTzFlZlREUjA1dG",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agent Startups in 2026: The Companies Building the Next Generation of Autonomous Software - BBN Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHY5R3hzT1FMQWZMSHhFZzZHU0U3UV91eEtwcTVkbGYtcG1JSFlCYkFTTms4WU5hOHdlbEdYSG9jTW9lU3ZBUTJGUm16ZVFxZGpGYWQ0SXdnUjdJd1FOc21paTI2ejhvN2RnamFUOFJPbzJyOXIxZ3hleDNZRlZLZDBLbnphWGJLaFZhLUJhTVk5emZleV9XRm1ObU5ONWtaZS1xU0ZWSWI3UHRBel81TVRTQkRwVE1PSXlkQ0ZQQmVYV1VValE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHY5R3hzT1FMQWZMSHhFZzZHU0U3UV91eEtwcTVkbGYtcG1JSFlCYkFTTms4WU5hOHdlbEdYSG9jTW9lU3ZBUTJGUm16ZVFxZGpGYWQ0SXdnUjdJd1FOc21paTI2ejhvN2RnamFUOFJPbzJyOXIxZ3hleDNZRlZLZDBLbnphWGJLaFZhLUJhTVk5emZleV9XRm1ObU5ONWtaZS1xU0ZWSWI3UHRBel81TVRTQkRwVE1PSX",
       "author": "",
-      "published": "Sat, 12 Sep 2026 13:00:00 GMT",
+      "published": "Sun, 13 Sep 2026 21:39:11 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789291127.5808434
+      "fetched_at": 1789378979.046843
     }
   ]
 }
