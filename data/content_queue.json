@@ -1,19 +1,19 @@
 {
-  "generated_at": 1789379061.2010527,
-  "generated_at_iso": "2026-09-14T09:44:21Z",
-  "total_fetched": 45,
+  "generated_at": 1789464018.2220044,
+  "generated_at_iso": "2026-09-15T09:20:18Z",
+  "total_fetched": 74,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "How to Build AI Agents for Startups in 2026: Complete Guide to Deploy & Scale - techpluto.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMndoQ0Q4a0JFY3pQc3VaS3d3QXlmZjJWdm44Z2NmbWVBTk01cHg4VVliXzFSd3RXemswdGZFclQ5SVFBdXdPaDVCQldUR1lQSTV1RXNSR3RqNEFQYWdPWHpnRXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMndoQ0Q4a0JFY3pQc3VaS3d3QXlmZjJWdm44Z2NmbWVBTk01cHg4VVliXzFSd3RXemswdGZFclQ5SVFBdXdPaDVCQldUR1lQSTV1RXNSR3RqNEFQYWdPWHpnRXc?oc=5\" target=\"_blank\">How to Build AI Agents for Startups in 2026: Complete Guide to Deploy & Scale</a>&nbsp;&nbsp",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "OnPrintShop Announces Version 13.1, Advancing AI-Powered Design and Print Workflow Automation - einnews.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOFotUlA3ZkxPT3AzTzBnYm5xengxMG8?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOF",
       "author": "",
-      "published": "Mon, 14 Sep 2026 05:05:48 GMT",
+      "published": "Tue, 15 Sep 2026 07:45:00 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789378978.319895
+      "fetched_at": 1789463899.7489395
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agent Startups in 2026: The Companies Building the Next Generation of Autonomous Software - BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHY5R3hzT1FMQWZMSHhFZzZHU0U3UV91eEtwcTVkbGYtcG1JSFlCYkFTTms4WU5hOHdlbEdYSG9jTW9lU3ZBUTJGUm16ZVFxZGpGYWQ0SXdnUjdJd1FOc21paTI2ejhvN2RnamFUOFJPbzJyOXIxZ3hleDNZRlZLZDBLbnphWGJLaFZhLUJhTVk5emZleV9XRm1ObU5ONWtaZS1xU0ZWSWI3UHRBel81TVRTQkRwVE1PSXlkQ0ZQQmVYV1VValE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHY5R3hzT1FMQWZMSHhFZzZHU0U3UV91eEtwcTVkbGYtcG1JSFlCYkFTTms4WU5hOHdlbEdYSG9jTW9lU3ZBUTJGUm16ZVFxZGpGYWQ0SXdnUjdJd1FOc21paTI2ejhvN2RnamFUOFJPbzJyOXIxZ3hleDNZRlZLZDBLbnphWGJLaFZhLUJhTVk5emZleV9XRm1ObU5ONWtaZS1xU0ZWSWI3UHRBel81TVRTQkRwVE1PSX",
-      "author": "",
-      "published": "Sun, 13 Sep 2026 21:39:11 GMT",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Pion, an agent designed to run any company autonomously",
+      "url": "https://andonlabs.com/blog/why-we-built-pion",
+      "summary": "<p>Article URL: <a href=\"https://andonlabs.com/blog/why-we-built-pion\">https://andonlabs.com/blog/why-we-built-pion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49700477\">https://news.ycombinator.com/item?id=49700477</a></p>\n<p>Points: 394</p>\n<p># Comments: 491</p>",
+      "author": "lukaspetersson",
+      "published": "Mon, 14 Sep 2026 17:16:06 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789378979.046843
+      "fetched_at": 1789463897.4020162
     }
   ]
 }

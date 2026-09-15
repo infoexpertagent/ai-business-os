@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789379137.434424,
-  "last_updated_iso": "2026-09-14T09:45:37Z",
-  "total_records": 103,
+  "last_updated": 1789464037.6036932,
+  "last_updated_iso": "2026-09-15T09:20:37Z",
+  "total_records": 105,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2230,6 +2230,48 @@
       },
       "created_at": 1789379137.3374083,
       "updated_at": 1789379137.4343505,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "bcbfdf81cf5cbf78",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**OnPrintShop Announces Version 13.1, Advancing AI-Powered Design and Print Workflow Automation - einnews.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOF\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOFotUlA3ZkxPT3AzTzBnYm5xengxMG8?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "OnPrintShop Announces Version 13.1, Advancing AI-Powered Design and Print Workflow Automation - einnews.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOFotUlA3ZkxPT3AzTzBnYm5xengxMG8?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 855,
+        "word_count": 34,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789464037.5892918,
+      "updated_at": 1789464037.59671,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "1146878b5cc4ff91",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Pion, an agent designed to run any company autonomously",
+      "status": "awaiting_approval",
+      "source_item_title": "Pion, an agent designed to run any company autonomously",
+      "source_item_url": "https://andonlabs.com/blog/why-we-built-pion",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 55,
+        "word_count": 9,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789464037.5892968,
+      "updated_at": 1789464037.6036596,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
