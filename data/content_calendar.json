@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789464037.6036932,
-  "last_updated_iso": "2026-09-15T09:20:37Z",
-  "total_records": 105,
+  "last_updated": 1789550077.6663551,
+  "last_updated_iso": "2026-09-16T09:14:37Z",
+  "total_records": 107,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2272,6 +2272,48 @@
       },
       "created_at": 1789464037.5892968,
       "updated_at": 1789464037.6036596,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "35c24b12911fea1b",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Zendesk's Specialized AI Agents Redefine the CX Automation Benchmark - The Futurum Group**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVNSmMwOFcyZTZsMVFnY0pVM1h0UzdNbUxYQ2J1OEp2Y2l2aUJyS2RKZnRHZnpZeVFnMW9FX2lwVTExbDBBRHhFQlRiaGdtSjBEclByV0x0SG1lZTN6TW5FcE9zZTVhSXdaSS1DOFMxc2hUeUZXRklkX0NkQ0w2bDk5bU10OVdZTzM5eWc2dzBlQ3ZUbW5qcHQtTTl2ZU9nYWgtMw?oc=5\" target=\"_blank\">Zende\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVNSmMwOFcyZTZsMVFnY0pVM1h0UzdNbUxYQ2J1OEp2Y2l2aUJyS2RKZnRHZnpZeVFnMW9FX2lwVTExbDBBRHhFQlRiaGdtSjBEclByV0x0SG1lZTN6TW5FcE9zZTVhSXdaSS1DOFMxc2hUeUZXRklkX0NkQ0w2bDk5bU10OVdZTzM5eWc2dzBlQ3ZUbW5qcHQtTTl2ZU9nYWgtMw?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Zendesk's Specialized AI Agents Redefine the CX Automation Benchmark - The Futurum Group",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVNSmMwOFcyZTZsMVFnY0pVM1h0UzdNbUxYQ2J1OEp2Y2l2aUJyS2RKZnRHZnpZeVFnMW9FX2lwVTExbDBBRHhFQlRiaGdtSjBEclByV0x0SG1lZTN6TW5FcE9zZTVhSXdaSS1DOFMxc2hUeUZXRklkX0NkQ0w2bDk5bU10OVdZTzM5eWc2dzBlQ3ZUbW5qcHQtTTl2ZU9nYWgtMw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 779,
+        "word_count": 35,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789550077.6523345,
+      "updated_at": 1789550077.660304,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "8a2d5caac4731e1c",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Zero-click AI agents are quietly automating on BNB Chain**\n\nHere's what caught my attention from the Fetch.ai announcement: their agents can now execute transactions and workflows on BNB Chain without any manual input. No prompts, no approvals — just autonomous execution once configured.\n\nThis isn't theoretical. Real use cases are already running:\n\n- **DEX arbitrage bots** that monitor price gaps across liquidity pools and execute trades automatically\n- **Yield optimizers** that rebalance positions across farms based on real-time APY data\n- **On-chain data fetchers** that aggregate oracle prices and trigger actions when conditions are met\n\nThe key detail: these agents don't need constant supervision. They're set up once, then handle the boring stuff — gas management, retry logic, transaction sequencing — while you sleep.\n\nWhy this matters for builders:\n- **Lower operational overhead** — no need to babysit bots 24/7\n- **Faster iteration** — focus on strategy logic, not infrastructure glue\n- **Better composability** — agents can call each other across different DeFi protocols\n\nFrom what I've seen, the current bottleneck isn't the AI model — it's reliably executing on-chain actions at scale. Gas spikes, failed transactions, and network congestion eat up most dev time. If the agent framework handles that gracefully, it's a real productivity boost.\n\n**Source:** https://news.google.com/rss/articles/CBMib0FVX3lxTE1mU1VmUjVGZXIxS21TQlh1cFZqMnBlUUpTWWFUVUVMLWRsS1lkdjkwMEFTTld0N0pQZGxIYmdZWnd4QnJ5X0IzQmJHWEJ5Tk1VVUFrVUZydmFxbGk5LXRDMW1LNk5CYjdPTnVUV1lGNA?oc=5\n\nHas anyone actually deployed zero-click agents in production yet? Curious what the real reliability looks like outside of demos.",
+      "status": "awaiting_approval",
+      "source_item_title": "Fetch.ai’s Zero-Click Agents Bring BNB Chain AI Automation to Life - The Cryptonomist",
+      "source_item_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mU1VmUjVGZXIxS21TQlh1cFZqMnBlUUpTWWFUVUVMLWRsS1lkdjkwMEFTTld0N0pQZGxIYmdZWnd4QnJ5X0IzQmJHWEJ5Tk1VVUFrVUZydmFxbGk5LXRDMW1LNk5CYjdPTnVUV1lGNA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1707,
+        "word_count": 228,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789550077.6523387,
+      "updated_at": 1789550077.6663222,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

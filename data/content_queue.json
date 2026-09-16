@@ -1,19 +1,19 @@
 {
-  "generated_at": 1789464018.2220044,
-  "generated_at_iso": "2026-09-15T09:20:18Z",
-  "total_fetched": 74,
+  "generated_at": 1789550046.064326,
+  "generated_at_iso": "2026-09-16T09:14:06Z",
+  "total_fetched": 88,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "OnPrintShop Announces Version 13.1, Advancing AI-Powered Design and Print Workflow Automation - einnews.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOFotUlA3ZkxPT3AzTzBnYm5xengxMG8?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJteTBIS1h1OERBQi1WUG1ua3pIN3ZHQ0liajlRck1QSEFPQ1JqV21BaDVsbmt5MlFNSGFrVmprWEJkanlOZURMOXNJeTdWOUVlSTBqMHJNVXpJcmlxQ3V5NjM1MmU1TnYtWHluVUdtTTJGazYzdzZqZWVTRGp1UXU0U2tQVGlZRU9PWFVkX01wSnhvN0NUVHhZSHpYRHh0VFRKUWE1M3UwcUhfSDgzVWhQWm9EZWNaOF",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Zendesk's Specialized AI Agents Redefine the CX Automation Benchmark - The Futurum Group",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVNSmMwOFcyZTZsMVFnY0pVM1h0UzdNbUxYQ2J1OEp2Y2l2aUJyS2RKZnRHZnpZeVFnMW9FX2lwVTExbDBBRHhFQlRiaGdtSjBEclByV0x0SG1lZTN6TW5FcE9zZTVhSXdaSS1DOFMxc2hUeUZXRklkX0NkQ0w2bDk5bU10OVdZTzM5eWc2dzBlQ3ZUbW5qcHQtTTl2ZU9nYWgtMw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVNSmMwOFcyZTZsMVFnY0pVM1h0UzdNbUxYQ2J1OEp2Y2l2aUJyS2RKZnRHZnpZeVFnMW9FX2lwVTExbDBBRHhFQlRiaGdtSjBEclByV0x0SG1lZTN6TW5FcE9zZTVhSXdaSS1DOFMxc2hUeUZXRklkX0NkQ0w2bDk5bU10OVdZTzM5eWc2dzBlQ3ZUbW5qcHQtTTl2ZU9nYWgtMw?oc=5\" target=\"_blank\">Zende",
       "author": "",
-      "published": "Tue, 15 Sep 2026 07:45:00 GMT",
+      "published": "Tue, 15 Sep 2026 14:44:40 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789463899.7489395
+      "fetched_at": 1789549880.9870074
     },
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Pion, an agent designed to run any company autonomously",
-      "url": "https://andonlabs.com/blog/why-we-built-pion",
-      "summary": "<p>Article URL: <a href=\"https://andonlabs.com/blog/why-we-built-pion\">https://andonlabs.com/blog/why-we-built-pion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49700477\">https://news.ycombinator.com/item?id=49700477</a></p>\n<p>Points: 394</p>\n<p># Comments: 491</p>",
-      "author": "lukaspetersson",
-      "published": "Mon, 14 Sep 2026 17:16:06 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Fetch.ai’s Zero-Click Agents Bring BNB Chain AI Automation to Life - The Cryptonomist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mU1VmUjVGZXIxS21TQlh1cFZqMnBlUUpTWWFUVUVMLWRsS1lkdjkwMEFTTld0N0pQZGxIYmdZWnd4QnJ5X0IzQmJHWEJ5Tk1VVUFrVUZydmFxbGk5LXRDMW1LNk5CYjdPTnVUV1lGNA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1mU1VmUjVGZXIxS21TQlh1cFZqMnBlUUpTWWFUVUVMLWRsS1lkdjkwMEFTTld0N0pQZGxIYmdZWnd4QnJ5X0IzQmJHWEJ5Tk1VVUFrVUZydmFxbGk5LXRDMW1LNk5CYjdPTnVUV1lGNA?oc=5\" target=\"_blank\">Fetch.ai’s Zero-Click Agents Bring BNB Chain AI Automation to Life</a>&nbsp;&",
+      "author": "",
+      "published": "Tue, 15 Sep 2026 17:34:33 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789463897.4020162
+      "fetched_at": 1789549880.987037
     }
   ]
 }
