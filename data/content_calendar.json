@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789550077.6663551,
-  "last_updated_iso": "2026-09-16T09:14:37Z",
-  "total_records": 107,
+  "last_updated": 1789636935.9965858,
+  "last_updated_iso": "2026-09-17T09:22:15Z",
+  "total_records": 109,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2314,6 +2314,48 @@
       },
       "created_at": 1789550077.6523387,
       "updated_at": 1789550077.6663222,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "fecb2ef306342154",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI agent training for under $20 — here's what I noticed**\n\nThere's a lot of noise around AI agents right now. Everyone's talking about them, few people are actually building them.\n\nA hands-on training bundle covering AI agents and automation just dropped to $19.99. That's worth paying attention to for a few reasons.\n\n**What's actually useful here:**\n\n- **Real workflows, not just theory.** The kind of training that walks you through building agents that actually do things — not just explaining what an agent is, but showing you how to make one that completes tasks.\n- **Automation focus.** Most AI content stays at the chatbot level. Going deeper into agent-based automation is where the practical value lives for builders and operators.\n- **Low barrier to entry.** $19.99 is cheap enough that you can try it without committing. If you're curious about building agents, the cost of being wrong is minimal.\n\n**The bigger point:**\n\nThe gap between *using* AI and *building with* AI is still wide. Most people interact with tools. Fewer understand how to construct agents that act autonomously on their behalf. Closing that gap doesn't require a degree — it requires practice with the right guidance.\n\nTraining at this price point removes the excuse. You can spend an evening going through material and come away with something you've actually built.\n\n**What I'd ask:**\n\nWhat's been your experience with AI agent training? Have you found resources that actually got you building, or most of it stayed surface-level?",
+      "status": "awaiting_approval",
+      "source_item_title": "Get hands-on AI agent and automation training for $19.99 - Mashable",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVENHUDR4aHExREE3SGxqV0xSbVJQYkszaG5ha09GNzR3MmJkblk4eVE5cm1Za3NDeUFCWmN0dWRCaW5wQWc0LU14UENCVmdsOTRvZm9fTHcwaDc1Q2g0cTNxXzQ5SUhPUzJjRkhfS1ZGVVlxbGxFRjl4LWdZcUdPYXlmSGJxdURfd01F?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1518,
+        "word_count": 247,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789636935.9806585,
+      "updated_at": 1789636935.9898746,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "719c6f20ddd6ccc2",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "Governed AI workflow automation is becoming an acquisition target\n\nBarndoor bought Diaphora to scale governed AI workflow automation. The move suggests enterprises are moving past \"can we use AI",
+      "status": "awaiting_approval",
+      "source_item_title": "Barndoor Acquires Diaphora to Scale Governed AI Workflow Automation - citybiz",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTE5MRE1QZFZoM0xYTGxDU01CazZCOHY2al85MlpkUWhsUzAwNnBObFk4S0dhVkpJcDNSVWhoSjMybjN1OHlpdmN5cGZMdDlGVXNmYzhyU2FUX01CaXFIVkpVazEzd1BtcFNKaG9tWUZSR1dUckwyQnYzbk55WVZtNGVjcUlXUlMwaTg0dWZuT045bHppdG12UElYbEVoZVhGalFVTWhsTjNjdw?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 194,
+        "word_count": 29,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789636935.9806657,
+      "updated_at": 1789636935.996544,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
