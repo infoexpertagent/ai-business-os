@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789636935.9965858,
-  "last_updated_iso": "2026-09-17T09:22:15Z",
-  "total_records": 109,
+  "last_updated": 1789721857.9293358,
+  "last_updated_iso": "2026-09-18T08:57:37Z",
+  "total_records": 111,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2356,6 +2356,48 @@
       },
       "created_at": 1789636935.9806657,
       "updated_at": 1789636935.996544,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "0d58590be4431aed",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Portland Founder Launches Platform to Manage AI Agent Requests**\n\n## Why This Matters \nCompanies are moving fast with AI agents—chatbots, virtual assistants, and automated support tools. As the number of requests spikes, teams struggle to keep up. A new Portland‑based startup aims to give them a single place to capture, triage, and respond to those AI‑driven inquiries without drowning in alerts.\n\n## What the Platform Does \n- **Unified inbox** – pulls all AI agent requests into one view, regardless of channel. \n- **Smart routing** – automatically directs high‑priority tickets to the right team or AI model. \n- **Response templates** – lets teams pre‑build replies that AI agents can pull in real time. \n- **Analytics dashboard** – shows request volume, response times, and common topics. \n\nThe goal is to reduce manual handoffs and speed up resolution, letting companies scale their AI operations without adding headcount.\n\n## Potential Benefits \n- **Faster response** – teams can act on critical requests while routine ones are handled automatically. \n- **Consistency** – standardized templates keep answers uniform across agents. \n- **Scalability** – the platform is built to grow with request volume, avoiding bottlenecks. \n\n## Community Thoughts \nHave you seen tools that handle AI agent requests? What features would make your workflow smoother? \n\nSource: https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWD",
+      "status": "awaiting_approval",
+      "source_item_title": "Portland founder launches startup to help companies respond to AI agent requests - The Business Journals",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWDhiUnRBY1BSUTlPQnlhQkRCVjBMQTNHb3RTUzRnenA0TWZaSDlXNGFYSDlrOG1RMGlGOHU1VHdqRWxMVWVjcUJheTZXSUFoSHkxeXhvMnZGMS0zeWY1NHVUZnFGZ3RWa3pMVDBTQXdTeDJ5ZVJHVnBHNkE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1460,
+        "word_count": 208,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789721857.9129288,
+      "updated_at": 1789721857.9222414,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3c31e7a7552fa934",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "### Why data infrastructure is the real bottleneck for AI agents\n\nSaw that Portland-based Antfly raised $2M to build data infrastructure specifically for AI agents. Small round, but the signal is worth unpacking.\n\nMost teams I talk to hit the same wall. The model isn't the problem. The models are good enough. The hard part is getting them clean, timely, well-governed data in the first place. Agents need to call internal APIs, join across databases, respect permissions, and not hallucinate stale context.\n\nAntfly is going after that plumbing layer. The $2M isn't huge, but it's a bet on a specific pain point that every serious agent builder eventually runs into.\n\n- **Model cost is dropping.** The value is shifting to what sits around the model.\n- **Agent reliability depends on data quality.** Garbage in, garbage out still applies — only now the garbage breaks an autonomous workflow, not just a dashboard.\n- **Access control gets messy fast.** Once an agent can act on your data, you need fine-grained permissions, not just a database password.\n\nFrom our own experience, wiring a proof-of-concept agent is easy. Making it safe and correct in production is a different beast. You end up writing a lot of glue code that has nothing to do with AI. That's exactly the kind of problem infrastructure should solve.\n\nAntfly's approach seems to be a managed layer between agents and the data sources they need. That makes sense to me. The market doesn't need another vector database or prompt framework. It needs better pipes.\n\nCurious what others are seeing. For those running agents in production — what's the biggest data headache right now? Is it schema changes, latency, permissions, or something else entirely?\n\nSource: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVB",
+      "status": "awaiting_approval",
+      "source_item_title": "Portland startup Antfly raises $2M to streamline data infrastructure for AI agents - GeekWire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVBWMVh5QU1WeG9B?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1995,
+        "word_count": 286,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789721857.9129355,
+      "updated_at": 1789721857.9292874,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

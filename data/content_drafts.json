@@ -1,41 +1,41 @@
 {
-  "generated_at": 1789636935.9774888,
-  "generated_at_iso": "2026-09-17T09:22:15Z",
+  "generated_at": 1789721857.909606,
+  "generated_at_iso": "2026-09-18T08:57:37Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "fecb2ef306342154",
+      "id": "0d58590be4431aed",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Get hands-on AI agent and automation training for $19.99 - Mashable",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVENHUDR4aHExREE3SGxqV0xSbVJQYkszaG5ha09GNzR3MmJkblk4eVE5cm1Za3NDeUFCWmN0dWRCaW5wQWc0LU14UENCVmdsOTRvZm9fTHcwaDc1Q2g0cTNxXzQ5SUhPUzJjRkhfS1ZGVVlxbGxFRjl4LWdZcUdPYXlmSGJxdURfd01F?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVENHUDR4aHExREE3SGxqV0xSbVJQYkszaG5ha09GNzR3MmJkblk4eVE5cm1Za3NDeUFCWmN0dWRCaW5wQWc0LU14UENCVmdsOTRvZm9fTHcwaDc1Q2g0cTNxXzQ5SUhPUzJjRkhfS1",
+      "source_item_title": "Portland founder launches startup to help companies respond to AI agent requests - The Business Journals",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWDhiUnRBY1BSUTlPQnlhQkRCVjBMQTNHb3RTUzRnenA0TWZaSDlXNGFYSDlrOG1RMGlGOHU1VHdqRWxMVWVjcUJheTZXSUFoSHkxeXhvMnZGMS0zeWY1NHVUZnFGZ3RWa3pMVDBTQXdTeDJ5ZVJHVnBHNkE?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWDhiUnRBY1BSUTlPQnlhQkRCVjBMQTNHb3RTUzRnenA0TWZaSDlXNGFYSDlrOG1RMGlGOHU1VHdqRWxMVWVjcUJheTZXSUFoSHkxeX",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**AI agent training for under $20 — here's what I noticed**\n\nThere's a lot of noise around AI agents right now. Everyone's talking about them, few people are actually building them.\n\nA hands-on training bundle covering AI agents and automation just dropped to $19.99. That's worth paying attention to for a few reasons.\n\n**What's actually useful here:**\n\n- **Real workflows, not just theory.** The kind of training that walks you through building agents that actually do things — not just explaining what an agent is, but showing you how to make one that completes tasks.\n- **Automation focus.** Most AI content stays at the chatbot level. Going deeper into agent-based automation is where the practical value lives for builders and operators.\n- **Low barrier to entry.** $19.99 is cheap enough that you can try it without committing. If you're curious about building agents, the cost of being wrong is minimal.\n\n**The bigger point:**\n\nThe gap between *using* AI and *building with* AI is still wide. Most people interact with tools. Fewer understand how to construct agents that act autonomously on their behalf. Closing that gap doesn't require a degree — it requires practice with the right guidance.\n\nTraining at this price point removes the excuse. You can spend an evening going through material and come away with something you've actually built.\n\n**What I'd ask:**\n\nWhat's been your experience with AI agent training? Have you found resources that actually got you building, or most of it stayed surface-level?",
+      "post_body": "**Portland Founder Launches Platform to Manage AI Agent Requests**\n\n## Why This Matters \nCompanies are moving fast with AI agents—chatbots, virtual assistants, and automated support tools. As the number of requests spikes, teams struggle to keep up. A new Portland‑based startup aims to give them a single place to capture, triage, and respond to those AI‑driven inquiries without drowning in alerts.\n\n## What the Platform Does \n- **Unified inbox** – pulls all AI agent requests into one view, regardless of channel. \n- **Smart routing** – automatically directs high‑priority tickets to the right team or AI model. \n- **Response templates** – lets teams pre‑build replies that AI agents can pull in real time. \n- **Analytics dashboard** – shows request volume, response times, and common topics. \n\nThe goal is to reduce manual handoffs and speed up resolution, letting companies scale their AI operations without adding headcount.\n\n## Potential Benefits \n- **Faster response** – teams can act on critical requests while routine ones are handled automatically. \n- **Consistency** – standardized templates keep answers uniform across agents. \n- **Scalability** – the platform is built to grow with request volume, avoiding bottlenecks. \n\n## Community Thoughts \nHave you seen tools that handle AI agent requests? What features would make your workflow smoother? \n\nSource: https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWD",
       "metadata": {
-        "char_count": 1518,
-        "word_count": 247,
+        "char_count": 1460,
+        "word_count": 208,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789636931.6366527
+      "generated_at": 1789721833.1080642
     },
     {
-      "id": "719c6f20ddd6ccc2",
+      "id": "3c31e7a7552fa934",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Barndoor Acquires Diaphora to Scale Governed AI Workflow Automation - citybiz",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTE5MRE1QZFZoM0xYTGxDU01CazZCOHY2al85MlpkUWhsUzAwNnBObFk4S0dhVkpJcDNSVWhoSjMybjN1OHlpdmN5cGZMdDlGVXNmYzhyU2FUX01CaXFIVkpVazEzd1BtcFNKaG9tWUZSR1dUckwyQnYzbk55WVZtNGVjcUlXUlMwaTg0dWZuT045bHppdG12UElYbEVoZVhGalFVTWhsTjNjdw?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTE5MRE1QZFZoM0xYTGxDU01CazZCOHY2al85MlpkUWhsUzAwNnBObFk4S0dhVkpJcDNSVWhoSjMybjN1OHlpdmN5cGZMdDlGVXNmYzhyU2FUX01CaXFIVkpVazEzd1BtcFNKaG9tWU",
+      "source_item_title": "Portland startup Antfly raises $2M to streamline data infrastructure for AI agents - GeekWire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVBWMVh5QU1WeG9B?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Governed AI workflow automation is becoming an acquisition target\n\nBarndoor bought Diaphora to scale governed AI workflow automation. The move suggests enterprises are moving past \"can we use AI",
+      "post_body": "### Why data infrastructure is the real bottleneck for AI agents\n\nSaw that Portland-based Antfly raised $2M to build data infrastructure specifically for AI agents. Small round, but the signal is worth unpacking.\n\nMost teams I talk to hit the same wall. The model isn't the problem. The models are good enough. The hard part is getting them clean, timely, well-governed data in the first place. Agents need to call internal APIs, join across databases, respect permissions, and not hallucinate stale context.\n\nAntfly is going after that plumbing layer. The $2M isn't huge, but it's a bet on a specific pain point that every serious agent builder eventually runs into.\n\n- **Model cost is dropping.** The value is shifting to what sits around the model.\n- **Agent reliability depends on data quality.** Garbage in, garbage out still applies — only now the garbage breaks an autonomous workflow, not just a dashboard.\n- **Access control gets messy fast.** Once an agent can act on your data, you need fine-grained permissions, not just a database password.\n\nFrom our own experience, wiring a proof-of-concept agent is easy. Making it safe and correct in production is a different beast. You end up writing a lot of glue code that has nothing to do with AI. That's exactly the kind of problem infrastructure should solve.\n\nAntfly's approach seems to be a managed layer between agents and the data sources they need. That makes sense to me. The market doesn't need another vector database or prompt framework. It needs better pipes.\n\nCurious what others are seeing. For those running agents in production — what's the biggest data headache right now? Is it schema changes, latency, permissions, or something else entirely?\n\nSource: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVB",
       "metadata": {
-        "char_count": 194,
-        "word_count": 29,
+        "char_count": 1995,
+        "word_count": 286,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789636935.977036
+      "generated_at": 1789721857.9091432
     }
   ]
 }
