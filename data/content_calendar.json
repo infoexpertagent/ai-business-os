@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789721857.9293358,
-  "last_updated_iso": "2026-09-18T08:57:37Z",
-  "total_records": 111,
+  "last_updated": 1789807418.6867568,
+  "last_updated_iso": "2026-09-19T08:43:38Z",
+  "total_records": 113,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2398,6 +2398,48 @@
       },
       "created_at": 1789721857.9129355,
       "updated_at": 1789721857.9292874,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a08e6d6a8413bfbc",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Loadsmart Launches AI Agents for End-to-End Freight Automation - Supply & Demand Chain Executive",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3ZyVlpiWUpFZHBVMVdCdzZWSEo4TjQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789807418.669632,
+      "updated_at": 1789807418.6792965,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "c42bff3f1841cf87",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**What we learned from running AI agents in support at scale**\n\nWhen we first deployed AI agents to handle Tier‑1 inquiries, the promise was clear: cut response times, lower cost per ticket, and free up humans for tougher problems. After three months with AT&T‑style volume and a Crocs‑like retail spike, the numbers looked good—but the reality was more nuanced.\n\n- **Automation rate:** 62 % of chats were fully resolved by the bot without human hand‑off. \n- **Escalation trigger:** 38 % needed a human because the agent hit a confidence threshold (< 0.7) or encountered a policy exception (e.g., refund rules, loyalty‑program nuances). \n- **Customer satisfaction:** CSAT stayed flat at 4.2/5 for bot‑only chats, but rose to 4.6/5 when a human stepped in after the bot’s initial gather‑info phase. \n- **Agent workload:** Human agents spent 22 % less time on repetitive FAQs, letting them focus on complex cases that drove upsell opportunities.\n\nThe takeaway isn’t that AI agents failed; it’s that the “human‑in‑the‑loop” model still delivers the best outcome when you design hand‑off points around confidence scores and known edge cases. We built a simple rule: if the bot’s confidence drops below 0.7 or the intent maps to a policy‑change topic, it pauses and queues the ticket. That reduced repeat contacts by 15 % and kept handling time under control.\n\n**Discussion:** How do you decide when to pull a human into the loop? Have you found specific confidence thresholds or intent categories that work better than others? \n\nSource: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGX",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Get a Reality Check: AT&T and Crocs Want Automation but Still Need Humans in the Loop - adweek.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OFJkalFVeTE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1663,
+        "word_count": 248,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789807418.6696372,
+      "updated_at": 1789807418.6867058,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

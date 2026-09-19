@@ -1,17 +1,17 @@
 {
-  "generated_at": 1789721821.2364218,
-  "generated_at_iso": "2026-09-18T08:57:01Z",
-  "total_fetched": 73,
+  "generated_at": 1789807405.1764107,
+  "generated_at_iso": "2026-09-19T08:43:25Z",
+  "total_fetched": 66,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Portland founder launches startup to help companies respond to AI agent requests - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWDhiUnRBY1BSUTlPQnlhQkRCVjBMQTNHb3RTUzRnenA0TWZaSDlXNGFYSDlrOG1RMGlGOHU1VHdqRWxMVWVjcUJheTZXSUFoSHkxeXhvMnZGMS0zeWY1NHVUZnFGZ3RWa3pMVDBTQXdTeDJ5ZVJHVnBHNkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFmMUREM0stbzV5UU5SNFNmT2sxTmRLeWluWDhiUnRBY1BSUTlPQnlhQkRCVjBMQTNHb3RTUzRnenA0TWZaSDlXNGFYSDlrOG1RMGlGOHU1VHdqRWxMVWVjcUJheTZXSUFoSHkxeXhvMnZGMS0zeWY1NHVUZnFGZ3RWa3pMVDBTQXdTeDJ5ZVJHVnBHNkE?oc=5\" target=\"_blank\">Portland founder launche",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Loadsmart Launches AI Agents for End-to-End Freight Automation - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3ZyVlpiWUpFZHBVMVdCdzZWSEo4TjQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3",
       "author": "",
-      "published": "Thu, 17 Sep 2026 21:26:00 GMT",
+      "published": "Fri, 18 Sep 2026 13:41:39 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789721689.2453809
+      "fetched_at": 1789807295.245615
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Portland startup Antfly raises $2M to streamline data infrastructure for AI agents - GeekWire",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVBWMVh5QU1WeG9B?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFtZEswczBJTUFtbWtGb0VMV2ZJWERlbkFRUk1zaGtZUWVMWVZzVnUtMDFCNTAtSjl1VEl3Si1QdkRaOUZIckxmWm5jSkt4SzRpdnBESzVGbFdJRjJYaTVYdnpyTHAyTEU0dU9XM1diNmdHSEJncXI5bE9tMEdrcUw4RDY5bThyd1BIRV84UERzZlR5Q3hlT3NQck9NeDY5ZlFqdnBhSVBWMVh5QU1WeG9B?oc=5\" tar",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Get a Reality Check: AT&T and Crocs Want Automation but Still Need Humans in the Loop - adweek.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OFJkalFVeTE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OF",
       "author": "",
-      "published": "Thu, 17 Sep 2026 12:00:00 GMT",
+      "published": "Fri, 18 Sep 2026 13:40:42 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1789721689.2453923
+      "fetched_at": 1789807295.245626
     }
   ]
 }
