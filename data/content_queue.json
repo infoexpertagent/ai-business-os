@@ -1,48 +1,7 @@
 {
-  "generated_at": 1789807405.1764107,
-  "generated_at_iso": "2026-09-19T08:43:25Z",
-  "total_fetched": 66,
-  "total_enqueued": 2,
-  "items": [
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Loadsmart Launches AI Agents for End-to-End Freight Automation - Supply & Demand Chain Executive",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3ZyVlpiWUpFZHBVMVdCdzZWSEo4TjQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3",
-      "author": "",
-      "published": "Fri, 18 Sep 2026 13:41:39 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1789807295.245615
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Get a Reality Check: AT&T and Crocs Want Automation but Still Need Humans in the Loop - adweek.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OFJkalFVeTE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OF",
-      "author": "",
-      "published": "Fri, 18 Sep 2026 13:40:42 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1789807295.245626
-    }
-  ]
+  "generated_at": 1789895510.6735883,
+  "generated_at_iso": "2026-09-20T09:11:50Z",
+  "total_fetched": 40,
+  "total_enqueued": 0,
+  "items": []
 }
