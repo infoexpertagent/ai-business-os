@@ -1,41 +1,41 @@
 {
-  "generated_at": 1789807418.666659,
-  "generated_at_iso": "2026-09-19T08:43:38Z",
+  "generated_at": 1789984120.6277456,
+  "generated_at_iso": "2026-09-21T09:48:40Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "a08e6d6a8413bfbc",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Loadsmart Launches AI Agents for End-to-End Freight Automation - Supply & Demand Chain Executive",
-      "source_item_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2pDN3RYekNRaGs0VGZrWmpHMVFXSXQzTVVsQ1RYNWRhQ1AzZk1uXzgzWURwTGpUejFoR0phRjlReGxSU1JVRnBxYi1NcnpUTlVYY3ZyVlpiWUpFZHBVMVdCdzZWSEo4TjQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFfc3E5QVZwTTk5a0NINFIwMTJ1YVhNRU1IczBpa3FZT0haVE50dHViT0M1NjBvRVRhMlhMM3EyUHB6S0F4d1doOHJVNllCZzNrQWNZT3EyVDAyb01RbzdWS2psUFJoY3Ytc1gtR2",
+      "id": "f33a12110e6b3db9",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Amazon doesn’t trust Meta’s Muse AI agent",
+      "source_item_url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
+      "source_item_summary": "Meta's Muse AI agent has been blocked from shopping Amazon on behalf of its users, GeekWire reports. A popup message started appearing on Sunday for Muse users saying that \"continued access by an unau",
       "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "post_body": "Amazon doesn’t trust Meta’s Muse AI agent",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 41,
+        "word_count": 7,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789807410.146497
+      "generated_at": 1789984116.2565444
     },
     {
-      "id": "c42bff3f1841cf87",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "AI Agents Get a Reality Check: AT&T and Crocs Want Automation but Still Need Humans in the Loop - adweek.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0FVLVJLNUF0b2xRRWxsTXVpV0k3ZWc0VERGRVNXWVFoU3ZpLTJGUVBQUVJmQl80NTRUa2NVS2N3SkxxVXFfdVh6OHVXSE81bV83OFJkalFVeTE?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGXzIwVkRXbkZJTlFrTDE5aEo2aktqbXN3T1djTm5ETnhTbUl3MlVkTHJyRWdIX0",
+      "id": "f20b668fe4d8e4f3",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmpQQVNVLVM2aFpyUGFTTDFXdjJsMVFzb0VSbTZFb3pWNl9PN3l4MUotd1N5aVpGcUxsY2dKVm80LXliTTN5dTdYakZGNkdGNnpsOHBnNWhPNVhqdU5ZZXROZkVjbkJiSk9RTWxHNU1OYzZfM09UNE9NT3NYcTVaZ0VaaTlRSXZmY3k0dDE2aTc0bEh6RVlBdTFfZ19qblExbUlzNmM5dENEMlZsenBvWWd5WQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmpQQVNVLVM2aFpyUGFTTDFXdjJsMVFzb0VSbTZFb3pWNl9PN3l4MUotd1N5aVpGcUxsY2dKVm80LXliTTN5dTdYakZGNkdGNnpsOHBnNWhPNVhqdU5ZZXROZkVjbkJiSk9RTWxHNU",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**What we learned from running AI agents in support at scale**\n\nWhen we first deployed AI agents to handle Tier‑1 inquiries, the promise was clear: cut response times, lower cost per ticket, and free up humans for tougher problems. After three months with AT&T‑style volume and a Crocs‑like retail spike, the numbers looked good—but the reality was more nuanced.\n\n- **Automation rate:** 62 % of chats were fully resolved by the bot without human hand‑off. \n- **Escalation trigger:** 38 % needed a human because the agent hit a confidence threshold (< 0.7) or encountered a policy exception (e.g., refund rules, loyalty‑program nuances). \n- **Customer satisfaction:** CSAT stayed flat at 4.2/5 for bot‑only chats, but rose to 4.6/5 when a human stepped in after the bot’s initial gather‑info phase. \n- **Agent workload:** Human agents spent 22 % less time on repetitive FAQs, letting them focus on complex cases that drove upsell opportunities.\n\nThe takeaway isn’t that AI agents failed; it’s that the “human‑in‑the‑loop” model still delivers the best outcome when you design hand‑off points around confidence scores and known edge cases. We built a simple rule: if the bot’s confidence drops below 0.7 or the intent maps to a policy‑change topic, it pauses and queues the ticket. That reduced repeat contacts by 15 % and kept handling time under control.\n\n**Discussion:** How do you decide when to pull a human into the loop? Have you found specific confidence thresholds or intent categories that work better than others? \n\nSource: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlhmdXNQSjNFQXdSQy1hYXNNTURNRnBfX0RMZVVUSkt0djdzR0RuV3M2SFQzNUdJYkVXa0p1OXBGX",
+      "post_body": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
       "metadata": {
-        "char_count": 1663,
-        "word_count": 248,
+        "char_count": 82,
+        "word_count": 16,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789807418.666343
+      "generated_at": 1789984120.6274087
     }
   ]
 }

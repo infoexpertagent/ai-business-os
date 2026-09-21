@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789807418.6867568,
-  "last_updated_iso": "2026-09-19T08:43:38Z",
-  "total_records": 113,
+  "last_updated": 1789984120.6482818,
+  "last_updated_iso": "2026-09-21T09:48:40Z",
+  "total_records": 115,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2440,6 +2440,48 @@
       },
       "created_at": 1789807418.6696372,
       "updated_at": 1789807418.6867058,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "f33a12110e6b3db9",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Amazon doesn’t trust Meta’s Muse AI agent",
+      "status": "awaiting_approval",
+      "source_item_title": "Amazon doesn’t trust Meta’s Muse AI agent",
+      "source_item_url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 41,
+        "word_count": 7,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789984120.6308947,
+      "updated_at": 1789984120.640627,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "f20b668fe4d8e4f3",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
+      "status": "awaiting_approval",
+      "source_item_title": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmpQQVNVLVM2aFpyUGFTTDFXdjJsMVFzb0VSbTZFb3pWNl9PN3l4MUotd1N5aVpGcUxsY2dKVm80LXliTTN5dTdYakZGNkdGNnpsOHBnNWhPNVhqdU5ZZXROZkVjbkJiSk9RTWxHNU1OYzZfM09UNE9NT3NYcTVaZ0VaaTlRSXZmY3k0dDE2aTc0bEh6RVlBdTFfZ19qblExbUlzNmM5dENEMlZsenBvWWd5WQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 82,
+        "word_count": 16,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1789984120.6309,
+      "updated_at": 1789984120.6482472,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
