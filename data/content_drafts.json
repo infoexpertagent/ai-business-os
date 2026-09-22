@@ -1,41 +1,41 @@
 {
-  "generated_at": 1789984120.6277456,
-  "generated_at_iso": "2026-09-21T09:48:40Z",
+  "generated_at": 1790068457.6672223,
+  "generated_at_iso": "2026-09-22T09:14:17Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "f33a12110e6b3db9",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Amazon doesn’t trust Meta’s Muse AI agent",
-      "source_item_url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
-      "source_item_summary": "Meta's Muse AI agent has been blocked from shopping Amazon on behalf of its users, GeekWire reports. A popup message started appearing on Sunday for Muse users saying that \"continued access by an unau",
+      "id": "673c88af1e8d9421",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "The API was built for applications. What happens when the user is an AI agent? - SC Media",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWlBNRWdUTWpldVlBcEduZmF3NEMzbTJ6M1ZIcUNRZlhHVnFuc3ZXNFgwVmkzRFRhLTB3cGluYk1KcFlIRTI5MkRGTk1n?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWl",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Amazon doesn’t trust Meta’s Muse AI agent",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 41,
-        "word_count": 7,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789984116.2565444
+      "generated_at": 1790068431.4698737
     },
     {
-      "id": "f20b668fe4d8e4f3",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmpQQVNVLVM2aFpyUGFTTDFXdjJsMVFzb0VSbTZFb3pWNl9PN3l4MUotd1N5aVpGcUxsY2dKVm80LXliTTN5dTdYakZGNkdGNnpsOHBnNWhPNVhqdU5ZZXROZkVjbkJiSk9RTWxHNU1OYzZfM09UNE9NT3NYcTVaZ0VaaTlRSXZmY3k0dDE2aTc0bEh6RVlBdTFfZ19qblExbUlzNmM5dENEMlZsenBvWWd5WQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmpQQVNVLVM2aFpyUGFTTDFXdjJsMVFzb0VSbTZFb3pWNl9PN3l4MUotd1N5aVpGcUxsY2dKVm80LXliTTN5dTdYakZGNkdGNnpsOHBnNWhPNVhqdU5ZZXROZkVjbkJiSk9RTWxHNU",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "She Built 8 AI Agents in One Week. What She Didn’t Automate Matters More - inc.com",
+      "id": "22e4c0d77ae7bf59",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2",
+      "source_item_category": "Workflow Automation",
+      "post_body": "**The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5\" target=\"_bla\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
       "metadata": {
-        "char_count": 82,
-        "word_count": 16,
+        "char_count": 786,
+        "word_count": 34,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1789984120.6274087
+      "generated_at": 1790068457.6670222
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1789984120.6482818,
-  "last_updated_iso": "2026-09-21T09:48:40Z",
-  "total_records": 115,
+  "last_updated": 1790068457.6841128,
+  "last_updated_iso": "2026-09-22T09:14:17Z",
+  "total_records": 117,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2482,6 +2482,48 @@
       },
       "created_at": 1789984120.6309,
       "updated_at": 1789984120.6482472,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "673c88af1e8d9421",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "The API was built for applications. What happens when the user is an AI agent? - SC Media",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWlBNRWdUTWpldVlBcEduZmF3NEMzbTJ6M1ZIcUNRZlhHVnFuc3ZXNFgwVmkzRFRhLTB3cGluYk1KcFlIRTI5MkRGTk1n?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790068457.6697652,
+      "updated_at": 1790068457.6779597,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "22e4c0d77ae7bf59",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5\" target=\"_bla\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 786,
+        "word_count": 34,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790068457.6697698,
+      "updated_at": 1790068457.6840816,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
