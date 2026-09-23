@@ -1,15 +1,32 @@
 {
-  "generated_at": 1790068457.6672223,
-  "generated_at_iso": "2026-09-22T09:14:17Z",
+  "generated_at": 1790154855.7651043,
+  "generated_at_iso": "2026-09-23T09:14:15Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "673c88af1e8d9421",
+      "id": "40062ad291bb9627",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "The API was built for applications. What happens when the user is an AI agent? - SC Media",
-      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWlBNRWdUTWpldVlBcEduZmF3NEMzbTJ6M1ZIcUNRZlhHVnFuc3ZXNFgwVmkzRFRhLTB3cGluYk1KcFlIRTI5MkRGTk1n?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWl",
+      "source_item_title": "Rabbit’s new AI agent doesn’t need an R1 to run",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+      "source_item_summary": "Rabbit, the company behind the underwhelming R1 device, is rolling out a standalone AI agent that you don't need its hardware to use, as reported earlier by Wired. The startup says its new OS3 \"agenti",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "# Rabbit’s OS3 agent runs on any PC, no R1 needed \n\nRabbit’s first hardware, the R1, got a lukewarm reception. The company is now pushing a software‑only approach: its OS3 “agentic operating system” works in the cloud but executes locally on Windows, macOS, and Linux devices. You don’t need the R1 to try it.\n\n**What actually works**\n\n- Install the agent as a native app; it appears as a background service that can see your screen, keyboard, and mouse. \n- It can launch programs, fill forms, and move files using natural‑language commands, all while staying on your machine. \n- Because the heavy lifting stays on the device, latency feels low—similar to a local macro tool rather than a round‑trip to a server. \n- The same agent can be pulled from the cloud for updates, so you get new capabilities without reinstalling.\n\n**Why it matters**\n\nMany AI agents today require you to send data to remote servers, raising privacy concerns and adding delay. Rabbit’s split model keeps sensitive actions on‑device while still benefiting from cloud‑based improvements. For power users who want automation without handing over control, this feels like a practical middle ground.\n\n**Potential",
+      "metadata": {
+        "char_count": 1182,
+        "word_count": 193,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1790154852.5662944
+    },
+    {
+      "id": "d2cc6d2d9f5d9daa",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "AI Agents Promise Automation. How Much Human Oversight Do They Still Need? - HPCwire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYlMxLQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UT",
       "source_item_category": "AI & AI Agents",
       "post_body": "User Safety: safe",
       "metadata": {
@@ -18,24 +35,7 @@
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1790068431.4698737
-    },
-    {
-      "id": "22e4c0d77ae7bf59",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2",
-      "source_item_category": "Workflow Automation",
-      "post_body": "**The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5\" target=\"_bla\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
-      "metadata": {
-        "char_count": 786,
-        "word_count": 34,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1790068457.6670222
+      "generated_at": 1790154855.7646675
     }
   ]
 }

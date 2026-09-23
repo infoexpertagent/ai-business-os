@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790068457.6841128,
-  "last_updated_iso": "2026-09-22T09:14:17Z",
-  "total_records": 117,
+  "last_updated": 1790154855.7860272,
+  "last_updated_iso": "2026-09-23T09:14:15Z",
+  "total_records": 119,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2524,6 +2524,48 @@
       },
       "created_at": 1790068457.6697698,
       "updated_at": 1790068457.6840816,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "40062ad291bb9627",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "# Rabbit’s OS3 agent runs on any PC, no R1 needed \n\nRabbit’s first hardware, the R1, got a lukewarm reception. The company is now pushing a software‑only approach: its OS3 “agentic operating system” works in the cloud but executes locally on Windows, macOS, and Linux devices. You don’t need the R1 to try it.\n\n**What actually works**\n\n- Install the agent as a native app; it appears as a background service that can see your screen, keyboard, and mouse. \n- It can launch programs, fill forms, and move files using natural‑language commands, all while staying on your machine. \n- Because the heavy lifting stays on the device, latency feels low—similar to a local macro tool rather than a round‑trip to a server. \n- The same agent can be pulled from the cloud for updates, so you get new capabilities without reinstalling.\n\n**Why it matters**\n\nMany AI agents today require you to send data to remote servers, raising privacy concerns and adding delay. Rabbit’s split model keeps sensitive actions on‑device while still benefiting from cloud‑based improvements. For power users who want automation without handing over control, this feels like a practical middle ground.\n\n**Potential",
+      "status": "awaiting_approval",
+      "source_item_title": "Rabbit’s new AI agent doesn’t need an R1 to run",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1182,
+        "word_count": 193,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790154855.7682264,
+      "updated_at": 1790154855.7782383,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "d2cc6d2d9f5d9daa",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "AI Agents Promise Automation. How Much Human Oversight Do They Still Need? - HPCwire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYlMxLQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790154855.7682314,
+      "updated_at": 1790154855.7859883,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

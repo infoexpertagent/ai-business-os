@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790068426.3641236,
-  "generated_at_iso": "2026-09-22T09:13:46Z",
-  "total_fetched": 69,
+  "generated_at": 1790154829.5838816,
+  "generated_at_iso": "2026-09-23T09:13:49Z",
+  "total_fetched": 70,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "The API was built for applications. What happens when the user is an AI agent? - SC Media",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWlBNRWdUTWpldVlBcEduZmF3NEMzbTJ6M1ZIcUNRZlhHVnFuc3ZXNFgwVmkzRFRhLTB3cGluYk1KcFlIRTI5MkRGTk1n?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkZwTnQzaHY2YUhDWlJtQ0hNU1FJUThSODR6cDcySnlkU3Bwd1BocFpXOVh2dEF3SlJQOG5wWjcyTmJNMHNHaUQ0ekM3bDI0WThlWHNtQ0NtaEdKQl9HZE54aTFjRURuV2NxXzdHWlBNRWdUTWpldVlBcEduZmF3NEMzbTJ6M1ZIcUNRZlhHVnFuc3ZXNFgwVmkzRFRhLTB3cGluYk1KcFlIRTI5MkRGTk1n?oc=5\" tar",
-      "author": "",
-      "published": "Mon, 21 Sep 2026 17:50:23 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "Rabbit’s new AI agent doesn’t need an R1 to run",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
+      "summary": "Rabbit, the company behind the underwhelming R1 device, is rolling out a standalone AI agent that you don't need its hardware to use, as reported earlier by Wired. The startup says its new OS3 \"agentic operating system\" runs in the cloud but operates locally across Windows, Mac, and Linux devices. A",
+      "author": "Emma Roth",
+      "published": "2026-09-22T16:52:40-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790068296.0698836
+      "fetched_at": 1790154708.429679
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "The Enterprise AI Shift: From GPU Infrastructure to Workflow Automation - CXOToday.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjR5bHptaTZ5MUlRNmNTdngxQ1ZoYXVfUkVaVWg3Y2l5czR6TFNFcjVoM2RWYjJvUmVFeTdHTTlsbXEwZ3V1N2ZMN0luMU8zdldISENOTjJkX2JhQkFxY0pxVEctdGljTUxvUVlYb2hyNk5vOUxFbGV6UVJQT2pKNmszdldWN21PRmtqV1ZjeVlJWFh5d1pRa052MktCUHQxalRVclFMS2RRQXc?oc=5\" target=\"_bla",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Promise Automation. How Much Human Oversight Do They Still Need? - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYlMxLQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYl",
       "author": "",
-      "published": "Mon, 21 Sep 2026 11:41:05 GMT",
+      "published": "Tue, 22 Sep 2026 20:48:19 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790068298.1637042
+      "fetched_at": 1790154713.4940112
     }
   ]
 }
