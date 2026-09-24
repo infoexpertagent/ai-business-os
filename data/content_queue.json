@@ -1,37 +1,17 @@
 {
-  "generated_at": 1790154829.5838816,
-  "generated_at_iso": "2026-09-23T09:13:49Z",
-  "total_fetched": 70,
+  "generated_at": 1790241103.678754,
+  "generated_at_iso": "2026-09-24T09:11:43Z",
+  "total_fetched": 73,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Rabbit’s new AI agent doesn’t need an R1 to run",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3",
-      "summary": "Rabbit, the company behind the underwhelming R1 device, is rolling out a standalone AI agent that you don't need its hardware to use, as reported earlier by Wired. The startup says its new OS3 \"agentic operating system\" runs in the cloud but operates locally across Windows, Mac, and Linux devices. A",
-      "author": "Emma Roth",
-      "published": "2026-09-22T16:52:40-04:00",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1790154708.429679
-    },
-    {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Promise Automation. How Much Human Oversight Do They Still Need? - HPCwire",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYlMxLQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEViQTJUdHRpdk5xTUEza0VWalg5OUJYbXNFOUZyTUlzdUFPMk9WV2JIOXpHUGo1cHYtVVF3ZV8ycUg4WHBBWHpGbVQtSW5LMWI2cGQtclZnQUV3c3VHVkM1SVBNZ3FndGJ6Y3I3UTdCMzR6SlZkb25aVWxLbllyYktENE9MazB4V1RuTExGOFBGX2ZscmhHRWp1Ty1FV2ZmQzNiUG4xdW5rYlJRcjVia29xSTRQMTJDYl",
+      "title": "From Chatbots to AI Agents: How Business Automation Is Evolving - Techloy",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldvTGdHWVIzUUJZRC03YVNFUWJlS0Z4ZmxsWEFJT1VfeEh0RHdQMENDQ0oxR2xmb1BLVk1QMTBORkx1dVhLZUdWcXJ5ZEU3RkdQV0V0ZGpqb281RENuVzVzTFFEZzE1eEtVLVlCaGRqU011VUpjX1BzOGh1ZTlBNmpJMUxBdjRTMHZFTFh4REc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldvTGdHWVIzUUJZRC03YVNFUWJlS0Z4ZmxsWEFJT1VfeEh0RHdQMENDQ0oxR2xmb1BLVk1QMTBORkx1dVhLZUdWcXJ5ZEU3RkdQV0V0ZGpqb281RENuVzVzTFFEZzE1eEtVLVlCaGRqU011VUpjX1BzOGh1ZTlBNmpJMUxBdjRTMHZFTFh4REc?oc=5\" target=\"_blank\">From Chatbots to AI Agents: How ",
       "author": "",
-      "published": "Tue, 22 Sep 2026 20:48:19 GMT",
+      "published": "Wed, 23 Sep 2026 22:01:52 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790154713.4940112
+      "fetched_at": 1790240985.1030538
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI agent startups face Meta’s shadow - Tech in Asia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ld2VGWDhFUG1ENWhsQWkzMFJIcHpMb3JIWVNlOFY3aEIzd1o0SnFEZzh4b0llbTdMMUVKMWhBbU91dnJuNmxKeWRuRHJ2dktlNmh0VlFna0tTX2dFZnFQRTVZQlNoMGtiX2xFR0Y0bw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ld2VGWDhFUG1ENWhsQWkzMFJIcHpMb3JIWVNlOFY3aEIzd1o0SnFEZzh4b0llbTdMMUVKMWhBbU91dnJuNmxKeWRuRHJ2dktlNmh0VlFna0tTX2dFZnFQRTVZQlNoMGtiX2xFR0Y0bw?oc=5\" target=\"_blank\">AI agent startups face Meta’s shadow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tec",
+      "author": "",
+      "published": "Thu, 24 Sep 2026 00:30:00 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1790240985.9373744
     }
   ]
 }
