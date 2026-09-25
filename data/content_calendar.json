@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790241156.015797,
-  "last_updated_iso": "2026-09-24T09:12:36Z",
-  "total_records": 121,
+  "last_updated": 1790328722.2442229,
+  "last_updated_iso": "2026-09-25T09:32:02Z",
+  "total_records": 123,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2608,6 +2608,48 @@
       },
       "created_at": 1790241155.9987812,
       "updated_at": 1790241156.0157502,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "538e01c359c809c2",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Shared workspace for humans and AI agents — what we're seeing work in practice**\n\nMost AI coding tools treat agents as standalone assistants. You paste context, get output, repeat. The problem is that software design isn't a linear conversation — it's iterative, collaborative, and requires shared understanding between humans and machines.\n\nWe built Whiteboard to close that gap. It's an open-source desktop app where humans and AI agents work from the same workspace instead of jumping between disconnected tools.\n\n**The core idea:** Give agents a persistent environment with real project context — not just the current file, but the architecture decisions, diagrams, and notes that shape how code gets built.\n\n**What we've observed working:**\n\n- **Shared context reduces rework.** When an agent can see the design rationale behind a decision, it makes fewer assumptions and asks better questions.\n- **Human-in-the-loop stays natural.** Agents suggest, humans steer. No handoff friction between \"planning mode\" and \"coding mode.\"\n- **Open-source keeps you in control.** You run it locally. Your codebase stays yours.\n\nThe repo is live: [github.com/devdotfast/whiteboard](https://github.com/devdotfast/whiteboard)\n\nWe're still early. The biggest lesson so far: the tooling around AI-assisted development has gotten good at generating code, but the layer *above* generation — the design and decision layer — hasn't caught up. That's where the real friction lives.\n\nCurious what others are seeing. When you use AI agents in your workflow, where does the collaboration break down most often — context handoff, decision tracking, or something else?\n\nSource: https://github.com/devdotfast/whiteboard",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design",
+      "source_item_url": "https://github.com/devdotfast/whiteboard",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1697,
+        "word_count": 245,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790328722.224819,
+      "updated_at": 1790328722.235517,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "91be7e5dff5e2ba9",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Cybersecurity startup Island valued at $6.4 billion amid AI agent security risks - Reuters",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1puRmlKdUNRcnUzb2hocUxkZmdland2NVEzY0V3T0g3akFuM2M0dzF4T3dxWEZVYlBMN1NxSTQ4cUR3VndWRV94eThxV3dzRjhzNzNIdnpKeUZJQ2JmZjBFSXZuU0E0LVh6cVp3dGc4RE9RVF9JWXVhbXZTQXJWREtrVkIzbzh2akFkUVJwNE8wcVlWLXd4UzFqWmM2c0p0bkk4dDZR?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790328722.2248247,
+      "updated_at": 1790328722.2441847,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

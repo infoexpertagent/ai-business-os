@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790241103.678754,
-  "generated_at_iso": "2026-09-24T09:11:43Z",
-  "total_fetched": 73,
+  "generated_at": 1790328713.6352868,
+  "generated_at_iso": "2026-09-25T09:31:53Z",
+  "total_fetched": 77,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "From Chatbots to AI Agents: How Business Automation Is Evolving - Techloy",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldvTGdHWVIzUUJZRC03YVNFUWJlS0Z4ZmxsWEFJT1VfeEh0RHdQMENDQ0oxR2xmb1BLVk1QMTBORkx1dVhLZUdWcXJ5ZEU3RkdQV0V0ZGpqb281RENuVzVzTFFEZzE1eEtVLVlCaGRqU011VUpjX1BzOGh1ZTlBNmpJMUxBdjRTMHZFTFh4REc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldvTGdHWVIzUUJZRC03YVNFUWJlS0Z4ZmxsWEFJT1VfeEh0RHdQMENDQ0oxR2xmb1BLVk1QMTBORkx1dVhLZUdWcXJ5ZEU3RkdQV0V0ZGpqb281RENuVzVzTFFEZzE1eEtVLVlCaGRqU011VUpjX1BzOGh1ZTlBNmpJMUxBdjRTMHZFTFh4REc?oc=5\" target=\"_blank\">From Chatbots to AI Agents: How ",
-      "author": "",
-      "published": "Wed, 23 Sep 2026 22:01:52 GMT",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design",
+      "url": "https://github.com/devdotfast/whiteboard",
+      "summary": "<p>Hello! We’re Sid, Alex, Ketan, and Milan. We’re building Whiteboard (<a href=\"https://whiteboard.dev.fast/\">https://whiteboard.dev.fast/</a>), an open-source desktop app where humans and agents can architect software together in a common workspace. Here’s our repo: <a href=\"https://github.com/dev",
+      "author": "sidharthkmenon",
+      "published": "Thu, 24 Sep 2026 17:21:36 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790240985.1030538
+      "fetched_at": 1790328582.5579379
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI agent startups face Meta’s shadow - Tech in Asia",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ld2VGWDhFUG1ENWhsQWkzMFJIcHpMb3JIWVNlOFY3aEIzd1o0SnFEZzh4b0llbTdMMUVKMWhBbU91dnJuNmxKeWRuRHJ2dktlNmh0VlFna0tTX2dFZnFQRTVZQlNoMGtiX2xFR0Y0bw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ld2VGWDhFUG1ENWhsQWkzMFJIcHpMb3JIWVNlOFY3aEIzd1o0SnFEZzh4b0llbTdMMUVKMWhBbU91dnJuNmxKeWRuRHJ2dktlNmh0VlFna0tTX2dFZnFQRTVZQlNoMGtiX2xFR0Y0bw?oc=5\" target=\"_blank\">AI agent startups face Meta’s shadow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tec",
+      "title": "Cybersecurity startup Island valued at $6.4 billion amid AI agent security risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1puRmlKdUNRcnUzb2hocUxkZmdland2NVEzY0V3T0g3akFuM2M0dzF4T3dxWEZVYlBMN1NxSTQ4cUR3VndWRV94eThxV3dzRjhzNzNIdnpKeUZJQ2JmZjBFSXZuU0E0LVh6cVp3dGc4RE9RVF9JWXVhbXZTQXJWREtrVkIzbzh2akFkUVJwNE8wcVlWLXd4UzFqWmM2c0p0bkk4dDZR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1puRmlKdUNRcnUzb2hocUxkZmdland2NVEzY0V3T0g3akFuM2M0dzF4T3dxWEZVYlBMN1NxSTQ4cUR3VndWRV94eThxV3dzRjhzNzNIdnpKeUZJQ2JmZjBFSXZuU0E0LVh6cVp3dGc4RE9RVF9JWXVhbXZTQXJWREtrVkIzbzh2akFkUVJwNE8wcVlWLXd4UzFqWmM2c0p0bkk4dDZR?oc=5\" target=\"_blank\">Cyb",
       "author": "",
-      "published": "Thu, 24 Sep 2026 00:30:00 GMT",
+      "published": "Thu, 24 Sep 2026 11:38:17 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790240985.9373744
+      "fetched_at": 1790328584.8362355
     }
   ]
 }
