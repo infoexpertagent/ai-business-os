@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790414257.7989073,
-  "last_updated_iso": "2026-09-26T09:17:37Z",
-  "total_records": 125,
+  "last_updated": 1790502951.9733286,
+  "last_updated_iso": "2026-09-27T09:55:51Z",
+  "total_records": 127,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2692,6 +2692,48 @@
       },
       "created_at": 1790414257.780021,
       "updated_at": 1790414257.798851,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "9b720fa943487a82",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI agents have an authorization problem - startuphub.ai**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5\" target=\"_blank\">AI ag\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI agents have an authorization problem - startuphub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 746,
+        "word_count": 31,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790502951.9543073,
+      "updated_at": 1790502951.9650168,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "57eeff08c20a4994",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**What Gwanak-gu's employee-led AI club shows about real automation adoption**\n\nSeoul's Gwanak-gu district built a workflow automation program through an internal group called the \"Innovation AI Club.\" Employees who weren't engineers — just public workers curious about AI — formed the club and started building tools to streamline their own processes.\n\nThat's worth paying attention to because it flips the usual script. Most organizations try to roll out AI from the top down: hire consultants, pick a platform, mandate training. Gwanak-gu let the people closest to the actual work identify the friction points and build solutions themselves.\n\nHere's what stands out:\n\n- **The problem-solvers were already in the room.** These employees knew exactly where bottlenecks lived because they lived in them daily.\n- **Peer-driven adoption creates buy-in.** When colleagues build a tool for a colleague, resistance drops significantly compared to a mandate from leadership.\n- **Low-stakes experimentation worked.** A public-sector district with limited budget tried something small and it produced working automation — not a pilot that gathers dust.\n\nThe broader takeaway: if you're waiting for the perfect AI strategy document before automating anything, you're waiting too long. Start with the people who feel the pain most often. Give them space and tools to experiment. The workflow automation will follow.\n\nGwanak-gu's approach is small in scale but it follows a pattern that repeats — the most practical AI use cases come from people solving their own problems, not from a centralized team trying to guess what everyone needs.\n\n**What's your experience with grassroots vs. top-down automation in your org? Have you seen employee-led clubs actually produce usable tools, or does it usually stall out?**\n\nSource: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Gwanak-gu Develops Workflow Automation Program Through Employee Club 'Innovation AI Club' - 아시아경제",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 1993,
+        "word_count": 276,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790502951.9543128,
+      "updated_at": 1790502951.9732947,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

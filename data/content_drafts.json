@@ -1,41 +1,41 @@
 {
-  "generated_at": 1790414257.776399,
-  "generated_at_iso": "2026-09-26T09:17:37Z",
+  "generated_at": 1790502951.950951,
+  "generated_at_iso": "2026-09-27T09:55:51Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "6f71e3e1121601cf",
+      "id": "9b720fa943487a82",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Your AI Agent May Be an Automation With a More Expensive Label - inc.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDJkdGNwdm9TOFdTTDhuQVpkeVBpVktxbjdHdXpEOXY1STUybXBTckRUVlAzSENVZWwxZ3M2QUthV21XTS1Fb294cFRkT3FZNmVqTXJJZ3kyak8tUGFKSzkxZTB1SU9KODcwemRHbGVxTjRBOEtZbGRnbkVQN2diVVdJYklQRm9yZmxnRWtNWTFiWlNnM29JRV9VcWxwUnJocDVTSw?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDJkdGNwdm9TOFdTTDhuQVpkeVBpVktxbjdHdXpEOXY1STUybXBTckRUVlAzSENVZWwxZ3M2QUthV21XTS1Fb294cFRkT3FZNmVqTXJJZ3kyak8tUGFKSzkxZTB1SU9KODcwemRHbG",
+      "source_item_title": "AI agents have an authorization problem - startuphub.ai",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VF",
       "source_item_category": "AI & AI Agents",
-      "post_body": "AI agents may just be pricier automation \n\nContext: I read an article that examined the hype around AI agents. It argued that many of these services are built on basic automation tools and carry a higher price tag. \n\n**Analysis:** \n- The article found that the core functionality often comes from simple scripts or low‑code platforms. \n- Pricing for AI agents averages **2–3×** the cost of equivalent automation solutions. \n- Only about **15%** of teams reported a clear productivity boost after adoption. \n- The main benefits cited were ease of integration and marketing appeal, not dramatic performance gains. \n\nWhat works: Using existing automation tools directly can cut costs and avoid vendor lock‑in. If a team truly needs an agent‑style interface, building it in‑house or using open‑source frameworks often yields better ROI. \n\nDiscussion question: What’s your experience — have you seen real value from AI agents, or are they mostly a cost‑driven trend? \n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDJkdGNwdm9TOFdTTDhuQVpkeVBpVktxbjdHdXpEOXY1STUybXBTckRUVlAzSENVZWwxZ3M2QUthV21XTS1Fb294cFRkT3FZNmVqTXJJZ3kyak8tUGFKSzkxZTB1SU9KODcwemRHbGVxTjRBOEtZbGRnbkVQN2diVVdJYklQRm9yZmxnRWtNWTFiWlNnM29JRV9VcWxwUnJocDVTSw?oc=5",
+      "post_body": "**AI agents have an authorization problem - startuphub.ai**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5\" target=\"_blank\">AI ag\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5",
       "metadata": {
-        "char_count": 1240,
-        "word_count": 153,
+        "char_count": 746,
+        "word_count": 31,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1790414229.3811054
+      "generated_at": 1790502949.2254708
     },
     {
-      "id": "378da38de6628e73",
+      "id": "57eeff08c20a4994",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "How Creatio Bank.AI Helps Financial Services Teams Replace Legacy CRM with AI Agents and No-Code Automation - Solutions Review",
-      "source_item_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanpvZ2hlQ1UyNHU3WkgtdERIZEF0ZU5HdGUwbmVsOHhyZW9tbkVpSmpFOXJaaXpHNlNRZGk2d0E0RDFpaDZUUHZmR0l0bWZSZnhva0NYWURhTURGN0thejFnSENycTlLdDFBck9EbkEzeVloQ0VSX0NGVVNfLXdweVRraTZjTHJEeWRNQ3AtT3BBNnhpM3RTWmRST09JRVlCbTNhYVM1QnpYSjZicTZ2V2EtUjVtQzF1aE1tZGVxNmhudjhwOHBMR0RVN3Z6X3VBakpJZzBiNmZMRVBFc01GS2ZVOWZWUQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanpvZ2hlQ1UyNHU3WkgtdERIZEF0ZU5HdGUwbmVsOHhyZW9tbkVpSmpFOXJaaXpHNlNRZGk2d0E0RDFpaDZUUHZmR0l0bWZSZnhva0NYWURhTURGN0thejFnSENycTlLdDFBck9Ebk",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**Creatio Bank.AI: Replacing Legacy CRM with AI Agents and No-Code Automation**\n\nFinancial services firms often struggle with outdated CRM systems that can’t keep up with today’s data demands. A recent Solutions Review piece looks at how Creatio Bank.AI is helping teams move beyond those legacy platforms.\n\n## What it offers\n\n- **AI agents** that take over routine customer interactions and data entry.\n- **No‑code automation** lets business users build custom workflows without writing code.\n- Seamless integration with existing core banking tools, so you don’t need a full system overhaul.\n- Faster access to real‑time insights, which speeds up decision‑making.\n\n## Why it matters\n\nMany teams spend hours on manual data reconciliation. By swapping a legacy CRM for a solution that uses AI agents and no‑code builders, they can cut that effort dramatically. The platform also reduces reliance on expensive developers, letting product teams iterate faster.\n\n## Practical takeaways\n\n- **Start small**: Automate a single repetitive process with the no‑code builder to see quick wins.\n- **Layer AI agents**: Begin with common inquiry handling, then expand to more complex tasks.\n- **Measure speed**: Track how quickly data moves through the new system versus the old CRM.\n\nThe article suggests that firms that act now can avoid the technical debt that comes with clinging to legacy systems.\n\n**What legacy CRM or workflow are you looking to replace with AI agents?** \n\nSource: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanpvZ2hlQ1UyNHU3WkgtdERIZEF0ZU5HdGUwbmVsOHhyZW9tbkVpSmpFOXJaaXpHNlNRZGk2d0E0RDFpaDZUUH",
+      "source_item_title": "Gwanak-gu Develops Workflow Automation Program Through Employee Club 'Innovation AI Club' - 아시아경제",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5\" target=\"",
+      "source_item_category": "Workflow Automation",
+      "post_body": "**What Gwanak-gu's employee-led AI club shows about real automation adoption**\n\nSeoul's Gwanak-gu district built a workflow automation program through an internal group called the \"Innovation AI Club.\" Employees who weren't engineers — just public workers curious about AI — formed the club and started building tools to streamline their own processes.\n\nThat's worth paying attention to because it flips the usual script. Most organizations try to roll out AI from the top down: hire consultants, pick a platform, mandate training. Gwanak-gu let the people closest to the actual work identify the friction points and build solutions themselves.\n\nHere's what stands out:\n\n- **The problem-solvers were already in the room.** These employees knew exactly where bottlenecks lived because they lived in them daily.\n- **Peer-driven adoption creates buy-in.** When colleagues build a tool for a colleague, resistance drops significantly compared to a mandate from leadership.\n- **Low-stakes experimentation worked.** A public-sector district with limited budget tried something small and it produced working automation — not a pilot that gathers dust.\n\nThe broader takeaway: if you're waiting for the perfect AI strategy document before automating anything, you're waiting too long. Start with the people who feel the pain most often. Give them space and tools to experiment. The workflow automation will follow.\n\nGwanak-gu's approach is small in scale but it follows a pattern that repeats — the most practical AI use cases come from people solving their own problems, not from a centralized team trying to guess what everyone needs.\n\n**What's your experience with grassroots vs. top-down automation in your org? Have you seen employee-led clubs actually produce usable tools, or does it usually stall out?**\n\nSource: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5",
       "metadata": {
-        "char_count": 1614,
-        "word_count": 231,
+        "char_count": 1993,
+        "word_count": 276,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1790414257.7760928
+      "generated_at": 1790502951.9501429
     }
   ]
 }

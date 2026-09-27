@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790414208.0283375,
-  "generated_at_iso": "2026-09-26T09:16:48Z",
-  "total_fetched": 74,
+  "generated_at": 1790502942.5724318,
+  "generated_at_iso": "2026-09-27T09:55:42Z",
+  "total_fetched": 32,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Your AI Agent May Be an Automation With a More Expensive Label - inc.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDJkdGNwdm9TOFdTTDhuQVpkeVBpVktxbjdHdXpEOXY1STUybXBTckRUVlAzSENVZWwxZ3M2QUthV21XTS1Fb294cFRkT3FZNmVqTXJJZ3kyak8tUGFKSzkxZTB1SU9KODcwemRHbGVxTjRBOEtZbGRnbkVQN2diVVdJYklQRm9yZmxnRWtNWTFiWlNnM29JRV9VcWxwUnJocDVTSw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDJkdGNwdm9TOFdTTDhuQVpkeVBpVktxbjdHdXpEOXY1STUybXBTckRUVlAzSENVZWwxZ3M2QUthV21XTS1Fb294cFRkT3FZNmVqTXJJZ3kyak8tUGFKSzkxZTB1SU9KODcwemRHbGVxTjRBOEtZbGRnbkVQN2diVVdJYklQRm9yZmxnRWtNWTFiWlNnM29JRV9VcWxwUnJocDVTSw?oc=5\" target=\"_blank\">Your ",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI agents have an authorization problem - startuphub.ai",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGFORkQwM1pPVFl6d0h1TUhVS2RTUnJXZHctalpnV0QwM3E4SE9GVkJRZWVlQ0U3dFEzQmR4RHRHeWZpaXhDLUs4eGMtdXRoaHI0TmFDdFoySEZVY21KNVoyeXFtblFlcGVJQ1Z1VFVlUnZ2eGhvOGI2d3Q1Z1U1dU0xcWJSOTYzZXpCSlVYM1luWjhQS01YdEJ5UTZEMFl5bS1KYg?oc=5\" target=\"_blank\">AI ag",
       "author": "",
-      "published": "Sat, 26 Sep 2026 09:08:12 GMT",
+      "published": "Sat, 26 Sep 2026 21:04:25 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790414084.5828
+      "fetched_at": 1790502882.92826
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "How Creatio Bank.AI Helps Financial Services Teams Replace Legacy CRM with AI Agents and No-Code Automation - Solutions Review",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanpvZ2hlQ1UyNHU3WkgtdERIZEF0ZU5HdGUwbmVsOHhyZW9tbkVpSmpFOXJaaXpHNlNRZGk2d0E0RDFpaDZUUHZmR0l0bWZSZnhva0NYWURhTURGN0thejFnSENycTlLdDFBck9EbkEzeVloQ0VSX0NGVVNfLXdweVRraTZjTHJEeWRNQ3AtT3BBNnhpM3RTWmRST09JRVlCbTNhYVM1QnpYSjZicTZ2V2EtUjVtQzF1aE1tZGVxNmhudjhwOHBMR0RVN3Z6X3VBakpJZzBiNmZMRVBFc01GS2ZVOWZWUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanpvZ2hlQ1UyNHU3WkgtdERIZEF0ZU5HdGUwbmVsOHhyZW9tbkVpSmpFOXJaaXpHNlNRZGk2d0E0RDFpaDZUUHZmR0l0bWZSZnhva0NYWURhTURGN0thejFnSENycTlLdDFBck9EbkEzeVloQ0VSX0NGVVNfLXdweVRraTZjTHJEeWRNQ3AtT3BBNnhpM3RTWmRST09JRVlCbTNhYVM1QnpYSjZicTZ2V2EtUjVtQzF1aE",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Gwanak-gu Develops Workflow Automation Program Through Employee Club 'Innovation AI Club' - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVUUR2dUw5ZTdYLUhsZUsxTXZxNHJDMVRQTFJwMzkzZGM5YnZ1bjA0dzI1V0JvcnhSUnRHRXVuVGRwWG1OVFp6RlVaWURRQkVkNVBGdW5RanpkVmJVOEtDTzZUT0o?oc=5\" target=\"_blank\">Gwanak-gu Develops Workflow Automation Program Through Employee Club 'Innovation AI Club'</a",
       "author": "",
-      "published": "Fri, 25 Sep 2026 22:19:22 GMT",
+      "published": "Sun, 27 Sep 2026 01:01:48 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790414084.582812
+      "fetched_at": 1790502883.573736
     }
   ]
 }
