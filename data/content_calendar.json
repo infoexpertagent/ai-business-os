@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790592358.6248198,
-  "last_updated_iso": "2026-09-28T10:45:58Z",
-  "total_records": 129,
+  "last_updated": 1790678037.07519,
+  "last_updated_iso": "2026-09-29T10:33:57Z",
+  "total_records": 131,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2779,6 +2779,48 @@
       },
       "created_at": 1790592358.6062827,
       "updated_at": 1790592358.6247644,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a38ad019db9f4afa",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Meta Launches Muse AI Agent for Small Business Automation - The Tech Buzz**\n\n<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5\" target=\"_blank\">Meta Launches Muse AI Agent\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Meta Launches Muse AI Agent for Small Business Automation - The Tech Buzz",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 742,
+        "word_count": 39,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790678037.055382,
+      "updated_at": 1790678037.0664787,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a332991867203341",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "Title: AI agents are changing how we talk to databases\n\nWe've been watching how AI agents interact with databases, and the pattern is clearer than the hype suggests.\n\nAgents don't just query—they reason about schema, join paths, and access patterns. That shifts the workload from \"write the right SQL\" to \"design for agent consumption.\"\n\nWhat's actually working:\n- Natural language interfaces that generate SQL are getting better, but they still hallucinate joins\n- Schema-aware agents reduce errors by grounding queries in actual table relationships\n- Indexing strategies are shifting—agents benefit from different access patterns than human-written queries\n\nThe practical takeaway: if you're building or buying, test with agent traffic, not just human SQL. Agents hit different edges. They retry, they chain calls, they explore. Your database sees that differently.\n\nMost teams still optimize for BI dashboards and app backends. Agents are a third workload class, and they reward different tradeoffs.\n\nWhat's your experience been? Seeing agent traffic change your query patterns or indexing strategy yet?\n\nSource: https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0oxbTNu",
+      "status": "awaiting_approval",
+      "source_item_title": "How AI Agents Are Reshaping the Database - HPCwire",
+      "source_item_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0oxbTNuTDJ6ZFBBUm5HRktDWHo5UTdHY1E3dGZaTTRzSEVaN3dmMV9DbHB5YVVuajBfQW5VQmdMOXFKRkVLWUZFTFNEVFhZYWhBQ3RXT1JqS2lhVUJWWHd1amsteGJBR2NrZkhQcmJScHlCQ2NEckZKYlJBMEt5Yzh0NjZRck9MWXZBLUNYWVVYelBSWnhOaGp3?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1177,
+        "word_count": 167,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790678037.055388,
+      "updated_at": 1790678037.0751452,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

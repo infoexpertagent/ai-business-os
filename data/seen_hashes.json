@@ -24761,7 +24761,511 @@
       "title": "American Express Stock Investment Opportunity Analysis - Intellectia AI",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1790592222.5574882
+    },
+    "9ce2500402b87c554df343aeee19407ab285b65e7afe30cfb815e9a1bcf6754f": {
+      "url": "https://www.theverge.com/transportation/1001463/car-data-privacy-northeastern-study-honda-gm-ford",
+      "title": "Your car’s data privacy problems are worse than you think",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.6003773
+    },
+    "63f9b227e77b6dfb6b963164a6d9cb8718dc1afd08f976711e935f110bea86c3": {
+      "url": "https://www.theverge.com/tech/1001797/nothings-headphone-1-pro-review",
+      "title": "Nothing’s new flagship Headphone 1 Pro put you in the studio",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.6492746
+    },
+    "86d919b1712bd79131de0c03d70461cf4c09c269b7ff93293e39c91b24947f7a": {
+      "url": "https://www.theverge.com/tech/1001749/amd-world-labs-ai-acquisition-deal",
+      "title": "AMD is acquiring AI company World Labs in a deal worth more than $8 billion",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.6961603
+    },
+    "64942d6d576a32098834d9f2a32ed52e576fb4f84afa1224d5c8113ea96c6480": {
+      "url": "https://www.theverge.com/tech/1001522/bose-headphones-get-auracast-support",
+      "title": "Bose starts adding Auracast to its headphones",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.7432084
+    },
+    "14368b54d18564954e06d59c25c2ab079e962166c563f7fccd6a3ffd81ecec50": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1001590/openai-devday-2026-aeon-ai-agent",
+      "title": "OpenAI’s AI agents need to catch up",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.7898753
+    },
+    "487d6eaec6b0f5c548baf61f43012f4386dc85c79a3d84354cafed3e8a729126": {
+      "url": "https://www.theverge.com/news/1001610/trump-weakens-fuel-efficiency-standards",
+      "title": "Trump finalizes rule to make cars less fuel efficient",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.83661
+    },
+    "cf918a2ec3be0ffe40d30dfdadc4e435ade51b3a98bf86e4b082aa6a0d131084": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1001427/ai-is-supercharging-hacking-and-your-local-hospitals-and-banks-arent-ready",
+      "title": "AI is supercharging hacking, and your local hospitals and banks aren’t ready",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.8859565
+    },
+    "dd0982fa144721d6cbe0daca1d9d9ee0e0fec8a5c181b34e6ab4f61706edfd15": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1001527/chatgpt-florida-ban-first-person-human-attributes-kids",
+      "title": "Florida seeks a ban on ChatGPT acting like a person",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.932656
+    },
+    "ccdedd14a299a5a1cc7315d93b4e04bb5d5ee145c4f365ab21c2292158e6e917": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1001477/openai-math-advisory-group",
+      "title": "OpenAI keeps bulldozing mathematicians",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677880.9793804
+    },
+    "2235e03eccd081231ab4329aac0fc89bfba5be970d4d05cc68fd2c3f75ed5140": {
+      "url": "https://www.theverge.com/tech/1001492/walmart-dynamic-pricing-digital-shelf-labels",
+      "title": "Walmart won’t hike prices based on your shopping history, CEO says",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1790677881.025627
+    },
+    "2616b8872011a29250e3576b535223812b2b9d022776d115c10b47d1c7933347": {
+      "url": "https://www.wired.com/story/a-pentagon-influencer-called-liberal-women-a-pestilence-who-will-end-western-civilization/",
+      "title": "A Pentagon Influencer Called Liberal Women a ‘Pestilence’ Who Will End Western Civilization",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.2593884
+    },
+    "5d35b73e8a21fed2a23d7dc534a36172bc825a22951b16ca525f3d67ecbc018a": {
+      "url": "https://www.wired.com/review/beats-360/",
+      "title": "Beats 360 Review: Customizable, Stylish, and Fun",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.3070881
+    },
+    "f882f5cf054c26566b01bb52f043471ca0988bdf8ee37a4d208889c0cc9126f1": {
+      "url": "https://www.wired.com/story/plastic-is-melting-onto-corals/",
+      "title": "Plastic Is Melting Onto Corals",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.3539536
+    },
+    "ed20d13115121ddb845d261c0bf72ffe9fdb568ce6aa3c5a9ecdcdc1f3f60ab3": {
+      "url": "https://www.wired.com/story/gifts-for-plant-lovers-and-gardeners-2026/",
+      "title": "19 Best Gifts for Plant Lovers and Gardeners (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.4013703
+    },
+    "0879ddbb4c35b7087a7da4e3a3ca34474e7c4621143b37a2062a8a65d1d9b03e": {
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "title": "Home Depot Promo Codes: 30% Off in October 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.4477391
+    },
+    "9e4d0666fd9a4c2f6b0aeb6fb005d194114592fe0a1ad1e87e11ddafbe8ae50d": {
+      "url": "https://www.wired.com/story/nordvpn-coupon/",
+      "title": "NordVPN Coupons: 75% Off, Plus 3 Months Free in October 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.494227
+    },
+    "f2b8c88b4b804dbe9829f3a4f0b866e36fe856c7d0f5e7717ee6490547651f47": {
+      "url": "https://www.wired.com/story/motorola-coupon-code/",
+      "title": "Motorola Coupon Code for October 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.5407512
+    },
+    "1af31b0c2a6ae03690da4ebc6892941533ba463c1a6d2aa29aafd0e1f1dd4d45": {
+      "url": "https://www.wired.com/story/blue-apron-coupon/",
+      "title": "50% Off Blue Apron Promo Codes | October 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.6054688
+    },
+    "3e0ec552d14392e6a93c2648342f7507177fe3f67615d45ba130e945dcb4a2eb": {
+      "url": "https://www.wired.com/story/target-promo-code/",
+      "title": "Target Promo Code: $50 Off | October 2026",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1790677881.6630647
+    },
+    "b60675bb4326c96aa8434199bea598a4d2455d973d76a222f83ddaff1c9ad17f": {
+      "url": "https://arstechnica.com/space/2026/09/boeing-incredibly-excited-to-serve-as-nations-only-astronaut-transportation/",
+      "title": "Boeing \"incredibly excited\" to serve as nation's only astronaut transportation",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677881.84019
+    },
+    "72a7db151b384cc38efa1f1de1f5d3e37d0e0bd5f6a5b0e62f2bbcd3e5538375": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/nvidia-may-sell-more-chips-in-china-as-jensen-huangs-influence-over-trump-grows/",
+      "title": "Experts worry about Nvidia's AI chip sales in China and influence over Trump",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677881.8887837
+    },
+    "26d14436c0d5ab55272c073dbba3c20e17b6dae1ac79c73013ec481c29147fda": {
+      "url": "https://arstechnica.com/space/2026/09/starships-first-orbital-launch-gives-lift-to-spacexs-next-gen-starlinks/",
+      "title": "SpaceX's Starship goes orbital, deploying first next-gen Starlinks",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677881.9356525
+    },
+    "040ea8297edad2c1412e5f93de7aad00615df2f2162854bdc61126915dc62c7f": {
+      "url": "https://arstechnica.com/ai/2026/09/florida-asks-court-to-put-the-brakes-on-openais-frontier-ai-development/",
+      "title": "Florida invokes extinction fears in legal bid to halt OpenAI development",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677881.9821908
+    },
+    "a79875fe64763dc1cfa66b66a939bd5aecd38b97344b2e882b7323ecdf2c23f3": {
+      "url": "https://arstechnica.com/science/2026/09/new-device-captures-carbon-dioxide-by-pumping-it-across-a-battery/",
+      "title": "New device captures carbon dioxide by pumping it across a battery",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.0285919
+    },
+    "2950b198f68d67678fc3170d300604583d8fa2aefe7c30f59d914f2b98eacbd0": {
+      "url": "https://arstechnica.com/health/2026/09/to-keep-drug-prices-high-pharma-has-been-piling-up-the-patents/",
+      "title": "To keep drug prices high, pharma has been piling up the patents",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.0751224
+    },
+    "c5517ae630a28629a4b0f055c9dd91f6c1809897b547049ad6c4c3bda6543370": {
+      "url": "https://arstechnica.com/cars/2026/09/trump-cuts-fuel-economy-standards-back-to-2014-levels/",
+      "title": "Trump cuts fuel economy standards back to 2014 levels",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.1221223
+    },
+    "53bf6e27f5a576b6ead0b199969dc19c0677efa3712908f5d2f1cbdcef162cb9": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/another-court-rules-kalshi-sports-bets-arent-swaps-says-states-can-crack-down/",
+      "title": "Kalshi loses again as judges rule prediction markets must obey gambling laws",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.1697361
+    },
+    "faaf11e8004ee06790d121a113e0e00d954954180b3d220569cf2b1c428da5c3": {
+      "url": "https://arstechnica.com/gadgets/2026/09/google-seemingly-confirms-plans-to-kill-chromeos-in-2034/",
+      "title": "Google seemingly confirms plans to kill ChromeOS in 2034",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.2163835
+    },
+    "75bf62a4810c848bcad1d80dbc069b0c3e10d640287d8012787a6984a02cc578": {
+      "url": "https://arstechnica.com/science/2026/09/scientists-solve-1840s-space-weather-mystery/",
+      "title": "Scientists solve 1840s space weather mystery",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1790677882.2633827
+    },
+    "11725628e5cf3193f7f2970fda55f72dd3bca733b82b646e4a6aff4af600254c": {
+      "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
+      "title": "AI companies leak data to advertisers [pdf]",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677883.9830313
+    },
+    "3fe64c05486a48a18125770eca6a688a0e20d9c550469d67c79934bd597ce82a": {
+      "url": "https://blog.conan.io/cpp/conan/gamedev/godot/cmake/2026/09/29/Using-Any-Cpp-Library-In-Godot.html",
+      "title": "Using any C++ library in Godot",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.0298908
+    },
+    "ed4fe3283005585c0333e0832d7db0855ce219fbb1fb40297e8d56de2a618b41": {
+      "url": "https://twitter.com/GergelyOrosz/status/2104825886922911981",
+      "title": "Firebase SDK is CRASHING ALLLL iOS Apps, since today morning",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.0767772
+    },
+    "edcfd568571c993c6a11eb944d6e472765c0170fc939136eaae3ff417af48f7f": {
+      "url": "https://github.com/JoasASantos/Offensive-Security-AI-Models",
+      "title": "Uncensored and Offensive Security AI Models Benchmark",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.1242242
+    },
+    "4f1c181151033f632a9bc5914cc93a851194aacde328fd215acc2bde85190607": {
+      "url": "http://www.jimsitu.com",
+      "title": "Tank Body Problem",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.1725106
+    },
+    "8a0cefa90aa8daaf669462c15ab499e02c0fe384a615631a768975e2eea26f06": {
+      "url": "https://lolchat.rip/",
+      "title": "1996 chat room simulator connected to Win95 and System 7 web desktops",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.2190278
+    },
+    "8b3d89123195015528d6b5beb2f8d00d07258d6e616db23ea085bcc22601a4fe": {
+      "url": "https://jonclegg.github.io/pacman-bakeoff/",
+      "title": "Show HN: Pac-Bench – How well can models one-shot a Pac-Man game?",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.2649064
+    },
+    "c3a9c062e54258f36ff0691ac8e06e0c31347af808ee4c8c083abd5576ddc1b9": {
+      "url": "https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster",
+      "title": "ESP32S3 cluster running 1.58-bit (BitNet) Language model",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.326062
+    },
+    "931a3868ea77ff218f769e8bcb84b3a8724ab4ee63f8e02f8b7661c952afcfae": {
+      "url": "https://github.com/firelex/jeff",
+      "title": "Jeff – Jev-compatible 0.8B decision models, trained at home, ~30 ms",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.3963184
+    },
+    "8268514d24b11756e6c9e1166278045a6cc69f8d30827a04d2e68e30ccbba19e": {
+      "url": "https://www.worldlabs.ai/blog/amd-announcement",
+      "title": "World Labs is Joining AMD",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.443439
+    },
+    "849779a9f9dabe4c72fd297b096d83d513ee2f0b70e756aefbb5320b7e858904": {
+      "url": "https://www.kqed.org/news/12101534/california-farmers-are-struggling-to-sell-grapes-as-demand-for-wine-drops",
+      "title": "California farmers are struggling to sell grapes as demand for wine drops",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.490592
+    },
+    "e43da54268d518be8b81122b80b826f2367a3d5b53d84c3afaf64d6765a44229": {
+      "url": "https://calnewport.com/its-time-to-investigate-the-ai-labs/",
+      "title": "It's Time to Investigate the AI Labs",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.5462832
+    },
+    "f93f5020f42b9aff917700134c11755833f3ae67715a443e2ddee4382c2cc2fa": {
+      "url": "https://stateofutopia.com/experiments/microllmlab/",
+      "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.5929282
+    },
+    "43086cce306fa09e706f80ecf82725e643c8b38d7997e6ecc1610bb2659744ca": {
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Sonnet 5.5",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1790677884.641315
+    },
+    "a4dafcd23c0eb96797bb86473093d4e0f46b82f3e3875fc85897e8562164d3df": {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5",
+      "title": "Meta Launches Muse AI Agent for Small Business Automation - The Tech Buzz",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.2000363
+    },
+    "800562ef92c9451faf75aa136dfba97d257c9672e66802fefaa1676a581714f9": {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkdSczJlZ25DclIzV3RPU1NSRnZ3Yy1xc1RGVFUzX2VnaVBSbWhVLVB0MmNYRVZFSTE3LTg5eU1sZmw5NF9HMTlSN3M4OHFjM0RuelV2S1FGNUttWm5oSnRPcjRudDZIYmFYQlRSRGRpWjV0Q2tsaDFqNUdZb3ZjVzgtYmFLT2JUSDhLNTZNWjhmQlh1V1VFTGpoT292d2xj?oc=5",
+      "title": "jaam automation targets AI scaling gap across financial services - fintech.global",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.2468767
+    },
+    "1a091a4c142ee6ff6703feb0f592aa023515056b2a906734a24c8a6fa9833d28": {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tc2FZTG5ZUDFtVG81RkhZbzJWVkozTkN6M1hUZDBJaE5TZmRsaDd5RGNURGZHemZDeFZUQ0xYZTZHQUtxMHVTdXdpNzdwOEE3U0YxNTJhcVR4bXFrdkNJR2lBbjhWNGZkQWc?oc=5",
+      "title": "AI is helping fleets automate routine tasks - ttnews.com",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.2934852
+    },
+    "52e6f94e39a64e23c9d9e1800999f664be0a2b6e2d7d532df41d29d82bebc621": {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cnFueVVWa0JCMUxWbERZVGtsc3dUY3FQX1NQQTd2OFFSZnVpTGpGWW0weVdKaTVQdFhpNVlBZmlXRDRZTHUtNWpZbmR5cjZFS01CdGFGSE5icjlCa0I5WjF1WnZlcl9Fd2FFTUpR?oc=5",
+      "title": "Talkdesk Launches Proactive AI Agents, Urges Leaders to Stop Reacting to the Market - CX Today",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.3400774
+    },
+    "7d8b8b1ab81fc071a8a89093b3de673fcef3220b655b16cfe5ef411abf4b9c0b": {
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbmhlSFRuZGxKZkVFTXFnSlhrRm5kYVJVcFljRkJ3a1hoSXRSVm9SUHM2cDItYmo4RHJMc2hvc0RGc1Y1ekx0QXRVQ2YwNG1VT3dNSUNobzMyVlpHNjdVUS1ZckZJcW4xNTB1Mms1azZJQmo3dDFGWm5VcWhRV0luVFlRWFh0enpBekUtX2NsVTkycjE4SGNIRy1WVWZIdXFXem0zVmxld2dlRmltVVJqbjB5b0lETUFCcEt3TGotZktjbm5YRnVIaG5CRmdMTlJrcGoxalZpaE56NTRZdFNCcG5qOG1mWGFkTEVocjl2OW1BYkl5Z003QUJNYkh2RTZDbVhKeWJ1SWI0dUpHQUZiMXBzNUJuTXBQQURabzJ5RC1nVVU?oc=5",
+      "title": "Automation Anywhere Reports Continued Double-Digit Growth in Q2 FY27 and Extends Lead in Closing the Biggest Challenge in AI: The Autonomy Gap - PR Newswire",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.3872426
+    },
+    "6a68266f35dd1eb32f0c57e2ca5a4497b79e55b9741c86bc497983daa001600d": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSndnQlY1cThlR3BMWXRNcnJia3FfSFRIOWFSWml1NEVlQUxFWndSam9ieVBHY3BPazBHSDhmbjFvSWJfdGh1WkNrMTRvWTQtU3ZjbTZpR29qVlRrQnRLMzg3MzJNaEpHOC11RVpQU29HeXpRb1NKdjZFVFp3aEFuS2x2UVdCYk9BV2JpOG9YZG9DdmNOUGRnZUxSR05EZUhSeDB1LXhIbTEwSmhMeGd5aV9CNA?oc=5",
+      "title": "jaam automation Launches M. Platform to Scale Agentic AI and Bridge the Business Productivity Gap - FF News",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.434016
+    },
+    "81f6c9690ac2f39f80e94e60f774337b9919b3a50f16c51559a316c32ca90e13": {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0oxbTNuTDJ6ZFBBUm5HRktDWHo5UTdHY1E3dGZaTTRzSEVaN3dmMV9DbHB5YVVuajBfQW5VQmdMOXFKRkVLWUZFTFNEVFhZYWhBQ3RXT1JqS2lhVUJWWHd1amsteGJBR2NrZkhQcmJScHlCQ2NEckZKYlJBMEt5Yzh0NjZRck9MWXZBLUNYWVVYelBSWnhOaGp3?oc=5",
+      "title": "How AI Agents Are Reshaping the Database - HPCwire",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.48074
+    },
+    "dddedb31883ecfe8ebecb2ee2a439f73e4f9834d5d609cd45845eee9d4882635": {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTXlRLWxnbE1uT1pweXYzUGJ6bnE3RGZhcVd3aFhpSUJSRkplVUc4dTdHeXl6N2V3Q09pZmNpTFVpaXAwM2JhLVZOcTY3VEpsb2FoVDg2Z3g4MlFDVUU0SWpUUXFuLTNBQ2JadGZoNkFieFF2bGtR?oc=5",
+      "title": "Automation This Week: Agentic AI Is Clocking In for Business - UC Today",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.5273857
+    },
+    "ed417f49fa0daa3ae80b37fc3283173d2ee4d8eb3992d93fcda155cf22479144": {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0JHYnRkZElHS25pSzVoR09SaVFiYTdyU3JCTUlmdW0wTC1SRjUwMnRKemVIWWFoM1I3TmJvWUVpekdEbUh4Y0I5MWI3d29rS2ZhcWVFcHpTelJnNHlFQ2ZQNmxUekMwN1FMbk9pVGZfMVFlaFUzU0RDOF9LMEhPRzZybW9SVldUbXBYLTItU3RRNGlpU0Z4a0VYcC1KVVpFcDBSbzQ0aldBN0IzNFRBanRvSjBfTU9G?oc=5",
+      "title": "HCLSoftware to Acquire Robotiq.ai, Strengthening Enterprise Agentic Automation - AiThority",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677885.5739272
+    },
+    "191d6795f39a988bb3f996ddd2636d5daa23ab994ec3b9d173599ebadfc154cb": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY196dUwxM3N2aGczajRDQkNDdTc5UmZmSFA1QTRENmZFZ28zX1NCVW1PckhpLXd3Wk9sVS1UNHBwNmczRDJNSFhYcEN2eDh5Si15ZnZYb2tfNFpJcTFPaTVmMS1VaFV2Nzdvdjc0VWlzeTNaR0FOM0tLZkNBRTM5d0ZPY3JlSHJBLXljZzB1SlhYZnB6eHdYQ3pWakRvZnY5ZlRxVUlvY245OHp3SDRVaDF4Yw?oc=5",
+      "title": "This AI startup has only 14 employees — and a fresh $10 billion valuation - MarketWatch",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.246903
+    },
+    "76c74771711fcacc93ef5276cc6c210f1f6153af4cde4c07ed6c88a4db6e936c": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPazRMTDQ4OVJ0TF9KT1ZYaEkyLTFSNENZdmVTb1J4NElnZkFQTjd1T05Gb2p3ZGF4ckZObVFVanFzQU1OVkp4MXdFMUhwR3pacFhjVlFtM2QxV3V1UWFwbk9rTzQ3dzVCazhzTTJ1c0tXMlhhM2J1bU9YeU91anVvUzJYTnVGWWY3dk02SGJmeWMwUi1STHFibkdGNm9NVkotZWJKZjJfMDliaFdEdkMtMS14NA?oc=5",
+      "title": "AI Agent Startup Instinct Raises $1 Billion at $10 Billion Value - Bloomberg",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.2947836
+    },
+    "74938e935556c73fa4e1116df67c3ea28a67db63cf9b2c56a135729bda2432a3": {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVU9yamJWZ3J4UXdVQl9OUkI0ZUxlN2EycXl5RUE4cVV4eGhnbDlMV0ZnbGVCdlN4UGZnM1dlNldoMmlJVmNvYVhQVjJGSV9xRWdPOFZrZEtZNTB3U2IzQ3RqRzRjRmJPclFVMi1Sa0VHTTYtSGxyQTMyaTctbERZY1hMeDNXeU83MEFlQzFqbDBwRzY5?oc=5",
+      "title": "Mitratech Acquires Agent AI Startup BotDojo - law.com",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.3429277
+    },
+    "5e3dd9c37c97d9644b3b8378b55852f436015e0738203f306992818673c616dc": {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGg1b3lKVy1RVVJRY1N6SVNpVGtxOFVPRDNCOGJaS091Y0draTBsQ01DY2FvUFp6MlBhbFhldEdHemdaSldLc3Y2c3hJUGxmcVlBNnZtc3dWTFlWUGRTeElPNUZpNzVGRXZMamxiRjJORDVMREJwNkg2dHd6TWFtR2dKR3VBeEpJRXhrdzZVR3ZnMFdK?oc=5",
+      "title": "14-Person AI Startup Lands Stunning $10 Billion Valuation - Yahoo Finance",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.3934405
+    },
+    "c0a38cdf57911b21d38c4901a6a8730b7062c0167a542680ee18f626df3ebe33": {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVJxekx2WmFTS0x2MlBWVHBLb1VkUE9OWHpTc3liVnFDWU9McDMtUUo0d1AzbkxQOE9XVlRmUGlaMGlrYXkxc3BEUUR6OWR2VW43VXNPb1lSSTZYUFltQm5aTVo3clN6b0VPY0dnbnREOHNwNWQ2OU81RXpDZjZnWUFoNXoyUmV5UEtVVTJkOHhjNTYtOWdfQk5OZ3p4aUJ1S1RRUVdDUnlGNTh1U20wT2dBRmxtNGU2SjlN?oc=5",
+      "title": "Manus launches AI agent platform as startup expands tools - Investing.com",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.4412303
+    },
+    "d58bf40f35b76e68cfe665575abe9e24ae3688f01ef07b6b6e879f7b27291700": {
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS3FpRU02blRpQkZGQ3BUWERRdjFHVWFCUnh1Z3BIYmwyMlBHOVNfV1RsYTdvMFUzc25vTXNMUWFhZWUxT3ZLdEhoTi11WHY0clA2c0o3UUttbmJ6V05GZkJCOWc0RXBYdno5c0VmTVZhWjRYb19feHNveGFQcWlSOWllcUtNSGlLNzVCVFBQXzRBaEtxQzhqQldyTXcyRzJqNDdxMkxLMVNwNmluU2JHNDhJTS1WQWExMmFnc09IVlZRcDNjaTgweHF4bUNrM0kyX29PYVowZU5TSU5VRGJia0VMbjFvem5YVDRoWGFOUF9PdVo0UVhLQ2t3anZqZw?oc=5",
+      "title": "Nvidia unveils security platform to stop AI agents from going rogue - Bozeman Daily Chronicle",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.4883657
+    },
+    "54197d0420f38e30da7f3a6204b212af8f0142979ae9e3d41e405382b004eecc": {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmk3QVB0NWVCeFlNT2h4bk5haTZ2eFZiNlJzTmFZcjM1eTM3TGtJYzhQN0RQRnFyVFRxS0p1RDY5SFdXbU0xQm9UaGl0U1JIeGhFZXFxQ3BPTjVzbWkxSm50aDRtN0tWYVkxUEVQQUtaaVRsRUw4TkY4bzVEaXd3b09QVFROU1N6cnVDN2ozTWxqN3N2U1owY21FRmd2RFhnR0Fvdl9JSFJoNnZmVWVzZQ?oc=5",
+      "title": "Everyday personal AI assistant startup Instinct raises $1B at $10B valuation - SiliconANGLE",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.5354378
+    },
+    "6b273213f6c9feccebc6e5d98fd2f9fd81bee11d986682e2608dc128981ad649": {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSng0ZWE1OGdrZ1h0amRIYTBJeFVXd0JpellybmtzcHY5WEM0RWpWY2hkZ1FVVUloZUVSalRkQnAxb3hPS0ljbHViV1NXMnUtcEpfV2hRdUU0YXV3OWFUQnp3a25icW9IbnFUbWs4TG9pYXVfZWt3bkRCOHVJb1AxZEpxbWJOekpRT3o1UElTT1dUR0N0bWRpc2MxTUtRS20wbHhzT203Q0VHdUE?oc=5",
+      "title": "AI agent firm Instinct raises $1 billion in latest funding round - Reuters",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677886.5844846
+    },
+    "e0e3670cd3d9160cbb30418e3e76e9fa249744896ed4319c45abdb1fff24ae05": {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdE9wOThCODg3a2psZkZjT2t3OUxqX0FFZU5PZjNLVzVBaWoyYzdkQm1BdjZ1b0Z1WHZqNXgtSXk4aWhDak90N1RXVDIzUUp5NWtZOGItLVVIckMzUTFrWHp1RFR3UUxSNWVVTktGbGdmOS1fOFdWNTVrMDBZODVZZ1lGMS1WYk5OYnFGQWxERndqYUtFcG9palNGRlN3R1ZvOUhUWFlnVQ?oc=5",
+      "title": "How AI Automation Is Helping Businesses Work Smarter in 2026 The Hype Magazine: Unveiling the Pulse of Urban Culture - From Hip Hop to Hollywood! Explore a Diverse Tapestry of Stories, Interviews, and",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677887.2200842
+    },
+    "97c97e47aff950e9d2ac8c40069f4c8fc92de3e26ad270c1d83e57c65c49997f": {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQzVKWHU1c3NCajNaZkFkaUtrQ3dNd05zT09HN3pIX0FGWW5Wb0hhOUk3R0pxME1JY1JRRFJSWWNGa3k0YVFKYlJVR0loZk1McGdJZkVEbVZaYTdMWFhTd3p2ZS1HdndnZFM2cEl5ZmI1X3NqRnNYelhxSUwybVFlQVcxa2l6TlV1VU5GNmZVRjVTN2VJcUJRTHVpQ2pRUkYwaV8zajFhN3U2eFRqaXlDdy1zckg2dVpEWmc5b3prdV9TeW5JVXBEbFQyeWN6cGxhRDNBS2czSGxKNzAxeWpOQ0V0OTFzQVN5Vm9BTzQzSQ?oc=5",
+      "title": "Cognizant Brings Agentic AI and MCP tool library to Core Claims Operations with Workflow Agentic Processing for TriZetto - Cognizant Technology Solutions",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677887.2678967
+    },
+    "f9d7c85c589ff016af55e0c3d4153a621375c45c66bb37c4c82c134e79c2c62a": {
+      "url": "https://www.entrepreneur.com/growing-a-business/you-dont-need-a-big-companys-budget-to-borrow-its-best/505434",
+      "title": "You Don’t Need a Big Company’s Budget to Borrow Its Best Systems. Here’s How.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.0063276
+    },
+    "e5774325d77004adf0f1b58589e402fb05e2528977cfac570feb0884436e90c4": {
+      "url": "https://www.entrepreneur.com/leadership/your-expectations-arent-as-clear-as-you-think-this-4-step/505302",
+      "title": "Your Expectations Aren’t as Clear as You Think. This 4-Step Method Helps Your Team Deliver What You Actually Need",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.0539842
+    },
+    "cb74a760b595e3b06ccf54df19513c9e3057bd75dc035a2d65d8faaa78bc8018": {
+      "url": "https://www.entrepreneur.com/leadership/the-1-hour-test-that-shows-where-ai-will-actually-pay-off/505403",
+      "title": "The 1-Hour Test That Shows Where AI Will Actually Pay Off",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.1019251
+    },
+    "db15d2c366a9b5e82974f071ad3bbdc81277cb21ddce17d044973f35747979a4": {
+      "url": "https://www.entrepreneur.com/living/constant-urgency-is-burning-out-your-best-people-use-these/505433",
+      "title": "Constant Urgency Is Burning Out Your Best People. Use These 5 Moves to Keep Them Winning.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.149286
+    },
+    "e1bf78322bcd5005ac3269c40416ddf85d80ca60a0b0fac964db91412780d8f8": {
+      "url": "https://www.entrepreneur.com/leadership/the-relationships-new-ceos-must-form-in-their-first-60-days/505010",
+      "title": "The Relationships You Need to Build in Your First 60 Days as a New CEO",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.1961446
+    },
+    "032af6f4f5afc362273a88da25ae6b5703d83c47d6aceaff3a9b1a725739a5a8": {
+      "url": "https://www.entrepreneur.com/business-news/how-does-your-fun-spending-compare-to-your-generations-baby-boomers-splurge-more-on-hobbies-than-gen-z-and-young-millennials",
+      "title": "How Does Your ‘Fun’ Spending Compare to Your Generation’s? Baby Boomers Splurge More on Hobbies Than Gen Z and Young Millennials.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.2430527
+    },
+    "7c4c1c20b7e5df3a5c39b8310cda48ee7ec1d74444cdb7597bf0f02710e21ecb": {
+      "url": "https://www.entrepreneur.com/entrepreneurs/stop-setting-goals-for-your-business-until-you-answer-this-1-question",
+      "title": "Stop Setting Goals for Your Business Until You Answer This 1 Question",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.29043
+    },
+    "11941704b89689f6475ba6d117ae57c0f408f4099e38820b8200da5afc3c3293": {
+      "url": "https://www.entrepreneur.com/business-news/nearly-900-people-applied-to-intern-at-dumb-they-had-to-satisfy-a-surprising-requirement",
+      "title": "900 Applicants Wanted a Startup Internship. First, They Had to Meet a Surprising Old-School Requirement.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.3383563
+    },
+    "96ac22407e9c938660c3b879efe1c05d069e968cc5bbad6a698e33e08f9faab5": {
+      "url": "https://www.entrepreneur.com/building-a-business/what-the-gulfs-growing-investment-in-africa-signals-about-the-next-decade-of-global-capital",
+      "title": "What the Gulf’s Growing Investment in Africa Signals About the Next Decade of Global Capital",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.3864274
+    },
+    "a6a4019f66bba4863d1f3123f1edc3b6448926ba16654590215b09b06728afad": {
+      "url": "https://www.entrepreneur.com/business-news/how-he-turned-his-tiny-studio-into-fitness-powerhouse-alpha-fit-club",
+      "title": "How He Turned His Tiny Studio Into a Fitness Powerhouse: ‘At First People Were Coming Just to Play With My Dog and I Was Okay With That’",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1790677888.4460962
+    },
+    "a867813c546767cc88a65ae3be232d808591b6bd085d3b6dee94d783eb4172a7": {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWozTUpJMmZwTkdtR2dlcEEtSE93RFZxUERtMjR6MDh2TG9VUFlFZmpHOVl2WlMwNUlGN04wUVdYZFhkNUVnb2FEZG4xTUpkMGNaOTl3LWZ3NGxwMEtLMHFNUzF2eTBuVFZPTmpkeDBQTG5YbnBLQWFpQVNRZGF0TGthdnFLRVJOLU4zdTRDLXJZT0djWFJwcnR0aTg?oc=5",
+      "title": "Clearwater marketing company now offers AI search optimization - Business Observer",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677889.9235027
+    },
+    "0f797222ef2f0b455fac6e40cbef9415a6eae31a6b4cf8bf69978bb907809af3": {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVNZMVhoNlBBN29IYXdiVGc5LTV6NEhIeThhMm5aZ0hULW9jLVBQd0xGRFprc3NVcXpZeFdhSWFHZkhLQ1hWQWRvTkF2Szl2Q0l2ZnotUk1UM0ZlMUZTUEl5MWl0SU1fcGNvSkEyODdLZUZxMC1iZFFZZXluLTdrbUtGUW1JTmtIVzRIYkJmTE5HVm1yTnJFNg?oc=5",
+      "title": "Digital marketing: How AI can now become your GEO/SEO consultant - KBBFocus",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677889.970937
+    },
+    "f339d4d2f785466ae923c4356441f6e16b2a53bcdd8564d64eee5f57cf67ef8b": {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFlZTGZUeGJ5dkZXMkNRRlV5YmpHSF9SbGNBOEFsZDg4TDlkUzZOZ0RyeXdhYVdfd0dKU1d1Q014bnVqX1dXRWlrWkdVWUs3TTN2VXdRUmRRUUNGbFRkZ2ZTdGp0Wkk1alVMSzQyR3dCOTR1SUZHLUt2djRqV1lLd0dJSGZ0NEhGY1Z4NFd4ckt3eUMtTlF6cHp6b1BKVWMycGFIS2tuaXBaMjZhTkc0?oc=5",
+      "title": "Ad Tech Briefing: AI is changing programmatic buying faster than who controls it - Digiday",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677890.018735
+    },
+    "89403c8e5f511c72a8974ce3b114ce562863f1ceeda9ddff0c332b9026ead6e8": {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GYm1HbFc4ZjVfTjNPNnU1Z3A1aVRVMXBpbnVPekdXUFZ5OTFrQWNCYm1vN3VYWUVvV285aWY2NFJYenltNUtmSDYzeGJYX3VReGZvdHNXX1gzd052eWdKWDJ2QjA1cWI4SEttRi1rY0pORGQ3RE0tWXlDUGNxUQ?oc=5",
+      "title": "Agency pay, AI research, advertising’s economic impact: 5 interesting stats to start your week - Marketing Week",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677890.0660286
+    },
+    "1ba8babac14167dca0309c9b75c1e1657923f2f8e27ace9879405556369d3129": {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHBLa3p1dWYwQW1adTJRTjE0MXZmRElkU3ZwaDJCR2lScUhITlIzTkEtODAwcDlJNTVVRURrTHZzT3N0eW1BWEhxYVNkTXo0akdVSXBlTjgzLUtGcWN5ZzdBV3VjUGZ5WG50SnRxeXd4QlRpSXVpZWpQRy1DczZycmwtUHZ0WGdu?oc=5",
+      "title": "Stocks Battling AI Safety Headwind: Market Analysis - Yahoo Finance",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.1919413
+    },
+    "7e513780e52058225b098ce1b6eabea7a09c6217c21428a99ad8541bbf005380": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzh4cG9haUJ4bDljQVVZZFJGaFB6cXI1MC1DcVhhbkpnTVlxZ29VVWxHWGdlQV9oYkdSc2tvdGtidWROTThKMzhCYlBtdEhSZHJwdkgxckZYcUtmY3hCc2JrMUFFUnhlT2w3djZTNnpLVk9IbnNpTzVXcE5mYkdiNHZ0Q3NIeTVTenlnVg?oc=5",
+      "title": "(FIH.U) Stock Market Analysis (FIH.U:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.238738
+    },
+    "e84ef9a458fd1b0cd8e13caaaaf3edc27bc91b472f015542816ea3706e77baf7": {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUZzbTItWUxqWjlGMTJkbm1pcHhMaUVIN1A2NVA0UXpuWGQyZnZiWlV5S1EtV1pvTkpJeDFrOWRkWW5YN3dRUHUyQjR3UURtb2oyUEpNbUdvZXRrTTBubUhjNThDclA1eVB3ZGR3alFpMElLelBlQ19xMVZ3QmxheGtqc1VSUEg4TjNRVlZYVmZrUTEwS1oycFhnZ2NTRkEzcmJQcnpWQUhtVWtNdktmelREOXZhbk5udTlPSA?oc=5",
+      "title": "AKEM’S ANALYSIS: IS MONTANA A CONTENDER, THE POST WEEK 4 FCS STOCK MARKET, & THE STATE OF THE IVY - Skyline Sports",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.2857668
+    },
+    "9759d245a6d78642ece4ff3b33a6822fba40bcdfbf4688e3c246027d1bf4a96f": {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NkFkb0I1cjRrb3ZuS3o1b29iVWw2RjdQcEp0Nm9nLUpDOGw3RmxlelVsY2R2Q2lLVW05QWNUbm5VVmE3WHRxeFZNb0FwT1BJbDBjTjc5SGtDZw?oc=5",
+      "title": "D. Boral ARC Acquisition I (XLAB) Stock Price, News & Analysis - MarketBeat",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.3343022
+    },
+    "0ea610c8a8dbfaadad5d35af591d6aced94429c2ef1628e47a97ff2ab2bfc381": {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzFvclJhenhaQ1VKalBwWExhLVA3Vkp6N2FOUERrOVpkdlZ4X3FCb28tcFd3NzRpWFBmMmszbTRNQk0tOGstLThELTFBNU00b2tWZGQzc1lEN1ZENmpmMnI4SFhWQnVCSmtnQWxxZGYxZ3R6b0I1YlM1aFhhWVJFMXROczd4TmdG?oc=5",
+      "title": "Boeing Flags Software Glitch on 737 Max Aircraft Affecting Flight Path Landing Procedures - TIKR.com",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.3826709
+    },
+    "8e86ef396d894e63da46ef9799fb6d80902c101ac6e2321ac2badd0d3eae4fc0": {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MVk94SkN0ZDN0OXg2YjZVUWdGb3lidEs1UGsyd1dJOXM2a29VbmROWTZ1SDNBbG1FMHpMUjdYLXpiVkV0bDJmblRwTG01OHE5b2NsbA?oc=5",
+      "title": "Stockworks Gold (STWGF) Stock Price, News & Analysis - Stock Titan",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.4349575
+    },
+    "3662e4e62d1075546d4edbe4d2ced9ebaef69223f16d2e140233b562c61d7ce1": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGFJcUw3c0Y4UVBlZ2F0SExKenVHYkMzV0kxTGpmNUpPQXA1ZHEtTDU3SWVjQXNhb3FRc0g5d0tWUG1uUmJEcFRhdkFMVG8wVTVucGJpQVROUW5ZNlJkSlBxRXF1OEhPQ2NrTDNoMmtDWUhsZGZHM25DUWJSVGZwWW1sWlY5cEU3TElR?oc=5",
+      "title": "Carvana Co Stock (CVNA) Moved Down by 6.92% on Sep 28: A Full Analysis - TradingKey",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.482013
+    },
+    "392bb6863966d08f1b847779fe9060e9b4d6fc766b7123b3f7709896d821835d": {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3F2czl5S3pmLU5XUlpTYjlYREttTVYwQXlBUXk2aWJKNmVqQ3VBb0RPM2lhVVh6ZE13NjV1OFJKWE1jQ1pmdkdlZkR5eUZYeW5UWTdwakVZOVNZX2t2d1EwZ2pmcHVfWHZTbFp4dlMtLXU5dkw0NHdNZ0NnLWE0Y2M1aVowbHBXRGRUd1FzVXM5dUV2UDNn?oc=5",
+      "title": "(RGQP) Long Term Investment Analysis (RGQP:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1790677891.5297396
     }
   },
-  "last_updated": 1790592222.55758
+  "last_updated": 1790677891.5298383
 }
