@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790678023.399148,
-  "generated_at_iso": "2026-09-29T10:33:43Z",
-  "total_fetched": 84,
+  "generated_at": 1790763866.2162514,
+  "generated_at_iso": "2026-09-30T10:24:26Z",
+  "total_fetched": 74,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Meta Launches Muse AI Agent for Small Business Automation - The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkF6bHVpWi1DaWVreUtwaFdleERyMXFEMm1EeXR1UTRqM0Y4ZG9oZkltQWRFejhtWm1nYWltd3ZpMTdUU2UyU2xiajJyb3dWcnhITUFKRVoyUVExOGpPalVTNFViWWpFX1NLSTBSVGRqUmljVWRxc2hFb3pBVHBfZHJ1UnhKQlctdUl1TWszOHo2QnJD?oc=5\" target=\"_blank\">Meta Launches Muse AI Agent",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Bolt.new Acquires AI Agent Startup Dokai in First Acquisition - citybiz",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHExYTNMQTA1aHVKd190Xzk2a01xWGtLd3BwUHV5Q3M2ZDhRckw2QnBHMFh5MEU4bWRrR2hvZVlneWJCSTVjdG9xdGsyTHNMR3VpWUkwUVpseVpFbHIyNXl1U0I4WjlDRGhYd2xLdHpQcHJCY01UWW1YY0lKNmlhMF85WmpfQUc5MXg1ZTJhTGN6dGRNY1VKcDZMY2NEZ2RRUkE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHExYTNMQTA1aHVKd190Xzk2a01xWGtLd3BwUHV5Q3M2ZDhRckw2QnBHMFh5MEU4bWRrR2hvZVlneWJCSTVjdG9xdGsyTHNMR3VpWUkwUVpseVpFbHIyNXl1U0I4WjlDRGhYd2xLdHpQcHJCY01UWW1YY0lKNmlhMF85WmpfQUc5MXg1ZTJhTGN6dGRNY1VKcDZMY2NEZ2RRUkE?oc=5\" target=\"_blank\">Bolt.new",
       "author": "",
-      "published": "Tue, 29 Sep 2026 10:07:00 GMT",
+      "published": "Tue, 29 Sep 2026 19:30:49 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790677885.188731
+      "fetched_at": 1790763745.0133653
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "How AI Agents Are Reshaping the Database - HPCwire",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0oxbTNuTDJ6ZFBBUm5HRktDWHo5UTdHY1E3dGZaTTRzSEVaN3dmMV9DbHB5YVVuajBfQW5VQmdMOXFKRkVLWUZFTFNEVFhZYWhBQ3RXT1JqS2lhVUJWWHd1amsteGJBR2NrZkhQcmJScHlCQ2NEckZKYlJBMEt5Yzh0NjZRck9MWXZBLUNYWVVYelBSWnhOaGp3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0oxbTNuTDJ6ZFBBUm5HRktDWHo5UTdHY1E3dGZaTTRzSEVaN3dmMV9DbHB5YVVuajBfQW5VQmdMOXFKRkVLWUZFTFNEVFhZYWhBQ3RXT1JqS2lhVUJWWHd1amsteGJBR2NrZkhQcmJScHlCQ2NEckZKYlJBMEt5Yzh0NjZRck9MWXZBLUNYWVVYelBSWnhOaGp3?oc=5\" target=\"_blank\">How AI Agents Are R",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Reco raises $55M as AI agent security startups crowd the market - techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRW52SnVvUDJIMzZobWpaZGV1ajdjZUxNMTU0WWtaVkM1XzhEMG1LbGJjckIxaS0wOUtpNF9KWmdXZ0ROSmtGN0FxVWtlVDJSUFNtbWJORnpGM3BaOWJyZmxaUHU3MlZaTnYyTTVZazUyNTg2QzMybTF1WTF2dk50TjhKWVRRT3l6YnJzeGpXb1NPVHNWSzVLclJ6WTI2dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRW52SnVvUDJIMzZobWpaZGV1ajdjZUxNMTU0WWtaVkM1XzhEMG1LbGJjckIxaS0wOUtpNF9KWmdXZ0ROSmtGN0FxVWtlVDJSUFNtbWJORnpGM3BaOWJyZmxaUHU3MlZaTnYyTTVZazUyNTg2QzMybTF1WTF2dk50TjhKWVRRT3l6YnJzeGpXb1NPVHNWSzVLclJ6WTI2dw?oc=5\" target=\"_blank\">Reco raises $",
       "author": "",
-      "published": "Mon, 28 Sep 2026 15:53:10 GMT",
+      "published": "Tue, 29 Sep 2026 12:30:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790677885.1887922
+      "fetched_at": 1790763745.0134068
     }
   ]
 }
