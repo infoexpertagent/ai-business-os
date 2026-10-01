@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790763893.1122382,
-  "last_updated_iso": "2026-09-30T10:24:53Z",
-  "total_records": 133,
+  "last_updated": 1790851926.3287823,
+  "last_updated_iso": "2026-10-01T10:52:06Z",
+  "total_records": 135,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2863,6 +2863,48 @@
       },
       "created_at": 1790763893.0943851,
       "updated_at": 1790763893.1121993,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "c42b7c25bc495c90",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Autonomous AI agents: what the 2026 summit revealed about next‑gen automation**\n\nThe CNBC Africa AI Summit 2026 brought together a mix of engineers, product leaders, and investors to talk about autonomous AI agents and the next wave of automation. The conversation moved past the hype and focused on what’s actually happening in the field.\n\n## Key observations\n\n- **Autonomous agents** are shifting from pilot projects to real‑world deployments. \n- Early adopters report **30‑40 % faster task cycles** when agents handle repetitive workflows. \n- Successful integration hinges on clear hand‑off points between human oversight and bot execution. \n- Security and data‑privacy concerns rise as agents gain access to internal systems. \n- The quality of training data directly influences reliability; poor data leads to repeated errors. \n\n## What this means for teams\n\nIf you’re thinking about adding agents to your stack, start with a narrow use case. Let the bot run a single repetitive process, then measure cycle time and error rates. Once you see consistent gains, expand the scope. Keep a close eye on the hand‑off points",
+      "status": "awaiting_approval",
+      "source_item_title": "CNBC Africa AI Summit 2026: Autonomous AI Agents & Next-Gen Automation - CNBC Africa",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1123,
+        "word_count": 176,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790851926.310796,
+      "updated_at": 1790851926.3200226,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "61cc8f929c85c13c",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Thoughtful startup founder sharing a quick insight on X (Twitter)\n - **Format:** SINGLE tweet, under 280 characters\n - **Source:** Article about \"Meta Muse: What Personal AI Agents Means for Productivity\" from UC Today\n - **Guidelines:**\n - Hook in first 5 words\n - Short sentences, natural rhythm, no explanations, no meta-commentary, just the post body.",
+      "status": "awaiting_approval",
+      "source_item_title": "Meta Muse: What Personal AI Agents Means for Productivity - UC Today",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 424,
+        "word_count": 64,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790851926.3108013,
+      "updated_at": 1790851926.3287473,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

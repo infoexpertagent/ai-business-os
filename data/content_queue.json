@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790763866.2162514,
-  "generated_at_iso": "2026-09-30T10:24:26Z",
-  "total_fetched": 74,
+  "generated_at": 1790851878.6689844,
+  "generated_at_iso": "2026-10-01T10:51:18Z",
+  "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Bolt.new Acquires AI Agent Startup Dokai in First Acquisition - citybiz",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHExYTNMQTA1aHVKd190Xzk2a01xWGtLd3BwUHV5Q3M2ZDhRckw2QnBHMFh5MEU4bWRrR2hvZVlneWJCSTVjdG9xdGsyTHNMR3VpWUkwUVpseVpFbHIyNXl1U0I4WjlDRGhYd2xLdHpQcHJCY01UWW1YY0lKNmlhMF85WmpfQUc5MXg1ZTJhTGN6dGRNY1VKcDZMY2NEZ2RRUkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHExYTNMQTA1aHVKd190Xzk2a01xWGtLd3BwUHV5Q3M2ZDhRckw2QnBHMFh5MEU4bWRrR2hvZVlneWJCSTVjdG9xdGsyTHNMR3VpWUkwUVpseVpFbHIyNXl1U0I4WjlDRGhYd2xLdHpQcHJCY01UWW1YY0lKNmlhMF85WmpfQUc5MXg1ZTJhTGN6dGRNY1VKcDZMY2NEZ2RRUkE?oc=5\" target=\"_blank\">Bolt.new",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "CNBC Africa AI Summit 2026: Autonomous AI Agents & Next-Gen Automation - CNBC Africa",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5\" tar",
       "author": "",
-      "published": "Tue, 29 Sep 2026 19:30:49 GMT",
+      "published": "Thu, 01 Oct 2026 07:42:15 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790763745.0133653
+      "fetched_at": 1790851736.9203556
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Reco raises $55M as AI agent security startups crowd the market - techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRW52SnVvUDJIMzZobWpaZGV1ajdjZUxNMTU0WWtaVkM1XzhEMG1LbGJjckIxaS0wOUtpNF9KWmdXZ0ROSmtGN0FxVWtlVDJSUFNtbWJORnpGM3BaOWJyZmxaUHU3MlZaTnYyTTVZazUyNTg2QzMybTF1WTF2dk50TjhKWVRRT3l6YnJzeGpXb1NPVHNWSzVLclJ6WTI2dw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRW52SnVvUDJIMzZobWpaZGV1ajdjZUxNMTU0WWtaVkM1XzhEMG1LbGJjckIxaS0wOUtpNF9KWmdXZ0ROSmtGN0FxVWtlVDJSUFNtbWJORnpGM3BaOWJyZmxaUHU3MlZaTnYyTTVZazUyNTg2QzMybTF1WTF2dk50TjhKWVRRT3l6YnJzeGpXb1NPVHNWSzVLclJ6WTI2dw?oc=5\" target=\"_blank\">Reco raises $",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Meta Muse: What Personal AI Agents Means for Productivity - UC Today",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5\" target=\"_blank\">Meta Muse: What Personal AI Agents Means for Produc",
       "author": "",
-      "published": "Tue, 29 Sep 2026 12:30:00 GMT",
+      "published": "Thu, 01 Oct 2026 08:04:01 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790763745.0134068
+      "fetched_at": 1790851736.920332
     }
   ]
 }
