@@ -1,17 +1,17 @@
 {
-  "generated_at": 1790851878.6689844,
-  "generated_at_iso": "2026-10-01T10:51:18Z",
-  "total_fetched": 80,
+  "generated_at": 1790936715.0934846,
+  "generated_at_iso": "2026-10-02T10:25:15Z",
+  "total_fetched": 72,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "CNBC Africa AI Summit 2026: Autonomous AI Agents & Next-Gen Automation - CNBC Africa",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5\" tar",
-      "author": "",
-      "published": "Thu, 01 Oct 2026 07:42:15 GMT",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "source_url": "https://www.wired.com/feed/rss",
+      "title": "A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data",
+      "url": "https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
+      "summary": "While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.",
+      "author": "Lily Hay Newman, Matt Burgess",
+      "published": "Fri, 02 Oct 2026 09:45:00 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790851736.9203556
+      "fetched_at": 1790936595.5651097
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Meta Muse: What Personal AI Agents Means for Productivity - UC Today",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5\" target=\"_blank\">Meta Muse: What Personal AI Agents Means for Produc",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5\" target=\"_blank\">Cardinal Digital Marketing Debuts A",
       "author": "",
-      "published": "Thu, 01 Oct 2026 08:04:01 GMT",
+      "published": "Thu, 01 Oct 2026 13:00:00 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Digital Marketing & Growth",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1790851736.920332
+      "fetched_at": 1790936601.418271
     }
   ]
 }

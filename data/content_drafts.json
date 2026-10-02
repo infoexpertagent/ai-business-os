@@ -1,41 +1,41 @@
 {
-  "generated_at": 1790851926.3056247,
-  "generated_at_iso": "2026-10-01T10:52:06Z",
+  "generated_at": 1790936732.1063583,
+  "generated_at_iso": "2026-10-02T10:25:32Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "c42b7c25bc495c90",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "CNBC Africa AI Summit 2026: Autonomous AI Agents & Next-Gen Automation - CNBC Africa",
-      "source_item_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeHlxbFo3bnhuNmdDMHF3QVJEV3o3V0JTT3BHdERWN09nY2FEUzQyWlItT3lzT3RVOXlFM3RWVmxEYzNBY0hoY2ZGUGFB?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGV0amNGczRxWU42WGN0UlBzQ3U2eGtiQ0Ewa2RsUkVseG9YZ1dXckVQTWU1djFVUHhULWFTOWEydE16Vk5BVmczV3JUeXFnSEtTeHFFV0ZabHJsTFpjQVRfeXh3dzMxcVlZU0xWeH",
+      "id": "8c4c3fb00b1f868c",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "source_item_title": "A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data",
+      "source_item_url": "https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
+      "source_item_summary": "While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Autonomous AI agents: what the 2026 summit revealed about next‑gen automation**\n\nThe CNBC Africa AI Summit 2026 brought together a mix of engineers, product leaders, and investors to talk about autonomous AI agents and the next wave of automation. The conversation moved past the hype and focused on what’s actually happening in the field.\n\n## Key observations\n\n- **Autonomous agents** are shifting from pilot projects to real‑world deployments. \n- Early adopters report **30‑40 % faster task cycles** when agents handle repetitive workflows. \n- Successful integration hinges on clear hand‑off points between human oversight and bot execution. \n- Security and data‑privacy concerns rise as agents gain access to internal systems. \n- The quality of training data directly influences reliability; poor data leads to repeated errors. \n\n## What this means for teams\n\nIf you’re thinking about adding agents to your stack, start with a narrow use case. Let the bot run a single repetitive process, then measure cycle time and error rates. Once you see consistent gains, expand the scope. Keep a close eye on the hand‑off points",
+      "post_body": "1/ A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data\n\n2/ While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
       "metadata": {
-        "char_count": 1123,
-        "word_count": 176,
-        "thread_tweet_count": 1,
+        "char_count": 450,
+        "word_count": 59,
+        "thread_tweet_count": 4,
         "hashtags": []
       },
-      "generated_at": 1790851891.3144367
+      "generated_at": 1790936726.5548012
     },
     {
-      "id": "61cc8f929c85c13c",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Meta Muse: What Personal AI Agents Means for Productivity - UC Today",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMFhwdmhOV3djZ2ZqTG4xVDkzbGtB?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxlX2dMVHU1TkFROHlYQkIzYUtEdm1iXzB1dUNaNlpFamlpVGpKZjR2YWRuN1FvQnJqdlctMDI3TDFRRHZEZW5pQnZQZy1UbnM2NFFUdzMycnN4V2lDclRrSkg1V2dPeFRGYVpxMF",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Thoughtful startup founder sharing a quick insight on X (Twitter)\n - **Format:** SINGLE tweet, under 280 characters\n - **Source:** Article about \"Meta Muse: What Personal AI Agents Means for Productivity\" from UC Today\n - **Guidelines:**\n - Hook in first 5 words\n - Short sentences, natural rhythm, no explanations, no meta-commentary, just the post body.",
+      "id": "c7f9da57e526e3a4",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada",
+      "source_item_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NW",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "**Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada**\n\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5\" target=\"_blank\">Cardinal Digital Marketing Debuts A\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
       "metadata": {
-        "char_count": 424,
-        "word_count": 64,
+        "char_count": 789,
+        "word_count": 45,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1790851926.3052948
+      "generated_at": 1790936732.1060202
     }
   ]
 }

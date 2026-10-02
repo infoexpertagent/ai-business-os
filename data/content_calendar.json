@@ -1,7 +1,7 @@
 {
-  "last_updated": 1790851926.3287823,
-  "last_updated_iso": "2026-10-01T10:52:06Z",
-  "total_records": 135,
+  "last_updated": 1790936732.1297567,
+  "last_updated_iso": "2026-10-02T10:25:32Z",
+  "total_records": 137,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2905,6 +2905,48 @@
       },
       "created_at": 1790851926.3108013,
       "updated_at": 1790851926.3287473,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "8c4c3fb00b1f868c",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "post_body": "1/ A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data\n\n2/ While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
+      "status": "awaiting_approval",
+      "source_item_title": "A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data",
+      "source_item_url": "https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 450,
+        "word_count": 59,
+        "thread_tweet_count": 4,
+        "hashtags": []
+      },
+      "created_at": 1790936732.111686,
+      "updated_at": 1790936732.1208937,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "c7f9da57e526e3a4",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada**\n\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5\" target=\"_blank\">Cardinal Digital Marketing Debuts A\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada",
+      "source_item_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 789,
+        "word_count": 45,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1790936732.111691,
+      "updated_at": 1790936732.129722,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
