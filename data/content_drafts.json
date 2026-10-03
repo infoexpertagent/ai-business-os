@@ -1,41 +1,43 @@
 {
-  "generated_at": 1790936732.1063583,
-  "generated_at_iso": "2026-10-02T10:25:32Z",
+  "generated_at": 1791020904.6430287,
+  "generated_at_iso": "2026-10-03T09:48:24Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "8c4c3fb00b1f868c",
-      "content_type": "x_thread",
-      "target_platform": "x",
-      "source_item_title": "A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data",
-      "source_item_url": "https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
-      "source_item_summary": "While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "1/ A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data\n\n2/ While the focus has been on AI agents’ hacking capabilities, a recently patched vulnerability in a ChatGPT app shows that AI software is itself an inviting—and vulnerable—target.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
-      "metadata": {
-        "char_count": 450,
-        "word_count": 59,
-        "thread_tweet_count": 4,
-        "hashtags": []
-      },
-      "generated_at": 1790936726.5548012
-    },
-    {
-      "id": "c7f9da57e526e3a4",
+      "id": "ef3d2c4676359b0a",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada",
-      "source_item_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NW",
-      "source_item_category": "Digital Marketing & Growth",
-      "post_body": "**Cardinal Digital Marketing Debuts AI Growth Operating System for Healthcare Marketers at Scaling Up 2026 - Yahoo! Finance Canada**\n\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5\" target=\"_blank\">Cardinal Digital Marketing Debuts A\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3RnZ25FQXI5RWx6dGFuVjdYTFBnUVl3VWxaUGFLeFJIYXp2SzZnZ0xyWXU3WE9uRTVYQ3ZFS0d4X2JKeldZT2dUTmhkbmpNemdyZ01XbEMzSVJKNUt0ZFA3M08wMkx2RFZPZUN5NWlsYndSV3dqbmJMaHo1bzBTQkF1ZTFldEN4UWJuQUVB?oc=5",
+      "source_item_title": "Meta open sources code to let you make Muse AI gadgets",
+      "source_item_url": "https://www.theverge.com/tech/1004330/meta-muse-ai-gadgets-home-link",
+      "source_item_summary": "Meta now lets you make your own Muse gadgets that feature the company's new AI agent with code that the company open sourced. The company suggests projects like loading Muse on a color E Ink display t",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**Meta open sources Muse AI gadget code – what builders can do now**\n\nMeta just released the code for Muse, an AI agent you can run on custom hardware. The kit lets you build everything from a simple reminder display to a full‑screen assistant on a TV. The open source nature means you can copy, tweak, and ship projects without licensing fees.\n\n### Why this matters\n- **Hardware doesn’t have to be expensive.** You can run Muse on a color E Ink panel or an HDMI stick, which are cheap and easy to source.\n- **Fast prototyping.** The repo includes example projects, so you can see a working demo in minutes.\n- **AI features out of the box.** Muse handles natural language, task chaining, and context retention—no need to train a model from scratch.\n- **Potential for real products.** Think smart home reminders, media controls, or a personal dashboard that updates without a screen.\n\n### Practical tips for using the code\n- **Power considerations.** E Ink draws almost no power when static, but keep a small battery for updates.\n- **Connectivity.** Most projects use Wi‑Fi; make sure your hardware can join the same network as the AI agent.\n- **UI design.** With a limited screen size, keep text short and use icons where possible.\n- **Testing loop.** Run the agent locally first, then flash it to the target device. The open source repo includes a test harness you can reuse.\n\n### Quick project ideas\n- **E Ink reminder board** – display calendar events, weather, or to‑do items.\n- **HDMI stick assistant** – run Muse on a TV for hands‑free commands and info.\n- **Smart mirror overlay** – project AI‑driven stats onto a reflective surface.\n- **Portable info badge** – a small device for conference speakers to pull slides or bios.\n\nWhat hardware project are you thinking of building with Muse? Which of these ideas could solve a real problem for your users? \n\nSource: https://www.theverge.com/tech/1",
       "metadata": {
-        "char_count": 789,
-        "word_count": 45,
+        "char_count": 1900,
+        "word_count": 324,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1790936732.1060202
+      "generated_at": 1791020849.4750538
+    },
+    {
+      "id": "9cfcd6f6182e8276",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "source_item_title": "The Biggest ChatGPT Update Yet Gives Entrepreneurs 7 New Ways to Grow Their Business Fast",
+      "source_item_url": "https://www.entrepreneur.com/building-a-business/the-biggest-chatgpt-update-yet-gives-entrepreneurs-7-new-ways-to-grow-their-business-fast",
+      "source_item_summary": "OpenAI's always-on AI agents keep working after you close the chat, so you need to decide what to delegate and what to keep.",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "1/ OpenAI just shipped something that changes how I think about delegation. Always-on agents that keep working after you close the chat window. Not \"background tasks\" — actual persistent workers.\n\n2/ The shift: you're not prompting anymore. You're hiring. These agents remember context, maintain state, and execute multi-step workflows while you sleep. Or while you're in meetings. Or on a plane.\n\n3/ But here's the trap — founders will try to delegate everything. Bad idea. The article outlines 7 use cases. Only 3-4 actually make sense for early stage. The rest create more oversight work than they save.\n\n4/ What works: research compilation, competitor monitoring, draft content from your voice memos, data cleanup. What doesn't: strategy decisions, customer conversations, anything requiring taste or judgment.\n\n5/ The real skill isn't prompting. It's knowing which problems are shaped like \"give this to an agent\" vs \"I need to think through this myself.\" Most of us confuse the two.\n\n6/ Start small. Pick one recurring task that burns 3+ hours/week. Build an agent for it. Measure the output quality for two weeks. Then decide if it's worth expanding.\n\nWhat's the first task you'd hand off? 🧵\n\nhttps://www.entrepreneur.com/building-a-business/the-biggest-chatgpt-update-yet-gives-entrepreneurs-7-new-ways-to-grow-their-business-fast #AIagents",
+      "metadata": {
+        "char_count": 1348,
+        "word_count": 195,
+        "thread_tweet_count": 8,
+        "hashtags": [
+          "#AIagents"
+        ]
+      },
+      "generated_at": 1791020904.6426644
     }
   ]
 }
