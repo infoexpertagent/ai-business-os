@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791020904.6577969,
-  "last_updated_iso": "2026-10-03T09:48:24Z",
-  "total_records": 139,
+  "last_updated": 1791109817.4519174,
+  "last_updated_iso": "2026-10-04T10:30:17Z",
+  "total_records": 140,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -2991,6 +2991,27 @@
       },
       "created_at": 1791020904.6467724,
       "updated_at": 1791020904.6577735,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "952b030ec178d037",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Muse Creates Detailed Profiles of All Your Friends and Family",
+      "status": "awaiting_approval",
+      "source_item_title": "Muse Creates Detailed Profiles of All Your Friends and Family",
+      "source_item_url": "https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 61,
+        "word_count": 10,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791109817.4457104,
+      "updated_at": 1791109817.4518905,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
