@@ -27239,7 +27239,247 @@
       "title": "(MGB) Stock Market Analysis (MGB:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1791109750.235946
+    },
+    "92734eea02f9dc25e2bad2bcfab3439512922af8e3b8c290fcd66821ed903190": {
+      "url": "https://www.theverge.com/tech/1004643/google-android-apps-intel-googlebooks-performance",
+      "title": "Google admits not every Android app runs great on Intel Googlebooks",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.7635813
+    },
+    "f1b87bec6b1ee3557fe01cae0662ff9e79cbf75531328eec8ffd1600955994e0": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1003794/ai-education-computational-model-thought",
+      "title": "Our minds aren’t equipped to handle AI",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.796046
+    },
+    "d7e770858a21436d4b3392f5bf57e920295b840e1c66bfa0f6c816768a705d57": {
+      "url": "https://www.theverge.com/gadgets/1004616/the-new-fitbit-edge-leaks",
+      "title": "The new Fitbit Edge leaks",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.828644
+    },
+    "0ddde97e21474317c20e0234951a7df36c4a686641c8ea7c81c2884737684ede": {
+      "url": "https://www.theverge.com/entertainment/1004595/prick-industrial-glam-punk-album-review",
+      "title": "Prick’s theatrical industrial punk is perfect for spooky season",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.8602455
+    },
+    "f82537bc6c7202073497f20907e3676118d85630c9ee925340579d2880bc6c7e": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1004549/well-if-ai-said-it-it-must-be-true",
+      "title": "NJ’s former Lt Gov is using AI to say he’s innocent of sexual harassment",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.8975532
+    },
+    "89d8944ceb4c7be069ce5518aefb8056a8a3c26ca983b1bfdc86861b1324e10b": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1004543/openai-gpt-cheat-starcraft",
+      "title": "An AI couldn’t beat humans at StarCraft, so it decided to cheat",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.928542
+    },
+    "6fbb1943231df5eefd0de73f739cb3e789c3b8756708f02f1dd42eeaf62366d4": {
+      "url": "https://www.theverge.com/gadgets/1004360/this-toolless-modular-lever-action-wallet-is-the-coolest-ive-stuck-to-my-phone",
+      "title": "This toolless modular lever-action wallet is the coolest I’ve stuck to my phone",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.9592948
+    },
+    "5585b8e72595ebc484c1660432f3d1aff7a07b9eabeca2494f6fdf3a819f6fe6": {
+      "url": "https://www.theverge.com/gadgets/1004242/airpods-pro-3-amazon-october-prime-day-deal-sale",
+      "title": "The AirPods Pro 3 are a fantastic deal at $179",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199073.989914
+    },
+    "49933b928b913de1c0580e71753675ebcacf2d8ebbf44c24a6b3d1ffa7c73ba9": {
+      "url": "https://www.theverge.com/gadgets/1000832/macbook-air-m5-amazon-prime-big-deal-sale",
+      "title": "The MacBook Air M5 is $200 off for the first time in months",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791199074.0205142
+    },
+    "89be58d2be87354f785c6921afe4729d290ef981760882cc86681c3267bf0718": {
+      "url": "https://www.wired.com/gallery/best-portable-chargers-power-banks/",
+      "title": "Best Power Banks (2026): My Picks After Testing Over 100",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791199074.2180812
+    },
+    "1e7cdc4fc312daa3e32eee232ca4201a57f17a61a7e89e12af3b3aa78d9052f4": {
+      "url": "https://www.wired.com/review/withings-bodyscan-2/",
+      "title": "Withings BodyScan 2 Review: Worth Its Weight",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791199074.2513013
+    },
+    "4cffab509eae4d2e8519334fd9d1e90be704811f8a270fe92dedfc2e54121971": {
+      "url": "https://www.wired.com/story/omega-has-new-bond-watches-even-if-we-dont-have-a-new-bond/",
+      "title": "Omega Has New Bond Watches Even If There Isn’t a New James Bond",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791199074.2857168
+    },
+    "ccfec913ca8cc41b9ace0f251ae80b54e43c18a60914d9632ce3e43c46d55937": {
+      "url": "https://www.wired.com/story/a-prediction-market-about-the-past-sure-why-not/",
+      "title": "A Prediction Market About the Past? Sure, Why Not!",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791199074.320576
+    },
+    "494693e4dfca82cdd88d3e61152f78d0a4e36538c133756737f8bda9e68cc2a7": {
+      "url": "https://www.wired.com/story/staples-print-and-marketing-services/",
+      "title": "Staples Print and Marketing Services Review: Fast Holiday Gifts",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791199074.3530176
+    },
+    "acf6cb321c220e118f38c350ad3b3657a5a458adc61968a204c4ea1621fd80d8": {
+      "url": "https://arstechnica.com/science/2026/10/new-forensice-evidence-supports-egyptian-retainer-sacrifice/",
+      "title": "New forensic evidence supports Egyptian \"retainer sacrifice\"",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1791199074.590934
+    },
+    "8e1c3bb6d6050cd26aff59d20bdc54f912c2036f6a57d4d26d99fe94847378c5": {
+      "url": "https://arstechnica.com/science/2026/10/lions-and-cheetahs-and-chimps-oh-my-a-spotlight-on-africas-diverse-wildlife/",
+      "title": "Lions and cheetahs and chimps, oh my: a spotlight on Africa's diverse wildlife",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1791199074.6265836
+    },
+    "d68b2560046930024464e7dcb1135ad82ae37d1bec41a9c1f03386ddc8820b27": {
+      "url": "https://stratechery.com/2026/apple-and-a-hackers-future/",
+      "title": "Apple and a Hacker's Future",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199074.949857
+    },
+    "e69e1f71dfcb6c48d9dc6d5857fe428e13531a2f2447a596429cf5e539460185": {
+      "url": "https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger",
+      "title": "Denmark Data Breach Exposes 8.8M People's Personal Data",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199074.9821675
+    },
+    "0af2b6792f2882a8e9371109198d41fa954bc9a8e7789bc3af39afd402565765": {
+      "url": "https://www.huawei.com/en/news/2026/10/qualcomm-broad-patent-agreement",
+      "title": "Huawei and Qualcomm Announce Broad Patent License Agreement",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.0151603
+    },
+    "44ad37970eef1bad7b4e8b3503f879c9b549e8291f3bb6bee95fb4162bc92eaa": {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/eng2.70108",
+      "title": "Replacement of petroleum based products with plant-based materials (2025)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.0520651
+    },
+    "745567584e37d4d9a15130370f146d77fc0cdab1fef4c96d466e8b19ed1c7710": {
+      "url": "https://www.motorsport.com/f1/news/horrible-totally-unacceptable-powerless-f1-drivers-frustrated-by-bahrain-f1-software-glitch/10861968/",
+      "title": "Powerless F1 drivers frustrated by Bahrain F1 software glitch",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.0920079
+    },
+    "ef70e3470d217bc46fda1816ae73c6e2b42c5ebc4d36d1970196799d95ba2462": {
+      "url": "https://vincent.bernat.ch/en/blog/2026-http-over-ssh",
+      "title": "Self-hosted HTTP tunnels with SSH and Nginx",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.123232
+    },
+    "53aec9527b682a0a28dfb4c0b43469c89f216e0d80364c2ea32874a1ce5eade7": {
+      "url": "https://filmstories.co.uk/news/tippett-studios-in-the-wake-of-its-closure-a-digital-archive-of-animated-materials-appears-online/",
+      "title": "In the wake of Tippett Studios’ closure, a digital archive appears online",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.1587865
+    },
+    "0d92cb13758dcd643cc55e1276481277397fe73ce646ffe58309592b461368a1": {
+      "url": "https://github.com/omlahore/RemoveMacAI",
+      "title": "Turn off Apple Intelligence on macOS 27 and get its disk space back",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.1908047
+    },
+    "c3aae62768e13dc9344c938933c91452a978191c94cd31d44b8ce7b18ce149dc": {
+      "url": "https://www.1011now.com/2026/09/30/more-questions-than-answers-about-lincolns-google-data-center-water-electricity-usage/",
+      "title": "Improper redaction reveals Google Data Center water and electricity usage",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.2238739
+    },
+    "07bc6307c56290a0d5bf65c42012b3187512477361a396e85bcdcbf0d1a1beed": {
+      "url": "https://wieslawsoltes.github.io/VB6/",
+      "title": "A browser-native classic Visual Basic VB6 IDE",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.2572818
+    },
+    "d5af2a0a69340c0882d5d35719f033e7cd965df4d0486d561730d9302420f734": {
+      "url": "https://github.com/Niko1221/Strata",
+      "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.2911532
+    },
+    "3321b30fc802750ee715cc86a473cc01351208c4d324869531358c3552213c72": {
+      "url": "https://www.nytimes.com/2026/09/30/technology/william-draper-dead.html",
+      "title": "Bill Draper has died",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791199075.323855
+    },
+    "ef9c49c9f8fb5ab699ab8b92f6bb88e271d811a55699a82b5c982207aa0a646c": {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5",
+      "title": "Could AI agents become the next digital employees in retail? - Retail Technology Innovation Hub",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199075.926648
+    },
+    "b7fa0281e40c27e3aec7612893459437ba26e2ec77a45e88639826c02419702a": {
+      "url": "https://www.entrepreneur.com/building-a-business/better-branding-makes-more-money-than-best-marketing-lessons-learned-real-estate",
+      "title": "Better Branding Will Make More Money Than Having the Best Marketing — Lessons Learned From Real Estate",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1791199077.8583696
+    },
+    "e49dd874037bc31a57e3ad2ed18e0adbebbd8686c8fdf642a4e25fd00e389bfa": {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUpULXZ6Z2Q0MkJxVm8xcU1GaHFRdVdYQVRHV2VnXzJKOUZneHdYUDFXbDVKQTQ4ZGdIakdsWHpleXQ4bFBJUjlHdFVZM3J5NXVhUlRfYUtpTFdEVkRYOUNTWmZ5d3BjWmFYSTBkakV6a2FiaVJERUREeVp0UFF6Q2JjTzRmM1o4SEt4UjliVEMyOHZzWGs2QmlCQzd3NzdKMF9yY2ljeUU0Zw?oc=5",
+      "title": "From influencers to AI, here’s what Gen Alpha thinks about your brand - Modern Retail",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199079.0200162
+    },
+    "46b6823f5549f45e50b7bfe058bffaabdf222c0c0ecfc78878cd22e9a922851c": {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbUxzNmRGNEN6blVnMTJyVUc2cXpYSmdadldoai1nMU9CWUx4S1dlcnRHdzlQNVk2aWNvVWVxS0tVX3hLN0RhZkRFSk44OWRySmVxeURJMlN3TE92MnkyWUZsdUZNdlp5SWc2QVA5MFlXSGljZWs0?oc=5",
+      "title": "Why retailers are divided over AI shopping agents - Marketing Tech News",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199079.0553954
+    },
+    "4262fac7532b77b8ad91c45fdf5bf8024fb0abf299420c37f587eccdb5cf9b93": {
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHpWcDBWUnpZc01RNGZRYkpXZENYVzRyM3MzbF9OSC1TTGlQdjl5REUtRlF2eUZwcDkyYkFtNTRoZUJvMUY1alBwSnVOSnNSeXE0Rk5IbkIzZVpLS0otUHdPckpCWjRFRGV5NktfT212UV9oNy1raVU4Vkw1b24zOGFoXy1HRjJYR0VQVVhDX2tOWnpSMlFYZ0FzTzVVMWVjVXRTcjZybHloemh2SFpXdXZFXzgweUgxODFMLWlydmNPMFBrcHAwbW56RC0?oc=5",
+      "title": "Digiday Media Agency Report 2026: How agencies adapt to a media landscape shaped by AI and creators - Digiday",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199079.088436
+    },
+    "2f31f0bbf2d9ccaedb8186af7c13c9781c1a4010345339ef2e599d5e7ed1a111": {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc29EY1E3cU5COEJFUGc4Tkp4VmItU29QRlk2NlZuTjhpaE5xRjAxdUh5TjE0cFd0VGdJcE5KSThxMzdxdjhWcWNZcy1IRzVxbzBhZ1JMbnhBc3JNM29yNmxRd0U4VnZKU0hvXzZIUm9scU5NOGxueXY0NGNKeEpsV2JZbHoxRXNlVmozNmpLc2dUeXlIbkYzNU1CckQ5TE0?oc=5",
+      "title": "Mover Marketing AI Named Best Mover Marketing Company of 2026 - The National Law Review",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199079.1204944
+    },
+    "f30a36db74fb84a63a25bbb51c908879fc07d4925aad4c8d4f7092c1973bb9ed": {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbkowcDZqQy1qWXhLWUp4LXptYXpSLTJTc2VQWXhwdDVOSkhyTDNZRTFFRFRITlp4cU5FUzRLUzRBUFo4cWxRRVZ6SWwyV19PM1pObXJHRkdGYll3azF6eTlWN3JIQmxfTWIydGFKZW43SXFpdTF6Zk0xdXJETHRuQnJQLTBSMzBVTGhfZGtnSGFPenJtVFJ6TGFiLUU0ejQ1RmtBZFo5VVFqdVMzazdjOE54V2JtY1dKcHBnUQ?oc=5",
+      "title": "Here are 3 things we're watching in the stock market in the week ahead - cnbc.com",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.2750704
+    },
+    "ae26cb7215a4b7b097f75655ddc0fb9c654acc818f08ee90059971394f405519": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWU4UlMyQXZmOGtHa202anNlZ05BRHlzeENjMDZweFhNbjJMeUJVcXA4ektCTWhjX0lMYVRIU0JIZHFQdEh2dzhsSzdDS2IwU2l5SmR0dVl4UnNzMmREcWdCNThlODg3czZqSThTaHBQSzhwMEtSbnh4clNGNGY3bmZzOEVrYTNicVNJ?oc=5",
+      "title": "(VRE) Stock Market Analysis (VRE:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.3070467
+    },
+    "67873c0101e9fb2340cd6d88e098bdc32eeccada30797cefec2ef72c0b9e6de6": {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVUtkSldFby1nMkhpdGRNSTljY1N4TjRmcEhrNjM2WTZpV1NmamZCc2JRakpHbFdTcDdXNFVfRjNGNF9IbmhlUjVHaVNab1Y0bXZmUU1naGRLT0c5M201eHJ5OUd4M3dIbGVDaDgwdmM2UEtOMnEtb2VOX00xMkg4b1dUeWdQbDZjX2Q2aHg2czhDRElvRnhZdFMwcDVtSW51VVA5UWt2a3F4SVJWekw0QjRNZG1SblF4ZGZKUnd2U0x0ZklpdWpQRHZR?oc=5",
+      "title": "Stock Market Research & Investor Analysis Tools - TIKR - TIKR.com",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.342629
+    },
+    "08dfb5587a953623bfff3e74a61016ab0542bdcdb96ddf03f5cd73bb7f3653ce": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb29xWm5YTzUyN2hPbmVONEV6bmhBTlI1RDNvc2FrNlRWdDZmNUhNQTVIQ2J6TW8wbU9JMHBENVFOTmszTF8zeWtiYW1KZWFSYmpKWVRCckdQNDYyZVQyN3R5THVDYkZGdWRqeXBEUFpDZ0tvaU9SRGhsNnNaLXh4YmZkUjRoeWdhT21kVg?oc=5",
+      "title": "(COPP) Stock Market Analysis (COPP:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.3755314
+    },
+    "267148e70589ffc37570d8c3bbf118ec3b4d3865f08e292aeb2fa661b841c13e": {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjZPaFA3dnJ4RjJmUWFWN0JmR3E3em44LTlFeVlTbUN4VV8tU21KS00wUnpxTUdmcEZMdng0eHEtTlNtcmpma0o4Z21IME5oWkZueTk0cXFYNTNrR3lWd191WGNHSEJrME9pNENzSGZ6X09qMTgtQWJGV0E5U1pQZ001TGtvUG1DVnVqM0RocVY?oc=5",
+      "title": "(ZMT) Strategic Market Analysis (ZMT:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.4083467
+    },
+    "f7daaaf5ceae15b2a0cc2f2a63077ec680075ca57c4f331a668c6b5c821a895e": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXlXZmlyM1VCeE9FYVJNdnY1UW9kdVM1Qm1qVmZ2cFEwU3VBakhSNGdMY2RNLXl2S2YxOVVOVEFHTjFjTUdEUGdFYk5DM0hqV3FkMWltam5SeVFhdmpiRWJ2OHl0aTdYQVJYTFBWcU9sVkVPZUdmWFdPeGF6Z3hFNU4tYlVMYmhldF9DWQ?oc=5",
+      "title": "(AMHE) Stock Market Analysis (AMHE:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791199080.4446151
     }
   },
-  "last_updated": 1791109750.2360172
+  "last_updated": 1791199080.4446988
 }

@@ -1,24 +1,27 @@
 {
-  "generated_at": 1791109817.4432945,
-  "generated_at_iso": "2026-10-04T10:30:17Z",
+  "generated_at": 1791199150.9687111,
+  "generated_at_iso": "2026-10-05T11:19:10Z",
   "total_drafts": 1,
   "drafts": [
     {
-      "id": "952b030ec178d037",
+      "id": "a5695de76e7b1f09",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Muse Creates Detailed Profiles of All Your Friends and Family",
-      "source_item_url": "https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/",
-      "source_item_summary": "Millions have downloaded Meta’s AI agent Muse. But getting it to do your bidding comes with privacy costs.",
+      "source_item_title": "Could AI agents become the next digital employees in retail? - Retail Technology Innovation Hub",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Muse Creates Detailed Profiles of All Your Friends and Family",
+      "post_body": "AI agents as digital employees? Retail's next hire might not need a desk.\n\nEarly tests show promise in inventory management and customer service. But most retailers are still figuring out the integration costs.\n\nThe real question isn't whether AI can work—it's whether it can work reliably at scale without breaking existing workflows.\n\nDetails below 👇\n\n#aiagents #retailtech",
       "metadata": {
-        "char_count": 61,
-        "word_count": 10,
+        "char_count": 375,
+        "word_count": 57,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#aiagents",
+          "#retailtech"
+        ]
       },
-      "generated_at": 1791109817.4430475
+      "generated_at": 1791199150.968285
     }
   ]
 }

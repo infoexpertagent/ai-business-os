@@ -1,17 +1,17 @@
 {
-  "generated_at": 1791109812.6500998,
-  "generated_at_iso": "2026-10-04T10:30:12Z",
-  "total_fetched": 35,
+  "generated_at": 1791199145.6916642,
+  "generated_at_iso": "2026-10-05T11:19:05Z",
+  "total_fetched": 40,
   "total_enqueued": 1,
   "items": [
     {
-      "source": "rss:https://www.wired.com/feed/rss",
-      "source_url": "https://www.wired.com/feed/rss",
-      "title": "Muse Creates Detailed Profiles of All Your Friends and Family",
-      "url": "https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/",
-      "summary": "Millions have downloaded Meta’s AI agent Muse. But getting it to do your bidding comes with privacy costs.",
-      "author": "Lily Hay Newman, Matt Burgess",
-      "published": "Sat, 03 Oct 2026 12:00:00 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Could AI agents become the next digital employees in retail? - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5\" target=\"_blank\">Could AI",
+      "author": "",
+      "published": "Mon, 05 Oct 2026 04:54:45 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,7 +22,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791109738.786905
+      "fetched_at": 1791199075.919207
     }
   ]
 }

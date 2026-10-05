@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791109817.4519174,
-  "last_updated_iso": "2026-10-04T10:30:17Z",
-  "total_records": 140,
+  "last_updated": 1791199150.9775803,
+  "last_updated_iso": "2026-10-05T11:19:10Z",
+  "total_records": 141,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3012,6 +3012,30 @@
       },
       "created_at": 1791109817.4457104,
       "updated_at": 1791109817.4518905,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a5695de76e7b1f09",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "AI agents as digital employees? Retail's next hire might not need a desk.\n\nEarly tests show promise in inventory management and customer service. But most retailers are still figuring out the integration costs.\n\nThe real question isn't whether AI can work—it's whether it can work reliably at scale without breaking existing workflows.\n\nDetails below 👇\n\n#aiagents #retailtech",
+      "status": "awaiting_approval",
+      "source_item_title": "Could AI agents become the next digital employees in retail? - Retail Technology Innovation Hub",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 375,
+        "word_count": 57,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#aiagents",
+          "#retailtech"
+        ]
+      },
+      "created_at": 1791199150.9711404,
+      "updated_at": 1791199150.9775317,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
