@@ -1,28 +1,48 @@
 {
-  "generated_at": 1791199145.6916642,
-  "generated_at_iso": "2026-10-05T11:19:05Z",
-  "total_fetched": 40,
-  "total_enqueued": 1,
+  "generated_at": 1791285012.545617,
+  "generated_at_iso": "2026-10-06T11:10:12Z",
+  "total_fetched": 81,
+  "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Could AI agents become the next digital employees in retail? - Retail Technology Innovation Hub",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXcwbFJOc2dzWEJJb3gxRVVxQlVGOU1mc2dwd3EwZnV2R0d6aWNLR0hMeUNldkpUNUcwblNZOU1vRXBGU05tdkx5aGtOQ2FpdWFqZWhQSnhKYzFnS3ZGNnlJRXNxYmswd0t2UVJMb3d0ZTItMmh0VnpmaUN5SXhhaUR3MGFUSmZfTjRYaGhVZjdxVGlfWnF3bjVPMjFPcDdxWVE?oc=5\" target=\"_blank\">Could AI",
-      "author": "",
-      "published": "Mon, 05 Oct 2026 04:54:45 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "This startup is issuing AI-generated acne prescriptions",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
+      "summary": "People in Utah can now use AI to get a prescription for acne treatment. On Monday, healthcare startup Nolla Health announced that users in the state can scan their faces using its app, allowing its AI system to analyze acne severity and autonomously write a prescription, as reported earlier by Bloom",
+      "author": "Emma Roth",
+      "published": "2026-10-05T16:14:57-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791199075.919207
+      "fetched_at": 1791284874.6384103
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M - siliconangle.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5\" target=",
+      "author": "",
+      "published": "Tue, 06 Oct 2026 00:43:00 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1791284880.1751502
     }
   ]
 }

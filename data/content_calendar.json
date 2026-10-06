@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791199150.9775803,
-  "last_updated_iso": "2026-10-05T11:19:10Z",
-  "total_records": 141,
+  "last_updated": 1791285040.776159,
+  "last_updated_iso": "2026-10-06T11:10:40Z",
+  "total_records": 143,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3036,6 +3036,48 @@
       },
       "created_at": 1791199150.9711404,
       "updated_at": 1791199150.9775317,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "fef43d937a8b0fbd",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "# Face-scanning AI is writing acne prescriptions in Utah\n\nPeople in Utah just got something unexpected. A health startup called Nolla Health has launched an app that lets users point their camera at their faces and get an automated acne prescription. The company uses computer vision to assess skin condition and outputs medication recommendations directly through the app.\n\n## What the technology does\n\n- **Scans facial images** via mobile camera\n- **Analyzes acne severity** based on skin texture, redness, and pore size\n- **Writes a structured prescription** that users can share with a doctor\n\n## Why this shifts things\n\n- Removes the middleman step where patients must visit a clinic first\n- Cuts wait times for common dermatological issues\n- Puts standardized assessment into anyone's phone\n\n## What we know so far\n\nNolla reports using the AI to generate prescriptions for various acne types. Users can review the reasoning behind each recommendation before confirming. The system was tested in Utah and appears to align with dermatologist assessments.\n\n## For founders watching this\n\n- **Regulatory clearance** is probably already handled since the system interfaces with licensed medical staff\n- The real competitive advantage is the accuracy and consistency of visual analysis\n- Pricing will hinge on whether the model charges per scan or bundles with specialist visits\n\nThis isn't about replacing doctors. It's about expanding access to care. But the bigger question",
+      "status": "awaiting_approval",
+      "source_item_title": "This startup is issuing AI-generated acne prescriptions",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1476,
+        "word_count": 231,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791285040.7570329,
+      "updated_at": 1791285040.7668471,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "ed4c868e3db279f0",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Ghost's $11M raise shows momentum in AI‑agent hardware**\n\n## Context\nGhost, an AI‑agent hardware startup, closed an **$11M** funding round. The company is led by a **19‑year‑old** founder and was featured on Silicon Angle.\n\n## Why it matters\n- **Funding size**: $11M gives the team resources to scale production and R&D. \n- **Founder age**: A 19‑year‑old at the helm signals that deep technical expertise can bypass traditional experience barriers. \n- **Market focus**: AI‑agent hardware sits at the intersection of chips and software, requiring both silicon design and integration with agent frameworks.\n\n## Practical takeaways\n- **Talent acquisition**: Larger budgets attract experienced hardware engineers who might otherwise stay at big OEMs. \n- **Partnership potential**: With cash on hand, Ghost can pursue OEM deals or cloud‑edge integration projects. \n- **",
+      "status": "awaiting_approval",
+      "source_item_title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M - siliconangle.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 866,
+        "word_count": 128,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791285040.7570384,
+      "updated_at": 1791285040.7761238,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
