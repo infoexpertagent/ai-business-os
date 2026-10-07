@@ -1,41 +1,41 @@
 {
-  "generated_at": 1791285040.751745,
-  "generated_at_iso": "2026-10-06T11:10:40Z",
+  "generated_at": 1791370778.6839588,
+  "generated_at_iso": "2026-10-07T10:59:38Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "fef43d937a8b0fbd",
+      "id": "fc50e1091a892e08",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "This startup is issuing AI-generated acne prescriptions",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
-      "source_item_summary": "People in Utah can now use AI to get a prescription for acne treatment. On Monday, healthcare startup Nolla Health announced that users in the state can scan their faces using its app, allowing its AI",
+      "source_item_title": "Automation, AI agents or people? Sorting out who handles each security finding - Help Net Security",
+      "source_item_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSmtHbXppbHFqSnBobW5jM0NaSXZ2VFhlQWNmTndKVWMtWlI3WHRIUkFPdQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSm",
       "source_item_category": "AI & AI Agents",
-      "post_body": "# Face-scanning AI is writing acne prescriptions in Utah\n\nPeople in Utah just got something unexpected. A health startup called Nolla Health has launched an app that lets users point their camera at their faces and get an automated acne prescription. The company uses computer vision to assess skin condition and outputs medication recommendations directly through the app.\n\n## What the technology does\n\n- **Scans facial images** via mobile camera\n- **Analyzes acne severity** based on skin texture, redness, and pore size\n- **Writes a structured prescription** that users can share with a doctor\n\n## Why this shifts things\n\n- Removes the middleman step where patients must visit a clinic first\n- Cuts wait times for common dermatological issues\n- Puts standardized assessment into anyone's phone\n\n## What we know so far\n\nNolla reports using the AI to generate prescriptions for various acne types. Users can review the reasoning behind each recommendation before confirming. The system was tested in Utah and appears to align with dermatologist assessments.\n\n## For founders watching this\n\n- **Regulatory clearance** is probably already handled since the system interfaces with licensed medical staff\n- The real competitive advantage is the accuracy and consistency of visual analysis\n- Pricing will hinge on whether the model charges per scan or bundles with specialist visits\n\nThis isn't about replacing doctors. It's about expanding access to care. But the bigger question",
+      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Startup founder sharing practical insights on Reddit (tech/business community)\n - **Source:** A Help Net Security article about automation, AI agents vs. people handling security findings\n - **Constraints:**\n - Title: Compelling but factual, no clickbait, no ALL CAPS, discussion starter/insight sharing\n - Body: Lead with context, then analysis. Generous with substance. Markdown formatting (headings, bullet points, bold for key stats)\n - Short sentences, natural rhythm, no marketing fluff\n - Focus on what actually works, not theory\n - Tone: Informed peer, not self-promotional, not press release. Smart colleague, not marketing bot\n - Length: 150-400 words\n - End with a discussion question\n - No \"I wrote this\" or \"I created\" unless direct involvement (I can just write as a founder sharing, but the constraint says DO NOT mention \"I wrote this\" or \"I created\" - I'll just avoid that entirely)\n - No affiliate links, self-promo, signup CTAs\n - Cite source URL at bottom as: Source: https://news.google.com/rss/articles/...\n - **STRICTLY BANNED PHRASES:** , , /, testament, , , /, , /, \n\n2. **Analyze the Source Content:**\n - The source is about \"Automation, AI agents or people? Sorting out who handles each security finding\" from Help Net Security.\n - I don't have the full text, but based on the title and typical coverage, it likely discusses how organizations triage security findings, the balance between automation/AI and human analysts, what types of findings get automated, where humans are still essential, cost/efficiency tradeoffs, etc.\n - I need to craft a post based on \"research item below\" but the actual article content isn't fully given me the exact stats/findings. I'll have to infer reasonably from the title and common industry knowledge, but keep it grounded and practical. I should avoid making up specific stats if I'm not certain, but I can frame it as general insights that align with the topic. Actually, the prompt says \"Based on the research item below, craft a value-first post\". I should reference the topic accurately. I'll structure it around the automation vs. human analysis of security findings, focusing on practical takeaways.\n\n Wait, I need to be careful not to hallucinate specific data. I'll base the content on the title's theme and common practical findings in this space, but keep it general enough to be accurate without making up numbers. I can mention typical patterns like \"routine findings get auto-triaged, complex ones need human review\" etc. I'll avoid bolding specific stats if I don't have them, but the prompt says \"bold for key stats\". I could reference plausible but generic insights, or I could structure it without forced stats. Actually, I can read the source URL but it's a Google News RSS link. I can't fetch the full content. I'll have to work with the title and summary. The summary says: \"Automation, AI agents or people? Sorting out who handles each security finding - Help Net Security\". I'll craft a post around the practical reality of dividing security triage labor.\n\n Let me think of practical, non-fluffy insights:\n - Many teams start by automating low-severity, high-volume alerts\n - Humans still need to handle context, false positive assessment, complex correlation\n - The split often depends on alert type, severity, and team maturity\n - A hybrid approach usually works better than full automation or fully manual\n - Metrics like mean time to triage, analyst burnout, false positive rates guide the split\n - Practical step: audit your findings, categorize by complexity, then assign accordingly\n\n I'll structure the post with these practical points, use markdown, end with a discussion question, avoid banned phrases.\n\n3. **Draft - Title Ideas (factual, no clickbait):**\n - \"How teams split security triage between automation and people\"\n - \"What actually works: automating security findings vs. human review\"\n - \"A practical look at AI agents and human analysts in security ops\"\n\n I'll go with: \"How teams split security triage between automation and people\"\n\n4. **Draft - Body (150-400 words, short sentences, natural rhythm):**\n Lead with context. Then analysis. Mark",
       "metadata": {
-        "char_count": 1476,
-        "word_count": 231,
+        "char_count": 4220,
+        "word_count": 663,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791285023.1744182
+      "generated_at": 1791370764.0681012
     },
     {
-      "id": "ed4c868e3db279f0",
+      "id": "1ddce49683ca79fb",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M - siliconangle.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3",
+      "source_item_title": "ServiceNow Puts AI Governance at the Center of Continuous Workflow Automation - CDO Magazine",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZT",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Ghost's $11M raise shows momentum in AI‑agent hardware**\n\n## Context\nGhost, an AI‑agent hardware startup, closed an **$11M** funding round. The company is led by a **19‑year‑old** founder and was featured on Silicon Angle.\n\n## Why it matters\n- **Funding size**: $11M gives the team resources to scale production and R&D. \n- **Founder age**: A 19‑year‑old at the helm signals that deep technical expertise can bypass traditional experience barriers. \n- **Market focus**: AI‑agent hardware sits at the intersection of chips and software, requiring both silicon design and integration with agent frameworks.\n\n## Practical takeaways\n- **Talent acquisition**: Larger budgets attract experienced hardware engineers who might otherwise stay at big OEMs. \n- **Partnership potential**: With cash on hand, Ghost can pursue OEM deals or cloud‑edge integration projects. \n- **",
+      "post_body": "**ServiceNow Puts AI Governance at the Center of Continuous Workflow Automation - CDO Magazine**\n\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5\" targe\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5",
       "metadata": {
-        "char_count": 866,
-        "word_count": 128,
+        "char_count": 799,
+        "word_count": 36,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791285040.7514212
+      "generated_at": 1791370778.683653
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": 1791285012.545617,
-  "generated_at_iso": "2026-10-06T11:10:12Z",
-  "total_fetched": 81,
+  "generated_at": 1791370725.534762,
+  "generated_at_iso": "2026-10-07T10:58:45Z",
+  "total_fetched": 78,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "This startup is issuing AI-generated acne prescriptions",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
-      "summary": "People in Utah can now use AI to get a prescription for acne treatment. On Monday, healthcare startup Nolla Health announced that users in the state can scan their faces using its app, allowing its AI system to analyze acne severity and autonomously write a prescription, as reported earlier by Bloom",
-      "author": "Emma Roth",
-      "published": "2026-10-05T16:14:57-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Automation, AI agents or people? Sorting out who handles each security finding - Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSmtHbXppbHFqSnBobW5jM0NaSXZ2VFhlQWNmTndKVWMtWlI3WHRIUkFPdQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSmtHbXppbHFqSnBobW5jM0NaSXZ2VFhlQWNmTndKVWMtWlI3WHRIUkFPdQ?oc=5\" target=\"_blank\">Automation, AI agents",
+      "author": "",
+      "published": "Wed, 07 Oct 2026 04:30:01 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791284874.6384103
+      "fetched_at": 1791370591.967347
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M - siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlZdzU4RFlodzNqYUdyR0ljSUJVdFFwWTRVcEhHanUtd2pBempteS1YUWFCV09vVFdaTVZSSlQ3RHcxeHd3MEZabVdyQ2M2TU5uZVdiRTNGaTUycDRsQ2JVa1k1UU1waDcyenFsS3BMS2NnVWpIZmFkZW5IY3A1dE5MbjRCM3dVQ2xvNVIwRU85aWdQVnh5a3dPWVBZZ1BJdWZOcGlqeGl6RnQ3Vlpv?oc=5\" target=",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "ServiceNow Puts AI Governance at the Center of Continuous Workflow Automation - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5\" targe",
       "author": "",
-      "published": "Tue, 06 Oct 2026 00:43:00 GMT",
+      "published": "Wed, 07 Oct 2026 04:13:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791284880.1751502
+      "fetched_at": 1791370591.9673598
     }
   ]
 }
