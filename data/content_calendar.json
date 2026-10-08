@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791370778.709606,
-  "last_updated_iso": "2026-10-07T10:59:38Z",
-  "total_records": 145,
+  "last_updated": 1791458157.8203008,
+  "last_updated_iso": "2026-10-08T11:15:57Z",
+  "total_records": 147,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3120,6 +3120,48 @@
       },
       "created_at": 1791370778.6895535,
       "updated_at": 1791370778.709549,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "e42d60b43908f5be",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Process automation gets industry depth from Infor AI agents - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkJjQWt1T2JmRGp0S3Jzc1ZlbjB3QlRfZTlNNURpZzcxSmNEUFVjdGFMX2Z0RUdtTEhSRnpNQmluQ1JaVmVJR1ZjdEpiRDVNVzJFTXU5ZjdZOTJrUUpnTHBzMDJuaFNjZHFXOTVpUHQ1ajVIZXdEbXFLZzFHNlVkRFpYcUk4QkFqWnYzS3lDcTF5WU9pRm5zZ3lWWVhKb0hxSXNzVmxCOVlhc2xtRU40?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791458157.7988307,
+      "updated_at": 1791458157.8099463,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "9900e14472f042e2",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Nvidia, Samsung back $90M round for AI agent startup Nous Research - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG0xSUR2Z3FaYjRYTU9QMTliSURncWI5Zk9BMnBwVjkxQ2NTVVhVeUdTUHlUdHNEdHFHa1hYcHB1bTEtcXhjaTNVU19ZRmZ0cWQzTUMwUElNTUtvSi13V09hTkVEYnY3QUhSSzdZcFZNZlo2aHpibEJTU0RNNjFtUnY5U1hnYTJObkV1QTI4cmhKZThIUXQ5djgweEtZTjgxMmZz?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791458157.7988374,
+      "updated_at": 1791458157.820227,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

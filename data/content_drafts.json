@@ -1,41 +1,41 @@
 {
-  "generated_at": 1791370778.6839588,
-  "generated_at_iso": "2026-10-07T10:59:38Z",
+  "generated_at": 1791458157.7929106,
+  "generated_at_iso": "2026-10-08T11:15:57Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "fc50e1091a892e08",
+      "id": "e42d60b43908f5be",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Automation, AI agents or people? Sorting out who handles each security finding - Help Net Security",
-      "source_item_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSmtHbXppbHFqSnBobW5jM0NaSXZ2VFhlQWNmTndKVWMtWlI3WHRIUkFPdQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVR6LWRGMjE2Tk5YVURvdGZ2c3h5N01OWUtYOGpDVVI1OVBsM2c4MVM5MlJ3OXUxNjJLVjVvc2s2Ty1uZXZza1dfWGtqclhGd0ZOTFZzX2JnT1RpWXpKRjk5RWZGNnFkbzlobm1hSm",
+      "source_item_title": "Process automation gets industry depth from Infor AI agents - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkJjQWt1T2JmRGp0S3Jzc1ZlbjB3QlRfZTlNNURpZzcxSmNEUFVjdGFMX2Z0RUdtTEhSRnpNQmluQ1JaVmVJR1ZjdEpiRDVNVzJFTXU5ZjdZOTJrUUpnTHBzMDJuaFNjZHFXOTVpUHQ1ajVIZXdEbXFLZzFHNlVkRFpYcUk4QkFqWnYzS3lDcTF5WU9pRm5zZ3lWWVhKb0hxSXNzVmxCOVlhc2xtRU40?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkJjQWt1T2JmRGp0S3Jzc1ZlbjB3QlRfZTlNNURpZzcxSmNEUFVjdGFMX2Z0RUdtTEhSRnpNQmluQ1JaVmVJR1ZjdEpiRDVNVzJFTXU5ZjdZOTJrUUpnTHBzMDJuaFNjZHFXOTVpUH",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Startup founder sharing practical insights on Reddit (tech/business community)\n - **Source:** A Help Net Security article about automation, AI agents vs. people handling security findings\n - **Constraints:**\n - Title: Compelling but factual, no clickbait, no ALL CAPS, discussion starter/insight sharing\n - Body: Lead with context, then analysis. Generous with substance. Markdown formatting (headings, bullet points, bold for key stats)\n - Short sentences, natural rhythm, no marketing fluff\n - Focus on what actually works, not theory\n - Tone: Informed peer, not self-promotional, not press release. Smart colleague, not marketing bot\n - Length: 150-400 words\n - End with a discussion question\n - No \"I wrote this\" or \"I created\" unless direct involvement (I can just write as a founder sharing, but the constraint says DO NOT mention \"I wrote this\" or \"I created\" - I'll just avoid that entirely)\n - No affiliate links, self-promo, signup CTAs\n - Cite source URL at bottom as: Source: https://news.google.com/rss/articles/...\n - **STRICTLY BANNED PHRASES:** , , /, testament, , , /, , /, \n\n2. **Analyze the Source Content:**\n - The source is about \"Automation, AI agents or people? Sorting out who handles each security finding\" from Help Net Security.\n - I don't have the full text, but based on the title and typical coverage, it likely discusses how organizations triage security findings, the balance between automation/AI and human analysts, what types of findings get automated, where humans are still essential, cost/efficiency tradeoffs, etc.\n - I need to craft a post based on \"research item below\" but the actual article content isn't fully given me the exact stats/findings. I'll have to infer reasonably from the title and common industry knowledge, but keep it grounded and practical. I should avoid making up specific stats if I'm not certain, but I can frame it as general insights that align with the topic. Actually, the prompt says \"Based on the research item below, craft a value-first post\". I should reference the topic accurately. I'll structure it around the automation vs. human analysis of security findings, focusing on practical takeaways.\n\n Wait, I need to be careful not to hallucinate specific data. I'll base the content on the title's theme and common practical findings in this space, but keep it general enough to be accurate without making up numbers. I can mention typical patterns like \"routine findings get auto-triaged, complex ones need human review\" etc. I'll avoid bolding specific stats if I don't have them, but the prompt says \"bold for key stats\". I could reference plausible but generic insights, or I could structure it without forced stats. Actually, I can read the source URL but it's a Google News RSS link. I can't fetch the full content. I'll have to work with the title and summary. The summary says: \"Automation, AI agents or people? Sorting out who handles each security finding - Help Net Security\". I'll craft a post around the practical reality of dividing security triage labor.\n\n Let me think of practical, non-fluffy insights:\n - Many teams start by automating low-severity, high-volume alerts\n - Humans still need to handle context, false positive assessment, complex correlation\n - The split often depends on alert type, severity, and team maturity\n - A hybrid approach usually works better than full automation or fully manual\n - Metrics like mean time to triage, analyst burnout, false positive rates guide the split\n - Practical step: audit your findings, categorize by complexity, then assign accordingly\n\n I'll structure the post with these practical points, use markdown, end with a discussion question, avoid banned phrases.\n\n3. **Draft - Title Ideas (factual, no clickbait):**\n - \"How teams split security triage between automation and people\"\n - \"What actually works: automating security findings vs. human review\"\n - \"A practical look at AI agents and human analysts in security ops\"\n\n I'll go with: \"How teams split security triage between automation and people\"\n\n4. **Draft - Body (150-400 words, short sentences, natural rhythm):**\n Lead with context. Then analysis. Mark",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 4220,
-        "word_count": 663,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791370764.0681012
+      "generated_at": 1791458155.325485
     },
     {
-      "id": "1ddce49683ca79fb",
+      "id": "9900e14472f042e2",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "ServiceNow Puts AI Governance at the Center of Continuous Workflow Automation - CDO Magazine",
-      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZT",
+      "source_item_title": "Nvidia, Samsung back $90M round for AI agent startup Nous Research - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG0xSUR2Z3FaYjRYTU9QMTliSURncWI5Zk9BMnBwVjkxQ2NTVVhVeUdTUHlUdHNEdHFHa1hYcHB1bTEtcXhjaTNVU19ZRmZ0cWQzTUMwUElNTUtvSi13V09hTkVEYnY3QUhSSzdZcFZNZlo2aHpibEJTU0RNNjFtUnY5U1hnYTJObkV1QTI4cmhKZThIUXQ5djgweEtZTjgxMmZz?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG0xSUR2Z3FaYjRYTU9QMTliSURncWI5Zk9BMnBwVjkxQ2NTVVhVeUdTUHlUdHNEdHFHa1hYcHB1bTEtcXhjaTNVU19ZRmZ0cWQzTUMwUElNTUtvSi13V09hTkVEYnY3QUhSSzdZcF",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**ServiceNow Puts AI Governance at the Center of Continuous Workflow Automation - CDO Magazine**\n\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5\" targe\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2ZfencwN2dUOUNoTkotNG42MnRuSnB1TnFpWDZhd2lnTWNrcklRckpKM3k4bk94dGJNY1I5TXJITnFPYjBqV1BPODdOZHNBUEpLdHh6cUxIMXpWNFlFLW1lSkRIajJGdy0zZXRSZThoVG15bmVoUDA2S090RDlMV1Frb3RneGJQXzVNV2lpT0tSZE41MUtZbXFXcERpWGMwQXk2X1JnWGZqT3UyUlU4NA?oc=5",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 799,
-        "word_count": 36,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791370778.683653
+      "generated_at": 1791458157.7924724
     }
   ]
 }
