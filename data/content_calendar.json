@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791544518.7429948,
-  "last_updated_iso": "2026-10-09T11:15:18Z",
-  "total_records": 149,
+  "last_updated": 1791628311.3040733,
+  "last_updated_iso": "2026-10-10T10:31:51Z",
+  "total_records": 151,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3204,6 +3204,48 @@
       },
       "created_at": 1791544518.719614,
       "updated_at": 1791544518.74293,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "9a07caa734d52e9c",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Google launches enterprise AI agent for workspace automation with multi-platform integrations - Adgully.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODBQYUVNUUk0V3lqTXJLSlBfMGNxTFhHYkRnWm1BdXFOQ3pIZEZSWDFZalF1TXFFVTFyZTdZRlBLNDJHSDlIRGZVbVZUYWVrRzQtR1BCZWJJRzlpaFBuRkVzdkhISkdueHBCWHlqMERxRHY4cXFQU2tsMlY3bDNSTnhsUTJ3Tkt4QlVsbFc2T2FRWXJCVlkta19BVjhGSFZ4eXZ0SFQ0aEpWX2FoX3JJLUJwWEtiaVlmbDg0a0tod1dVSDZaMldZ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791628311.2795868,
+      "updated_at": 1791628311.2893658,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "679cadcc684d9244",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**China Blocks Meta's $2B Manus Takeover, Startup Secures $500M Anyway** \n\nMeta’s attempted $2 billion acquisition of Chinese AI agent startup Manus has fallen through after Chinese regulators blocked the deal. The move underscores growing scrutiny over foreign tech dominance in China’s AI sector. But here’s the twist: Manus just raised $500 million in a new funding round despite the setback. \n\n### The Blocked Deal \n- Meta withdrew its offer after Chinese authorities raised national security concerns, per reports. \n- The takeover would have given the U.S. tech giant access to Manus’s AI agent technology, which powers autonomous tasks like research and coding. \n- China’s stance aligns with efforts to curb foreign control over strategic tech assets. \n\n### What This Means for AI Startups \nManus’s ability to secure $500 million without Meta’s backing signals resilience. The round was led by Tencent, Sequoia Capital China, and other investors, showing strong domestic and regional confidence. \n\n**Key takeaways:** \n- Regulatory hurdles in China can derail big-tech ambitions, but startups can pivot to local funding. \n- Investors are still betting heavily on AI agents, even amid geopolitical tensions. \n- China’s regulatory environment is becoming a gatekeeper for cross-border deals, forcing startups to adapt. \n\nThis isn’t just about Meta losing out—it’s a sign that China’s AI ecosystem is maturing its own capital networks. Startups are proving they can thrive without foreign giants, especially when backed by local players like Tencent. \n\nHow should startups navigate geopolitical risks to secure funding? Are we seeing the rise of region-specific AI ecosystems, and what does that mean for global competition? \n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNM21Bdnl3eTl0Tm5iaHpZOGNFZjBFY0phVGFFWThrelVHanVrbTFGR1pEOUVLMUh3LXN2NmtnektBcU40VUlybUt2MTk2WG51WWI0SkdQdjFNVU4yWERqNXZUcVloRHZSZGgta1UzamlGT0tlY1BzZnZXX0ZCSWl5WmphVVdpX0tqNFZrMktYbXdVVE9rM290YUI4b3RNZ0w1Mk5xRA?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "China Killed Meta’s $2B Manus Takeover — the AI Agent Startup Just Secured $500M Anyway - eGamers.io",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM21Bdnl3eTl0Tm5iaHpZOGNFZjBFY0phVGFFWThrelVHanVrbTFGR1pEOUVLMUh3LXN2NmtnektBcU40VUlybUt2MTk2WG51WWI0SkdQdjFNVU4yWERqNXZUcVloRHZSZGgta1UzamlGT0tlY1BzZnZXX0ZCSWl5WmphVVdpX0tqNFZrMktYbXdVVE9rM290YUI4b3RNZ0w1Mk5xRA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2005,
+        "word_count": 262,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791628311.279593,
+      "updated_at": 1791628311.304024,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
