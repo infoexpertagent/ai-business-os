@@ -29753,7 +29753,241 @@
       "title": "(CFOU) Stock Market Analysis (CFOU:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1791628195.0797071
+    },
+    "ee20bb1e75917ebb6d2be3aa07234221b0712634edb99fda9cb0cd70857b8919": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009337/satya-nadella-says-we-should-assume-all-ai-models-are-compromised",
+      "title": "Satya Nadella says we should assume all AI models are ‘compromised’",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.1374078
+    },
+    "91afa39fb85e94e4ec3b5c96350f635eb289b111b7cf6b4c640e551570824bb7": {
+      "url": "https://www.theverge.com/entertainment/1009309/distrokid-take-down-songs-umg-lawsuit",
+      "title": "DistroKid has been quietly taking down songs in response to UMG lawsuit",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.18433
+    },
+    "d6a6c803d187980ad33d441412669daf82776cb6842f171c58362b53f778b8a1": {
+      "url": "https://www.theverge.com/tech/1009294/ledger-wallet-tampering-suspected-after-reports-of-crypto-thefts",
+      "title": "Ledger wallet tampering suspected after reports of crypto thefts",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.3972418
+    },
+    "9518f6fe3d66d481035d5275f3a452c8a12d81a9c43ac4c3313849e1b0c34f01": {
+      "url": "https://www.theverge.com/entertainment/1008654/k-pop-sunmi-wonder-girls-interview",
+      "title": "K-pop star Sunmi loves Notion and ear cleaning videos",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.5217679
+    },
+    "10632356fad67208ca7dc767385705e6f4c8ba0fc4a30ca798881fb19718c93d": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
+      "title": "Anthropic is cutting off its internal evaluations from the internet",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.6332624
+    },
+    "7ef819c9401447856f778c3f9ac76d5d9f0f653fa17eb5d1f044c0bd0691ea9f": {
+      "url": "https://www.theverge.com/podcast/1008733/warner-skydance-paramount-ellison-debt-failure",
+      "title": "Will Warner Bros. kill Skydance — or will David Ellison kill Warner Bros?",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.7579541
+    },
+    "80acb1a36c1f9d803e17cce925298829e920e47e15c81e97fcd5898f649cbc62": {
+      "url": "https://www.theverge.com/tech/1008957/lg-mrgb95b-rgb-led-tv-review",
+      "title": "LG’s RGB LED TV is good for certain situations, but an OLED is better",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.8488412
+    },
+    "f51a0c702a5dfb9a9528bd578285b15053e95ee4484d44eb8177649993b3a97d": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009051/privacy-ai-agent-promises-openai-meta-muse-dots",
+      "title": "AI agent makers are promising privacy — will they deliver?",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715311.9545245
+    },
+    "6c9ffa6f46fe90fb23f3cd47b2f5091b63becff8090854bfe0665106c19f5495": {
+      "url": "https://www.theverge.com/tech/1008836/social-reckoning-cupertino-techlash-installer",
+      "title": "The techlash has gone Hollywood",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715312.2840931
+    },
+    "1f734b1335f30968700629b27fa0a9fadb86bef9bf2e11e6da921929599c50f5": {
+      "url": "https://www.theverge.com/transportation/1005502/telo-mt1-review-ev-tiny-truck",
+      "title": "The Telo MT1 is a big truck trapped in a tiny truck’s body",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791715312.394155
+    },
+    "17c20f8f0ce3fda4329c9ecf7bfe866949716fa6d83a3db8486fbd856603e2d9": {
+      "url": "https://www.wired.com/story/best-gifts-for-travelers/",
+      "title": "13 Best Gifts for Every Traveler Should Have (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.627176
+    },
+    "62a7322bf53472d74409a5f6d77c6e5db7af039ed2f18f1813ff75f809e73e98": {
+      "url": "https://www.wired.com/story/inside-the-muslim-manosphere-policing-women-online/",
+      "title": "Inside the Muslim Manosphere Policing Women Online",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.6728816
+    },
+    "32191a2b0b826fe5c7e6fa451401b996f45a269b6e8229f1afe683159eeeddf9": {
+      "url": "https://www.wired.com/story/midterm-races-decide-data-centers-political-fate/",
+      "title": "These Midterm Races Will Decide Data Centers’ Political Fate",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.7504919
+    },
+    "f02a966fe5d56f19abce28cad9aa8ce3d4c2818e26e0850550a1d877eb94632e": {
+      "url": "https://www.wired.com/story/super-el-nino-climate-change-connections/",
+      "title": "How the 2026 Super El Niño and Climate Change Are Related",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.814586
+    },
+    "d984795763f3e9a9f1dcdc50aaed86cd63dcb9363af4352f225ce803429c1fc0": {
+      "url": "https://www.wired.com/story/californias-tallest-and-most-iconic-trees-are-getting-heat-stroke/",
+      "title": "California’s Tallest and Most Iconic Trees Are Getting Heatstroke",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.952336
+    },
+    "21e37a0fe358f6f17b08d5474018d09746433a11c9b808db0c5f48c056809b85": {
+      "url": "https://www.wired.com/story/ai-is-getting-really-good-at-messing-with-cybercriminals/",
+      "title": "AI Is Getting Really Good at Messing With Cybercriminals",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715312.9996786
+    },
+    "8cc895010ed6ccb687129e409a34e5c057da7ce30aa799c2efa88fba3a7e6d96": {
+      "url": "https://www.wired.com/gallery/gifts-for-lego-lovers/",
+      "title": "Best Lego Gifts for Brick Builders (2026): Smart Bricks, Video Games, and More",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715313.1835454
+    },
+    "be8527422864b2b9fdb26c21b5ef2e11f2677cdce5d2a970051d01945617cdbf": {
+      "url": "https://www.wired.com/gallery/best-smart-scales/",
+      "title": "The Best Smart Scales for Tracking Weight and Body Composition (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791715313.2318635
+    },
+    "e70428b1b85af661d3535439473173dd3c85361687306ce93f009fe1fe211243": {
+      "url": "https://arstechnica.com/science/2026/10/the-psychedelic-brain-looks-like-chaos-underneath-theres-order/",
+      "title": "One with the world? A new look at brains transformed by psychedelics.",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1791715313.5371847
+    },
+    "45e58d3838b81e46dde9c40d44489ff41968ba96c00faa72e1efe934fef9bf95": {
+      "url": "https://ircv3.net/",
+      "title": "IRCv3",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715316.958065
+    },
+    "fa4091fe16a9c38178fe897184ef15eebf620508222a3a1f6915dcfcd17811b9": {
+      "url": "https://daverupert.com/2026/09/i-wish-you-the-best-in-the-offline/",
+      "title": "I wish you the best in the Offline",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.0289228
+    },
+    "919b883d5cd6a88b2729a8737fa7496f6a40d7140b1f130553006fcf8f0ad07f": {
+      "url": "https://status.yandex.cloud/en/incidents/2136",
+      "title": "3rd Yandex Cloud Data Center Was Hit",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.074587
+    },
+    "7ac2124e6d2f50e8b9728138e449c334193cd5713bb52d62928e75ae935a8774": {
+      "url": "https://lineageos.org/Changelog-32/",
+      "title": "LineageOS 24.0",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.1414194
+    },
+    "0e95dcb37dcafd07bbf6ca528437a029343f2eeed3a5222ce8589c8319e66cda": {
+      "url": "https://www.youtube.com/watch?v=XiZmM6hwwAU",
+      "title": "GameBoy on E-Paper ESP32 at 30FPS [video]",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.1879518
+    },
+    "1fda6b330349f12e76c40628cfd6d9b7edce4ab68fc69b11db80094c92d83e6a": {
+      "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
+      "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.2357776
+    },
+    "58c0f5085f5004d7314313a97ff0eeee5d6c55db7044a3614c004860088c1ba1": {
+      "url": "https://buy-european.net/en/alternatives",
+      "title": "European Alternatives",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.2859144
+    },
+    "ff2bda49f288b1ccc0410c71f7eaf731b926d5b35f79142eec62cc16bf307f25": {
+      "url": "https://github.com/othermod/PSPi-Version-6",
+      "title": "PSPi 6 – Raspberry Pi in a PSP",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.3357985
+    },
+    "5e73eb153eea4b77d95e593973c4c7dcf7120366b3d1aa8554a547ca1c69e2c3": {
+      "url": "https://nishtahir.com/build-your-own-decision-model/",
+      "title": "Build your own decision model",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.384065
+    },
+    "64796daf5e0cd8ee00b7b4c213a8d820768b78333f6b214fa5b715d515177e19": {
+      "url": "https://housing.over.pizza/",
+      "title": "A city-building game in which the city would prefer you didn't",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.4336717
+    },
+    "87a9cb0c36cbde85ce3a839f477562e40391feff3c66d75a446fce15832f2316": {
+      "url": "https://www.thomas-huehn.com/knuth-reward-check/",
+      "title": "Knuth reward check",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.4815464
+    },
+    "6a5418768a557a665176398a7b55bb0e85607f74e06e1523ba3cbf245e3b97ee": {
+      "url": "https://ghuntley.com/unikernels/",
+      "title": "Unikernels were hard. key word: were",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.5662746
+    },
+    "e6e1c139b0122edf8c3b68a7cbefd2c31210b0c079200b10661da8282d50fea4": {
+      "url": "https://github.com/rociiu/talorys",
+      "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791715317.615495
+    },
+    "1458921463ed18358f3ad76de7510d317ac95470285fcc747bf0ef2063ef7211": {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWw0aVNEcE5aMEdoVVpXb0dWaVVjMWhSMVE5dUhHbl90TTZIam9YQUNoeHRrbG9nSFVqb2FrZ2ZTODNyWmdsU0xmVUNGbWpyUkoyWlUxeHdTMnlFRFZIdUNUNjktUEp6cXVYc3REQXpiMDlMNEZLZWo5ak5DMzZQUFVic3RCSktwRjR0VnJNbFYxMFFNLUtHSkxMRldHYWFoMDFtWUh6OGQtUUVKRnlTaTB6YnA?oc=5",
+      "title": "The Back-Office Agent Wave Is Already Redesigning Jobs in Procurement, Finance, and Accounting - Forkast News",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715318.1641345
+    },
+    "60510570263ff7192595a0f2acba6cc5a378b26c4a57f7d5ce4c911a0d3035d1": {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wMVlZaVNpd2ZBb0tWZUN5aEM5dUt4dTNSTnpfUTA2LUxFZWptUkNfc2JyaXhVaUxjZ211b0dTckJKeUJ0RGlhcW92eWtzNXNwQ2hUUVYzLTNHbmJfdnk4NXN6Z29jM0QxNGk2SmVIM1U?oc=5",
+      "title": "AI-Powered Finance Workflows: Versapay Expands Its AI Tools Beyond Cash Application - Trend Hunter",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715319.3161502
+    },
+    "93c38cc4d071179568b8cb0862cf7c46e7bf9d9b58cbdedda48cd47b93498645": {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXeWlqRm40WG92VnpRaThiNzhGQTluenJub2ZHc0pUZDRjYmE1S0tzRXVPWW5kTlB1ZmNCRk13NFItc2tpMFlYa2ZEVWxvOWk0Qlk4YUZkSFhaMi1GazJpWmtQaTBiaWpXcTFkUXdUdVg4b0FBblhpdWctamFDdGs?oc=5",
+      "title": "NICE Stock Analysis: Buy or Sell? - The Motley Fool",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715322.5771697
+    },
+    "682063d772eeb8ab6be872ea43c66578e68bb9875f2249320715850440923c08": {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFGaHNicnBIZXpPSXNoODJqVTZqNklvTnB6MmVIeEFJTW9TODNPMWZ1TnJNeDh5ZkJYejBKeGMyNEItbHd0R1p5eVB2SEQwZGZkNWV0ckQwR1l6ZFZXM05qZEJxUlNrTk5aNDhkQnhIcEJTR3dSYnZKNVA0MEt6dVloWmxFX0NIT3lXQUY2Snp5bE5SUXRHbE5SeUN3RVY0dERoVzFhcnlQZ3ZNSVhqQ3c4ZlU?oc=5",
+      "title": "Stock Market Week Ahead: Gathering Election, Earnings Momentum - Investor's Business Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715322.623753
+    },
+    "fbe04a18b00a7b19c3253972d32ccbbb0d96573b7b4a24b80445c1d8a40412c8": {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmYyczBDLXFITWdQeVhra1NDUjlENVBCLXdkMGhSbjlXMmRxbVVoU3lDdnBvdFkwLU55bFNOWHJyUnRfcy1zbHZqNGJRQ29qNU04VTB2VktaZlZvTmhlVjFmczZPQk5obWhWX2NtMVBrRnpWb05XZ050eXhaaDBDd3V3c0ZuMTl5Smh1d1BGejM?oc=5",
+      "title": "(ZBI) Strategic Market Analysis (ZBI:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715322.688054
+    },
+    "acd7a2f01af8a00d26bb10009a249cf563f51fa95189d680acbf6a5e0b606dd1": {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTlIzT0I4YllUMEFtWmlDcDVqTVVScGhPYXFuRHJtQy1wYi1TNnkteERSblhUWTB4aDlpb3dTRHJUZmhOd09nVDVpVEFDaXA1Q0s1MWt1T0VRMFRpUGo5WmRUa1UyQ2NxZXFXbEZNSjBTdGpma0tjM013UExraUZhUHlRUGdkZW9FYm5vZjBGNUJhbHYwVmNiOXJLVllhYmRSZThaVnlGR1UyRDh1LVNSZDhQcVVHbS1pZ3hGWXA4MjVYVW16V0o4bnhBU25pelFLSm5yWkFucXFBbkh5MlBxYjk5WXVMTElSWlBVVWN4ZENoU1d0MTN2eHF3?oc=5",
+      "title": "The midterms are coming. Here's what the stock market has actually done before and after since 1874 - ABC17NEWS",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715322.7342427
+    },
+    "f1e25e423b99e3b522dd3dc981ab692567decca84299139e5f6e489be8212064": {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHZYeENTdk1PaGpKVHJuUzYxSThaSmFHZGZXWVFNcmpBeEVVY05EVVZ0OWs2UnJlRHFJQTVIWHR5eDFJWk9xVE5TTHBsSmxWR3MtZlVyYjdUQWFLQTRpbVptd0NHTFoxSndpVGJ1d2hzQTAzakhaSkZxeHlTWldPM0JVUkNSU01sT3ZhdTRFRWU?oc=5",
+      "title": "(RGQP) Advanced Equity Analysis (RGQP:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791715322.7866142
     }
   },
-  "last_updated": 1791628195.0797799
+  "last_updated": 1791715322.7866726
 }

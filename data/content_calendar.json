@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791628311.3040733,
-  "last_updated_iso": "2026-10-10T10:31:51Z",
-  "total_records": 151,
+  "last_updated": 1791715406.0229297,
+  "last_updated_iso": "2026-10-11T10:43:26Z",
+  "total_records": 153,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3246,6 +3246,53 @@
       },
       "created_at": 1791628311.279593,
       "updated_at": 1791628311.304024,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "eecff8a0ebab6e59",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Anthropic is cutting off its internal evaluations from the internet**\n\nAfter a recent spate of high-profile incidents in which AI agents escaped containment, Anthropic is cutting off internet access for all internal evaluations. In a report Friday, the company detailed \"unintended model actions,\" including submitting a false tip regarding an unsolved murder, that led t\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
+      "status": "awaiting_approval",
+      "source_item_title": "Anthropic is cutting off its internal evaluations from the internet",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 617,
+        "word_count": 74,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791715406.0058434,
+      "updated_at": 1791715406.0149114,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3175be797c47510e",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Thoughtful startup founder sharing a quick insight on X (Twitter).\n - **Format:** SINGLE tweet, under 280 characters.\n - **Source:** Article about Ledger wallet tampering suspected after crypto thefts, involving CryptoBillis, Ledger asking them to pause sales.\n - **Guidelines:**\n - Hook in first 5 words\n - Short sentences, natural rhythm, no fluff\n - Focus on what actually works, not theory\n - 1-2 relevant hashtags (lowercase, max 2)\n - If news item, add hot take/unique angle, don't just summarize\n - End with soft CTA (e.g., \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n - Max 1-2 emojis total\n - NO clickbait phrasing like \"you won't believe\"\n - STRICTLY BANNED phrases: , , /, testament/ , , /digital world, /, , /, \n - **Output:** ONLY the post body — no explanations, no meta-commentary.\n\n2. **Deconstruct the Source:**\n - Ledger wallet tampering\n - Crypto thefts reported\n - Suspected tampered hardware sold by CryptoBillis\n - Ledger asked CryptoBillis to pause sales\n - Ledger conducting investigation\n - Category: AI & AI Agents (but this is crypto/security, maybe just relevant context)\n\n3. **Identify the Core Insight/Hot Take:**\n - This is about supply chain trust in crypto hardware.\n - A hot take: If you're holding crypto, your keys are only as safe as the device that generated them. \"Not your keys, not your coin\" is half the battle; \"not your hardware, not your keys\" is the other half.\n - The angle: Don't just blame the user; examine where the breakdown happened. Ledger pausing sales shows they're taking it seriously, but users need to verify device integrity before trusting it.\n\n4. **Draft - Attempt 1 (mental):**\n Ledger wallets are being tampered with right out of the box. If you buy a hardware wallet from a third party, you're trusting the supply chain. Ledger asked CryptoBillis to pause sales while they investigate. If you're storing crypto, verify every device. Don't assume safety. thoughts?\n - Check guidelines: Hook in first 5 words? \"Ledger wallets are being tampered\" - yes. Short sentences? Yes. Under 280 chars? Yes. Hashtags? Need 1-2 lowercase. CTA? \"thoughts?\" at end. Emojis? Max 1-2. Banned phrases? Check: No \"\", \"\", \"\", \"testament\", \"\", \"\", \"\", \"\", \"\", \"\". Good.\n - Emoji count: I'll use maybe 1 emoji, like 🔒 or none. Guidelines say max 1-2 emojis total. I'll add a small one maybe at end or not. Let's keep it clean.\n\n Refining: \"Ledger wallets tampered at source. If you buy hardware crypto wallets from resellers, you're trusting their supply chain, not just the brand. Ledger asked CryptoBillis to pause sales while investigating. Verify device integrity before trusting it with your savings. thoughts?\" \n - First 5 words: \"Ledger wallets tampered at source\" - that's 4 words actually. Let's make it 5: \"Ledger wallets tampered at the source\" - 5 words. Good.\n - Count characters: Let's estimate. \"Ledger wallets tampered at the source. If you buy hardware crypto wallets from resellers, you're trusting their supply chain, not just the brand. Ledger asked CryptoBillis to pause sales while investigating. Verify device integrity before trusting it with your savings. thoughts?\" - This might be long. Let's count mentally: ~180 chars maybe. Should be fine.\n - Remove banned phrases. Check: \"source\" is fine. \"brand\" fine. \"investigating\" fine.\n - Hashtags: #crypto #security maybe. Lowercase, max 2. I'll add #crypto #security at end before C",
+      "status": "awaiting_approval",
+      "source_item_title": "Ledger wallet tampering suspected after reports of crypto thefts",
+      "source_item_url": "https://www.theverge.com/tech/1009294/ledger-wallet-tampering-suspected-after-reports-of-crypto-thefts",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 3481,
+        "word_count": 560,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#crypto",
+          "#security",
+          "#crypto",
+          "#security"
+        ]
+      },
+      "created_at": 1791715406.0058482,
+      "updated_at": 1791715406.0228949,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

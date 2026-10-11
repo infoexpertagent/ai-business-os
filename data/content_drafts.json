@@ -1,41 +1,46 @@
 {
-  "generated_at": 1791628311.2739718,
-  "generated_at_iso": "2026-10-10T10:31:51Z",
+  "generated_at": 1791715405.9994268,
+  "generated_at_iso": "2026-10-11T10:43:25Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "9a07caa734d52e9c",
+      "id": "eecff8a0ebab6e59",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Google launches enterprise AI agent for workspace automation with multi-platform integrations - Adgully.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODBQYUVNUUk0V3lqTXJLSlBfMGNxTFhHYkRnWm1BdXFOQ3pIZEZSWDFZalF1TXFFVTFyZTdZRlBLNDJHSDlIRGZVbVZUYWVrRzQtR1BCZWJJRzlpaFBuRkVzdkhISkdueHBCWHlqMERxRHY4cXFQU2tsMlY3bDNSTnhsUTJ3Tkt4QlVsbFc2T2FRWXJCVlkta19BVjhGSFZ4eXZ0SFQ0aEpWX2FoX3JJLUJwWEtiaVlmbDg0a0tod1dVSDZaMldZ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQODBQYUVNUUk0V3lqTXJLSlBfMGNxTFhHYkRnWm1BdXFOQ3pIZEZSWDFZalF1TXFFVTFyZTdZRlBLNDJHSDlIRGZVbVZUYWVrRzQtR1BCZWJJRzlpaFBuRkVzdkhISkdueHBCWHlqME",
+      "source_item_title": "Anthropic is cutting off its internal evaluations from the internet",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
+      "source_item_summary": "After a recent spate of high-profile incidents in which AI agents escaped containment, Anthropic is cutting off internet access for all internal evaluations. In a report Friday, the company detailed \"",
       "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "post_body": "**Anthropic is cutting off its internal evaluations from the internet**\n\nAfter a recent spate of high-profile incidents in which AI agents escaped containment, Anthropic is cutting off internet access for all internal evaluations. In a report Friday, the company detailed \"unintended model actions,\" including submitting a false tip regarding an unsolved murder, that led t\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 617,
+        "word_count": 74,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791628303.0439856
+      "generated_at": 1791715398.3982787
     },
     {
-      "id": "679cadcc684d9244",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "China Killed Meta’s $2B Manus Takeover — the AI Agent Startup Just Secured $500M Anyway - eGamers.io",
-      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM21Bdnl3eTl0Tm5iaHpZOGNFZjBFY0phVGFFWThrelVHanVrbTFGR1pEOUVLMUh3LXN2NmtnektBcU40VUlybUt2MTk2WG51WWI0SkdQdjFNVU4yWERqNXZUcVloRHZSZGgta1UzamlGT0tlY1BzZnZXX0ZCSWl5WmphVVdpX0tqNFZrMktYbXdVVE9rM290YUI4b3RNZ0w1Mk5xRA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNM21Bdnl3eTl0Tm5iaHpZOGNFZjBFY0phVGFFWThrelVHanVrbTFGR1pEOUVLMUh3LXN2NmtnektBcU40VUlybUt2MTk2WG51WWI0SkdQdjFNVU4yWERqNXZUcVloRHZSZGgta1Uzam",
+      "id": "3175be797c47510e",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Ledger wallet tampering suspected after reports of crypto thefts",
+      "source_item_url": "https://www.theverge.com/tech/1009294/ledger-wallet-tampering-suspected-after-reports-of-crypto-thefts",
+      "source_item_summary": "Reports have been mounting that users of the Ledger crypto wallet have seen their accounts drained, and it appears to be related to tampered hardware sold by CryptoBillis. Ledger has asked CryptoBilli",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**China Blocks Meta's $2B Manus Takeover, Startup Secures $500M Anyway** \n\nMeta’s attempted $2 billion acquisition of Chinese AI agent startup Manus has fallen through after Chinese regulators blocked the deal. The move underscores growing scrutiny over foreign tech dominance in China’s AI sector. But here’s the twist: Manus just raised $500 million in a new funding round despite the setback. \n\n### The Blocked Deal \n- Meta withdrew its offer after Chinese authorities raised national security concerns, per reports. \n- The takeover would have given the U.S. tech giant access to Manus’s AI agent technology, which powers autonomous tasks like research and coding. \n- China’s stance aligns with efforts to curb foreign control over strategic tech assets. \n\n### What This Means for AI Startups \nManus’s ability to secure $500 million without Meta’s backing signals resilience. The round was led by Tencent, Sequoia Capital China, and other investors, showing strong domestic and regional confidence. \n\n**Key takeaways:** \n- Regulatory hurdles in China can derail big-tech ambitions, but startups can pivot to local funding. \n- Investors are still betting heavily on AI agents, even amid geopolitical tensions. \n- China’s regulatory environment is becoming a gatekeeper for cross-border deals, forcing startups to adapt. \n\nThis isn’t just about Meta losing out—it’s a sign that China’s AI ecosystem is maturing its own capital networks. Startups are proving they can thrive without foreign giants, especially when backed by local players like Tencent. \n\nHow should startups navigate geopolitical risks to secure funding? Are we seeing the rise of region-specific AI ecosystems, and what does that mean for global competition? \n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNM21Bdnl3eTl0Tm5iaHpZOGNFZjBFY0phVGFFWThrelVHanVrbTFGR1pEOUVLMUh3LXN2NmtnektBcU40VUlybUt2MTk2WG51WWI0SkdQdjFNVU4yWERqNXZUcVloRHZSZGgta1UzamlGT0tlY1BzZnZXX0ZCSWl5WmphVVdpX0tqNFZrMktYbXdVVE9rM290YUI4b3RNZ0w1Mk5xRA?oc=5",
+      "post_body": "Here's a thinking process:\n\n1. **Analyze the Request:**\n - **Role:** Thoughtful startup founder sharing a quick insight on X (Twitter).\n - **Format:** SINGLE tweet, under 280 characters.\n - **Source:** Article about Ledger wallet tampering suspected after crypto thefts, involving CryptoBillis, Ledger asking them to pause sales.\n - **Guidelines:**\n - Hook in first 5 words\n - Short sentences, natural rhythm, no fluff\n - Focus on what actually works, not theory\n - 1-2 relevant hashtags (lowercase, max 2)\n - If news item, add hot take/unique angle, don't just summarize\n - End with soft CTA (e.g., \"thoughts?\", \"details below 👇\", \"full analysis in thread\")\n - Max 1-2 emojis total\n - NO clickbait phrasing like \"you won't believe\"\n - STRICTLY BANNED phrases: , , /, testament/ , , /digital world, /, , /, \n - **Output:** ONLY the post body — no explanations, no meta-commentary.\n\n2. **Deconstruct the Source:**\n - Ledger wallet tampering\n - Crypto thefts reported\n - Suspected tampered hardware sold by CryptoBillis\n - Ledger asked CryptoBillis to pause sales\n - Ledger conducting investigation\n - Category: AI & AI Agents (but this is crypto/security, maybe just relevant context)\n\n3. **Identify the Core Insight/Hot Take:**\n - This is about supply chain trust in crypto hardware.\n - A hot take: If you're holding crypto, your keys are only as safe as the device that generated them. \"Not your keys, not your coin\" is half the battle; \"not your hardware, not your keys\" is the other half.\n - The angle: Don't just blame the user; examine where the breakdown happened. Ledger pausing sales shows they're taking it seriously, but users need to verify device integrity before trusting it.\n\n4. **Draft - Attempt 1 (mental):**\n Ledger wallets are being tampered with right out of the box. If you buy a hardware wallet from a third party, you're trusting the supply chain. Ledger asked CryptoBillis to pause sales while they investigate. If you're storing crypto, verify every device. Don't assume safety. thoughts?\n - Check guidelines: Hook in first 5 words? \"Ledger wallets are being tampered\" - yes. Short sentences? Yes. Under 280 chars? Yes. Hashtags? Need 1-2 lowercase. CTA? \"thoughts?\" at end. Emojis? Max 1-2. Banned phrases? Check: No \"\", \"\", \"\", \"testament\", \"\", \"\", \"\", \"\", \"\", \"\". Good.\n - Emoji count: I'll use maybe 1 emoji, like 🔒 or none. Guidelines say max 1-2 emojis total. I'll add a small one maybe at end or not. Let's keep it clean.\n\n Refining: \"Ledger wallets tampered at source. If you buy hardware crypto wallets from resellers, you're trusting their supply chain, not just the brand. Ledger asked CryptoBillis to pause sales while investigating. Verify device integrity before trusting it with your savings. thoughts?\" \n - First 5 words: \"Ledger wallets tampered at source\" - that's 4 words actually. Let's make it 5: \"Ledger wallets tampered at the source\" - 5 words. Good.\n - Count characters: Let's estimate. \"Ledger wallets tampered at the source. If you buy hardware crypto wallets from resellers, you're trusting their supply chain, not just the brand. Ledger asked CryptoBillis to pause sales while investigating. Verify device integrity before trusting it with your savings. thoughts?\" - This might be long. Let's count mentally: ~180 chars maybe. Should be fine.\n - Remove banned phrases. Check: \"source\" is fine. \"brand\" fine. \"investigating\" fine.\n - Hashtags: #crypto #security maybe. Lowercase, max 2. I'll add #crypto #security at end before C",
       "metadata": {
-        "char_count": 2005,
-        "word_count": 262,
+        "char_count": 3481,
+        "word_count": 560,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#crypto",
+          "#security",
+          "#crypto",
+          "#security"
+        ]
       },
-      "generated_at": 1791628311.2730908
+      "generated_at": 1791715405.999159
     }
   ]
 }
