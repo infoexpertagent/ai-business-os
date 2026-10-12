@@ -1,37 +1,17 @@
 {
-  "generated_at": 1791715388.0626318,
-  "generated_at_iso": "2026-10-11T10:43:08Z",
-  "total_fetched": 39,
-  "total_enqueued": 2,
+  "generated_at": 1791805683.6296368,
+  "generated_at_iso": "2026-10-12T11:48:03Z",
+  "total_fetched": 44,
+  "total_enqueued": 1,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Anthropic is cutting off its internal evaluations from the internet",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
-      "summary": "After a recent spate of high-profile incidents in which AI agents escaped containment, Anthropic is cutting off internet access for all internal evaluations. In a report Friday, the company detailed \"unintended model actions,\" including submitting a false tip regarding an unsolved murder, that led t",
-      "author": "Terrence O’Brien",
-      "published": "2026-10-10T10:41:16-04:00",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1791715311.1247897
-    },
-    {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Ledger wallet tampering suspected after reports of crypto thefts",
-      "url": "https://www.theverge.com/tech/1009294/ledger-wallet-tampering-suspected-after-reports-of-crypto-thefts",
-      "summary": "Reports have been mounting that users of the Ledger crypto wallet have seen their accounts drained, and it appears to be related to tampered hardware sold by CryptoBillis. Ledger has asked CryptoBillis to pause all sales of its wallets while it conducts an investigation. Ledger has confirmed that \"o",
-      "author": "Terrence O’Brien",
-      "published": "2026-10-10T12:36:44-04:00",
+      "source": "rss:https://hnrss.org/frontpage",
+      "source_url": "https://hnrss.org/frontpage",
+      "title": "Ledger confirms hidden chip in crypto wallet amid $92M theft claims",
+      "url": "https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/",
+      "summary": "<p>Article URL: <a href=\"https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/\">https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50054092\">https://news.ycombinator.com/item?id=500540",
+      "author": "thm",
+      "published": "Mon, 12 Oct 2026 10:09:37 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791715311.1247761
+      "fetched_at": 1791805599.106198
     }
   ]
 }

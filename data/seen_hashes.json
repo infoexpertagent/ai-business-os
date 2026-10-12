@@ -1,257 +1,5 @@
 {
   "hashes": {
-    "20b487f143d38a6c08ef0b017e690d986a46bfa9b82743ab9b4894ad5f297e7e": {
-      "url": "https://www.theverge.com/tech/971649/x-money-launch-elon-musk",
-      "title": "X Money is launching in the US starting today",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2624772
-    },
-    "fc610ec50b0273e21bb46a0f6a11a3621a0a9d5aa954e66e2212e35155f0176e": {
-      "url": "https://www.theverge.com/gadgets/971557/razer-huntsman-v3-pro-tkl-optical-analog-gaming-keyboard-deal-sale",
-      "title": "Razer’s analog Huntsman V3 Pro is over 20 percent off",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2628572
-    },
-    "6f9dc23aed56f43b850ef6db6e0e63a87c71ba9cc9bdc7cbbe8acc79de90a156": {
-      "url": "https://www.theverge.com/games/971545/xbox-outage-disc-physical-games",
-      "title": "Xbox’s huge outage even blocked games on disc",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2632916
-    },
-    "51a3eddfaf9a5c2b51d42ccb0ec981f7afaf006504373662926ee2e551bffeed": {
-      "url": "https://www.theverge.com/gadgets/971535/nanoleaf-blocks-combo-xl-deal-sale",
-      "title": "Nanoleaf&#8217;s colorful pegboard and shelf kit is half off",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2635822
-    },
-    "a99ebecfb9792086df70b06b7a80cfbd19899bb2991d7ff0a434ce497f9400d4": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/971444/how-chinese-open-weight-ai-models-impact-us-companies",
-      "title": "Why China is giving away its best AI models",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2638695
-    },
-    "1a448f7ed03f68f9b803d05351e664ea4b9ec7ac914f396df076b12d25bae911": {
-      "url": "https://www.theverge.com/streaming/971452/youtube-premium-peacock-streaming-deal",
-      "title": "YouTube Premium will include Peacock starting next year",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2641735
-    },
-    "9d973cdae87285c8f70780287c44d877b8639df520602196cb346f21d1d48a3d": {
-      "url": "https://www.theverge.com/tech/971437/amazon-leo-direct-to-device-satellite-network",
-      "title": "Amazon&#8217;s trying to launch a global satellite cellphone network in 2028",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2645433
-    },
-    "8c8d296c0322b8e93b26c05ed803c99784ddedc15442e2fe84fa4f617b97bfe5": {
-      "url": "https://www.theverge.com/tech/971160/framework-laptop-13-pro-intel-review",
-      "title": "This is my new favorite laptop, but thanks to RAMageddon the price already went up by $800",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.264839
-    },
-    "d3131ddd99a4481bd03d953e011ba2b874596dabb1e69ab47a21048ade7c5993": {
-      "url": "https://www.theverge.com/podcast/971306/tariffs-liberation-day-ai-trade-shipping-jobs-canada",
-      "title": "Tariffs didn’t bring manufacturing jobs back to the US",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2653217
-    },
-    "0588e64b34f32644cbe280811c8e25810f980c934191e52b5e0a2d53284538e4": {
-      "url": "https://www.theverge.com/gadgets/971332/samsung-qdoled-gaming-monitor-find-my-tracker-ps5-logitech-deal-sale",
-      "title": "Samsung’s 27-inch QD-OLED gaming monitor is priced right at $299.99",
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "seen_at": 1785227323.2656143
-    },
-    "f6a1f138d8a89d41a45d56c5278b6a46b585d4ae89591a1bc8346c74f65e1074": {
-      "url": "https://www.wired.com/story/hugging-face-has-a-nonconsensual-deepfakes-problem/",
-      "title": "Hugging Face Has a Deepfake Nudes Problem",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.432775
-    },
-    "b87d76833c43fd4bbf4a93ee22359e269aae0564d531261596a89daab6bfc17d": {
-      "url": "https://www.wired.com/story/ulta-coupon/",
-      "title": "Ulta Promo Codes: Up to 50% Off in July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.433374
-    },
-    "b8dc5f9f781affde9e1fc1cf4afd9451dd732bc950b017ad2cf43d45d65d3761": {
-      "url": "https://www.wired.com/story/corsair-coupon/",
-      "title": "Corsair Discount Code: Up to 50% Off for July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4337773
-    },
-    "79748f7741defd908fd7b88d6aca93bafb73bfaa81085699b8e3fbd3cd295c0c": {
-      "url": "https://www.wired.com/story/bh-photo-coupon/",
-      "title": "B&H Photo Promo Codes and Deals This July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4341707
-    },
-    "4a458142a18ccfe4f346b72b28e133bd063a28c0e875240cd47920601e5d2209": {
-      "url": "https://www.wired.com/story/airdoctor-coupon-code/",
-      "title": "AirDoctor Coupon Codes: 40% Off | July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4345653
-    },
-    "38e350dd97fe127d2fe376574c1c2318e8a279e24ca3160818e572a5027276f4": {
-      "url": "https://www.wired.com/story/google-workspace-promo-code/",
-      "title": "Google Workspace Promo Codes: 14% Off for July",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4349172
-    },
-    "9a067bb7e0c997a76f7adf795b8c60bfa0078db199fb3638bd2b65be8b167dd9": {
-      "url": "https://www.wired.com/story/birdfy-discount-code/",
-      "title": "Birdfy Discount Codes: 15% Off Sitewide",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.435369
-    },
-    "4de6e23e8ceb7e42f5f897d80d7407b5728697396c6b19e096aa41cae3413ab5": {
-      "url": "https://www.wired.com/story/priceline-promo-code/",
-      "title": "Priceline Promo Codes & Coupons: 10% Off July",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4357722
-    },
-    "b2425cc4e55a225c1eaa8751e95271c45ccdcb516c18d45a0a06d849e92754cc": {
-      "url": "https://www.wired.com/story/booking-com-promo-code/",
-      "title": "Booking.com Promo Codes: 20% Off | July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4363432
-    },
-    "2798d7818457a39a56b15e29244c578fc251a0b5c895ac81128c5cc4dd7bc4d9": {
-      "url": "https://www.wired.com/story/ray-ban-promo-code/",
-      "title": "Ray-Ban Promo Codes: Save 50% in July 2026",
-      "source": "rss:https://www.wired.com/feed/rss",
-      "seen_at": 1785227323.4367514
-    },
-    "a03121ebfec04a5b6d580368f11885dd2ce196ddaf87a65cf6c97fc7130f8aae": {
-      "url": "https://arstechnica.com/security/2026/07/microsoft-unveils-ai-security-tools-it-says-outperform-competing-platforms/",
-      "title": "Microsoft unveils AI security tools it says outperform competing platforms",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5493746
-    },
-    "d0230161c3413946ba613ce50dcd5363e428c69bddd1bb686a6538662351511a": {
-      "url": "https://arstechnica.com/tech-policy/2026/07/starlink-gets-exemption-from-fcc-ban-on-routers-made-outside-the-us/",
-      "title": "Trump admin exempts SpaceX's Starlink from FCC ban on foreign-made routers",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5500777
-    },
-    "6e6bfef22d50102842359e12c2f889b3c8db83ab036e2c1522f6576a3629ce0b": {
-      "url": "https://arstechnica.com/health/2026/07/epic-diarrhea-outbreak-has-40-of-americans-avoiding-fruits-and-veggies/",
-      "title": "Epic diarrhea outbreak has 40% of Americans avoiding fruits and veggies",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5506132
-    },
-    "fa8783f5b21f3e9e6288c03c946181f839d60f289b3e0dc0c950b510e7426a3a": {
-      "url": "https://arstechnica.com/gadgets/2026/07/ios-and-macos-26-6-arrive-today-paving-the-way-for-ios-and-macos-27/",
-      "title": "iOS and macOS 26.6 arrive today, paving the way for iOS and macOS 27",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5510764
-    },
-    "8e47c48863e0c17b806ff2866965b8cddd84e584211eb1a7f43fb7b1dddc3017": {
-      "url": "https://arstechnica.com/tech-policy/2026/07/police-missed-one-underscore-and-sent-the-wrong-man-to-prison/",
-      "title": "A missing underscore sent innocent man to prison for 18 months",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5517843
-    },
-    "cdb7375bf57ae29a1410b43b02016f81d5209ed10bf8fbe451809f761d04a8b3": {
-      "url": "https://arstechnica.com/tech-policy/2026/07/google-wont-give-up-odd-war-against-ai-web-scraping-despite-court-loss/",
-      "title": "“Google and Reddit do not own the Internet,\" web scraper says after court win",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5522842
-    },
-    "60adba7905d7883d4931a365656a94c52f8171e7cf64bdd699d0bb87315dca1b": {
-      "url": "https://arstechnica.com/tech-policy/2026/07/5th-circuit-blocks-texas-law-requiring-websites-to-filter-harmful-speech/",
-      "title": "5th Circuit blocks Texas law requiring websites to filter \"harmful\" speech",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5528507
-    },
-    "cdb0647c665b9d73e1d83f1703bfa1048619c3fcebf16d6ff27a412a2bd2ca91": {
-      "url": "https://arstechnica.com/ai/2026/07/verizon-seeks-ai-profits-with-mini-data-centers-1b-dark-fiber-deal-with-google/",
-      "title": "Verizon touts $1B dark fiber deal for Google data centers as first of many",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.553418
-    },
-    "52e7d53db8fa0757e56becb5a4d023da9d67e352e63eb358c3fc353729300bdc": {
-      "url": "https://arstechnica.com/space/2026/07/despite-recent-successes-rapid-reuse-of-starship-remains-a-tough-nut-to-crack/",
-      "title": "Experts warn current Starship heat shield tech is a \"dead end\" for rapid reuse",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5539184
-    },
-    "c38e4bc3c2f89a5b9644f5154c6bb282a6ad8af7bc46f32dd138b96e219c2a98": {
-      "url": "https://arstechnica.com/ai/2026/07/chatgpt-stops-cloning-famous-writers-voices-but-may-capture-a-similar-feeling/",
-      "title": "ChatGPT starts blocking direct requests to copy an author's style",
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "seen_at": 1785227323.5544975
-    },
-    "88f8d58a3a43dc98f3305f9c33900aed1e0c72a1de3b6f0b04096f67c6f4a246": {
-      "url": "https://www.data.jma.go.jp/multi/quake/quake_detail.html?eventID=20260728163528&lang=en",
-      "title": "7.1 Earthquake in Japan",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8087265
-    },
-    "725fdf965f0dbd0d04293d27ecadc3e5d6ae2776d4c1cf795e4ec240c2fdf0e9": {
-      "url": "https://arsastronomica.com/",
-      "title": "Ars Astronomica – English translations of rare Hebrew and Latin astronomy texts",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8096
-    },
-    "2d0f92db52f39c3418fad6d76c7428a0f11b2ee749c69498d7b8f1fc70e728a3": {
-      "url": "https://www.fermionresearch.com/models/neutrino-8b/",
-      "title": "Neutrino-1 8B",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8103251
-    },
-    "b8cfed558db30c65179e160cd228d2f4bd4b122f597c87aefb0889d05b7eb8bd": {
-      "url": "https://docs.pytorch.org/devlogs/compiler/2026-07-25-pytorch-a-reference-language/",
-      "title": "PyTorch: A Reference Language",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8109126
-    },
-    "1f53e6e2f88afc3b8606e15b56f351080754b952947c49ca5049a0bb89fda28a": {
-      "url": "https://golemui.com/blog/the-age-of-token-efficiency/",
-      "title": "The age of token efficiency, the age of libraries",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8115408
-    },
-    "332411f82193377236bc1eaf66fa998a9904f19a5234d47a191f76039f4d9ed9": {
-      "url": "https://matthewsaltz.com/blog/using-an-open-model-feels-surprisingly-good/",
-      "title": "Using an open model feels surprisingly good",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8121262
-    },
-    "291a3b09394a43bf715b1b71a715f9f63f7919ce0143c15e172418bd8580e9c0": {
-      "url": "https://crowdhailer.me/2026-06-08/a-programming-language-for-humans/",
-      "title": "EYG: A Programming Language for Humans",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8127205
-    },
-    "304b32ddbb6100b689c2d99e7c229c6144cc6dec0facc74f1da105d19faaead9": {
-      "url": "https://fermisense.com/when-machines-take-the-wheel/",
-      "title": "A $500 RL fine-tune of a 9B open model beat frontier models on catalog review",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.813469
-    },
-    "d4ab2c770b3460ff962be0feee329d233b93b2c59d1167bc63f0e92897e6b13e": {
-      "url": "https://support.apple.com/guide/iphone/iphone-comfortably-riding-a-vehicle-iph55564cb22/ios",
-      "title": "Vehicle Motion Cues",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8142366
-    },
-    "d03c8754b72158dd044f55cd845a370dacb0fcafab5944c8df6ba155d4a3152e": {
-      "url": "https://nypost.com/2026/07/26/us-news/netflix-exec-goes-ballistic-after-being-fired-for-stunning-trust-exercise-confession-at-retreat-suit/",
-      "title": "Netflix employee fired for sharing personal details in retreat trust exercise",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.814859
-    },
-    "56d7cc2ccd42cff14d3cdf7704ff19fad981079bf765ab7707e989491b47137f": {
-      "url": "https://dconf.org/2026/index.html",
-      "title": "DConf 2026 in London",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.8155177
-    },
-    "7ed8383f538384e2ce2c1c297a1b5a577319cd6aec4113324b0b84b1c4b09ac0": {
-      "url": "https://github.com/allyourcodebase",
-      "title": "C/C++ projects packaged for Zig",
-      "source": "rss:https://hnrss.org/frontpage",
-      "seen_at": 1785227323.816202
-    },
     "cf7d30bd68af53230c673b617437989a5eafde6eea1c098d6556e3e73dee624c": {
       "url": "https://telnyx.com/release-notes/kimi-k3-telnyx-inference",
       "title": "Kimi K3 Now Available via Telnyx Inference API",
@@ -29987,7 +29735,271 @@
       "title": "(RGQP) Advanced Equity Analysis (RGQP:CA) - Stock Traders Daily",
       "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
       "seen_at": 1791715322.7866142
+    },
+    "a5e3f87a9a382cccdb400b8570c24d438bb59c995270b8df25203f891c6f426f": {
+      "url": "https://www.theverge.com/transportation/1008023/gm-bcdc-ev-battery-factory-china-tesla",
+      "title": "Inside the mini factory where GM builds its EV future",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.4646254
+    },
+    "1a7dfe88eb01a5d90c583e35eba3c80421c12d5f5541c600dbd34df6fc791b97": {
+      "url": "https://www.theverge.com/tech/1009411/elgin-community-college-flock-safety-cameras",
+      "title": "A college in Illinois tried to cancel its Flock contact and it refused",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.4988585
+    },
+    "a02a95d9034d593387eaab3c6663ec3d333ecb675d7aba407533d83dce3ddcad": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai",
+      "title": "Silicon Valley is falling in line with Trump’s attempt to rename AI",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.5383492
+    },
+    "c328b72fbe935a47497fb9318e83596469f49c1a2ac83d066b063e0db796149a": {
+      "url": "https://www.theverge.com/tech/1009397/apple-tv-refresh-built-in-mic-remote-speaker",
+      "title": "The new Apple TV could have a built-in mic and a remote with a speaker",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.5727363
+    },
+    "aa1aeb6f6beadfb0229da4e3a0de20ae3f7e5ce2d7cdbe99d13a79ebdb6acf25": {
+      "url": "https://www.theverge.com/science/1009379/nasa-800gb-artemis-ii-data",
+      "title": "NASA dumped over 800GB of Artemis II data online",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.608053
+    },
+    "a9df2390d3afe8f19ac5ef340c43b34053a3dd2c77188e799b155a096076a46f": {
+      "url": "https://www.theverge.com/entertainment/1009346/george-a-romero-season-of-the-witch-feminist-horror-review",
+      "title": "George A. Romero’s Season of the Witch is a slow-burn feminist occult drama",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.6439857
+    },
+    "aa7c73c64e681709e909b0c64f3f81e15ccb8789763fdab680488cb1df6b72d7": {
+      "url": "https://www.theverge.com/entertainment/1008720/vurt-microdramas-verticals-interview-hilmon-sorey",
+      "title": "Vurt wants you to look at vertical videos as a genre of their own",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.6802762
+    },
+    "2f0993074768fa39e7a134f6874b67244cb8779dd16a07596d5079f1bcb3ce02": {
+      "url": "https://www.theverge.com/tech/1009317/apple-what-to-expect-welcome-home",
+      "title": "What to expect from Apple’s ‘Welcome Home’ event",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.7176766
+    },
+    "0b2c1c4d3eccfbb4ad2f7b00c2dfb70d2a862575bdf1a576e88d8c93e3622a54": {
+      "url": "https://www.theverge.com/column/1008432/horror-popular-widows-bay-resident-evil",
+      "title": "Horror is big business",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.7528296
+    },
+    "65a19270635529150c25b4e7f40c6e246f02e1c72a4b1c8c33d0d536b8f1f0eb": {
+      "url": "https://www.theverge.com/podcast/1008578/leapfrog-leappad-technology-version-history",
+      "title": "Why the LeapPad couldn&#8217;t survive the iPad",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "seen_at": 1791805597.787787
+    },
+    "7fa556f2a353f5b3676c5b5358c5c3b37ca1211b28fae8b7d956e75ad2aa19b4": {
+      "url": "https://www.wired.com/story/how-apple-puts-indigenous-languages-on-the-iphone-keyboard/",
+      "title": "How Apple Puts Indigenous Languages on the iPhone Keyboard",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.0265157
+    },
+    "3ae6a8cf420c320a9c7f8250c78ea092a58f7867d6202e69b89b38a62e860a87": {
+      "url": "https://www.wired.com/story/feds-got-warrants-to-use-fake-cell-towers-to-hunt-down-don-lemons-producer/",
+      "title": "Feds Got Warrants to Use Fake Cell Towers to Hunt Down Don Lemon’s Producer",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.063046
+    },
+    "6aadb382ba635cb2b2b62051daf6029f46f055fe30d759a4001020885e11d116": {
+      "url": "https://www.wired.com/review/alterme-fitness-and-wellness-program/",
+      "title": "AlterMe Review: Fitness Built Around My DNA",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.0981197
+    },
+    "108e57d9959d88090d3b2793c1b94b04fc754d4287a3e66f93418c8fc585cef5": {
+      "url": "https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/",
+      "title": "A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.1354914
+    },
+    "cf95e154d3a7e767c251a552d7a0bb09bddacf4d8c58d3c80ee3fc3e3e3af352": {
+      "url": "https://www.wired.com/story/republican-election-groups-are-now-targeting-nursing-homes/",
+      "title": "Far-Right Election Groups Are Now Targeting Nursing Homes",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.1691656
+    },
+    "004e2d8de417ae7666a5481d7cfbbadcbaf9f15ab513c50dfe34a2c28a143747": {
+      "url": "https://www.wired.com/story/they-war-gamed-dimming-the-sun-it-went-even-worse-than-you-think/",
+      "title": "They War-Gamed Dimming the Sun. It Went Even Worse Than You Think",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.2466826
+    },
+    "0ce628d54890dd232fd2e3fe53ab37bf6411c4d8441625d9c96bf3b4dabcb162": {
+      "url": "https://www.wired.com/story/best-tech-gifts/",
+      "title": "The Best Gifts for the Techie in Your Life (2026)",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.280685
+    },
+    "d7e530ef71c6b5b00ebbda3909ca452d6e7643391beaeac36ecbbe481d653f08": {
+      "url": "https://www.wired.com/review/kindle-aluminum-2026/",
+      "title": "Kindle Aluminum Review (2026): Gorgeous, but Expensive",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "seen_at": 1791805598.3171654
+    },
+    "43b5d67e80c57d03e12642b8565fc2279d7156c705e0bff0ed99219dee0c9169": {
+      "url": "https://arstechnica.com/culture/2026/10/review-4-hour-musk-documentary-feels-like-two-different-films/",
+      "title": "Review: 4-hour Musk documentary feels like two different films",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1791805598.487052
+    },
+    "a785d23ac9413e2f29f5f6b0b6d4314784c77434bd30a6ea47e47a6d87dcc1d7": {
+      "url": "https://arstechnica.com/culture/2026/10/prime-video-unveils-blade-runner-2099-full-trailer-at-nycc/",
+      "title": "Prime Video unveils Blade Runner 2099 full trailer at NYCC",
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "seen_at": 1791805598.5201645
+    },
+    "b1f5218a47e196506fc06e9d1f73feb4a62d4654145d4aff4c69d0f06a37035a": {
+      "url": "https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387",
+      "title": "QGIS bans AI assisted contributions",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.1140718
+    },
+    "51c5bf79f2499e0c84a37b26f658f0a3964e7fee888e13b2d1d3c4426fd3e6b6": {
+      "url": "https://www.bbc.com/news/articles/c64g1l5389kvo",
+      "title": "Deloitte falsified documents to evade tax on Abramovich's wealth",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.1477084
+    },
+    "6e921f43d8f43e891b6a57a0ab9d952c6746f2557c59e4f0e0b66b454162bedf": {
+      "url": "https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/",
+      "title": "Ledger confirms hidden chip in crypto wallet amid $92M theft claims",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.1817715
+    },
+    "43cfe5d5680f33f12d0e9301f34cbda56b68209118ec2f2b2404d0cf536686db": {
+      "url": "https://github.com/colinhacks/zod/commit/d821685ea6732436fcdf786a81d076958471e467",
+      "title": "Zod 4.6.6 compromised by malware?",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.2146502
+    },
+    "80eba6ffb9b60258b9e95b0cebef90d454f2683549108499264e621ba012f22a": {
+      "url": "https://github.com/snuri00/ps2-web-recomp",
+      "title": "Show HN: PS2 games statically recompiled to WebAssembly",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.252597
+    },
+    "366136eac36d925f98217adc2358a370d0b238a1770efef1fab8c9e5bb62e5c4": {
+      "url": "https://clickhouse.com/blog/posette-talk-recap-postgres-isnt-slow-your-storage-is",
+      "title": "Postgres isn't slow, your storage is",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.285083
+    },
+    "663c91f313908f131e8fb135255cd1ca25de116f480be69deeab3b6989f408d2": {
+      "url": "https://www.cnbc.com/2026/10/07/anthropic-will-be-most-ridiculous-ipo-of-year-analyst-says.html",
+      "title": "Research Firm Calls Anthropic's IPO 'Unprecedented Test of Investor Gullibity'",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.3212342
+    },
+    "6763faccecbebe4c20744489f644bd4c9f7009ce7f413854bbb64aa2d106c302": {
+      "url": "https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html",
+      "title": "Type-safe HTML templating in Zig",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.353839
+    },
+    "a862d21fb1d5a3e9a5fd30ea713beb9fcd567890ee8e6a685813024067d68967": {
+      "url": "https://amosbbatto.wordpress.com/2026/10/05/linux-phones-alternative/",
+      "title": "Will Linux phones become a viable alternative to the Android/iOS duopoly?",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.3905635
+    },
+    "cc75d35b1d11252dd68b2deb111af99630d862dfaed452d861aeee10002c1a3c": {
+      "url": "https://github.com/shaongitbd/doory",
+      "title": "Doory – Open-Source Canva",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.4243264
+    },
+    "4a42154742eade29b0f9127bf9fa5c7f7b57f9c4b17241a3c72fbc5c804aff53": {
+      "url": "https://tedhaley.ca/pensieve/",
+      "title": "Local Indexing to reduce tool calling and token usage",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.4611392
+    },
+    "f90d94919d975a9b22e1fce0b95cc552c9b3b750ae42f5efbbd20903adb21f29": {
+      "url": "https://www.americanscientist.org/article/whatever-became-of-holography",
+      "title": "Whatever became of holography? (2011)",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.4939377
+    },
+    "905d78c40778be3def9bf7cd7b5011695df7524443def2afbd374bc7849b56e6": {
+      "url": "https://terrytao.wordpress.com/2026/10/11/illustration-beyond-proof/",
+      "title": "Illustration Beyond Proof",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.5317664
+    },
+    "920364ca7b3a262bad05eb0600c698d2b121966a5511e4a77a1cd058759523ac": {
+      "url": "https://datacenters.google/locations/",
+      "title": "Google Data Centers around the world",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.5656588
+    },
+    "e376c3485d94bd75e96f17993adec1ccff1f899fdf38ba44223dc3c8317437ba": {
+      "url": "https://royfish.dev/fingerprints-are-the-new-cookies",
+      "title": "Fingerprints are the new cookies",
+      "source": "rss:https://hnrss.org/frontpage",
+      "seen_at": 1791805599.601313
+    },
+    "892b3f9aa777c50b99e499713241a39f9c703f35ad86959d2cb6520b73bde27b": {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajRGVm5WRENqTEM4TTBkNVFSM2N1akxOaUs1V0lBcTd5MUhvZ3dOR2xobklucnAzbjREeEpHVnJxd3E3dnFzdmNaNV90eFpIQ3k0ZVVwbm95Rmp4ZDZ0cVVqclBEbExuWkxBSjZjUnRfUVBjckxCZklEMFJqeEhYTU5HcU1WUTN4eTZhYWdpV2lYNFRabk5vRGxDTEVTbG1BblBsT0h3QmxDWl9CLXNxRzU4SUU?oc=5",
+      "title": "Adtran Expands AI Network Automation With Mosaic One Agents - The Fast Mode",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805600.2581253
+    },
+    "48fcf9889d201b5a083df7bee454bd3ec37e30c1a76c883fa750ddd8dc848e87": {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRk1WMEVtczZkcEJRcG4waWoydU1VMjBNRjVxODFHWlNGR19MMmZ6S1d3c2FhOTMxR0tIN0VkYnY4Mi00Tll6U181LXNHcWNzWnVXUXUzV2FDdFlUdWtldktCUEVWYzRic0JTQmtnVTBZRHFqMFVmalFRQXE0N1pHVXkwM2xKMHdpSEMxVWtuWXJmUTBIRHdCNA?oc=5",
+      "title": "Spira AI: Social Media Automation & Content Generation - Dynamic Business",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805601.3997757
+    },
+    "105c0e7cb6bf7f6fea89773c4ac6ee0a3bf4e0668d10b238a7f2a517dbb1ab71": {
+      "url": "https://www.entrepreneur.com/building-a-business/building-features-nobody-uses-is-an-expensive-mistake-put-these-5-principles-in-place-to-avoid-it",
+      "title": "Building Features Nobody Uses Is an Expensive Mistake. Put These 5 Principles in Place to Avoid It.",
+      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
+      "seen_at": 1791805602.1552846
+    },
+    "fb1860f61b62dcf1a646c5dceefabbd6a9c869277464b6b19e18b3cc2beb9e3a": {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTFxbEtwZG01N284cUlWOUFJbDhqRkhSZ2toU3RBWTZ4MzIwYXhidGVNLWpSaEYycGs5X0JTY08zcXZMRVBPVkk1c1diYmdUYzNtOEsyQzdjM0dHWnl4eThwWmdvWEUxTkJNZF9qb09pa0VZZThRcUVQRVFkUVp3Y0t1WjdVei1ZR3l1eXNZYkhsM0dnSWhwUXlPRDdUYjBEMmEyVFZGVmo4U2V5Nk5PR24ta3VkUWc?oc=5",
+      "title": "Brandtech launches global data and AI practice with 500 specialists - Performance Marketing World",
+      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805603.8680575
+    },
+    "fd01559f57d70e7ebf41c01adb1e9da1f1a538eaa38de78025002403cdfb8561": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUF9OcDN4RnNmSTJxYldiOGNacFNRMjNaSXdpRlh6aEVSbVVLQUxWWVc0Mll1Ym1jT0FNYUloaVpsNzRaWl9LVzBibURHR19fUU9xUEtyY1p0UmJEYjhXeENiMjl2ZlBsNFgtSjdrVUs5QzhETnFHcmRvR0g5ZVpDSVlNM3lZMlpNbGhWYw?oc=5",
+      "title": "(XUS.U) Stock Market Analysis (XUS.U:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805605.0815437
+    },
+    "78c744fcaef034b89667aa2f70b60ae2c3f55e823b1e553c1dfc7595bd6d7775": {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenFIV0haVUFoNHZScm51al81cGUxZUlxeHNNdGdabldET3dGdW52bDQyQl9pa1hrWkRwalRLeU12RzhQTlBqZzFBNURGOGxUYVZKOUdnRC13TXFmZVlSMllfSnlRQXNGUFkzdHoybUtzZFZKZGF3NmJnMzBFRExVWmx4RXRCYk05QUh0QjFtQ1BEdzJ6SVBuTjdvUFBWTl9SbHoyS0NQdklzcV9qbTlZQnNvWFFRU3VqbGQ4Yw?oc=5",
+      "title": "Is the US Stock Market Open Today? 2026 Columbus Day Trading Hours and What Investors Need to Know - TradingKey",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805605.116424
+    },
+    "1d2c061ec707dfb81a1d201a3531974de299dfd79acbd9076cca26be97ecdb3f": {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3R1SVlJbGZjcG1vOXpNUTE4bTNNbUxPU1JHdkxFQ005OVpERC04c21sLU1VVUlyc1pUbFAwazhINktsdHFtMzJKNFFqN2NiUW5lNzBzWWFVcUt6cTNuVXAwV0dNeFdlRmRETlhlbERTUXJFVEI5bDhBRE9zOG5CMkp6ZHJjU1FYeVBqTHUtYWhIMHBHT1F4NTdjMlNURGM0T09KendCdHh6X2R1Y3BFOV9qOHluRlA1WnFJYUp6Q3Y?oc=5",
+      "title": "AMZN Technical Analysis: Stock Price Breaks Above Upper Bollinger Band But Volume Does Not Follow. What's Next? - Moomoo",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805605.1550047
+    },
+    "5b9d28b2db720a77dce9acb1089aaa3e1c9c7050bf2cbba761c846b41d682a67": {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcXluTnJWSnpIWnoxOU42MWFBdUhNTVNmblNOOWg0VUxIbWJGX0k5ZFpmOUFhMkNLOC10SWFXSVBJVFdlZ25uSWdnWm16dW5FdmJGbmd1Q0o5TDVOcW13RzNpUldObzdHOXg3NGJmWFZIUWRqQWt4RUcwRTJ2XzJyRjM3LTVFUEo1TF9xbzBuejdwdXNsaFd0TzZoaEg1bFFRRTBMNEF5TlRCODhqdGRTWlVlZ041LW9TR2hXM3YzbDIxeENF?oc=5",
+      "title": "Michael Moritz Says Most Investors Can’t Do the One Thing That Actually Makes Money - 24/7 Wall St.",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805605.1920645
+    },
+    "bee723fd1549968c72adc2ff94456a8f66339d084bdd06f3085c0671a27a15e3": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnZaSi1DNWJENmxGUmtfN3hiWUx5UXBhZHJZOVZ2U1F6dGpQSjhnS0Jtb3dGOURZV3BSa19EUlJlRmdYV2kwdmJPMFdUcnBTYUpUSE8zYm9jdWpkcEo2Z1A1eUVjX3FENzg1bUpNV0JlLTYwRlV0YW51Ul91ak9Nc2Ywc3VTb1JocVJN?oc=5",
+      "title": "(LUG) Stock Market Analysis (LUG:CA) - Stock Traders Daily",
+      "source": "rss:https://news.google.com/rss/search?q=stock+market+analysis&hl=en-US&gl=US&ceid=US:en",
+      "seen_at": 1791805605.2294927
     }
   },
-  "last_updated": 1791715322.7866726
+  "last_updated": 1791805605.2295747
 }
