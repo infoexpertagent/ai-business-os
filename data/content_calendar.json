@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791805698.705362,
-  "last_updated_iso": "2026-10-12T11:48:18Z",
-  "total_records": 154,
+  "last_updated": 1791891388.4586754,
+  "last_updated_iso": "2026-10-13T11:36:28Z",
+  "total_records": 156,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3314,6 +3314,48 @@
       },
       "created_at": 1791805698.698869,
       "updated_at": 1791805698.7053359,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "5c19f967e6466d69",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic**\n\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5\" targe\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic",
+      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 810,
+        "word_count": 42,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791891388.4379141,
+      "updated_at": 1791891388.4486656,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "bbb6f860b7c3df7c",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Causa Prima raises $20 M for AI‑driven billing dispute handling**\n\nA new funding round shows investors are betting on using AI agents to cut through the noise of billing disputes. The capital will go toward building automated systems that can flag, investigate, and resolve disputes without human intervention.\n\n**Why this matters for other startups**\n\n- **High‑friction pain point** – Billing disputes are costly and time‑consuming for SaaS, fintech, and marketplace businesses. Automating them can free up resources.\n- **AI agents asscalable helpers** – The focus on agents (rather than pure models) suggests a hybrid approach: AI handles routine cases, while humans step in for complex exceptions.\n- **Funding validates the model** – $20 M indicates that investors see a clear path to revenue when AI reduces churn and improves cash flow.\n- **Regulatory awareness** – Any dispute‑resolution tool must stay compliant with consumer protection laws. Causa Prima’s raise likely includes budgeting for legal safeguards.\n- **Integration challenges** – Pulling data from billing systems, CRM, and payment processors is non‑trivial. Success hinges on solid APIs and data pipelines.\n\n**Practical takeaways**\n\n- Look for pilot projects that start with a narrow dispute type (e.g., duplicate charges) to prove ROI.\n- Build a feedback loop where resolved cases train the agents, improving accuracy over time.\n- Keep a human‑in‑the‑loop process for edge cases; customers expect a real person to be reachable.\n- Measure outcomes in terms of resolution speed and reduction in manual labor hours.\n\nWhat billing automation challenges are you seeing in your workflow, and how are you prioritizing which disputes to tackle first? \n\nSource: https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Startup Causa Prima raises $20 million to tackle billing disputes with AI agents - Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1971,
+        "word_count": 264,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791891388.4379194,
+      "updated_at": 1791891388.4586384,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

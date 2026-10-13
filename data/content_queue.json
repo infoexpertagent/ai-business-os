@@ -1,28 +1,48 @@
 {
-  "generated_at": 1791805683.6296368,
-  "generated_at_iso": "2026-10-12T11:48:03Z",
-  "total_fetched": 44,
-  "total_enqueued": 1,
+  "generated_at": 1791891356.852697,
+  "generated_at_iso": "2026-10-13T11:35:56Z",
+  "total_fetched": 72,
+  "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Ledger confirms hidden chip in crypto wallet amid $92M theft claims",
-      "url": "https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/",
-      "summary": "<p>Article URL: <a href=\"https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/\">https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wallet-amid-92m/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50054092\">https://news.ycombinator.com/item?id=500540",
-      "author": "thm",
-      "published": "Mon, 12 Oct 2026 10:09:37 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5\" targe",
+      "author": "",
+      "published": "Mon, 12 Oct 2026 19:12:54 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791805599.106198
+      "fetched_at": 1791891237.7268631
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Startup Causa Prima raises $20 million to tackle billing disputes with AI agents - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5\" target=\"_blank\">Startup Causa Prima raises $",
+      "author": "",
+      "published": "Tue, 13 Oct 2026 10:00:00 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1791891238.5945818
     }
   ]
 }
