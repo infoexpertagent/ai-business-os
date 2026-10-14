@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791891388.4586754,
-  "last_updated_iso": "2026-10-13T11:36:28Z",
-  "total_records": 156,
+  "last_updated": 1791969946.4118721,
+  "last_updated_iso": "2026-10-14T09:25:46Z",
+  "total_records": 158,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3356,6 +3356,48 @@
       },
       "created_at": 1791891388.4379194,
       "updated_at": 1791891388.4586384,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "bb3375156a5c003d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "Doug Field joins Rivian’s secret robotics unit Mind Robotics as president \n\n**Context** \nRivian CEO RJ Scaringe’s stealth robotics startup, Mind Robotics, announced Doug Field as its new president. Field most recently led Apple’s special projects group, where he oversaw the now‑canceled Project Titan autonomous vehicle effort. Before Apple, he was Tesla’s VP of vehicle engineering and Ford’s CTO, giving him a rare blend of EV hardware, software integration, and large‑scale R&D experience. \n\n**Why it matters** \n- **Track record in autonomous vehicle attempts** – Field directed a team of roughly **1,000 engineers** at Apple working on self‑driving tech, giving him deep insight into the pitfalls that have stalled many EV autonomy programs. \n- **Hardware‑software integration expertise** – At Tesla he drove the engineering for Model S/X, and at Ford he managed a **$1 B+** R&D budget, showing he can bridge the gap between vehicle production and advanced software stacks. \n- **Potential impact on Rivian’s autonomy roadmap** – Rivian has hinted at future driver‑assist features but has not yet committed to a full self‑driving stack. Field’s hire suggests a more aggressive push toward in‑house autonomy, possibly reducing reliance on third‑party suppliers and accelerating feature rollout. \n\n**Key takeaways for",
+      "status": "awaiting_approval",
+      "source_item_title": "Rivian partner Mind Robotics hires Doug Field as president",
+      "source_item_url": "https://www.theverge.com/transportation/1010050/rivian-mind-robotics-hires-doug-field-ford-tesla-apple",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1319,
+        "word_count": 196,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791969946.3904135,
+      "updated_at": 1791969946.4010768,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "cc9a97b2322da4f2",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNn\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 807,
+        "word_count": 34,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1791969946.390419,
+      "updated_at": 1791969946.4118228,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

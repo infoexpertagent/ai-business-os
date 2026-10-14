@@ -1,17 +1,17 @@
 {
-  "generated_at": 1791891356.852697,
-  "generated_at_iso": "2026-10-13T11:35:56Z",
-  "total_fetched": 72,
+  "generated_at": 1791969921.3595579,
+  "generated_at_iso": "2026-10-14T09:25:21Z",
+  "total_fetched": 74,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5\" targe",
-      "author": "",
-      "published": "Mon, 12 Oct 2026 19:12:54 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "Rivian partner Mind Robotics hires Doug Field as president",
+      "url": "https://www.theverge.com/transportation/1010050/rivian-mind-robotics-hires-doug-field-ford-tesla-apple",
+      "summary": "Rivian CEO RJ Scaringe's startup Mind Robotics announced the appointment of Doug Field as president in a major coup for the CEO's secretive robotics project. Field was a VP of special projects at Apple, where he was the de facto head of the company's ultimately unsuccessful Project Titan effort to m",
+      "author": "Andrew J. Hawkins",
+      "published": "2026-10-13T14:30:00-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791891237.7268631
+      "fetched_at": 1791969796.1747575
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Startup Causa Prima raises $20 million to tackle billing disputes with AI agents - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5\" target=\"_blank\">Startup Causa Prima raises $",
+      "title": "ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNn",
       "author": "",
-      "published": "Tue, 13 Oct 2026 10:00:00 GMT",
+      "published": "Tue, 13 Oct 2026 23:53:38 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1791891238.5945818
+      "fetched_at": 1791969801.5718474
     }
   ]
 }

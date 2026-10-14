@@ -1,41 +1,41 @@
 {
-  "generated_at": 1791891388.432159,
-  "generated_at_iso": "2026-10-13T11:36:28Z",
+  "generated_at": 1791969946.3847215,
+  "generated_at_iso": "2026-10-14T09:25:46Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "5c19f967e6466d69",
+      "id": "bb3375156a5c003d",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic",
-      "source_item_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleE",
+      "source_item_title": "Rivian partner Mind Robotics hires Doug Field as president",
+      "source_item_url": "https://www.theverge.com/transportation/1010050/rivian-mind-robotics-hires-doug-field-ford-tesla-apple",
+      "source_item_summary": "Rivian CEO RJ Scaringe's startup Mind Robotics announced the appointment of Doug Field as president in a major coup for the CEO's secretive robotics project. Field was a VP of special projects at Appl",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**The Top 10 AI Tools for Small Business: From Automation to a Coordinated Team of AI Agents - CMS Critic**\n\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5\" targe\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkZVSGJlVDR5NkZyODJBUWx2NTlhQzlnOURUZXFLUlFybktlUUI0T0ZadjU4aXJqSVI5VWdydjRrRzZYSHBJd25qd196MjNueHczRS1jRXh0b1FTUTVLdlQtSTd1QlpDNlBncURleENnczJEaWVsb3h0Q284U3A1NTZ5aF9vdXJmd2I4ektYUXYyTVB2bTRra0xrcUlGVzRlc1p4Zk5lR0Jaalh3XzhLRg?oc=5",
+      "post_body": "Doug Field joins Rivian’s secret robotics unit Mind Robotics as president \n\n**Context** \nRivian CEO RJ Scaringe’s stealth robotics startup, Mind Robotics, announced Doug Field as its new president. Field most recently led Apple’s special projects group, where he oversaw the now‑canceled Project Titan autonomous vehicle effort. Before Apple, he was Tesla’s VP of vehicle engineering and Ford’s CTO, giving him a rare blend of EV hardware, software integration, and large‑scale R&D experience. \n\n**Why it matters** \n- **Track record in autonomous vehicle attempts** – Field directed a team of roughly **1,000 engineers** at Apple working on self‑driving tech, giving him deep insight into the pitfalls that have stalled many EV autonomy programs. \n- **Hardware‑software integration expertise** – At Tesla he drove the engineering for Model S/X, and at Ford he managed a **$1 B+** R&D budget, showing he can bridge the gap between vehicle production and advanced software stacks. \n- **Potential impact on Rivian’s autonomy roadmap** – Rivian has hinted at future driver‑assist features but has not yet committed to a full self‑driving stack. Field’s hire suggests a more aggressive push toward in‑house autonomy, possibly reducing reliance on third‑party suppliers and accelerating feature rollout. \n\n**Key takeaways for",
       "metadata": {
-        "char_count": 810,
-        "word_count": 42,
+        "char_count": 1319,
+        "word_count": 196,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791891375.0754576
+      "generated_at": 1791969942.1542897
     },
     {
-      "id": "bbb6f860b7c3df7c",
+      "id": "cc9a97b2322da4f2",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Startup Causa Prima raises $20 million to tackle billing disputes with AI agents - Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eV",
+      "source_item_title": "ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldT",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Causa Prima raises $20 M for AI‑driven billing dispute handling**\n\nA new funding round shows investors are betting on using AI agents to cut through the noise of billing disputes. The capital will go toward building automated systems that can flag, investigate, and resolve disputes without human intervention.\n\n**Why this matters for other startups**\n\n- **High‑friction pain point** – Billing disputes are costly and time‑consuming for SaaS, fintech, and marketplace businesses. Automating them can free up resources.\n- **AI agents asscalable helpers** – The focus on agents (rather than pure models) suggests a hybrid approach: AI handles routine cases, while humans step in for complex exceptions.\n- **Funding validates the model** – $20 M indicates that investors see a clear path to revenue when AI reduces churn and improves cash flow.\n- **Regulatory awareness** – Any dispute‑resolution tool must stay compliant with consumer protection laws. Causa Prima’s raise likely includes budgeting for legal safeguards.\n- **Integration challenges** – Pulling data from billing systems, CRM, and payment processors is non‑trivial. Success hinges on solid APIs and data pipelines.\n\n**Practical takeaways**\n\n- Look for pilot projects that start with a narrow dispute type (e.g., duplicate charges) to prove ROI.\n- Build a feedback loop where resolved cases train the agents, improving accuracy over time.\n- Keep a human‑in‑the‑loop process for edge cases; customers expect a real person to be reachable.\n- Measure outcomes in terms of resolution speed and reduction in manual labor hours.\n\nWhat billing automation challenges are you seeing in your workflow, and how are you prioritizing which disputes to tackle first? \n\nSource: https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
+      "post_body": "**ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNn\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
       "metadata": {
-        "char_count": 1971,
-        "word_count": 264,
+        "char_count": 807,
+        "word_count": 34,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791891388.4318044
+      "generated_at": 1791969946.384359
     }
   ]
 }
