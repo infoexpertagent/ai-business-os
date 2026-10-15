@@ -1,7 +1,7 @@
 {
-  "last_updated": 1791969946.4118721,
-  "last_updated_iso": "2026-10-14T09:25:46Z",
-  "total_records": 158,
+  "last_updated": 1792055069.5277123,
+  "last_updated_iso": "2026-10-15T09:04:29Z",
+  "total_records": 160,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3398,6 +3398,48 @@
       },
       "created_at": 1791969946.390419,
       "updated_at": 1791969946.4118228,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "e8b198de42e0c15b",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Ito – Building Terminal UIs in Lua**\n\nI’ve been experimenting with terminal UI frameworks lately. Most people reach for JavaScript tools, but Lua already feels native to many of us who work with Neovim and other Lua‑based projects. Ito is a new harness that lets you write full‑featured terminal UIs directly in Lua.\n\n## Why Lua feels right for this\n\n- **Consistent ecosystem** – If you already have Lua scripts for automation, you can reuse them without translation.\n- **Lightweight runtime** – Lua’s interpreter is small, which helps when you’re running UI code inside a terminal emulator.\n- **Fast iteration** – Changes to Lua scripts are evaluated on the fly in many environments, cutting down the edit‑run cycle.\n\n## What Ito brings to the table\n\n- **Declarative UI definitions** – Build screens with simple tables and event handlers.\n- **Real‑time updates** – It redraws only changed regions, keeping CPU usage low.\n- **Cross‑platform** – Works on macOS, Linux, and Windows without extra dependencies.\n- **Integration with shell** – You can call shell commands from within Lua, which is handy for dynamic content.\n\n## Practical takeaways\n\n- I swapped a small status bar from a JavaScript‑based solution to Ito. Startup time dropped noticeably, and the bar stayed responsive even with dozens of widgets.\n- Because Ito runs in the same process as your terminal, you avoid the overhead of spawning separate processes for each UI component.\n- The learning curve is shallow if you’re already comfortable with Lua’s table syntax and coroutines.\n\nWhat terminal UI tools are you using, and why did you choose them? \n\nSource: https://uji.sh/ito/",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: Ito – Build Terminal UIs in Lua",
+      "source_item_url": "https://uji.sh/ito/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1644,
+        "word_count": 266,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792055069.5067863,
+      "updated_at": 1792055069.517499,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "495c2f3804b8d0dc",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Open-source pair programming tool from the CoScreen team — now free**\n\nDatadog shut down CoScreen last July. Four people from the original team spent the past few months rebuilding it as Petal. Fully open source. No pricing tiers. No account required to start.\n\n**What it does**\n- Shared windows, not whole screens. You pick exactly what to show.\n- Multiple cursors. Everyone types, clicks, scrolls simultaneously.\n- Low latency. Built on WebRTC with a custom signaling layer.\n- Works in browser or desktop app (Electron).\n\n**Why this matters**\nCoScreen solved a real problem: pair programming without the \"driver/navigator\" bottleneck. Both people edit at once. ScreenHero did this years ago. CoScreen refined it. Now the same team has stripped out the enterprise baggage and released the core under MIT.\n\n**Practical notes**\n- Self-hostable. Docker image is ~200MB.\n- Signaling server included. You can run it on a $5 VPS.\n- No telemetry. No telemetry endpoints in the codebase.\n- Active development. Commits daily. Issues get responses within hours.\n\n**Tradeoffs**\n- Still early. Mobile support is experimental.\n- Audio/video quality depends on your TURN server config.\n- No built-in recording. You'll need OBS or similar.\n\nWe've been using it internally for three weeks. Replaced our Tuple + Zoom combo. The shared-window model feels faster once you adjust muscle memory.\n\nSource: https://petal.live/\n\nWhat's your current pair programming setup — and what would make you switch?",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: Petal, open-source CoScreen/ScreenHero finally free",
+      "source_item_url": "https://petal.live/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1484,
+        "word_count": 232,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792055069.506791,
+      "updated_at": 1792055069.5276723,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

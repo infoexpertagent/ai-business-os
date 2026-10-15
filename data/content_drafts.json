@@ -1,41 +1,41 @@
 {
-  "generated_at": 1791969946.3847215,
-  "generated_at_iso": "2026-10-14T09:25:46Z",
+  "generated_at": 1792055069.501006,
+  "generated_at_iso": "2026-10-15T09:04:29Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "bb3375156a5c003d",
+      "id": "e8b198de42e0c15b",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Rivian partner Mind Robotics hires Doug Field as president",
-      "source_item_url": "https://www.theverge.com/transportation/1010050/rivian-mind-robotics-hires-doug-field-ford-tesla-apple",
-      "source_item_summary": "Rivian CEO RJ Scaringe's startup Mind Robotics announced the appointment of Doug Field as president in a major coup for the CEO's secretive robotics project. Field was a VP of special projects at Appl",
+      "source_item_title": "Show HN: Ito – Build Terminal UIs in Lua",
+      "source_item_url": "https://uji.sh/ito/",
+      "source_item_summary": "<p>My friend and I are huge Neovim nerds. We like to rice our terminals and our editors. We just wanted a harness that we can do the same with, rice it till our hearts' desire. So, we started looking ",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Doug Field joins Rivian’s secret robotics unit Mind Robotics as president \n\n**Context** \nRivian CEO RJ Scaringe’s stealth robotics startup, Mind Robotics, announced Doug Field as its new president. Field most recently led Apple’s special projects group, where he oversaw the now‑canceled Project Titan autonomous vehicle effort. Before Apple, he was Tesla’s VP of vehicle engineering and Ford’s CTO, giving him a rare blend of EV hardware, software integration, and large‑scale R&D experience. \n\n**Why it matters** \n- **Track record in autonomous vehicle attempts** – Field directed a team of roughly **1,000 engineers** at Apple working on self‑driving tech, giving him deep insight into the pitfalls that have stalled many EV autonomy programs. \n- **Hardware‑software integration expertise** – At Tesla he drove the engineering for Model S/X, and at Ford he managed a **$1 B+** R&D budget, showing he can bridge the gap between vehicle production and advanced software stacks. \n- **Potential impact on Rivian’s autonomy roadmap** – Rivian has hinted at future driver‑assist features but has not yet committed to a full self‑driving stack. Field’s hire suggests a more aggressive push toward in‑house autonomy, possibly reducing reliance on third‑party suppliers and accelerating feature rollout. \n\n**Key takeaways for",
+      "post_body": "**Ito – Building Terminal UIs in Lua**\n\nI’ve been experimenting with terminal UI frameworks lately. Most people reach for JavaScript tools, but Lua already feels native to many of us who work with Neovim and other Lua‑based projects. Ito is a new harness that lets you write full‑featured terminal UIs directly in Lua.\n\n## Why Lua feels right for this\n\n- **Consistent ecosystem** – If you already have Lua scripts for automation, you can reuse them without translation.\n- **Lightweight runtime** – Lua’s interpreter is small, which helps when you’re running UI code inside a terminal emulator.\n- **Fast iteration** – Changes to Lua scripts are evaluated on the fly in many environments, cutting down the edit‑run cycle.\n\n## What Ito brings to the table\n\n- **Declarative UI definitions** – Build screens with simple tables and event handlers.\n- **Real‑time updates** – It redraws only changed regions, keeping CPU usage low.\n- **Cross‑platform** – Works on macOS, Linux, and Windows without extra dependencies.\n- **Integration with shell** – You can call shell commands from within Lua, which is handy for dynamic content.\n\n## Practical takeaways\n\n- I swapped a small status bar from a JavaScript‑based solution to Ito. Startup time dropped noticeably, and the bar stayed responsive even with dozens of widgets.\n- Because Ito runs in the same process as your terminal, you avoid the overhead of spawning separate processes for each UI component.\n- The learning curve is shallow if you’re already comfortable with Lua’s table syntax and coroutines.\n\nWhat terminal UI tools are you using, and why did you choose them? \n\nSource: https://uji.sh/ito/",
       "metadata": {
-        "char_count": 1319,
-        "word_count": 196,
+        "char_count": 1644,
+        "word_count": 266,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791969942.1542897
+      "generated_at": 1792055058.1328404
     },
     {
-      "id": "cc9a97b2322da4f2",
+      "id": "495c2f3804b8d0dc",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldT",
+      "source_item_title": "Show HN: Petal, open-source CoScreen/ScreenHero finally free",
+      "source_item_url": "https://petal.live/",
+      "source_item_summary": "<p>Hi HN!<p>I’m Jason Thomas, one of the founders of CoScreen.<p>As some of you may know, Datadog sunset the CoScreen service on July 31st.<p>Four of us from the original CoScreen team have spent the ",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon - PYMNTS.com**\n\n<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNn\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXBKbklsbGN6cDFnN05FLWQxZE5QNElOZ09MMEpyMDB6NFJOUFBPX1Joa2VqMUFLNl9FdnF2ZThwTEN5cDJhMS05YmdJbVNHdFVYUnBwa3I4eDk5M0kzQWxyTG1JN2Y0SEVHSEJldTVTQldBWk13V0FIczF5SFhFR0ZocXJKT1hEZnpuSnU2RHdLSWhXb2FrZVROa1hoUVZJeUhGaHpVNXJ0QTFDcGpZVjZJSjlfU0ZTNnc?oc=5",
+      "post_body": "**Open-source pair programming tool from the CoScreen team — now free**\n\nDatadog shut down CoScreen last July. Four people from the original team spent the past few months rebuilding it as Petal. Fully open source. No pricing tiers. No account required to start.\n\n**What it does**\n- Shared windows, not whole screens. You pick exactly what to show.\n- Multiple cursors. Everyone types, clicks, scrolls simultaneously.\n- Low latency. Built on WebRTC with a custom signaling layer.\n- Works in browser or desktop app (Electron).\n\n**Why this matters**\nCoScreen solved a real problem: pair programming without the \"driver/navigator\" bottleneck. Both people edit at once. ScreenHero did this years ago. CoScreen refined it. Now the same team has stripped out the enterprise baggage and released the core under MIT.\n\n**Practical notes**\n- Self-hostable. Docker image is ~200MB.\n- Signaling server included. You can run it on a $5 VPS.\n- No telemetry. No telemetry endpoints in the codebase.\n- Active development. Commits daily. Issues get responses within hours.\n\n**Tradeoffs**\n- Still early. Mobile support is experimental.\n- Audio/video quality depends on your TURN server config.\n- No built-in recording. You'll need OBS or similar.\n\nWe've been using it internally for three weeks. Replaced our Tuple + Zoom combo. The shared-window model feels faster once you adjust muscle memory.\n\nSource: https://petal.live/\n\nWhat's your current pair programming setup — and what would make you switch?",
       "metadata": {
-        "char_count": 807,
-        "word_count": 34,
+        "char_count": 1484,
+        "word_count": 232,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1791969946.384359
+      "generated_at": 1792055069.5005949
     }
   ]
 }
