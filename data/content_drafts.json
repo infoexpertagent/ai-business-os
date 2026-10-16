@@ -1,41 +1,41 @@
 {
-  "generated_at": 1792055069.501006,
-  "generated_at_iso": "2026-10-15T09:04:29Z",
+  "generated_at": 1792141228.2812912,
+  "generated_at_iso": "2026-10-16T09:00:28Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "e8b198de42e0c15b",
+      "id": "945b33f07af7b54f",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Show HN: Ito – Build Terminal UIs in Lua",
-      "source_item_url": "https://uji.sh/ito/",
-      "source_item_summary": "<p>My friend and I are huge Neovim nerds. We like to rice our terminals and our editors. We just wanted a harness that we can do the same with, rice it till our hearts' desire. So, we started looking ",
+      "source_item_title": "ServiceNow adds AI agent controls and employee automation tools - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMG",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Ito – Building Terminal UIs in Lua**\n\nI’ve been experimenting with terminal UI frameworks lately. Most people reach for JavaScript tools, but Lua already feels native to many of us who work with Neovim and other Lua‑based projects. Ito is a new harness that lets you write full‑featured terminal UIs directly in Lua.\n\n## Why Lua feels right for this\n\n- **Consistent ecosystem** – If you already have Lua scripts for automation, you can reuse them without translation.\n- **Lightweight runtime** – Lua’s interpreter is small, which helps when you’re running UI code inside a terminal emulator.\n- **Fast iteration** – Changes to Lua scripts are evaluated on the fly in many environments, cutting down the edit‑run cycle.\n\n## What Ito brings to the table\n\n- **Declarative UI definitions** – Build screens with simple tables and event handlers.\n- **Real‑time updates** – It redraws only changed regions, keeping CPU usage low.\n- **Cross‑platform** – Works on macOS, Linux, and Windows without extra dependencies.\n- **Integration with shell** – You can call shell commands from within Lua, which is handy for dynamic content.\n\n## Practical takeaways\n\n- I swapped a small status bar from a JavaScript‑based solution to Ito. Startup time dropped noticeably, and the bar stayed responsive even with dozens of widgets.\n- Because Ito runs in the same process as your terminal, you avoid the overhead of spawning separate processes for each UI component.\n- The learning curve is shallow if you’re already comfortable with Lua’s table syntax and coroutines.\n\nWhat terminal UI tools are you using, and why did you choose them? \n\nSource: https://uji.sh/ito/",
+      "post_body": "**ServiceNow adds AI agent controls and employee automation tools - SiliconANGLE**\n\n<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5\" target=\"_blank\">ServiceN\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5",
       "metadata": {
-        "char_count": 1644,
-        "word_count": 266,
+        "char_count": 766,
+        "word_count": 33,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792055058.1328404
+      "generated_at": 1792141218.6485307
     },
     {
-      "id": "495c2f3804b8d0dc",
+      "id": "11712385fb9080ce",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Show HN: Petal, open-source CoScreen/ScreenHero finally free",
-      "source_item_url": "https://petal.live/",
-      "source_item_summary": "<p>Hi HN!<p>I’m Jason Thomas, one of the founders of CoScreen.<p>As some of you may know, Datadog sunset the CoScreen service on July 31st.<p>Four of us from the original CoScreen team have spent the ",
+      "source_item_title": "This startup raised $21 million to clean up the AI agent mess hitting companies - Business Insider",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1g5c2NIbW16WFZkZkN6UjNVRDdycnpWaUctX1ZuN0FDWW9lRHdHejBwUkk2d3lSOTNNMmhYWUJhT2lsVWs2VjBTNFNWU3NRRThvZFY3WVBwWnRiZjNCQ2k2aE5xbDA5TUdfaERFcFN3V21lbC1RZ21aR1VwX05uUUZHdm4tTVpMaDV5ZlVOU1lTMlZTa0w4?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1g5c2NIbW16WFZkZkN6UjNVRDdycnpWaUctX1ZuN0FDWW9lRHdHejBwUkk2d3lSOTNNMmhYWUJhT2lsVWs2VjBTNFNWU3NRRThvZFY3WVBwWnRiZjNCQ2k2aE5xbDA5TUdfaERFcF",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Open-source pair programming tool from the CoScreen team — now free**\n\nDatadog shut down CoScreen last July. Four people from the original team spent the past few months rebuilding it as Petal. Fully open source. No pricing tiers. No account required to start.\n\n**What it does**\n- Shared windows, not whole screens. You pick exactly what to show.\n- Multiple cursors. Everyone types, clicks, scrolls simultaneously.\n- Low latency. Built on WebRTC with a custom signaling layer.\n- Works in browser or desktop app (Electron).\n\n**Why this matters**\nCoScreen solved a real problem: pair programming without the \"driver/navigator\" bottleneck. Both people edit at once. ScreenHero did this years ago. CoScreen refined it. Now the same team has stripped out the enterprise baggage and released the core under MIT.\n\n**Practical notes**\n- Self-hostable. Docker image is ~200MB.\n- Signaling server included. You can run it on a $5 VPS.\n- No telemetry. No telemetry endpoints in the codebase.\n- Active development. Commits daily. Issues get responses within hours.\n\n**Tradeoffs**\n- Still early. Mobile support is experimental.\n- Audio/video quality depends on your TURN server config.\n- No built-in recording. You'll need OBS or similar.\n\nWe've been using it internally for three weeks. Replaced our Tuple + Zoom combo. The shared-window model feels faster once you adjust muscle memory.\n\nSource: https://petal.live/\n\nWhat's your current pair programming setup — and what would make you switch?",
+      "post_body": "## Why Your AI Agents Are Siloed — And How One Startup Is Fixing It\n\nMost companies adopting AI agents end up with a patchwork problem. You build an agent for customer support, another for HR onboarding, a third for inventory tracking. They don't talk to each other. Each one is a standalone tool, not part of a system.\n\nThat's the core issue **CrewAI** is tackling. They just raised $21 million (Series A) to push their vision of connected AI agents — not just chatbots that do one thing, but autonomous agents that hand off tasks, share context, and work together.\n\n### What They're Doing Differently\n\nInstead of selling point solutions, CrewAI builds a framework where multiple agents can:\n\n- **Share memory** across workflows \n- **Delegate tasks** based on expertise \n- **Chain actions** across different tools and APIs \n\nTheir approach treats agents like team members, not isolated scripts. You define roles, goals, and tools, then let the agents figure out how to collaborate.\n\n### Why This Matters for Builders\n\nI've seen teams waste weeks trying to glue together disparate AI tools. The friction isn't in building smart agents — it's in making them work as part of a larger system.\n\nCrewAI's open-source roots (they started as a community project) give them credibility with developers. Their commercial product layers on orchestration, monitoring, and security.\n\n**Key stat:** Their framework has 30k+ GitHub stars. That kind of adoption doesn't happen with vaporware.\n\n---\n\nHas anyone here built multi-agent systems? What's been your biggest headache when trying to get agents to work together?",
       "metadata": {
-        "char_count": 1484,
-        "word_count": 232,
+        "char_count": 1604,
+        "word_count": 259,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792055069.5005949
+      "generated_at": 1792141228.2808728
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792055069.5277123,
-  "last_updated_iso": "2026-10-15T09:04:29Z",
-  "total_records": 160,
+  "last_updated": 1792141228.3114197,
+  "last_updated_iso": "2026-10-16T09:00:28Z",
+  "total_records": 162,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3440,6 +3440,48 @@
       },
       "created_at": 1792055069.506791,
       "updated_at": 1792055069.5276723,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "945b33f07af7b54f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**ServiceNow adds AI agent controls and employee automation tools - SiliconANGLE**\n\n<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5\" target=\"_blank\">ServiceN\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "ServiceNow adds AI agent controls and employee automation tools - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlB1dkE2ckJMcDNVSEUydXI1bS1jQ004NmNQQVI1QnJSQ1RJRC0wT3NGdGhMV1pRY3V4bWZBOWFaMGRhb3lEQmhLbjVNRnNTZFhDNVJYemJEMUlHb3MyU20wMHduUHVmWTNrODZOMGQ4eVJkUWdOblhYMjc2VnNtQ0J5UU5YZ0htWHRRLUZtYUxUMndsZUlGRnU2ZnV5cWZSVEE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 766,
+        "word_count": 33,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792141228.2879674,
+      "updated_at": 1792141228.300176,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "11712385fb9080ce",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "## Why Your AI Agents Are Siloed — And How One Startup Is Fixing It\n\nMost companies adopting AI agents end up with a patchwork problem. You build an agent for customer support, another for HR onboarding, a third for inventory tracking. They don't talk to each other. Each one is a standalone tool, not part of a system.\n\nThat's the core issue **CrewAI** is tackling. They just raised $21 million (Series A) to push their vision of connected AI agents — not just chatbots that do one thing, but autonomous agents that hand off tasks, share context, and work together.\n\n### What They're Doing Differently\n\nInstead of selling point solutions, CrewAI builds a framework where multiple agents can:\n\n- **Share memory** across workflows \n- **Delegate tasks** based on expertise \n- **Chain actions** across different tools and APIs \n\nTheir approach treats agents like team members, not isolated scripts. You define roles, goals, and tools, then let the agents figure out how to collaborate.\n\n### Why This Matters for Builders\n\nI've seen teams waste weeks trying to glue together disparate AI tools. The friction isn't in building smart agents — it's in making them work as part of a larger system.\n\nCrewAI's open-source roots (they started as a community project) give them credibility with developers. Their commercial product layers on orchestration, monitoring, and security.\n\n**Key stat:** Their framework has 30k+ GitHub stars. That kind of adoption doesn't happen with vaporware.\n\n---\n\nHas anyone here built multi-agent systems? What's been your biggest headache when trying to get agents to work together?",
+      "status": "awaiting_approval",
+      "source_item_title": "This startup raised $21 million to clean up the AI agent mess hitting companies - Business Insider",
+      "source_item_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1g5c2NIbW16WFZkZkN6UjNVRDdycnpWaUctX1ZuN0FDWW9lRHdHejBwUkk2d3lSOTNNMmhYWUJhT2lsVWs2VjBTNFNWU3NRRThvZFY3WVBwWnRiZjNCQ2k2aE5xbDA5TUdfaERFcFN3V21lbC1RZ21aR1VwX05uUUZHdm4tTVpMaDV5ZlVOU1lTMlZTa0w4?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1604,
+        "word_count": 259,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792141228.2879732,
+      "updated_at": 1792141228.3113532,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
