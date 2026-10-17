@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792141228.3114197,
-  "last_updated_iso": "2026-10-16T09:00:28Z",
-  "total_records": 162,
+  "last_updated": 1792225604.3292534,
+  "last_updated_iso": "2026-10-17T08:26:44Z",
+  "total_records": 164,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3482,6 +3482,48 @@
       },
       "created_at": 1792141228.2879732,
       "updated_at": 1792141228.3113532,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "0e107cc5895264b7",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Beyond Automation: Rethinking Banking with AI Agents**\n\n---\n\n### Why the shift matters\nBanks have been automating tasks for years. The latest push is moving beyond simple automation to AI agents that can decide, learn, and act on their own. This changes how projects are planned and executed.\n\n### Practical takeaways\n- **Speed up routine work** – AI agents handle repetitive checks, cutting processing time by roughly **30%**.\n- **Improve accuracy** – Machine‑learning models catch anomalies that humans miss, lowering error rates in fraud detection.\n- **Free up staff** – Teams shift from manual data entry to higher‑value activities like customer outreach.\n- **Scale quickly** – Agents can be deployed across branches without rewriting core systems.\n- **Maintain compliance** – Built‑in audit trails help banks meet regulatory requirements faster.\n\n### How to start\n1. Map out the most repetitive, rule‑based processes in your operation.\n2. Identify data sources that feed those processes.\n3. Prototype a single agent that can handle a small workflow.\n4. Measure response time, error rate, and staff satisfaction.\n5. Expand once you see consistent gains.\n\n### What you might miss\n- Over‑reliance on agents can create blind spots if the training data is biased.\n- Integration with legacy systems still needs careful mapping.\n- Continuous monitoring is essential to keep agents aligned with policy changes.\n\n---\n\nWhat AI agent projects are you seeing in banking, and which challenges have you hit first? \n\nSource: https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGRWbk1HQml2VFM4S3drU0xNems1NFFoSWMyU2dVYllMTVd1VDFDMG9VTWI2WUl0Rm1SNkhWVWRKZjNTUEdaMGdGY0VEd1FfeDgzMTNjbzlSNzZJSDJQWTFnN1pUeFg4b0NnT244QXNBd05SQzF2cnBwUmFpODl6dnFj",
+      "status": "awaiting_approval",
+      "source_item_title": "Beyond Automation: Rethinking Banking Transformation with AI Agents - GovInfoSecurity",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGRWbk1HQml2VFM4S3drU0xNems1NFFoSWMyU2dVYllMTVd1VDFDMG9VTWI2WUl0Rm1SNkhWVWRKZjNTUEdaMGdGY0VEd1FfeDgzMTNjbzlSNzZJSDJQWTFnN1pUeFg4b0NnT244QXNBd05SQzF2cnBwUmFpODl6dnFjVF93clR4VFlZM0ZjNzJ1V3JIMnY1YzRfS3A2MG1FSWp1ZVV2R2dCcTVOc0FJcDlLVQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1734,
+        "word_count": 238,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792225604.309116,
+      "updated_at": 1792225604.3192446,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "d427517bdaaf9370",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**9 AI Workflow Automation Builders Worth Using in 2026 - FindArticles**\n\n<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT0hqcms3VC1BelBCcFlPVXRQYnRnRU5rMWRaQVdTMGFtWU83dUdXTklaYVpPWW50WktRS1dhSGxYNV9UNzk3VGUtQldqVzY0UUZsQi1ibUhjWEZxVm05c0ZVcTRmYlVaVVJrMnh30gF2QVVfeXFMUE5SdXVOSTJ1ejdJN0N4X3dSbjlrWDNMTV9BSVVlTlplalRYdW1qOERiMGVkMVE4V1lXdU5rbFBFVzFjak9pYjlxSz\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT0hqcms3VC1BelBCcFlPVXRQYnRnRU5rMWRaQVdTMGFtWU83dUdXTklaYVpPWW50WktRS1dhSGxYNV9UNzk3VGUtQldqVzY0UUZsQi1ibUhjWEZxVm05c0ZVcTRmYlVaVVJrMnh30gF2QVVfeXFMUE5SdXVOSTJ1ejdJN0N4X3dSbjlrWDNMTV9BSVVlTlplalRYdW1qOERiMGVkMVE4V1lXdU5rbFBFVzFjak9pYjlxSzM4OE1seXNvYno3SDNTSURWc3hUM2ZvTFRDaG8xcnRtSFJCMFdaeUtUeFNsUQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "9 AI Workflow Automation Builders Worth Using in 2026 - FindArticles",
+      "source_item_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT0hqcms3VC1BelBCcFlPVXRQYnRnRU5rMWRaQVdTMGFtWU83dUdXTklaYVpPWW50WktRS1dhSGxYNV9UNzk3VGUtQldqVzY0UUZsQi1ibUhjWEZxVm05c0ZVcTRmYlVaVVJrMnh30gF2QVVfeXFMUE5SdXVOSTJ1ejdJN0N4X3dSbjlrWDNMTV9BSVVlTlplalRYdW1qOERiMGVkMVE4V1lXdU5rbFBFVzFjak9pYjlxSzM4OE1seXNvYno3SDNTSURWc3hUM2ZvTFRDaG8xcnRtSFJCMFdaeUtUeFNsUQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 847,
+        "word_count": 32,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792225604.3091214,
+      "updated_at": 1792225604.3292167,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
