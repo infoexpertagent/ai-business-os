@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792225604.3292534,
-  "last_updated_iso": "2026-10-17T08:26:44Z",
-  "total_records": 164,
+  "last_updated": 1792313140.123367,
+  "last_updated_iso": "2026-10-18T08:45:40Z",
+  "total_records": 166,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3524,6 +3524,48 @@
       },
       "created_at": 1792225604.3091214,
       "updated_at": 1792225604.3292167,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "43927f45686f6dd6",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Tether backs AI agent startup AIsa – what does it mean for crypto‑AI convergence?**\n\nThe stablecoin issuer Tether has taken a minority stake in AIsa, an AI‑agent platform built by bloomingbit. The deal was announced in a brief news item and includes no details on the investment size.\n\n**Why this matters**\n\n- **Crypto meets AI** – Tether’s move shows major crypto players are looking beyond payments and exploring AI applications. It validates the idea that AI agents can become a core layer for DeFi and trading tools. \n- **Capital flow** – AIsa gains not just cash but also Tether’s network of exchanges and custody partners. That can speed up user acquisition and integration with existing crypto infrastructure. \n- **Signal to the market** – Other stablecoin issuers and venture funds may follow. A visible partnership can attract more institutional interest in AI‑agent projects that have a clear crypto use case. \n- **Risk considerations** – Tether’s reputation is tied to regulatory scrutiny. Any compliance issues around the investment could reflect poorly on AIsa. Also, AI agents are still early‑stage; the technology must prove real utility beyond hype. \n\n**What to watch next**\n\n- How AIsa integrates with Tether’s products (e.g., trading bots, risk monitoring). \n- Whether the partnership leads to more AI‑driven features in stablecoin services. \n- If other stablecoin firms start similar bets on AI agents.\n\n**Discussion question**\n\nHave you seen other crypto firms investing in AI‑agent projects, and what criteria do you use to judge whether such a partnership is genuine or just a PR move? \n\nSource: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhZ0dKTVZCeFRzdGMwU1VteGlpSlhVNGdsZ01ma0lpRzgxV25hcXdIZ1Nldmg4Y0lyTzN5RmNDemtQbGZBZUw2aTNrSE9qQkxvTWpOMA?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Tether Invests in AI Agent Startup AIsa - bloomingbit",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhZ0dKTVZCeFRzdGMwU1VteGlpSlhVNGdsZ01ma0lpRzgxV25hcXdIZ1Nldmg4Y0lyTzN5RmNDemtQbGZBZUw2aTNrSE9qQkxvTWpOMA?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1780,
+        "word_count": 257,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792313140.100085,
+      "updated_at": 1792313140.1118753,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "585a14246fbd247a",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Tether's AI Agent Payment Bet: What It Means for Infrastructure Startups**\n\nTether just invested in AIsa, an AI agent payment infrastructure startup. That's notable not because of the money, but because it signals where serious infrastructure money is flowing right now.\n\nHere's what stood out:\n\n- **The problem AIsa solves**: AI agents need to transact autonomously. Current payment rails aren't built for that. They require human approval, fixed amounts, and centralized intermediaries.\n- **Why Tether backed them**: The startup's approach to programmable payments for AI agents aligns with crypto's original thesis — autonomous value transfer without intermediaries.\n- **Market positioning**: This isn't another AI chatbot wrapper. It's plumbing for a world where AI agents manage subscriptions, pay for compute, and transact with each other.\n\nThe broader pattern here: infrastructure plays are getting real capital. Not consumer AI apps, not SaaS tools, but the boring stuff that makes autonomous agents viable at scale.\n\nWhat's interesting is that this investment comes from a company with deep pockets and a long-term view. They're betting that AI agents will need their own payment layer, and they're willing to fund the groundwork.\n\nFor founders building in this space, the signal is clear: solve real infrastructure bottlenecks, not just novel use cases. The market is starting to price in autonomous economic agents.\n\n**Key takeaway**: If you're building AI agent infrastructure, focus on interoperability and autonomous transaction capabilities. That's where the serious money is going.\n\nHave you seen other infrastructure plays getting similar backing? What bottlenecks are you hitting when building agentic workflows?\n\nSource: https://news.google.com/rss/articles/CBMidkFVX3lxTE41eHB3b0lJd1JTdVVJMkVGVGxnRjcxQVRfWnNUSWx5OWVxMlVqTC14MkNNSEc0RXk4U1VsMEZJSHRvT0FORGk4OWQwUHlObmVWeG1UZmV4eDJBX0FYVk5mQWRmNTAwckpsWlhiWG9DQ1pTLWRJSUE?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Tether Makes Strategic Investment in AIsa, an AI Agent Payment Infrastructure Startup - BigGo Finance",
+      "source_item_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41eHB3b0lJd1JTdVVJMkVGVGxnRjcxQVRfWnNUSWx5OWVxMlVqTC14MkNNSEc0RXk4U1VsMEZJSHRvT0FORGk4OWQwUHlObmVWeG1UZmV4eDJBX0FYVk5mQWRmNTAwckpsWlhiWG9DQ1pTLWRJSUE?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1947,
+        "word_count": 258,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792313140.1000915,
+      "updated_at": 1792313140.1232994,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
