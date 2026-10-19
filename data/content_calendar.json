@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792313140.123367,
-  "last_updated_iso": "2026-10-18T08:45:40Z",
-  "total_records": 166,
+  "last_updated": 1792403196.3766677,
+  "last_updated_iso": "2026-10-19T09:46:36Z",
+  "total_records": 168,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3566,6 +3566,48 @@
       },
       "created_at": 1792313140.1000915,
       "updated_at": 1792313140.1232994,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "f75a34d1634aff85",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Beyond Workflow Automation: Agentic AI Readiness - FTI Consulting**\n\n<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5\" target=\"_blank\">Beyond Workflow Automation: Agentic AI Readi\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Beyond Workflow Automation: Agentic AI Readiness - FTI Consulting",
+      "source_item_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 717,
+        "word_count": 36,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792403196.3522415,
+      "updated_at": 1792403196.364494,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "65d1677909cbe8ef",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Sam Altman’s biometric startup to help banks verify AI agents: How will it work? - The Indian Express**\n\n<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUm\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUmluSkh1ZVpubFRoc2fSAcwBQVVfeXFMTXdOdGhtWVpnNllyV3FJTjlTOHVpQUlCRmRraHhMUXUyRlBBUmdyVUt2ZHBoTHVSVTQwc1FFdDh1TFZ2WEhtcEpRTlFwRXJyNS1BZi1taHIzbXFrei1JM1V1UUNTd1laR290dm5QMzV1Tzc2bk5tbzgtR0Y0WjNyUmtGbC1wdVlyZUdqZ0VKaEZ1WS1JSlBLQldvT3JsdUpIT3NPMm1hSWE3Uk9TU1RRMXFRU0pQZFBfRG13bGJMcHdUN3ZoTk13dU9qaDF3?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Sam Altman’s biometric startup to help banks verify AI agents: How will it work? - The Indian Express",
+      "source_item_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUmluSkh1ZVpubFRoc2fSAcwBQVVfeXFMTXdOdGhtWVpnNllyV3FJTjlTOHVpQUlCRmRraHhMUXUyRlBBUmdyVUt2ZHBoTHVSVTQwc1FFdDh1TFZ2WEhtcEpRTlFwRXJyNS1BZi1taHIzbXFrei1JM1V1UUNTd1laR290dm5QMzV1Tzc2bk5tbzgtR0Y0WjNyUmtGbC1wdVlyZUdqZ0VKaEZ1WS1JSlBLQldvT3JsdUpIT3NPMm1hSWE3Uk9TU1RRMXFRU0pQZFBfRG13bGJMcHdUN3ZoTk13dU9qaDF3?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1114,
+        "word_count": 39,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792403196.3522487,
+      "updated_at": 1792403196.3765895,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
