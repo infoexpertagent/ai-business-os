@@ -1,17 +1,17 @@
 {
-  "generated_at": 1792403165.0054338,
-  "generated_at_iso": "2026-10-19T09:46:05Z",
-  "total_fetched": 50,
+  "generated_at": 1792488008.7120645,
+  "generated_at_iso": "2026-10-20T09:20:08Z",
+  "total_fetched": 76,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Beyond Workflow Automation: Agentic AI Readiness - FTI Consulting",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5\" target=\"_blank\">Beyond Workflow Automation: Agentic AI Readi",
-      "author": "",
-      "published": "Sun, 18 Oct 2026 23:06:40 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "CoreWeave&#8217;s debt is becoming the whole AI industry&#8217;s problem",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
+      "summary": "CoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. Last Tuesady Chamath \"SPAC King\" Palihapitiya noticed the distressed debt, and also asked whether the",
+      "author": "Elizabeth Lopatto",
+      "published": "2026-10-19T17:28:20-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1792403077.7428145
+      "fetched_at": 1792487858.249534
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Sam Altman’s biometric startup to help banks verify AI agents: How will it work? - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUmluSkh1ZVpubFRoc2fSAcwBQVVfeXFMTXdOdGhtWVpnNllyV3FJTjlTOHVpQUlCRmRraHhMUXUyRlBBUmdyVUt2ZHBoTHVSVTQwc1FFdDh1TFZ2WEhtcEpRTlFwRXJyNS1BZi1taHIzbXFrei1JM1V1UUNTd1laR290dm5QMzV1Tzc2bk5tbzgtR0Y0WjNyUmtGbC1wdVlyZUdqZ0VKaEZ1WS1JSlBLQldvT3JsdUpIT3NPMm1hSWE3Uk9TU1RRMXFRU0pQZFBfRG13bGJMcHdUN3ZoTk13dU9qaDF3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUm",
+      "title": "Exa says its new search engine for AI agents beats every rival on eight benchmarks - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0FSWlhEVlNId2R4anJWNnBuTHJqX3ZteFpVeVpOVG5RejhJTXV4S0laV2xJazRDLV84X3dTZ2J5WktaN2dmVUhB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0FSWlhEVlNId2R4anJWNnBuTHJqX3ZteFpVeVpOVG5RejhJTXV4S0laV2xJazRDLV84X3dTZ2J5WktaN2dmVUhB?oc=5\" target=",
       "author": "",
-      "published": "Mon, 19 Oct 2026 07:05:54 GMT",
+      "published": "Mon, 19 Oct 2026 20:10:06 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1792403078.4564893
+      "fetched_at": 1792487882.218606
     }
   ]
 }

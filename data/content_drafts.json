@@ -1,41 +1,44 @@
 {
-  "generated_at": 1792403196.3454213,
-  "generated_at_iso": "2026-10-19T09:46:36Z",
+  "generated_at": 1792488027.37877,
+  "generated_at_iso": "2026-10-20T09:20:27Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "f75a34d1634aff85",
+      "id": "6b7f9a97260da685",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Beyond Workflow Automation: Agentic AI Readiness - FTI Consulting",
-      "source_item_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZG",
+      "source_item_title": "CoreWeave&#8217;s debt is becoming the whole AI industry&#8217;s problem",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
+      "source_item_summary": "CoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. L",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Beyond Workflow Automation: Agentic AI Readiness - FTI Consulting**\n\n<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5\" target=\"_blank\">Beyond Workflow Automation: Agentic AI Readi\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMihwFBVV95cUxON0RUaXZnVDFuX3ZFRjBIdXFHTDgwVndIaHkwTkk0b3NLOTJxNWpMSmRabkNUX2ZqUllxMkUyLU5QQ2xiajNXZW5BQk1DN1FKYnZRWS1IXzhxQk9JdzVsWGtvUkMxODM3N3EtZVYtZGktNnhJNzNKandzX0FzdWN3SVRVYjBKY2M?oc=5",
+      "post_body": "**CoreWeave&#8217;s debt is becoming the whole AI industry&#8217;s problem**\n\nCoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. Last Tuesady Chamath \"SPAC King\" Palihapitiya noticed the distressed debt, and also asked whether the\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
       "metadata": {
-        "char_count": 717,
-        "word_count": 36,
+        "char_count": 585,
+        "word_count": 76,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#8217",
+          "#8217"
+        ]
       },
-      "generated_at": 1792403180.7118485
+      "generated_at": 1792488023.361714
     },
     {
-      "id": "65d1677909cbe8ef",
+      "id": "be3583b9d990be75",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Sam Altman’s biometric startup to help banks verify AI agents: How will it work? - The Indian Express",
-      "source_item_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUmluSkh1ZVpubFRoc2fSAcwBQVVfeXFMTXdOdGhtWVpnNllyV3FJTjlTOHVpQUlCRmRraHhMUXUyRlBBUmdyVUt2ZHBoTHVSVTQwc1FFdDh1TFZ2WEhtcEpRTlFwRXJyNS1BZi1taHIzbXFrei1JM1V1UUNTd1laR290dm5QMzV1Tzc2bk5tbzgtR0Y0WjNyUmtGbC1wdVlyZUdqZ0VKaEZ1WS1JSlBLQldvT3JsdUpIT3NPMm1hSWE3Uk9TU1RRMXFRU0pQZFBfRG13bGJMcHdUN3ZoTk13dU9qaDF3?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG",
+      "source_item_title": "Exa says its new search engine for AI agents beats every rival on eight benchmarks - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0FSWlhEVlNId2R4anJWNnBuTHJqX3ZteFpVeVpOVG5RejhJTXV4S0laV2xJazRDLV84X3dTZ2J5WktaN2dmVUhB?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Sam Altman’s biometric startup to help banks verify AI agents: How will it work? - The Indian Express**\n\n<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUm\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWlDRmdmV3ExaExPb3JnZGJib0lzVUNPdjdSVVhkZlZkN3hFMThxSnJ0VXJLS1pzaHM0Z1pqUHJaenYyUmRyYVpyNS1QTEliQmFEVDA5QUtJb3JVREtOTWVIWmNuajJQLTFIV0VUeG1XYm9HV0hqd3QyLWNMYWcwT2Zzam80S0hrN2RMU2d5Q3A2cWNrYU1wa1BuMVA4dHJTbm40NmRxSDYyT3VDSVFMSWFDVVd2alBEUmluSkh1ZVpubFRoc2fSAcwBQVVfeXFMTXdOdGhtWVpnNllyV3FJTjlTOHVpQUlCRmRraHhMUXUyRlBBUmdyVUt2ZHBoTHVSVTQwc1FFdDh1TFZ2WEhtcEpRTlFwRXJyNS1BZi1taHIzbXFrei1JM1V1UUNTd1laR290dm5QMzV1Tzc2bk5tbzgtR0Y0WjNyUmtGbC1wdVlyZUdqZ0VKaEZ1WS1JSlBLQldvT3JsdUpIT3NPMm1hSWE3Uk9TU1RRMXFRU0pQZFBfRG13bGJMcHdUN3ZoTk13dU9qaDF3?oc=5",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 1114,
-        "word_count": 39,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792403196.3450506
+      "generated_at": 1792488027.378433
     }
   ]
 }
