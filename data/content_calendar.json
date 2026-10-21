@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792488027.4002469,
-  "last_updated_iso": "2026-10-20T09:20:27Z",
-  "total_records": 170,
+  "last_updated": 1792574408.8741333,
+  "last_updated_iso": "2026-10-21T09:20:08Z",
+  "total_records": 172,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3653,6 +3653,51 @@
       },
       "created_at": 1792488027.3843365,
       "updated_at": 1792488027.400145,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "17ade32b9c328a91",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network**\n\n<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 816,
+        "word_count": 34,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792574408.8593655,
+      "updated_at": 1792574408.866898,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a4660452abe02379",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Grafana automates AI agent observability. No more manual checks. AI watches AI. thoughts? #aiops #observability",
+      "status": "awaiting_approval",
+      "source_item_title": "Grafana Labs leans on AI agents to automate AI agent observability - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNocUNaLWUyT0E1UkJLVjRHNE9HM3pjOWl4UjNzdTJVdUFIYlcyS2RSNWdYekhqTEtILV8xRkVHYktOdnJSbG5UQXVNNTlpdmNQc3ViQ1VpbG9Xc0lGZkJZa05aTElyVGI1V0NCOHEwVkh4cmNRUV8tazlfRWY3S1JoYWk1UmJJZ05nbnViMWU1czVzdFZabzRjd0pwR25UZnphbk93?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 111,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#aiops",
+          "#observability"
+        ]
+      },
+      "created_at": 1792574408.8593695,
+      "updated_at": 1792574408.874099,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

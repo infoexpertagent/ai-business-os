@@ -1,44 +1,44 @@
 {
-  "generated_at": 1792488027.37877,
-  "generated_at_iso": "2026-10-20T09:20:27Z",
+  "generated_at": 1792574408.8549173,
+  "generated_at_iso": "2026-10-21T09:20:08Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "6b7f9a97260da685",
+      "id": "17ade32b9c328a91",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "CoreWeave&#8217;s debt is becoming the whole AI industry&#8217;s problem",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
-      "source_item_summary": "CoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. L",
+      "source_item_title": "Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**CoreWeave&#8217;s debt is becoming the whole AI industry&#8217;s problem**\n\nCoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. Last Tuesady Chamath \"SPAC King\" Palihapitiya noticed the distressed debt, and also asked whether the\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
+      "post_body": "**Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network**\n\n<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
       "metadata": {
-        "char_count": 585,
-        "word_count": 76,
-        "thread_tweet_count": 1,
-        "hashtags": [
-          "#8217",
-          "#8217"
-        ]
-      },
-      "generated_at": 1792488023.361714
-    },
-    {
-      "id": "be3583b9d990be75",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Exa says its new search engine for AI agents beats every rival on eight benchmarks - Startup Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0FSWlhEVlNId2R4anJWNnBuTHJqX3ZteFpVeVpOVG5RejhJTXV4S0laV2xJazRDLV84X3dTZ2J5WktaN2dmVUhB?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0x0d3FuSlZRODJ1aGhUNzkzRWx5c2ZiUHc1cUNXOVF5ek5UMUNyeldJei1NZXhlTWhKd0lhZ3BIeGl4aFFQMmVNWVdOT0pZakRIdExLUXpmbnpGOFJEeFQtMkxNa0lTaVNzVTZhX0",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
-      "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 816,
+        "word_count": 34,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792488027.378433
+      "generated_at": 1792574222.1942651
+    },
+    {
+      "id": "a4660452abe02379",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Grafana Labs leans on AI agents to automate AI agent observability - SiliconANGLE",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNocUNaLWUyT0E1UkJLVjRHNE9HM3pjOWl4UjNzdTJVdUFIYlcyS2RSNWdYekhqTEtILV8xRkVHYktOdnJSbG5UQXVNNTlpdmNQc3ViQ1VpbG9Xc0lGZkJZa05aTElyVGI1V0NCOHEwVkh4cmNRUV8tazlfRWY3S1JoYWk1UmJJZ05nbnViMWU1czVzdFZabzRjd0pwR25UZnphbk93?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNocUNaLWUyT0E1UkJLVjRHNE9HM3pjOWl4UjNzdTJVdUFIYlcyS2RSNWdYekhqTEtILV8xRkVHYktOdnJSbG5UQXVNNTlpdmNQc3ViQ1VpbG9Xc0lGZkJZa05aTElyVGI1V0NCOH",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Grafana automates AI agent observability. No more manual checks. AI watches AI. thoughts? #aiops #observability",
+      "metadata": {
+        "char_count": 111,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#aiops",
+          "#observability"
+        ]
+      },
+      "generated_at": 1792574408.8545253
     }
   ]
 }
