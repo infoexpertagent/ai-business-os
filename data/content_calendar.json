@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792574408.8741333,
-  "last_updated_iso": "2026-10-21T09:20:08Z",
-  "total_records": 172,
+  "last_updated": 1792660782.8091316,
+  "last_updated_iso": "2026-10-22T09:19:42Z",
+  "total_records": 174,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3698,6 +3698,48 @@
       },
       "created_at": 1792574408.8593695,
       "updated_at": 1792574408.874099,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "80eff24a2b88870b",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Meta to create a new class of shares to fund AI push",
+      "source_item_url": "https://www.theverge.com/tech/1015799/meta-shares-class-ai-q3-2026-earnings",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792660782.7911494,
+      "updated_at": 1792660782.8004684,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "b5ba7a7724f3a40c",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Show HN: The fastest browser for AI agents to run browser automation**\n\n<p>Article URL: <a href=\"https://ego-lite.apposters.com\">https://ego-lite.apposters.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50192585\">https://news.ycombinator.com/item?id=50192585</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://ego-lite.apposters.com",
+      "status": "awaiting_approval",
+      "source_item_title": "Show HN: The fastest browser for AI agents to run browser automation",
+      "source_item_url": "https://ego-lite.apposters.com",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 481,
+        "word_count": 44,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792660782.791154,
+      "updated_at": 1792660782.8090749,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

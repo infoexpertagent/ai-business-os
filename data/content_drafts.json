@@ -1,44 +1,41 @@
 {
-  "generated_at": 1792574408.8549173,
-  "generated_at_iso": "2026-10-21T09:20:08Z",
+  "generated_at": 1792660782.7863708,
+  "generated_at_iso": "2026-10-22T09:19:42Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "17ade32b9c328a91",
+      "id": "80eff24a2b88870b",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network",
-      "source_item_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF",
+      "source_item_title": "Meta to create a new class of shares to fund AI push",
+      "source_item_url": "https://www.theverge.com/tech/1015799/meta-shares-class-ai-q3-2026-earnings",
+      "source_item_summary": "Meta says it's issuing a new class of shares to fund its AI initiatives. As part of its third-quarter earnings report released on Wednesday, the company says the non-voting stock will also go toward p",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Ericsson, Telstra push autonomous networks beyond automation with ‘knowledge’ layer - Fierce Network**\n\n<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdEU2pSZUpXM0JqVWEwU2NrQy1rYzNpdU10T1NsWXVwSEtSU21wUC1oUVF6XzNTZE5oZzJRTEtYb3pfUHZiMnBhRklBRER6a0N3TFU2WWtWaTB1bm0xU2RxUWZIbi12bG5KUExGbF9fQjlra1dTVjc3QTkwZ3ZxODg4X0x5M1FiVUlTWjlFQ0VqNzNZSVNUWE1ZbnZ6b0wxUHBaQlZCMVhNaE8wOVAyOHZxWTZ3Y2c?oc=5",
+      "post_body": "User Safety: safe",
       "metadata": {
-        "char_count": 816,
-        "word_count": 34,
+        "char_count": 17,
+        "word_count": 3,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792574222.1942651
+      "generated_at": 1792660769.0423083
     },
     {
-      "id": "a4660452abe02379",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Grafana Labs leans on AI agents to automate AI agent observability - SiliconANGLE",
-      "source_item_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNocUNaLWUyT0E1UkJLVjRHNE9HM3pjOWl4UjNzdTJVdUFIYlcyS2RSNWdYekhqTEtILV8xRkVHYktOdnJSbG5UQXVNNTlpdmNQc3ViQ1VpbG9Xc0lGZkJZa05aTElyVGI1V0NCOHEwVkh4cmNRUV8tazlfRWY3S1JoYWk1UmJJZ05nbnViMWU1czVzdFZabzRjd0pwR25UZnphbk93?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNocUNaLWUyT0E1UkJLVjRHNE9HM3pjOWl4UjNzdTJVdUFIYlcyS2RSNWdYekhqTEtILV8xRkVHYktOdnJSbG5UQXVNNTlpdmNQc3ViQ1VpbG9Xc0lGZkJZa05aTElyVGI1V0NCOH",
+      "id": "b5ba7a7724f3a40c",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Show HN: The fastest browser for AI agents to run browser automation",
+      "source_item_url": "https://ego-lite.apposters.com",
+      "source_item_summary": "<p>Article URL: <a href=\"https://ego-lite.apposters.com\">https://ego-lite.apposters.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50192585\">https://news.ycombinator.com/it",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Grafana automates AI agent observability. No more manual checks. AI watches AI. thoughts? #aiops #observability",
+      "post_body": "**Show HN: The fastest browser for AI agents to run browser automation**\n\n<p>Article URL: <a href=\"https://ego-lite.apposters.com\">https://ego-lite.apposters.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50192585\">https://news.ycombinator.com/item?id=50192585</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://ego-lite.apposters.com",
       "metadata": {
-        "char_count": 111,
-        "word_count": 15,
+        "char_count": 481,
+        "word_count": 44,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#aiops",
-          "#observability"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1792574408.8545253
+      "generated_at": 1792660782.7861314
     }
   ]
 }
