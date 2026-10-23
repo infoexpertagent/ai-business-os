@@ -1,17 +1,17 @@
 {
-  "generated_at": 1792660765.912582,
-  "generated_at_iso": "2026-10-22T09:19:25Z",
+  "generated_at": 1792746881.8113577,
+  "generated_at_iso": "2026-10-23T09:14:41Z",
   "total_fetched": 79,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Meta to create a new class of shares to fund AI push",
-      "url": "https://www.theverge.com/tech/1015799/meta-shares-class-ai-q3-2026-earnings",
-      "summary": "Meta says it's issuing a new class of shares to fund its AI initiatives. As part of its third-quarter earnings report released on Wednesday, the company says the non-voting stock will also go toward potential acquisitions and employee compensation, with trading beginning in 2027. \"The scale of inves",
-      "author": "Emma Roth",
-      "published": "2026-10-21T17:30:02-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Sales Automation: How AI Agents Are Transforming the Sales Workflow - Snowflake",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmQ1SlFaWTZrMFJxbmwyVm91TXBndDgwQ0Rid1lGYWdCTkQ3UUJRQXJCWDhRRUI0Q0k3UHZDZ3U2Rm5hdTJMYWFxTTI0SnBSM0pEUjRpUUt6eERTRnRkWHYzU1NKZTdlSk5SZjViY0lLMzVpMFozdmJBZHFXX0V6b0dZbzBkSF9sU3VSczFR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmQ1SlFaWTZrMFJxbmwyVm91TXBndDgwQ0Rid1lGYWdCTkQ3UUJRQXJCWDhRRUI0Q0k3UHZDZ3U2Rm5hdTJMYWFxTTI0SnBSM0pEUjRpUUt6eERTRnRkWHYzU1NKZTdlSk5SZjViY0lLMzVpMFozdmJBZHFXX0V6b0dZbzBkSF9sU3VSczFR?oc=5\" target=\"_blank\">Sales Automation: How AI Agents Are",
+      "author": "",
+      "published": "Thu, 22 Oct 2026 12:18:19 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1792660632.9463024
+      "fetched_at": 1792746752.526855
     },
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "Show HN: The fastest browser for AI agents to run browser automation",
-      "url": "https://ego-lite.apposters.com",
-      "summary": "<p>Article URL: <a href=\"https://ego-lite.apposters.com\">https://ego-lite.apposters.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50192585\">https://news.ycombinator.com/item?id=50192585</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-      "author": "ehurynovich",
-      "published": "Thu, 22 Oct 2026 08:09:22 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Reduck Secures $3M for AI Agent Web Automation - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0F4TWgyZWJV?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0F4TWgyZWJV?oc=5\" target=\"_blank\">Reduck Secures $3M for AI Agent Web Automation</a>&nbsp;&nbsp;<font",
+      "author": "",
+      "published": "Thu, 22 Oct 2026 09:17:11 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1792660634.9436796
+      "fetched_at": 1792746752.5268846
     }
   ]
 }
