@@ -1,41 +1,41 @@
 {
-  "generated_at": 1792746904.3224213,
-  "generated_at_iso": "2026-10-23T09:15:04Z",
+  "generated_at": 1792831728.257263,
+  "generated_at_iso": "2026-10-24T08:48:48Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "65727d22fa4c71df",
+      "id": "f828914c92ae1478",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Sales Automation: How AI Agents Are Transforming the Sales Workflow - Snowflake",
-      "source_item_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmQ1SlFaWTZrMFJxbmwyVm91TXBndDgwQ0Rid1lGYWdCTkQ3UUJRQXJCWDhRRUI0Q0k3UHZDZ3U2Rm5hdTJMYWFxTTI0SnBSM0pEUjRpUUt6eERTRnRkWHYzU1NKZTdlSk5SZjViY0lLMzVpMFozdmJBZHFXX0V6b0dZbzBkSF9sU3VSczFR?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmQ1SlFaWTZrMFJxbmwyVm91TXBndDgwQ0Rid1lGYWdCTkQ3UUJRQXJCWDhRRUI0Q0k3UHZDZ3U2Rm5hdTJMYWFxTTI0SnBSM0pEUjRpUUt6eERTRnRkWHYzU1NKZTdlSk5SZjViY0",
+      "source_item_title": "Big banks start blocking AI agents from logging into customer accounts - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3",
       "source_item_category": "AI & AI Agents",
-      "post_body": "# AI Agents Are Actually Moving the Needle in Sales Automation\n\nI read through the Snowflake piece on this and the numbers are real enough to stop arguing about.\n\n**What actually stands out:**\n\n- Agents handle **data gathering** — research, CRM updates, prospect enrichment — which used to eat up 60%+ of a rep's day\n- The bottleneck isn't closing deals anymore; it's the prep work before a conversation\n- Companies using AI agents report **30-40% time savings** on administrative tasks specifically\n\n**The honest take:**\n\nMost of the noise around \"AI sales\" is marketing fluff. The real value is narrower than people claim. It's not magic — it's automation of the tedious parts. When you strip away data entry, call logging, and research, reps get back to selling. That's it.\n\n**What I'd watch:**\n\n- Which platforms actually integrate cleanly with existing CRM stacks (Salesforce, HubSpot)\n- Whether the gains hold up after month two — early reports are promising but thin on retention data\n- How much of the saved time gets redirected toward higher-value activities versus just logging off\n\nThe pattern across these reports is consistent: **the wins are real, but they're incremental.** Not paradigm-shifting. Just making existing workflows less painful.\n\nHas anyone else seen concrete benchmarks beyond vendor claims? I'm especially curious about what happens when you actually measure rep productivity before and after deployment.\n\nSource: https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmQ1SlFaWTZrMFJxbmwyVm91TXBndDgwQ0Rid1lGYWdCTkQ3UUJRQXJCWDhRRUI0Q0k3UHZDZ3U2Rm5hdTJMYWFxTTI0SnBSM0pEUjRpUUt6eERTRnRkWHYzU1NKZTdlSk5SZjViY0lLMzVpMFozdmJBZHFXX0V6b0dZbzBkSF9sU3VSczFR?oc=5",
+      "post_body": "**Banks restrict AI agents from account access – what does it mean for fintech startups?**\n\n## Why this matters \n\nBig banks are now blocking AI agents from logging into customer accounts. The move follows growing concerns about security and compliance. For startups that rely on automated agents to gather financial data, this change could break existing workflows.\n\n## What you can do \n\n- **Switch to open‑banking APIs** – Most banks offer API keys that let you pull account data without a live login. Use OAuth flows to get user consent. \n- **Partner with fintech aggregators** – Services like Plaid or Yodlee already have the necessary agreements with banks. Integrating with them gives you access to account data without building your own auth. \n- **Implement token‑based authentication** – Generate short‑lived tokens that expire quickly. Store them securely and rotate them regularly. \n- **Design for user consent** – Build a clear UI that explains what data will be accessed and why. Transparent consent reduces friction and improves trust. \n- **Monitor policy updates** – Set up alerts for changes in bank API terms. Keep a changelog in your roadmap so you can adapt quickly.\n\n## Risks to watch \n\n- **Compliance headaches** – Unauthorized data pulls can violate GDPR or CCPA. Keep logs of consent and data usage. \n- **User backlash** – Sudden loss of service can damage brand reputation. Communicate changes early and offer easy opt‑out. \n- **Integration cost** – Moving from direct login to API can require extra engineering time. Factor this into your budget.\n\nThe shift forces you to rethink how you gather financial data. Are you already using open‑banking APIs, or are you still relying on direct login for your agents? \n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
       "metadata": {
-        "char_count": 1682,
-        "word_count": 229,
+        "char_count": 2004,
+        "word_count": 283,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792746898.8455055
+      "generated_at": 1792831709.7874331
     },
     {
-      "id": "3cef7ccf5814d5a8",
+      "id": "d947456cb57ea32f",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Reduck Secures $3M for AI Agent Web Automation - shattered.io",
-      "source_item_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0F4TWgyZWJV?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**Reduck Secures $3M for AI Agent Web Automation - shattered.io**\n\n<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0F4TWgyZWJV?oc=5\" target=\"_blank\">Reduck Secures $3M for AI Agent Web Automation</a>&nbsp;&nbsp;<font\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemRnSVZpS2ZFSDhkYlhnZUxwd0pyZ25DYXFKcmlrbFhVeVlaa3hjQmFmRnFFcG5HV1BuX0NMa1F4dk52dGw4RzVmX1BqY3dtbWtsdGZQS3p6R1FDOVVQbUppaXNDSmQ5azlWaVNnb0F4TWgyZWJV?oc=5",
+      "source_item_title": "Relevance AI – No-Code AI Agent Platform, Workflow Automation & Multi-Agent Teams - Quasa.io",
+      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTl",
+      "source_item_category": "Workflow Automation",
+      "post_body": "**No-Code AI Agents Can Actually Automate Workflows — Here's What Works** \n\nThe rise of AI agents is real, but most teams still struggle with implementation. A recent deep dive into Relevance AI (via their platform) revealed something interesting: **no-code workflows are becoming viable for complex automation tasks**. \n\nHere’s what stood out: \n- **Drag-and-drop agent builders**: You can visually design AI workflows without writing code, then plug them into tools like Notion, Slack, or Google Sheets. \n- **Multi-agent collaboration**: Teams of AI agents can handle handoffs (e.g., one drafts content, another reviews it, a third publishes). This reduces manual oversight. \n- **Integration flexibility**: The platform connects to APIs and databases, letting agents fetch live data instead of static inputs. \n- **Edge cases**: Prebuilt templates for common use cases (customer support routing, data cleanup) cut setup time by ~70%. \n\nWhat’s missing? Heavy customization still requires coding, but the no-code layer handles ~80% of typical workflows. For teams with limited ML expertise, this is a low-risk entry point. \n\nHas anyone experimented with similar platforms? What’s your biggest hurdle in adopting AI agents for workflow automation? \n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
       "metadata": {
-        "char_count": 690,
-        "word_count": 39,
+        "char_count": 1517,
+        "word_count": 184,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1792746904.3221135
+      "generated_at": 1792831728.2569613
     }
   ]
 }

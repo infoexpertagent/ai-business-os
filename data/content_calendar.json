@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792746904.3514435,
-  "last_updated_iso": "2026-10-23T09:15:04Z",
-  "total_records": 176,
+  "last_updated": 1792831728.2811775,
+  "last_updated_iso": "2026-10-24T08:48:48Z",
+  "total_records": 178,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3782,6 +3782,48 @@
       },
       "created_at": 1792746904.3291006,
       "updated_at": 1792746904.3513927,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "f828914c92ae1478",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Banks restrict AI agents from account access – what does it mean for fintech startups?**\n\n## Why this matters \n\nBig banks are now blocking AI agents from logging into customer accounts. The move follows growing concerns about security and compliance. For startups that rely on automated agents to gather financial data, this change could break existing workflows.\n\n## What you can do \n\n- **Switch to open‑banking APIs** – Most banks offer API keys that let you pull account data without a live login. Use OAuth flows to get user consent. \n- **Partner with fintech aggregators** – Services like Plaid or Yodlee already have the necessary agreements with banks. Integrating with them gives you access to account data without building your own auth. \n- **Implement token‑based authentication** – Generate short‑lived tokens that expire quickly. Store them securely and rotate them regularly. \n- **Design for user consent** – Build a clear UI that explains what data will be accessed and why. Transparent consent reduces friction and improves trust. \n- **Monitor policy updates** – Set up alerts for changes in bank API terms. Keep a changelog in your roadmap so you can adapt quickly.\n\n## Risks to watch \n\n- **Compliance headaches** – Unauthorized data pulls can violate GDPR or CCPA. Keep logs of consent and data usage. \n- **User backlash** – Sudden loss of service can damage brand reputation. Communicate changes early and offer easy opt‑out. \n- **Integration cost** – Moving from direct login to API can require extra engineering time. Factor this into your budget.\n\nThe shift forces you to rethink how you gather financial data. Are you already using open‑banking APIs, or are you still relying on direct login for your agents? \n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Big banks start blocking AI agents from logging into customer accounts - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2004,
+        "word_count": 283,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792831728.2625127,
+      "updated_at": 1792831728.2720556,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "d947456cb57ea32f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**No-Code AI Agents Can Actually Automate Workflows — Here's What Works** \n\nThe rise of AI agents is real, but most teams still struggle with implementation. A recent deep dive into Relevance AI (via their platform) revealed something interesting: **no-code workflows are becoming viable for complex automation tasks**. \n\nHere’s what stood out: \n- **Drag-and-drop agent builders**: You can visually design AI workflows without writing code, then plug them into tools like Notion, Slack, or Google Sheets. \n- **Multi-agent collaboration**: Teams of AI agents can handle handoffs (e.g., one drafts content, another reviews it, a third publishes). This reduces manual oversight. \n- **Integration flexibility**: The platform connects to APIs and databases, letting agents fetch live data instead of static inputs. \n- **Edge cases**: Prebuilt templates for common use cases (customer support routing, data cleanup) cut setup time by ~70%. \n\nWhat’s missing? Heavy customization still requires coding, but the no-code layer handles ~80% of typical workflows. For teams with limited ML expertise, this is a low-risk entry point. \n\nHas anyone experimented with similar platforms? What’s your biggest hurdle in adopting AI agents for workflow automation? \n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Relevance AI – No-Code AI Agent Platform, Workflow Automation & Multi-Agent Teams - Quasa.io",
+      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 1517,
+        "word_count": 184,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1792831728.2625177,
+      "updated_at": 1792831728.2811446,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
