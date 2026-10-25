@@ -1,41 +1,27 @@
 {
-  "generated_at": 1792831728.257263,
-  "generated_at_iso": "2026-10-24T08:48:48Z",
-  "total_drafts": 2,
+  "generated_at": 1792919015.9447248,
+  "generated_at_iso": "2026-10-25T09:03:35Z",
+  "total_drafts": 1,
   "drafts": [
     {
-      "id": "f828914c92ae1478",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Big banks start blocking AI agents from logging into customer accounts - Startup Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3",
+      "id": "b364bd38388ac316",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Blue Planet III is keeping the rough edges in the age of AI",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
+      "source_item_summary": "BBC's Blue Planet III is looking to prove its authenticity by leaving in the less-than-perfect shots. Previous incarnations of the nature series were defined by their gorgeous, crystal-clear footage t",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Banks restrict AI agents from account access – what does it mean for fintech startups?**\n\n## Why this matters \n\nBig banks are now blocking AI agents from logging into customer accounts. The move follows growing concerns about security and compliance. For startups that rely on automated agents to gather financial data, this change could break existing workflows.\n\n## What you can do \n\n- **Switch to open‑banking APIs** – Most banks offer API keys that let you pull account data without a live login. Use OAuth flows to get user consent. \n- **Partner with fintech aggregators** – Services like Plaid or Yodlee already have the necessary agreements with banks. Integrating with them gives you access to account data without building your own auth. \n- **Implement token‑based authentication** – Generate short‑lived tokens that expire quickly. Store them securely and rotate them regularly. \n- **Design for user consent** – Build a clear UI that explains what data will be accessed and why. Transparent consent reduces friction and improves trust. \n- **Monitor policy updates** – Set up alerts for changes in bank API terms. Keep a changelog in your roadmap so you can adapt quickly.\n\n## Risks to watch \n\n- **Compliance headaches** – Unauthorized data pulls can violate GDPR or CCPA. Keep logs of consent and data usage. \n- **User backlash** – Sudden loss of service can damage brand reputation. Communicate changes early and offer easy opt‑out. \n- **Integration cost** – Moving from direct login to API can require extra engineering time. Factor this into your budget.\n\nThe shift forces you to rethink how you gather financial data. Are you already using open‑banking APIs, or are you still relying on direct login for your agents? \n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
+      "post_body": "Perfect footage now looks fake. Blue Planet III keeps the shaky shots. The grain. The bad lighting. Because AI can't help but polish everything to a shine. #ai #authenticity thoughts?",
       "metadata": {
-        "char_count": 2004,
-        "word_count": 283,
+        "char_count": 183,
+        "word_count": 30,
         "thread_tweet_count": 1,
-        "hashtags": []
+        "hashtags": [
+          "#ai",
+          "#authenticity"
+        ]
       },
-      "generated_at": 1792831709.7874331
-    },
-    {
-      "id": "d947456cb57ea32f",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Relevance AI – No-Code AI Agent Platform, Workflow Automation & Multi-Agent Teams - Quasa.io",
-      "source_item_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTl",
-      "source_item_category": "Workflow Automation",
-      "post_body": "**No-Code AI Agents Can Actually Automate Workflows — Here's What Works** \n\nThe rise of AI agents is real, but most teams still struggle with implementation. A recent deep dive into Relevance AI (via their platform) revealed something interesting: **no-code workflows are becoming viable for complex automation tasks**. \n\nHere’s what stood out: \n- **Drag-and-drop agent builders**: You can visually design AI workflows without writing code, then plug them into tools like Notion, Slack, or Google Sheets. \n- **Multi-agent collaboration**: Teams of AI agents can handle handoffs (e.g., one drafts content, another reviews it, a third publishes). This reduces manual oversight. \n- **Integration flexibility**: The platform connects to APIs and databases, letting agents fetch live data instead of static inputs. \n- **Edge cases**: Prebuilt templates for common use cases (customer support routing, data cleanup) cut setup time by ~70%. \n\nWhat’s missing? Heavy customization still requires coding, but the no-code layer handles ~80% of typical workflows. For teams with limited ML expertise, this is a low-risk entry point. \n\nHas anyone experimented with similar platforms? What’s your biggest hurdle in adopting AI agents for workflow automation? \n\nSource: https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
-      "metadata": {
-        "char_count": 1517,
-        "word_count": 184,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1792831728.2569613
+      "generated_at": 1792919015.9438822
     }
   ]
 }

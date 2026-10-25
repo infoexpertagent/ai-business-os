@@ -1,48 +1,28 @@
 {
-  "generated_at": 1792831691.4613626,
-  "generated_at_iso": "2026-10-24T08:48:11Z",
-  "total_fetched": 67,
-  "total_enqueued": 2,
+  "generated_at": 1792919004.6774855,
+  "generated_at_iso": "2026-10-25T09:03:24Z",
+  "total_fetched": 43,
+  "total_enqueued": 1,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Big banks start blocking AI agents from logging into customer accounts - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTklnVFlJZUZZeTdreUdxM3NBV2tkUVJiZzRvT0l3bEFFZExfSWU4aE1yUGFaOE5zVF9INzRuMHRxaGVtTjk5WEpfVmdDNVpvdGVfMEhFdWFkWGlKQXpyMlZIT0pzSkZXVE5odFJnY3FTRjFLZjdwX0JHZnViUmhpMmVCR1EzM1FudjdtVEpJVmZzc2p6dWtPaV9WQnlISDQ?oc=5\" target=\"_blank\">Big banks st",
-      "author": "",
-      "published": "Fri, 23 Oct 2026 16:22:59 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "Blue Planet III is keeping the rough edges in the age of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
+      "summary": "BBC's Blue Planet III is looking to prove its authenticity by leaving in the less-than-perfect shots. Previous incarnations of the nature series were defined by their gorgeous, crystal-clear footage that seemed almost too good to be real. But one dead giveaway of AI is when things look too polished ",
+      "author": "Terrence O’Brien",
+      "published": "2026-10-24T17:29:12-04:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1792831573.050397
-    },
-    {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Relevance AI – No-Code AI Agent Platform, Workflow Automation & Multi-Agent Teams - Quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFRCaWVxcy1Tb2VaNVhpeVVzSFJyeDR0WnBaMVVWZnhxcGpaREFXOGY0d2l4QmtvOXZXSUozMjFNS0Vja1ZFaUJhQms0d3BuWFQzeV92WkVIZnVWdTNvby05RW1oLU52ZTNTUjZFTllSYVpDVm1QeE0xM0hLcUg1OVBCWlJfQ1BQdmYtdGFyTm4zT1c3dkx4dk1UbFplaEJT?oc=5\" target=\"_blank\">Relevance A",
-      "author": "",
-      "published": "Fri, 23 Oct 2026 16:35:58 GMT",
-      "score": 0,
-      "category": "Workflow Automation",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1792831573.503476
+      "fetched_at": 1792918924.7200558
     }
   ]
 }

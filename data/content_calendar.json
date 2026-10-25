@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792831728.2811775,
-  "last_updated_iso": "2026-10-24T08:48:48Z",
-  "total_records": 178,
+  "last_updated": 1792919015.9610999,
+  "last_updated_iso": "2026-10-25T09:03:35Z",
+  "total_records": 179,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3824,6 +3824,30 @@
       },
       "created_at": 1792831728.2625177,
       "updated_at": 1792831728.2811446,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "b364bd38388ac316",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Perfect footage now looks fake. Blue Planet III keeps the shaky shots. The grain. The bad lighting. Because AI can't help but polish everything to a shine. #ai #authenticity thoughts?",
+      "status": "awaiting_approval",
+      "source_item_title": "Blue Planet III is keeping the rough edges in the age of AI",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 183,
+        "word_count": 30,
+        "thread_tweet_count": 1,
+        "hashtags": [
+          "#ai",
+          "#authenticity"
+        ]
+      },
+      "created_at": 1792919015.949044,
+      "updated_at": 1792919015.9610643,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
