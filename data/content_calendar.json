@@ -1,7 +1,7 @@
 {
-  "last_updated": 1792919015.9610999,
-  "last_updated_iso": "2026-10-25T09:03:35Z",
-  "total_records": 179,
+  "last_updated": 1793008686.505825,
+  "last_updated_iso": "2026-10-26T09:58:06Z",
+  "total_records": 180,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3848,6 +3848,27 @@
       },
       "created_at": 1792919015.949044,
       "updated_at": 1792919015.9610643,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "8e59897b3b4c4225",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Meet the AI Agents Trying to Be Real-Life Journalists",
+      "status": "awaiting_approval",
+      "source_item_title": "Meet the AI Agents Trying to Be Real-Life Journalists",
+      "source_item_url": "https://www.wired.com/story/ai-agents-are-trying-to-be-journalists-now/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 53,
+        "word_count": 9,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793008686.493954,
+      "updated_at": 1793008686.5057864,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

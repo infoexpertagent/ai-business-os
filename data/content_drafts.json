@@ -1,27 +1,24 @@
 {
-  "generated_at": 1792919015.9447248,
-  "generated_at_iso": "2026-10-25T09:03:35Z",
+  "generated_at": 1793008686.4896379,
+  "generated_at_iso": "2026-10-26T09:58:06Z",
   "total_drafts": 1,
   "drafts": [
     {
-      "id": "b364bd38388ac316",
+      "id": "8e59897b3b4c4225",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Blue Planet III is keeping the rough edges in the age of AI",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
-      "source_item_summary": "BBC's Blue Planet III is looking to prove its authenticity by leaving in the less-than-perfect shots. Previous incarnations of the nature series were defined by their gorgeous, crystal-clear footage t",
+      "source_item_title": "Meet the AI Agents Trying to Be Real-Life Journalists",
+      "source_item_url": "https://www.wired.com/story/ai-agents-are-trying-to-be-journalists-now/",
+      "source_item_summary": "Jayden, Sam, and Zack are eagerly pitching editors on reported stories and investigative features. The catch? They're all AI agents.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Perfect footage now looks fake. Blue Planet III keeps the shaky shots. The grain. The bad lighting. Because AI can't help but polish everything to a shine. #ai #authenticity thoughts?",
+      "post_body": "Meet the AI Agents Trying to Be Real-Life Journalists",
       "metadata": {
-        "char_count": 183,
-        "word_count": 30,
+        "char_count": 53,
+        "word_count": 9,
         "thread_tweet_count": 1,
-        "hashtags": [
-          "#ai",
-          "#authenticity"
-        ]
+        "hashtags": []
       },
-      "generated_at": 1792919015.9438822
+      "generated_at": 1793008686.4892905
     }
   ]
 }
