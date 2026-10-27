@@ -1,28 +1,48 @@
 {
-  "generated_at": 1793008643.5448854,
-  "generated_at_iso": "2026-10-26T09:57:23Z",
-  "total_fetched": 40,
-  "total_enqueued": 1,
+  "generated_at": 1793094242.3160572,
+  "generated_at_iso": "2026-10-27T09:44:02Z",
+  "total_fetched": 82,
+  "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.wired.com/feed/rss",
-      "source_url": "https://www.wired.com/feed/rss",
-      "title": "Meet the AI Agents Trying to Be Real-Life Journalists",
-      "url": "https://www.wired.com/story/ai-agents-are-trying-to-be-journalists-now/",
-      "summary": "Jayden, Sam, and Zack are eagerly pitching editors on reported stories and investigative features. The catch? They're all AI agents.",
-      "author": "Kate Knibbs",
-      "published": "Mon, 26 Oct 2026 09:30:00 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "How Founders Should Negotiate a Liability Cap for Autonomous AI Agent Actions - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkpBV1F2R05fY0lYSzlRQ0ZlWE0tTUJJQlRJX0lKb0FBQmI3MnlMX1B4a0h5NXlKdXB5QzNtZ0o0RG5OanF2YXpDM1RCZkVybzNGNDRrdjlnOGlZTG1PMW5fa1BmVDVqcUtBQWdyZDc1ajEyUW1OZkF3cXN4ajhuaFRnVWptVC04RlZyT1QxRnVmNGFjb2dEejIyZ0hHTnVhZ2x1dTBhdzA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkpBV1F2R05fY0lYSzlRQ0ZlWE0tTUJJQlRJX0lKb0FBQmI3MnlMX1B4a0h5NXlKdXB5QzNtZ0o0RG5OanF2YXpDM1RCZkVybzNGNDRrdjlnOGlZTG1PMW5fa1BmVDVqcUtBQWdyZDc1ajEyUW1OZkF3cXN4ajhuaFRnVWptVC04RlZyT1QxRnVmNGFjb2dEejIyZ0hHTnVhZ2x1dTBhdzA?oc=5\" target=\"_blank\">",
+      "author": "",
+      "published": "Tue, 27 Oct 2026 08:32:52 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793008571.232264
+      "fetched_at": 1793094106.851813
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Amplify Podcast: Turning Workflow Automation into Sales Capacity - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa202eGYyY0pkYkN2T01LdENXeVItRER3dVpFQWVTd0RxUXkybEM4NDkxVm9HZURETUNrODA5UzVlc3VMVFB1SkkwVWJCRWZvZ0VHU1dweWZ2blJ2aXktRmJFZUppT2ZrQ1Y3clV3ME41a1BTaXlQTWphMXlDQ3lKbGV4aUhpTDBfSEFmUmZ3Y1NYMlI5Y2RCNg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNa202eGYyY0pkYkN2T01LdENXeVItRER3dVpFQWVTd0RxUXkybEM4NDkxVm9HZURETUNrODA5UzVlc3VMVFB1SkkwVWJCRWZvZ0VHU1dweWZ2blJ2aXktRmJFZUppT2ZrQ1Y3clV3ME41a1BTaXlQTWphMXlDQ3lKbGV4aUhpTDBfSEFmUmZ3Y1NYMlI5Y2RCNg?oc=5\" target=\"_blank\">Amplify Podcast: Turn",
+      "author": "",
+      "published": "Mon, 26 Oct 2026 20:23:11 GMT",
+      "score": 0,
+      "category": "Workflow Automation",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1793094107.8657742
     }
   ]
 }
