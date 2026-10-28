@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793094269.519739,
-  "last_updated_iso": "2026-10-27T09:44:29Z",
-  "total_records": 182,
+  "last_updated": 1793183355.571487,
+  "last_updated_iso": "2026-10-28T10:29:15Z",
+  "total_records": 184,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3911,6 +3911,48 @@
       },
       "created_at": 1793094269.4968743,
       "updated_at": 1793094269.519701,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "73344f85100e2646",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
+      "status": "awaiting_approval",
+      "source_item_title": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
+      "source_item_url": "https://www.entrepreneur.com/business-news/stop-hiring-for-the-resume-you-wanted-start-hiring-for-the-job-ai-is-creating",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 79,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793183355.5509756,
+      "updated_at": 1793183355.5615282,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "b69163135decee83",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "User Safety: safe",
+      "status": "awaiting_approval",
+      "source_item_title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 17,
+        "word_count": 3,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793183355.5509815,
+      "updated_at": 1793183355.571424,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

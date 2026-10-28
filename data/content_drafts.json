@@ -1,15 +1,32 @@
 {
-  "generated_at": 1793094269.4905376,
-  "generated_at_iso": "2026-10-27T09:44:29Z",
+  "generated_at": 1793183355.5450618,
+  "generated_at_iso": "2026-10-28T10:29:15Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "225e914345c88463",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "How Founders Should Negotiate a Liability Cap for Autonomous AI Agent Actions - Startup Fortune",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkpBV1F2R05fY0lYSzlRQ0ZlWE0tTUJJQlRJX0lKb0FBQmI3MnlMX1B4a0h5NXlKdXB5QzNtZ0o0RG5OanF2YXpDM1RCZkVybzNGNDRrdjlnOGlZTG1PMW5fa1BmVDVqcUtBQWdyZDc1ajEyUW1OZkF3cXN4ajhuaFRnVWptVC04RlZyT1QxRnVmNGFjb2dEejIyZ0hHTnVhZ2x1dTBhdzA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkpBV1F2R05fY0lYSzlRQ0ZlWE0tTUJJQlRJX0lKb0FBQmI3MnlMX1B4a0h5NXlKdXB5QzNtZ0o0RG5OanF2YXpDM1RCZkVybzNGNDRrdjlnOGlZTG1PMW5fa1BmVDVqcUtBQWdyZD",
+      "id": "73344f85100e2646",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
+      "source_item_url": "https://www.entrepreneur.com/business-news/stop-hiring-for-the-resume-you-wanted-start-hiring-for-the-job-ai-is-creating",
+      "source_item_summary": "AI is changing how work gets done, but many companies are still hiring against yesterday’s definition of a qualified employee.",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
+      "metadata": {
+        "char_count": 79,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1793183352.6739662
+    },
+    {
+      "id": "b69163135decee83",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
+      "source_item_summary": "On Monday, OpenAI announced impressive breakthroughs in mathematics, computer science, and physics, along with what the company says is an evolving approach to communicating its findings. But despite ",
       "source_item_category": "AI & AI Agents",
       "post_body": "User Safety: safe",
       "metadata": {
@@ -18,24 +35,7 @@
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793094248.2334363
-    },
-    {
-      "id": "7e307aabab8d8b8f",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Amplify Podcast: Turning Workflow Automation into Sales Capacity - National Association of Wholesaler-Distributors",
-      "source_item_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa202eGYyY0pkYkN2T01LdENXeVItRER3dVpFQWVTd0RxUXkybEM4NDkxVm9HZURETUNrODA5UzVlc3VMVFB1SkkwVWJCRWZvZ0VHU1dweWZ2blJ2aXktRmJFZUppT2ZrQ1Y3clV3ME41a1BTaXlQTWphMXlDQ3lKbGV4aUhpTDBfSEFmUmZ3Y1NYMlI5Y2RCNg?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNa202eGYyY0pkYkN2T01LdENXeVItRER3dVpFQWVTd0RxUXkybEM4NDkxVm9HZURETUNrODA5UzVlc3VMVFB1SkkwVWJCRWZvZ0VHU1dweWZ2blJ2aXktRmJFZUppT2ZrQ1Y3clV3ME",
-      "source_item_category": "Workflow Automation",
-      "post_body": "**Workflow automation that actually frees up sales time — not just \"efficiency\" theater**\n\nListened to the latest NAW Amplify podcast on automation in wholesale distribution. The framing caught me: they're not selling \"digital .\" They're measuring reclaimed selling hours.\n\n**What stood out**\n\n- **Order entry automation** cut manual processing from 45 minutes to 3 minutes per order at one distributor. That's not a typo.\n- **Quote generation** dropped from 20 minutes to under 2 minutes when pricing rules live in the system, not a spreadsheet.\n- **Inventory lookup** — reps stopped putting customers on hold. Real-time stock visibility across warehouses meant answers happened on the first call.\n\n**The pattern**\n\nAutomation worked where it removed *friction between the rep and the customer*. Not where it created new dashboards. Not where it \"streamlined backend processes.\" The winners automated the specific steps that made reps say \"hold on, let me check.\"\n\n**What failed**\n\n- Automating approval chains nobody trusted anyway\n- Building customer portals reps couldn't see into\n- \"Single pane of glass\" tools that added clicks\n\n**The metric that mattered**\n\nOne VP shared: *We track \"selling conversations per rep per day.\" Everything else is noise.* Automation that moved that number got budget. The rest got cut.\n\n**Where I'm skeptical**\n\nThe podcast leaned hard on ERP-integrated tools. Expensive. Long implementation. Curious how many mid-market distributors are getting similar lifts with lighter stacks — RPA, low-code, even just shared macros that actually work.\n\n**Question for the group**\n\nWhat's the smallest automation you've seen move the \"selling conversations\" needle? Not the sexiest tool — the one that actually changed the daily math.\n\nSource: https://news.google.com/rss/articles/CBMimAFBVV95cUxNa202eGYyY0pkYkN2T01LdENXeVItRER3dVpFQWVTd0RxUXkybEM4NDkxVm9HZURETUNrODA5UzVlc3VMVFB1SkkwVWJCRWZvZ0VHU1dweWZ2blJ2aXktRmJFZUppT2ZrQ1Y3clV3ME41a1BTaXlQTWphMXlDQ3lKbGV4aUhpTDBfSEFmUmZ3Y1NYMlI5Y2RCNg?oc=5",
-      "metadata": {
-        "char_count": 2020,
-        "word_count": 269,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1793094269.490267
+      "generated_at": 1793183355.5446498
     }
   ]
 }
