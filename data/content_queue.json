@@ -1,48 +1,48 @@
 {
-  "generated_at": 1793183348.0306695,
-  "generated_at_iso": "2026-10-28T10:29:08Z",
-  "total_fetched": 78,
+  "generated_at": 1793270933.5737844,
+  "generated_at_iso": "2026-10-29T10:48:53Z",
+  "total_fetched": 74,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
-      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
-      "title": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
-      "url": "https://www.entrepreneur.com/business-news/stop-hiring-for-the-resume-you-wanted-start-hiring-for-the-job-ai-is-creating",
-      "summary": "AI is changing how work gets done, but many companies are still hiring against yesterday’s definition of a qualified employee.",
-      "author": "Adam Povlitz",
-      "published": "Tue, 27 Oct 2026 16:00:00 GMT",
-      "score": 0,
-      "category": "Digital Marketing & Growth",
-      "metrics": {
-        "relevance": 0.6,
-        "virality": 0.6,
-        "authority": 0.6,
-        "composite": 0.6,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1793183214.202792
-    },
-    {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
-      "summary": "On Monday, OpenAI announced impressive breakthroughs in mathematics, computer science, and physics, along with what the company says is an evolving approach to communicating its findings. But despite its apparent course correction, researchers who spoke to The Verge are growing increasingly tired of",
-      "author": "Robert Hart",
-      "published": "2026-10-27T16:48:58-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI agents are gaining employee-level access. How partners can stop over-privileged automation - IT Pro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0dFSmhCWl9XSkZsbnVfU0RCa1cxNDZLb2tTcnBocFRZTjlNUnBKc0JPSUR0d3VOYzduTk1GOENEekNZUi11NHphdHc0aFNFTGxXUGpxS0pOWFNUM2VJWXRjR0JmRGcxMTMyUVdZczJpVzhCaUpSazB4a3dUN2FzYU1hSlNjTThRRXRMNU8zRHFZUkhxX3BOQkxBX3hQR2hodE1TOW4xZHN0eXd6dmtfa0hXRFRUcUJWQWJGbVF3bHQwRFkxc01Qc3dYZllNclpGM2FIQy11TDBGVGczQWxHb2dNNA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0dFSmhCWl9XSkZsbnVfU0RCa1cxNDZLb2tTcnBocFRZTjlNUnBKc0JPSUR0d3VOYzduTk1GOENEekNZUi11NHphdHc0aFNFTGxXUGpxS0pOWFNUM2VJWXRjR0JmRGcxMTMyUVdZczJpVzhCaUpSazB4a3dUN2FzYU1hSlNjTThRRXRMNU8zRHFZUkhxX3BOQkxBX3hQR2hodE1TOW4xZHN0eXd6dmtfa0hXRFRUcUJWQW",
+      "author": "",
+      "published": "Thu, 29 Oct 2026 08:00:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793183204.228197
+      "fetched_at": 1793270806.4033852
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Steer Health to Showcase Referral Automation and AI Agent Tools at athenahealth Thrive 2026 - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSjdMVFZmQmg0WDBObXUxZkFvcERHbFRaVzVOSmRCbm1hSGsxZHN5NXdmbkdqTXFHVFE4bVpSWkJ3ZmhrekFWRFlZUWJyME96Vk9zYXVLUmRYcVJZV0R3UktNdjlSN0djdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSjdMVFZmQmg0WDBObXUxZkFvcERHbFRaVzVOSmRCbm1hSGsxZHN5NXdmbkdqTXFHVFE4bVpSWkJ3ZmhrekFWRFlZUWJyME96Vk9zYX",
+      "author": "",
+      "published": "Thu, 29 Oct 2026 10:33:00 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1793270806.4034207
     }
   ]
 }

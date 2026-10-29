@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793183355.5450618,
-  "generated_at_iso": "2026-10-28T10:29:15Z",
+  "generated_at": 1793270974.176191,
+  "generated_at_iso": "2026-10-29T10:49:34Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "73344f85100e2646",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
-      "source_item_url": "https://www.entrepreneur.com/business-news/stop-hiring-for-the-resume-you-wanted-start-hiring-for-the-job-ai-is-creating",
-      "source_item_summary": "AI is changing how work gets done, but many companies are still hiring against yesterday’s definition of a qualified employee.",
-      "source_item_category": "Digital Marketing & Growth",
-      "post_body": "Stop Hiring for the Resume You Wanted. Start Hiring for the Job AI Is Creating.",
+      "id": "7863f7aba1542ceb",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "AI agents are gaining employee-level access. How partners can stop over-privileged automation - IT Pro",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0dFSmhCWl9XSkZsbnVfU0RCa1cxNDZLb2tTcnBocFRZTjlNUnBKc0JPSUR0d3VOYzduTk1GOENEekNZUi11NHphdHc0aFNFTGxXUGpxS0pOWFNUM2VJWXRjR0JmRGcxMTMyUVdZczJpVzhCaUpSazB4a3dUN2FzYU1hSlNjTThRRXRMNU8zRHFZUkhxX3BOQkxBX3hQR2hodE1TOW4xZHN0eXd6dmtfa0hXRFRUcUJWQWJGbVF3bHQwRFkxc01Qc3dYZllNclpGM2FIQy11TDBGVGczQWxHb2dNNA?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0dFSmhCWl9XSkZsbnVfU0RCa1cxNDZLb2tTcnBocFRZTjlNUnBKc0JPSUR0d3VOYzduTk1GOENEekNZUi11NHphdHc0aFNFTGxXUGpxS0pOWFNUM2VJWXRjR0JmRGcxMTMyUVdZcz",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**AI agents with employee-level access: the privilege creep nobody's talking about**\n\nWe've been rolling out internal agents for code review, ticket triage, and doc generation. Convenient. Fast. Also quietly accumulating permissions that would make a security engineer lose sleep.\n\nLast week I audited what our \"documentation bot\" could actually reach. Turns out it had read access to every Notion workspace, write access to our Confluence, and API tokens for three external services — because someone granted it \"admin\" during setup and never revisited.\n\nThe pattern is consistent across teams:\n- Agents provisioned with broad scopes \"to avoid blockers\"\n- No expiration on service-account tokens\n- Zero visibility into what an agent *actually* uses vs. what it *could* use\n- Offboarding? Doesn't exist for non-human identities\n\n**What's working for us now:**\n\n**Scope down at creation** \nDefault to read-only. Require explicit justification for write. Document the *exact* resources (not \"all repos\" — \"repo:frontend/components\").\n\n**Time-box credentials** \nRotate tokens every 30 days. Automate revocation when the agent's owner leaves or the project archives.\n\n**Audit trails that mean something** \nLog every agent action with: actor ID, resource, operation, timestamp. Review monthly. We caught two agents accessing deprecated databases this way.\n\n**Separate identity from capability** \nThe agent *is* an identity. Its permissions should be managed like a contractor's — least privilege, time-limited, reviewed.\n\n**Kill switches** \nOne CLI command to disable any agent org-wide. Test it quarterly.\n\nThe vendors don't make this easy. Most platforms still treat agents as \"integrations\" with coarse-grained scopes. We've started wrapping third-party agents in our own proxy layer just to enforce policy.\n\nSource: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0dFSmhCWl9XSkZsbnVfU0RCa1cxNDZLb2tTcnBocFRZTjlNUnBKc0JPSUR0d3VOYzduTk1GOENEekNZUi11NHphdHc0aFNFTGxXUGpxS0pOWFNUM2VJWXRjR0JmRGcxMTMyUVdZczJpVzhCaUpSazB4a3dUN2FzYU1hSlNjTThRRXRMNU8zRHFZUkhxX3BOQkxBX3hQR2hodE1TOW4xZHN0eXd6dmtfa0hXRFRUcUJWQWJGbVF3bHQwRFkxc01Qc3dYZllNclpGM2FIQy11TDBGVGczQWxHb2dNNA?oc=5\n\nHow are you handling agent permissions — especially for tools you don't control end-to-end?",
       "metadata": {
-        "char_count": 79,
-        "word_count": 15,
+        "char_count": 2260,
+        "word_count": 276,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793183352.6739662
+      "generated_at": 1793270966.985393
     },
     {
-      "id": "b69163135decee83",
-      "content_type": "x_tweet",
-      "target_platform": "x",
-      "source_item_title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
-      "source_item_summary": "On Monday, OpenAI announced impressive breakthroughs in mathematics, computer science, and physics, along with what the company says is an evolving approach to communicating its findings. But despite ",
+      "id": "71d34e90a694e778",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Steer Health to Showcase Referral Automation and AI Agent Tools at athenahealth Thrive 2026 - EIN News",
+      "source_item_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSjdMVFZmQmg0WDBObXUxZkFvcERHbFRaVzVOSmRCbm1hSGsxZHN5NXdmbkdqTXFHVFE4bVpSWkJ3ZmhrekFWRFlZUWJyME96Vk9zYXVLUmRYcVJZV0R3UktNdjlSN0djdw?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSj",
       "source_item_category": "AI & AI Agents",
-      "post_body": "User Safety: safe",
+      "post_body": "**Steer Health to Showcase Referral Automation and AI Agent Tools at athenahealth Thrive 2026 - EIN News**\n\n<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSjdMVFZmQmg0WDBObXUxZkFvcERHbFRaVzVOSmRCbm1hSGsxZHN5NXdmbkdqTXFHVFE4bVpSWkJ3ZmhrekFWRFlZUWJyME96Vk9zYX\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlZkNWtNM0VaT0EtbW9rdzJ6bDFMM19fRGlRS0lLNTdVcHdlQ3hZNlA2Y0cycHhuY1BPQmdSMU5SQnpXbzRFWkRtNkd6YjZrS3dCaS04YUdVMlpWSXdWczNBR2ZWdDd6YjBMLW9GSjdMVFZmQmg0WDBObXUxZkFvcERHbFRaVzVOSmRCbm1hSGsxZHN5NXdmbkdqTXFHVFE4bVpSWkJ3ZmhrekFWRFlZUWJyME96Vk9zYXVLUmRYcVJZV0R3UktNdjlSN0djdw?oc=5",
       "metadata": {
-        "char_count": 17,
-        "word_count": 3,
+        "char_count": 849,
+        "word_count": 38,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793183355.5446498
+      "generated_at": 1793270974.1759179
     }
   ]
 }
