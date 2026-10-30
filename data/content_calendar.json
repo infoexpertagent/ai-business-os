@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793270974.2019627,
-  "last_updated_iso": "2026-10-29T10:49:34Z",
-  "total_records": 186,
+  "last_updated": 1793357340.3878756,
+  "last_updated_iso": "2026-10-30T10:49:00Z",
+  "total_records": 188,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -3995,6 +3995,48 @@
       },
       "created_at": 1793270974.181611,
       "updated_at": 1793270974.201899,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "4134f6c8c1cd09c8",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**North Korean hackers used AI to pull off the $6.3B Binance hack — what this means for crypto security**\n\nThe biggest crypto hack in history wasn't just brute force. Reports now point to state-sponsored North Korean actors using AI-assisted tools to identify vulnerabilities and time their moves with surprising precision.\n\n**What we know:**\n- The hack spanned months, not days\n- AI was reportedly used to scan smart contracts for edge cases human auditors missed\n- Attackers used AI-generated traffic patterns to mask their activity from anomaly detection systems\n- Multiple wallets were drained in coordinated waves, each timed to exploit specific market conditions\n\n**Why this matters for builders:**\n- Traditional security audits won't catch everything if attackers are using AI to find novel exploit paths\n- Behavioral detection systems can be fooled by AI-generated patterns that look \"normal\"\n- The bar for attack sophistication just got a lot higher\n\n**Practical takeaways:**\n- **Layered defense is non-negotiable** — no single audit or detection tool is enough\n- **Adversarial testing** against AI-powered simulations should become standard\n- **Real-time monitoring** needs to evolve beyond rule-based systems\n- **Cross-chain analytics** may be critical — the attack reportedly moved funds across multiple protocols\n\nThe crypto industry has been playing catch-up on security for years. This incident suggests we're entering a phase where attackers have access to the same AI tools we're just starting to experiment with.\n\n**For those building security tooling:** how are you adapting your approach to defend against AI-powered attacks? Are we already seeing this in other sectors?\n\nSource: https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates",
+      "status": "awaiting_approval",
+      "source_item_title": "'Elite North Korean hackers' blamed for $6.3B Binance hack",
+      "source_item_url": "https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1848,
+        "word_count": 258,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793357340.3619032,
+      "updated_at": 1793357340.3753288,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "34cf620ba0c2be9a",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "post_body": "1/ As Fundraising Gets Tougher, Tech Startups Need to Rethink Their Marketing. Here’s Where to Start.\n\n2/ What do investors need to see out of a startup in a tight environment, and how can marketing support that? Read tips from an agency leader who's grown several unicorns.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.entrepreneur.com/building-a-business/as-fundraising-gets-tougher-tech-startups-need-to-rethink-their-marketing-heres-where-to-start",
+      "status": "awaiting_approval",
+      "source_item_title": "As Fundraising Gets Tougher, Tech Startups Need to Rethink Their Marketing. Here’s Where to Start.",
+      "source_item_url": "https://www.entrepreneur.com/building-a-business/as-fundraising-gets-tougher-tech-startups-need-to-rethink-their-marketing-heres-where-to-start",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 513,
+        "word_count": 64,
+        "thread_tweet_count": 4,
+        "hashtags": []
+      },
+      "created_at": 1793357340.3619092,
+      "updated_at": 1793357340.3878126,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
