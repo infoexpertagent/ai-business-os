@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793357340.3878756,
-  "last_updated_iso": "2026-10-30T10:49:00Z",
-  "total_records": 188,
+  "last_updated": 1793441862.721283,
+  "last_updated_iso": "2026-10-31T10:17:42Z",
+  "total_records": 190,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4037,6 +4037,48 @@
       },
       "created_at": 1793357340.3619092,
       "updated_at": 1793357340.3878126,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "48184e7e0017d895",
+      "content_type": "x_thread",
+      "target_platform": "x",
+      "post_body": "1/ An AI Agent Injected Drugs Into a Live Mouse’s Brain\n\n2/ A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of research labs.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+      "status": "awaiting_approval",
+      "source_item_title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
+      "source_item_url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 366,
+        "word_count": 51,
+        "thread_tweet_count": 4,
+        "hashtags": []
+      },
+      "created_at": 1793441862.7068174,
+      "updated_at": 1793441862.7142994,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "7b845b46fffb5998",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5\" target=\"_blank\">\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "source_item_category": "Workflow Automation",
+      "metadata": {
+        "char_count": 819,
+        "word_count": 39,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793441862.706821,
+      "updated_at": 1793441862.7212582,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

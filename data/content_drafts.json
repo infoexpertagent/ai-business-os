@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793357340.355527,
-  "generated_at_iso": "2026-10-30T10:49:00Z",
+  "generated_at": 1793441862.702987,
+  "generated_at_iso": "2026-10-31T10:17:42Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "4134f6c8c1cd09c8",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "'Elite North Korean hackers' blamed for $6.3B Binance hack",
-      "source_item_url": "https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates",
-      "source_item_summary": "<p>Article URL: <a href=\"https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates\">https://www.theguardian.c",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "**North Korean hackers used AI to pull off the $6.3B Binance hack — what this means for crypto security**\n\nThe biggest crypto hack in history wasn't just brute force. Reports now point to state-sponsored North Korean actors using AI-assisted tools to identify vulnerabilities and time their moves with surprising precision.\n\n**What we know:**\n- The hack spanned months, not days\n- AI was reportedly used to scan smart contracts for edge cases human auditors missed\n- Attackers used AI-generated traffic patterns to mask their activity from anomaly detection systems\n- Multiple wallets were drained in coordinated waves, each timed to exploit specific market conditions\n\n**Why this matters for builders:**\n- Traditional security audits won't catch everything if attackers are using AI to find novel exploit paths\n- Behavioral detection systems can be fooled by AI-generated patterns that look \"normal\"\n- The bar for attack sophistication just got a lot higher\n\n**Practical takeaways:**\n- **Layered defense is non-negotiable** — no single audit or detection tool is enough\n- **Adversarial testing** against AI-powered simulations should become standard\n- **Real-time monitoring** needs to evolve beyond rule-based systems\n- **Cross-chain analytics** may be critical — the attack reportedly moved funds across multiple protocols\n\nThe crypto industry has been playing catch-up on security for years. This incident suggests we're entering a phase where attackers have access to the same AI tools we're just starting to experiment with.\n\n**For those building security tooling:** how are you adapting your approach to defend against AI-powered attacks? Are we already seeing this in other sectors?\n\nSource: https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates",
-      "metadata": {
-        "char_count": 1848,
-        "word_count": 258,
-        "thread_tweet_count": 1,
-        "hashtags": []
-      },
-      "generated_at": 1793357332.3235247
-    },
-    {
-      "id": "34cf620ba0c2be9a",
+      "id": "48184e7e0017d895",
       "content_type": "x_thread",
       "target_platform": "x",
-      "source_item_title": "As Fundraising Gets Tougher, Tech Startups Need to Rethink Their Marketing. Here’s Where to Start.",
-      "source_item_url": "https://www.entrepreneur.com/building-a-business/as-fundraising-gets-tougher-tech-startups-need-to-rethink-their-marketing-heres-where-to-start",
-      "source_item_summary": "What do investors need to see out of a startup in a tight environment, and how can marketing support that? Read tips from an agency leader who's grown several unicorns.",
-      "source_item_category": "Digital Marketing & Growth",
-      "post_body": "1/ As Fundraising Gets Tougher, Tech Startups Need to Rethink Their Marketing. Here’s Where to Start.\n\n2/ What do investors need to see out of a startup in a tight environment, and how can marketing support that? Read tips from an agency leader who's grown several unicorns.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.entrepreneur.com/building-a-business/as-fundraising-gets-tougher-tech-startups-need-to-rethink-their-marketing-heres-where-to-start",
+      "source_item_title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
+      "source_item_url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+      "source_item_summary": "A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of the future of research labs.",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "1/ An AI Agent Injected Drugs Into a Live Mouse’s Brain\n\n2/ A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of research labs.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
       "metadata": {
-        "char_count": 513,
-        "word_count": 64,
+        "char_count": 366,
+        "word_count": 51,
         "thread_tweet_count": 4,
         "hashtags": []
       },
-      "generated_at": 1793357340.355122
+      "generated_at": 1793441853.427467
+    },
+    {
+      "id": "7b845b46fffb5998",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "source_item_title": "Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUj",
+      "source_item_category": "Workflow Automation",
+      "post_body": "**Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5\" target=\"_blank\">\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "metadata": {
+        "char_count": 819,
+        "word_count": 39,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1793441862.7027874
     }
   ]
 }

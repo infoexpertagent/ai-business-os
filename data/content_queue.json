@@ -1,17 +1,17 @@
 {
-  "generated_at": 1793357318.390561,
-  "generated_at_iso": "2026-10-30T10:48:38Z",
-  "total_fetched": 55,
+  "generated_at": 1793441845.3440626,
+  "generated_at_iso": "2026-10-31T10:17:25Z",
+  "total_fetched": 73,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://hnrss.org/frontpage",
-      "source_url": "https://hnrss.org/frontpage",
-      "title": "'Elite North Korean hackers' blamed for $6.3B Binance hack",
-      "url": "https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates",
-      "summary": "<p>Article URL: <a href=\"https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-gdp-latest-news-updates\">https://www.theguardian.com/business/live/2026/oct/30/uk-house-price-growth-crypto-industry-6bn-binance-hack-eurozone-france-",
-      "author": "tosh",
-      "published": "Fri, 30 Oct 2026 07:41:13 +0000",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "source_url": "https://www.wired.com/feed/rss",
+      "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
+      "url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+      "summary": "A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of the future of research labs.",
+      "author": "Emily Mullin",
+      "published": "Sat, 31 Oct 2026 10:00:00 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793357172.620079
+      "fetched_at": 1793441725.330108
     },
     {
-      "source": "rss:https://feeds.feedburner.com/entrepreneur/latest",
-      "source_url": "https://feeds.feedburner.com/entrepreneur/latest",
-      "title": "As Fundraising Gets Tougher, Tech Startups Need to Rethink Their Marketing. Here’s Where to Start.",
-      "url": "https://www.entrepreneur.com/building-a-business/as-fundraising-gets-tougher-tech-startups-need-to-rethink-their-marketing-heres-where-to-start",
-      "summary": "What do investors need to see out of a startup in a tight environment, and how can marketing support that? Read tips from an agency leader who's grown several unicorns.",
-      "author": "Tyler Jordan",
-      "published": "Thu, 29 Oct 2026 18:30:00 GMT",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5\" target=\"_blank\">",
+      "author": "",
+      "published": "Fri, 30 Oct 2026 16:05:50 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793357206.1916084
+      "fetched_at": 1793441728.7978246
     }
   ]
 }
