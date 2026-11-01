@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793441862.721283,
-  "last_updated_iso": "2026-10-31T10:17:42Z",
-  "total_records": 190,
+  "last_updated": 1793531384.9161353,
+  "last_updated_iso": "2026-11-01T11:09:44Z",
+  "total_records": 192,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4079,6 +4079,48 @@
       },
       "created_at": 1793441862.706821,
       "updated_at": 1793441862.7212582,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "dc51dbf158e0eda4",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**AI reshapes digital marketing as brands rethink growth strategies - Businessday NG**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZE\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZERhanZVN1JWZXhIc3Jpd2djTEJxMXZTbWNILVJwQV9UdXNuaFJ0bXFYZFJjdU5UY29LamFmenV2U2JUYjM4TXJGYjJWbWl0NUxtNGxtbG9lb09TaEpveVBKak11aEZtSVBKV2U5U2JhekY3Vzk0M3BLai04S1o1dW5oci1EcXRISGtzMGljSi1zdmRJR01iVzBHYWpMT0k5QQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "AI reshapes digital marketing as brands rethink growth strategies - Businessday NG",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZERhanZVN1JWZXhIc3Jpd2djTEJxMXZTbWNILVJwQV9UdXNuaFJ0bXFYZFJjdU5UY29LamFmenV2U2JUYjM4TXJGYjJWbWl0NUxtNGxtbG9lb09TaEpveVBKak11aEZtSVBKV2U5U2JhekY3Vzk0M3BLai04S1o1dW5oci1EcXRISGtzMGljSi1zdmRJR01iVzBHYWpMT0k5QQ?oc=5",
+      "source_item_category": "Digital Marketing & Growth",
+      "metadata": {
+        "char_count": 1005,
+        "word_count": 33,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793531384.8902395,
+      "updated_at": 1793531384.9035842,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "555c9c363b20fa89",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
+      "status": "awaiting_approval",
+      "source_item_title": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
+      "source_item_url": "https://www.theverge.com/tech/1024091/binance-ceo-90-percent-stolen-crypto",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 68,
+        "word_count": 11,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793531384.890246,
+      "updated_at": 1793531384.9160235,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

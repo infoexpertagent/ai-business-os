@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793441862.702987,
-  "generated_at_iso": "2026-10-31T10:17:42Z",
+  "generated_at": 1793531384.8835366,
+  "generated_at_iso": "2026-11-01T11:09:44Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "48184e7e0017d895",
-      "content_type": "x_thread",
-      "target_platform": "x",
-      "source_item_title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
-      "source_item_url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
-      "source_item_summary": "A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of the future of research labs.",
-      "source_item_category": "AI & AI Agents",
-      "post_body": "1/ An AI Agent Injected Drugs Into a Live Mouse’s Brain\n\n2/ A biotech startup let an agent choose a gene therapy and successfully inject the treatment, offering a startling glimpse of research labs.\n\n3/ Key insight: This matters for the AI/startup ecosystem.\n\n4/ What do you think? Full story: https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
-      "metadata": {
-        "char_count": 366,
-        "word_count": 51,
-        "thread_tweet_count": 4,
-        "hashtags": []
-      },
-      "generated_at": 1793441853.427467
-    },
-    {
-      "id": "7b845b46fffb5998",
+      "id": "dc51dbf158e0eda4",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUj",
-      "source_item_category": "Workflow Automation",
-      "post_body": "**Clinisys Unveils Governed AI Roadmap to Connect Laboratory Data, Analytics, and Workflow Automation - Clinical Lab Products**\n\n<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5\" target=\"_blank\">\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDJ0TFI3ME91TklxWVprUlJtdDRqTGVBa3Q2eTVvRW41WHAwZjRfYl9VQkozQkt6S3Y0eFFlWWR0ZVVWWElUYmdxVS0wNEZyT1hkUi1pWDNhMDVHLUJINW9vOXJuUm9EWEIxSXhtUjJQcG1pZ0l4RWREb3JWTE5KNW11d0wwNkZvVmVqdS03LUdkOFVZZ1JtRndKSkEzVF91dEpZMDZHemo?oc=5",
+      "source_item_title": "AI reshapes digital marketing as brands rethink growth strategies - Businessday NG",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZERhanZVN1JWZXhIc3Jpd2djTEJxMXZTbWNILVJwQV9UdXNuaFJ0bXFYZFJjdU5UY29LamFmenV2U2JUYjM4TXJGYjJWbWl0NUxtNGxtbG9lb09TaEpveVBKak11aEZtSVBKV2U5U2JhekY3Vzk0M3BLai04S1o1dW5oci1EcXRISGtzMGljSi1zdmRJR01iVzBHYWpMT0k5QQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2",
+      "source_item_category": "Digital Marketing & Growth",
+      "post_body": "**AI reshapes digital marketing as brands rethink growth strategies - Businessday NG**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZE\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZERhanZVN1JWZXhIc3Jpd2djTEJxMXZTbWNILVJwQV9UdXNuaFJ0bXFYZFJjdU5UY29LamFmenV2U2JUYjM4TXJGYjJWbWl0NUxtNGxtbG9lb09TaEpveVBKak11aEZtSVBKV2U5U2JhekY3Vzk0M3BLai04S1o1dW5oci1EcXRISGtzMGljSi1zdmRJR01iVzBHYWpMT0k5QQ?oc=5",
       "metadata": {
-        "char_count": 819,
-        "word_count": 39,
+        "char_count": 1005,
+        "word_count": 33,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793441862.7027874
+      "generated_at": 1793531378.8542678
+    },
+    {
+      "id": "555c9c363b20fa89",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
+      "source_item_url": "https://www.theverge.com/tech/1024091/binance-ceo-90-percent-stolen-crypto",
+      "source_item_summary": "After hackers stole a shocking $6.3 billion from Binance customers in a record-breaking crypto heist, the company's CEO says that 90 percent of the funds have been replaced, and the company plans to c",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
+      "metadata": {
+        "char_count": 68,
+        "word_count": 11,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "generated_at": 1793531384.8831255
     }
   ]
 }
