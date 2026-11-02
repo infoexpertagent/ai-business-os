@@ -1,19 +1,19 @@
 {
-  "generated_at": 1793531364.4068751,
-  "generated_at_iso": "2026-11-01T11:09:24Z",
-  "total_fetched": 42,
+  "generated_at": 1793621431.4835753,
+  "generated_at_iso": "2026-11-02T12:10:31Z",
+  "total_fetched": 45,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=digital+marketing+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI reshapes digital marketing as brands rethink growth strategies - Businessday NG",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZERhanZVN1JWZXhIc3Jpd2djTEJxMXZTbWNILVJwQV9UdXNuaFJ0bXFYZFJjdU5UY29LamFmenV2U2JUYjM4TXJGYjJWbWl0NUxtNGxtbG9lb09TaEpveVBKak11aEZtSVBKV2U5U2JhekY3Vzk0M3BLai04S1o1dW5oci1EcXRISGtzMGljSi1zdmRJR01iVzBHYWpMT0k5QQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGFwaTlnNExNOFZsd01CdFNVSmhCazJGc1RvdWRNQlJwYy1CTGVEWnZ3TEVsY3FkWmRCeVpUbDBRYWtUbWhXU1VBdHlXSXFnc2dGSkpBSmhGUUl0RVFXaHF5cUFHTjhKbWRmUHZkU2YzdjVuWHdNekEwZ3l1T3lRdGQwbUxBVV9IdER3SVByOEpjdHpTYU05MGlMVTZrSThIVEVwZNIBqgFBVV95cUxOdTU0TkIwM0ZaZE",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "How Pennymac uses AI agents to automate 40% of its backend fulfillment operations - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LWFdmMHZLZmFienhTYzF2U0ZFR2NQMHhHY0J3VnNJMjVUai1uczVFZnBkamw1TjVfZE5NaHRsYWlyZWJSd1pRYmFvNlk3RFd1eGdJMGpPQkxkQjdSOVJ2cEgtY3JXN3NRZ3B2ZUo4NGtfNGRHLWh4eTlnVTJ2UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1LWFdmMHZLZmFienhTYzF2U0ZFR2NQMHhHY0J3VnNJMjVUai1uczVFZnBkamw1TjVfZE5NaHRsYWlyZWJSd1pRYmFvNlk3RFd1eGdJMGpPQkxkQjdSOVJ2cEgtY3JXN3NRZ3B2ZUo4NGtfNGRHLWh4eTlnVTJ2UQ?oc=5\" target=\"_blank\">How Pennymac uses AI agents to automate 40% of its backen",
       "author": "",
-      "published": "Sat, 31 Oct 2026 21:18:03 GMT",
+      "published": "Mon, 02 Nov 2026 08:00:30 GMT",
       "score": 0,
-      "category": "Digital Marketing & Growth",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793531294.193795
+      "fetched_at": 1793621348.6944768
     },
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
-      "url": "https://www.theverge.com/tech/1024091/binance-ceo-90-percent-stolen-crypto",
-      "summary": "After hackers stole a shocking $6.3 billion from Binance customers in a record-breaking crypto heist, the company's CEO says that 90 percent of the funds have been replaced, and the company plans to cover the remaining 10 percent as well. Binance is covering the stolen funds directly, and the remain",
-      "author": "Terrence O’Brien",
-      "published": "2026-10-31T14:40:32-04:00",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Casap raises $56m to scale AI agents for disputes and fraud management - IBS Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcF9WekU2ODNLR3puRmtlY3l2NVI0XzQ2ZE9sNGpmbzExWWF1aDhNbEpHVllmc2h2S3p5QUJEbzVIV3FzVkYtRHloMGxYWHpkS0dpSmpmaWQxU0xnZlNoSWFneGhJWnRaa2x1WmhNd2VELVJUTEd3cks1VnpIMkNLWXdYakV2aWpJa216WUQxcnpPZW01akNQa1h0M2d1U1NBZjdsZjUwX0ZZTTlp?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcF9WekU2ODNLR3puRmtlY3l2NVI0XzQ2ZE9sNGpmbzExWWF1aDhNbEpHVllmc2h2S3p5QUJEbzVIV3FzVkYtRHloMGxYWHpkS0dpSmpmaWQxU0xnZlNoSWFneGhJWnRaa2x1WmhNd2VELVJUTEd3cks1VnpIMkNLWXdYakV2aWpJa216WUQxcnpPZW01akNQa1h0M2d1U1NBZjdsZjUwX0ZZTTlp?oc=5\" target=\"_bl",
+      "author": "",
+      "published": "Mon, 02 Nov 2026 07:46:16 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793531282.5248556
+      "fetched_at": 1793621348.6945045
     }
   ]
 }
