@@ -1,17 +1,17 @@
 {
-  "generated_at": 1793621431.4835753,
-  "generated_at_iso": "2026-11-02T12:10:31Z",
-  "total_fetched": 45,
+  "generated_at": 1793706405.6150336,
+  "generated_at_iso": "2026-11-03T11:46:45Z",
+  "total_fetched": 81,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "How Pennymac uses AI agents to automate 40% of its backend fulfillment operations - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LWFdmMHZLZmFienhTYzF2U0ZFR2NQMHhHY0J3VnNJMjVUai1uczVFZnBkamw1TjVfZE5NaHRsYWlyZWJSd1pRYmFvNlk3RFd1eGdJMGpPQkxkQjdSOVJ2cEgtY3JXN3NRZ3B2ZUo4NGtfNGRHLWh4eTlnVTJ2UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1LWFdmMHZLZmFienhTYzF2U0ZFR2NQMHhHY0J3VnNJMjVUai1uczVFZnBkamw1TjVfZE5NaHRsYWlyZWJSd1pRYmFvNlk3RFd1eGdJMGpPQkxkQjdSOVJ2cEgtY3JXN3NRZ3B2ZUo4NGtfNGRHLWh4eTlnVTJ2UQ?oc=5\" target=\"_blank\">How Pennymac uses AI agents to automate 40% of its backen",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Meet Cyclon, the startup building an AI agent OS phone for the post-iPhone future - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbVZpSGFsVkg4QW5TampuVk9yTkFSMnByRnJoLTh3QTN4SjZXTkt1MjY5OGpkNE41Rk1Hc2lsRkNaLU1rWEFXdTAwTnlYONIBugFBVV95cUxPVmtQdjk5X2NzMWItNmZGM19lZHoyczNNZ212Uk12MndqUWZrUU9jUmFZaE40QUM5UlNvYTdVQ2l5UjBuYVg3U2ZRbTlqNERfcUxqWDVHQUdmb3NwZVhuYkZ2WV9iVkh2WUp1TjRSdW9ES2dSVXU4WlE4QUtIR2NMbUhOS1g5QllwTFVrbld3blUzc01jNnowQ1g5bjJYdnhRTWh2QllZV3hTZ1NfNGMxcXhkR1dvSFZKWEE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbVZpSGFsVkg4QW5TampuVk9yTkFSMnByRnJoLTh3QTN4SjZXTkt1MjY5OGpkNE41Rk1Hc2lsRkNaLU1rWEFXdTAwTnlYONIBugFBVV",
       "author": "",
-      "published": "Mon, 02 Nov 2026 08:00:30 GMT",
+      "published": "Tue, 03 Nov 2026 09:16:37 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793621348.6944768
+      "fetched_at": 1793706276.4933217
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Casap raises $56m to scale AI agents for disputes and fraud management - IBS Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcF9WekU2ODNLR3puRmtlY3l2NVI0XzQ2ZE9sNGpmbzExWWF1aDhNbEpHVllmc2h2S3p5QUJEbzVIV3FzVkYtRHloMGxYWHpkS0dpSmpmaWQxU0xnZlNoSWFneGhJWnRaa2x1WmhNd2VELVJUTEd3cks1VnpIMkNLWXdYakV2aWpJa216WUQxcnpPZW01akNQa1h0M2d1U1NBZjdsZjUwX0ZZTTlp?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcF9WekU2ODNLR3puRmtlY3l2NVI0XzQ2ZE9sNGpmbzExWWF1aDhNbEpHVllmc2h2S3p5QUJEbzVIV3FzVkYtRHloMGxYWHpkS0dpSmpmaWQxU0xnZlNoSWFneGhJWnRaa2x1WmhNd2VELVJUTEd3cks1VnpIMkNLWXdYakV2aWpJa216WUQxcnpPZW01akNQa1h0M2d1U1NBZjdsZjUwX0ZZTTlp?oc=5\" target=\"_bl",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Crisp – Retail Data Platform, Conversational AI & Workflow Automation - Quasa.io",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5\" target=\"_blank\">Crisp – Retail Data Platform, Co",
       "author": "",
-      "published": "Mon, 02 Nov 2026 07:46:16 GMT",
+      "published": "Mon, 02 Nov 2026 17:28:12 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793621348.6945045
+      "fetched_at": 1793706277.2826931
     }
   ]
 }
