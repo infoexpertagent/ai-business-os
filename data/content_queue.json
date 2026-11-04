@@ -1,17 +1,17 @@
 {
-  "generated_at": 1793706405.6150336,
-  "generated_at_iso": "2026-11-03T11:46:45Z",
-  "total_fetched": 81,
+  "generated_at": 1793793572.7997594,
+  "generated_at_iso": "2026-11-04T11:59:32Z",
+  "total_fetched": 84,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Meet Cyclon, the startup building an AI agent OS phone for the post-iPhone future - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbVZpSGFsVkg4QW5TampuVk9yTkFSMnByRnJoLTh3QTN4SjZXTkt1MjY5OGpkNE41Rk1Hc2lsRkNaLU1rWEFXdTAwTnlYONIBugFBVV95cUxPVmtQdjk5X2NzMWItNmZGM19lZHoyczNNZ212Uk12MndqUWZrUU9jUmFZaE40QUM5UlNvYTdVQ2l5UjBuYVg3U2ZRbTlqNERfcUxqWDVHQUdmb3NwZVhuYkZ2WV9iVkh2WUp1TjRSdW9ES2dSVXU4WlE4QUtIR2NMbUhOS1g5QllwTFVrbld3blUzc01jNnowQ1g5bjJYdnhRTWh2QllZV3hTZ1NfNGMxcXhkR1dvSFZKWEE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbVZpSGFsVkg4QW5TampuVk9yTkFSMnByRnJoLTh3QTN4SjZXTkt1MjY5OGpkNE41Rk1Hc2lsRkNaLU1rWEFXdTAwTnlYONIBugFBVV",
+      "title": "Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5\" target=\"_blank\">Researchers ",
       "author": "",
-      "published": "Tue, 03 Nov 2026 09:16:37 GMT",
+      "published": "Wed, 04 Nov 2026 02:20:12 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793706276.4933217
+      "fetched_at": 1793793439.2757957
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "Crisp – Retail Data Platform, Conversational AI & Workflow Automation - Quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5\" target=\"_blank\">Crisp – Retail Data Platform, Co",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5\" target=\"_blank\">Startups Rac",
       "author": "",
-      "published": "Mon, 02 Nov 2026 17:28:12 GMT",
+      "published": "Wed, 04 Nov 2026 08:45:34 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793706277.2826931
+      "fetched_at": 1793793439.2758374
     }
   ]
 }

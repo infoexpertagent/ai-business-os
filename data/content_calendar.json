@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793706427.61172,
-  "last_updated_iso": "2026-11-03T11:47:07Z",
-  "total_records": 196,
+  "last_updated": 1793793602.8448672,
+  "last_updated_iso": "2026-11-04T12:00:02Z",
+  "total_records": 198,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4205,6 +4205,48 @@
       },
       "created_at": 1793706427.5861783,
       "updated_at": 1793706427.6116598,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "a9fddede521c4c85",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune**\n\n<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5\" target=\"_blank\">Researchers \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 772,
+        "word_count": 36,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793793602.8191824,
+      "updated_at": 1793793602.8323817,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "7a13a1ac0d91618d",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily**\n\n<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5\" target=\"_blank\">Startups Rac\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 770,
+        "word_count": 37,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793793602.819188,
+      "updated_at": 1793793602.8447833,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

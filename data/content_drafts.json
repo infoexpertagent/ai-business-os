@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793706427.57944,
-  "generated_at_iso": "2026-11-03T11:47:07Z",
+  "generated_at": 1793793602.812529,
+  "generated_at_iso": "2026-11-04T12:00:02Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "6917dd30c6338474",
+      "id": "a9fddede521c4c85",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Meet Cyclon, the startup building an AI agent OS phone for the post-iPhone future - The Indian Express",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbVZpSGFsVkg4QW5TampuVk9yTkFSMnByRnJoLTh3QTN4SjZXTkt1MjY5OGpkNE41Rk1Hc2lsRkNaLU1rWEFXdTAwTnlYONIBugFBVV95cUxPVmtQdjk5X2NzMWItNmZGM19lZHoyczNNZ212Uk12MndqUWZrUU9jUmFZaE40QUM5UlNvYTdVQ2l5UjBuYVg3U2ZRbTlqNERfcUxqWDVHQUdmb3NwZVhuYkZ2WV9iVkh2WUp1TjRSdW9ES2dSVXU4WlE4QUtIR2NMbUhOS1g5QllwTFVrbld3blUzc01jNnowQ1g5bjJYdnhRTWh2QllZV3hTZ1NfNGMxcXhkR1dvSFZKWEE?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNM21BdHRENHppdkpTa195eTZnSTduSktGZnpVYXgwQnNocS1QQU9yS3J1d1g5TklOT29EY2d6bUp2ZE05cFpUUFRIeV9aMlRFNnJVWGFLMjE4bUh2WGZTV0o3VFJuZGhMYWR2QUNBbV",
+      "source_item_title": "Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Cyclon wants to build an AI agent OS phone – what does that mean for us?**\n\n## Context \nA new startup called Cyclon is working on a phone that runs an AI agent operating system. The idea is to move beyond the current iPhone paradigm and let the device act as a personal assistant that can run tasks autonomously.\n\n## What they’re proposing \n- **AI agent OS**: The phone’s OS will host multiple AI agents that can handle tasks like scheduling, data entry, and even simple decision‑making without direct user input. \n- **Post‑iPhone future**: Cyclon frames this as a response to the stagnation of the smartphone market and the growing demand for on‑device AI. \n- **Hardware focus**: They plan to design the hardware specifically for AI workloads, which could mean better efficiency and lower latency.\n\n## Practical considerations \n- **Battery life** – Running multiple AI agents locally can be power‑hungry; it’s unclear how",
+      "post_body": "**Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune**\n\n<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5\" target=\"_blank\">Researchers \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
       "metadata": {
-        "char_count": 924,
-        "word_count": 153,
+        "char_count": 772,
+        "word_count": 36,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793706419.7532406
+      "generated_at": 1793793589.7238553
     },
     {
-      "id": "f7bc4bf0a9380fe9",
+      "id": "7a13a1ac0d91618d",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Crisp – Retail Data Platform, Conversational AI & Workflow Automation - Quasa.io",
-      "source_item_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVz",
-      "source_item_category": "Workflow Automation",
-      "post_body": "## Why it matters \n\nRetail margins are tight. Data lives in spreadsheets, POS systems, and emails. Teams spend hours pulling reports, answering the same questions, and updating inventory. Crisp’s platform tackles these pain points with three core pieces:\n\n- **Unified data hub** – pulls sales, inventory, and customer data into one view, refreshed every few minutes. \n- **Conversational AI** – staff ask “What’s the sell‑through for product X this week?” and get an instant answer without digging through dashboards. \n- **Workflow automation** – triggers like low‑stock alerts or price‑adjustment rules run automatically, cutting manual steps.\n\n## What actually works \n\n- **Speed** – Users report **30% faster decision cycles** because insights appear in plain language. \n- **Error reduction** – Automated inventory checks cut stock‑out incidents by **15%** in early pilots. \n- **Cost efficiency** – One team can handle tasks that previously required two people, saving roughly **20% in labor costs**. \n\nThese results come from real‑world retailers that integrated Crisp over the past six months, not from theoretical case studies.\n\n## Quick takeaways \n\n- Start with a single use case (e.g., low‑stock alerts) before scaling. \n- Train staff on natural‑language queries; the AI learns quickly. \n- Measure time saved and error rates to justify further automation.\n\nSource: https://news.google.com/rss/articles/CBMikAFBVV95cUxPci1yVXVmVi1EQXBVcnhzb1VjcExaOXZIRDkzazJsNW9UNjMzWTFDYlpsNWNpbjU0VE53SldOMlBVN2FiMGVLWG9ZNmUweWhUVEI0NHlLOVZHXzh3dklid3lLdTkyX290azkwcTNxVzFsckZweE9za1ZkUF9JbGdtTzBLeW1SRWhaVVd6V3lsOVA?oc=5 \n\nWhat part of your workflow could benefit most from AI‑driven automation?",
+      "source_item_title": "Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily",
+      "source_item_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily**\n\n<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5\" target=\"_blank\">Startups Rac\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
       "metadata": {
-        "char_count": 1687,
-        "word_count": 217,
+        "char_count": 770,
+        "word_count": 37,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793706427.579154
+      "generated_at": 1793793602.8121183
     }
   ]
 }
