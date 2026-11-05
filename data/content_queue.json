@@ -1,17 +1,17 @@
 {
-  "generated_at": 1793793572.7997594,
-  "generated_at_iso": "2026-11-04T11:59:32Z",
-  "total_fetched": 84,
+  "generated_at": 1793880268.1991868,
+  "generated_at_iso": "2026-11-05T12:04:28Z",
+  "total_fetched": 68,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Researchers find 43 AI agent tools riddled with supply chain backdoors - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVJWVk52U3owRXJxSTRIUTBhVmpuTzlDNm1Dc0UtOXJzWTlDQ1Y4bU5fYUlDOEQ1dVFwcEVScUdBU0d3aDF5YlRiMzB2czRibldIdEdOZFU3NTRfOFhyaEtJUENwRWE5VHJiendlS1g5eWgtVVpVZm5WZzUwRnNEcHphMmExSktodVBoS3dCZTRaYnBYbTlhbjZBNHZLV0U?oc=5\" target=\"_blank\">Researchers ",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI Agents Drive Revenue Growth in Financial Services as 81% of Firms Scale Adoption - FF News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aXpjeA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aX",
       "author": "",
-      "published": "Wed, 04 Nov 2026 02:20:12 GMT",
+      "published": "Wed, 04 Nov 2026 15:15:31 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793793439.2757957
+      "fetched_at": 1793880156.9066448
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Startups Race to Launch AI Agents That Run Influencer Campaigns - Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDFxRlRqS1NtOGgzdllqeENhUVBiSUo1dHIxRUtrWjZSTGNKTVA5ZWZ3cVR6Qk5KMUJZdjVCLTRhQ0NNSzdHbi1mYm1EQ29TOEp5bWNjRUdPWVk5OERfcG12ellSRHJpc1RaOHBWN1F6M3AxV1lKaGJGQ0FROEl0N2dsYnM3NXdrNzFxeE5rRlpWY3I2c2JDeGZiWlAyMmM?oc=5\" target=\"_blank\">Startups Rac",
+      "title": "Meta Acquires Conductor: The AI Coding Startup That Could Transform How Developers Work With Multiple AI Agents - Kingy AI",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5\" target=\"_blank\">Meta Acquires Conductor: The AI Coding Startup That Could Transform How Developers Work With Multipl",
       "author": "",
-      "published": "Wed, 04 Nov 2026 08:45:34 GMT",
+      "published": "Thu, 05 Nov 2026 05:59:56 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793793439.2758374
+      "fetched_at": 1793880157.778546
     }
   ]
 }
