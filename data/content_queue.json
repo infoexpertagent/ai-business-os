@@ -1,17 +1,17 @@
 {
-  "generated_at": 1793880268.1991868,
-  "generated_at_iso": "2026-11-05T12:04:28Z",
-  "total_fetched": 68,
+  "generated_at": 1793966330.5624297,
+  "generated_at_iso": "2026-11-06T11:58:50Z",
+  "total_fetched": 83,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "AI Agents Drive Revenue Growth in Financial Services as 81% of Firms Scale Adoption - FF News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aXpjeA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aX",
-      "author": "",
-      "published": "Wed, 04 Nov 2026 15:15:31 GMT",
+      "source": "rss:https://www.theverge.com/rss/index.xml",
+      "source_url": "https://www.theverge.com/rss/index.xml",
+      "title": "Perplexity launches its own take on AI agents for work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+      "summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integrate with Perplexity ",
+      "author": "Emma Roth",
+      "published": "2026-11-05T17:26:50-05:00",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793880156.9066448
+      "fetched_at": 1793966179.6469793
     },
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Meta Acquires Conductor: The AI Coding Startup That Could Transform How Developers Work With Multiple AI Agents - Kingy AI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5\" target=\"_blank\">Meta Acquires Conductor: The AI Coding Startup That Could Transform How Developers Work With Multipl",
+      "title": "Exclusive | AI Security Startup Sentra Raises $150 Million to Police Autonomous Agents - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQmIyVg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQm",
       "author": "",
-      "published": "Thu, 05 Nov 2026 05:59:56 GMT",
+      "published": "Thu, 05 Nov 2026 14:37:08 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793880157.778546
+      "fetched_at": 1793966186.9025712
     }
   ]
 }

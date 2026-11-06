@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793880309.8336346,
-  "generated_at_iso": "2026-11-05T12:05:09Z",
+  "generated_at": 1793966352.6022677,
+  "generated_at_iso": "2026-11-06T11:59:12Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "ae3690b434b06004",
+      "id": "494be00f15b3a203",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "AI Agents Drive Revenue Growth in Financial Services as 81% of Firms Scale Adoption - FF News",
-      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aXpjeA?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2",
+      "source_item_title": "Perplexity launches its own take on AI agents for work",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+      "source_item_summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**AI Agents Drive Revenue Growth in Financial Services as 81% of Firms Scale Adoption - FF News**\n\n<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aX\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVSaXdVRFlHc2ltQVlQRFlHcWpLWjFqdXM2VTFheE0xZnpMZEU4N0daNUhDZXZLMFpOYy1hNGg1S0R5ZzlMZGhPeEFWWjNlT3ZHZTVrMkNOTnlGaW9MOHFGY3ZKblc5Zkt5Sk1HN2VqMXoxVWx0bXR5OTV3cnZoc0VWN3dYTEJHcENfZS0wTW1TN3Q1M1cwNmZDb0NsbXpLbGxOOTY4QmNoV3VnMmFsSVlhYi1OYms5aXpjeA?oc=5",
+      "post_body": "**Perplexity launches its own take on AI agents for work**\n\nPerplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integrate with Perplexity \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
       "metadata": {
-        "char_count": 816,
-        "word_count": 38,
+        "char_count": 572,
+        "word_count": 73,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793880283.5092175
+      "generated_at": 1793966342.5091374
     },
     {
-      "id": "9113034ac65ec323",
+      "id": "27413256fcddffcb",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Meta Acquires Conductor: The AI Coding Startup That Could Transform How Developers Work With Multiple AI Agents - Kingy AI",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5\" target=\"_blank\">",
+      "source_item_title": "Exclusive | AI Security Startup Sentra Raises $150 Million to Police Autonomous Agents - WSJ",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQmIyVg?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2az",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Meta just bought Conductor, a small team building orchestration for multiple AI coding agents. The acquisition flew under the radar — no press release, just a quiet update on Conductor's site and a few LinkedIn changes.\n\nHere's why it matters for anyone building with AI tools right now.\n\n## The problem Conductor was solving\n\nMost developers I know use 3-4 different AI tools daily. Cursor for editing. Claude for architecture questions. Copilot for boilerplate. A local model for sensitive code. Switching contexts kills flow. Conductor built a router that sits above all of them — you describe the task once, it picks the right agent, handles context passing, and merges results.\n\nEarly users reported 40-60% less context-switching overhead on complex refactors.\n\n## What Meta gets\n\nNot the agents. The *coordination layer*. Meta's internal dev platform already runs thousands of custom models. They don't need another coding assistant. They need a way to make their existing fleet work together without engineers manually stitching outputs.\n\nConductor's team (8 people, mostly ex-Google/DeepMind) joins Meta's GenAI org. Product stays live for now. No pricing changes announced.\n\n## What this signals\n\nBig tech stops treating AI coding as a single-model race. The winning interface isn't \"best model\" — it's \"best orchestration.\" Microsoft's doing similar work with AutoGen. Google with Agent Builder. The pattern: abstract the model, own the workflow.\n\n## Practical takeaway\n\nIf you're evaluating AI dev tools, stop comparing benchmarks. Start asking: *how does this fit into a multi-agent pipeline?* Can I route tasks? Pass context? Roll back one agent's change without breaking another's?\n\nThe tools that answer \"yes\" will still exist in two years. The rest get acqui-hired or deprecated.\n\nSource: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UMmt5bjBZLU5uSWhqVmkxTDVSUVhuUjQtUVJfcDROTXp5N2ZvdjlLNlBQZEx6SFVFUVl5TWpNOF9IUG8zRHZIc1ExeTBoRERfR0pBSzZnZFpRSzFDTlE?oc=5\n\nWhat's your current multi-agent setup look like — and where does it break?",
+      "post_body": "**Sentra raises $150M to police autonomous agents – what it means for AI security**\n\n## Funding Highlights\n- **$150M** raised in a recent round\n- Focus on **autonomous agents security**\n- Investment signals strong market demand for safety tools\n\n## What It Means for the Community\n- Autonomous agents are moving from labs to production, and security is becoming a top priority.\n- A $150M infusion validates the need for dedicated security solutions in this space.\n- Larger funding rounds often lead to more open-source contributions and industry standards.\n- Expect more startups to target the same niche, potentially driving down costs for basic security checks.\n- Enterprises may now feel more comfortable deploying agent-based systems, knowing capital is flowing to protect them.\n\nThe funding also highlights a shift: investors are betting on **preventive** security rather than reactive fixes. For founders building AI-driven products, this is a cue to embed security early, not as an afterthought.\n\n**What’s your take?** \nHow are you planning to address security for the autonomous agents you build or use? Are there other areas in AI security you think need more investment?",
       "metadata": {
-        "char_count": 2054,
-        "word_count": 292,
+        "char_count": 1180,
+        "word_count": 186,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793880309.832888
+      "generated_at": 1793966352.6019983
     }
   ]
 }

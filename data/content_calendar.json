@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793880309.8614123,
-  "last_updated_iso": "2026-11-05T12:05:09Z",
-  "total_records": 200,
+  "last_updated": 1793966352.636652,
+  "last_updated_iso": "2026-11-06T11:59:12Z",
+  "total_records": 202,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4289,6 +4289,48 @@
       },
       "created_at": 1793880309.8395019,
       "updated_at": 1793880309.8613484,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "494be00f15b3a203",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Perplexity launches its own take on AI agents for work**\n\nPerplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integrate with Perplexity \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+      "status": "awaiting_approval",
+      "source_item_title": "Perplexity launches its own take on AI agents for work",
+      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 572,
+        "word_count": 73,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793966352.609334,
+      "updated_at": 1793966352.6232257,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "27413256fcddffcb",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Sentra raises $150M to police autonomous agents – what it means for AI security**\n\n## Funding Highlights\n- **$150M** raised in a recent round\n- Focus on **autonomous agents security**\n- Investment signals strong market demand for safety tools\n\n## What It Means for the Community\n- Autonomous agents are moving from labs to production, and security is becoming a top priority.\n- A $150M infusion validates the need for dedicated security solutions in this space.\n- Larger funding rounds often lead to more open-source contributions and industry standards.\n- Expect more startups to target the same niche, potentially driving down costs for basic security checks.\n- Enterprises may now feel more comfortable deploying agent-based systems, knowing capital is flowing to protect them.\n\nThe funding also highlights a shift: investors are betting on **preventive** security rather than reactive fixes. For founders building AI-driven products, this is a cue to embed security early, not as an afterthought.\n\n**What’s your take?** \nHow are you planning to address security for the autonomous agents you build or use? Are there other areas in AI security you think need more investment?",
+      "status": "awaiting_approval",
+      "source_item_title": "Exclusive | AI Security Startup Sentra Raises $150 Million to Police Autonomous Agents - WSJ",
+      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQmIyVg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1180,
+        "word_count": 186,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1793966352.6093402,
+      "updated_at": 1793966352.636588,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
