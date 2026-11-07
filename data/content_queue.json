@@ -1,37 +1,17 @@
 {
-  "generated_at": 1793966330.5624297,
-  "generated_at_iso": "2026-11-06T11:58:50Z",
-  "total_fetched": 83,
+  "generated_at": 1794049111.1385896,
+  "generated_at_iso": "2026-11-07T10:58:31Z",
+  "total_fetched": 69,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://www.theverge.com/rss/index.xml",
-      "source_url": "https://www.theverge.com/rss/index.xml",
-      "title": "Perplexity launches its own take on AI agents for work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-      "summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integrate with Perplexity ",
-      "author": "Emma Roth",
-      "published": "2026-11-05T17:26:50-05:00",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1793966179.6469793
-    },
-    {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Exclusive | AI Security Startup Sentra Raises $150 Million to Police Autonomous Agents - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQmIyVg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQm",
+      "title": "Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVj",
       "author": "",
-      "published": "Thu, 05 Nov 2026 14:37:08 GMT",
+      "published": "Fri, 06 Nov 2026 20:33:42 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1793966186.9025712
+      "fetched_at": 1794049001.397478
+    },
+    {
+      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
+      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
+      "author": "Dan Goodin",
+      "published": "Fri, 06 Nov 2026 20:56:41 +0000",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1794048997.9385438
     }
   ]
 }

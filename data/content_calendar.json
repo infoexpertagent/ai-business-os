@@ -1,7 +1,7 @@
 {
-  "last_updated": 1793966352.636652,
-  "last_updated_iso": "2026-11-06T11:59:12Z",
-  "total_records": 202,
+  "last_updated": 1794049119.5260704,
+  "last_updated_iso": "2026-11-07T10:58:39Z",
+  "total_records": 204,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4331,6 +4331,48 @@
       },
       "created_at": 1793966352.6093402,
       "updated_at": 1793966352.636588,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "2fd798af94b06439",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard**\n\n<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVj\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 858,
+        "word_count": 40,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794049119.5008,
+      "updated_at": 1794049119.513837,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "314516ea21d43478",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "status": "awaiting_approval",
+      "source_item_title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "source_item_url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 78,
+        "word_count": 12,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794049119.5008109,
+      "updated_at": 1794049119.5260353,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

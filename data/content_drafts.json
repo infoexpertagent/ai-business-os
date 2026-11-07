@@ -1,41 +1,41 @@
 {
-  "generated_at": 1793966352.6022677,
-  "generated_at_iso": "2026-11-06T11:59:12Z",
+  "generated_at": 1794049119.4944477,
+  "generated_at_iso": "2026-11-07T10:58:39Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "494be00f15b3a203",
+      "id": "2fd798af94b06439",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Perplexity launches its own take on AI agents for work",
-      "source_item_url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-      "source_item_summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects",
+      "source_item_title": "Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYz",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Perplexity launches its own take on AI agents for work**\n\nPerplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integrate with Perplexity \n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+      "post_body": "**Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard**\n\n<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVj\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
       "metadata": {
-        "char_count": 572,
-        "word_count": 73,
+        "char_count": 858,
+        "word_count": 40,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793966342.5091374
+      "generated_at": 1794049117.2246318
     },
     {
-      "id": "27413256fcddffcb",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Exclusive | AI Security Startup Sentra Raises $150 Million to Police Autonomous Agents - WSJ",
-      "source_item_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2azhKX2U4UmtxejVuZTl1aUhGaHRYTTh1bGFaWVRPWTNZckdiTXhfSUVSb3hxWXhoaVBGdjRGT1hjTEprZUZPbmUxUmFZMlFHX3IzQmIyVg?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXoxT3FYWjJHMDlHckQ0b0d4Z2ZYUnpRUjhzcFFLalFuYXdaV0hwLWJYOWh3U0FTTVJkNXFOcWpNSkRfc1lkT0preHVMN2JkdEJVUDJoaVhVV1lGdUNjdkNqY2xGeHBob1dCXzl2az",
+      "id": "314516ea21d43478",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "source_item_url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "source_item_summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Sentra raises $150M to police autonomous agents – what it means for AI security**\n\n## Funding Highlights\n- **$150M** raised in a recent round\n- Focus on **autonomous agents security**\n- Investment signals strong market demand for safety tools\n\n## What It Means for the Community\n- Autonomous agents are moving from labs to production, and security is becoming a top priority.\n- A $150M infusion validates the need for dedicated security solutions in this space.\n- Larger funding rounds often lead to more open-source contributions and industry standards.\n- Expect more startups to target the same niche, potentially driving down costs for basic security checks.\n- Enterprises may now feel more comfortable deploying agent-based systems, knowing capital is flowing to protect them.\n\nThe funding also highlights a shift: investors are betting on **preventive** security rather than reactive fixes. For founders building AI-driven products, this is a cue to embed security early, not as an afterthought.\n\n**What’s your take?** \nHow are you planning to address security for the autonomous agents you build or use? Are there other areas in AI security you think need more investment?",
+      "post_body": "Chainalysis says hackers stole credentials and tokens for all of its customers",
       "metadata": {
-        "char_count": 1180,
-        "word_count": 186,
+        "char_count": 78,
+        "word_count": 12,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1793966352.6019983
+      "generated_at": 1794049119.4941025
     }
   ]
 }
