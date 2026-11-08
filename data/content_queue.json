@@ -1,17 +1,17 @@
 {
-  "generated_at": 1794049111.1385896,
-  "generated_at_iso": "2026-11-07T10:58:31Z",
-  "total_fetched": 69,
+  "generated_at": 1794136230.379562,
+  "generated_at_iso": "2026-11-08T11:10:30Z",
+  "total_fetched": 51,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVj",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5\" target=\"_blank\">Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth</a>&nb",
       "author": "",
-      "published": "Fri, 06 Nov 2026 20:33:42 GMT",
+      "published": "Sat, 07 Nov 2026 20:08:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,16 +22,16 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794049001.397478
+      "fetched_at": 1794136138.4928842
     },
     {
-      "source": "rss:https://feeds.arstechnica.com/arstechnica/index",
-      "source_url": "https://feeds.arstechnica.com/arstechnica/index",
-      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-      "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
-      "author": "Dan Goodin",
-      "published": "Fri, 06 Nov 2026 20:56:41 +0000",
+      "source": "rss:https://www.wired.com/feed/rss",
+      "source_url": "https://www.wired.com/feed/rss",
+      "title": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
+      "url": "https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/",
+      "summary": "Moving AI from text to 3D space, world models simulate real-world physics to teach robots and autonomous cars how to navigate reality.",
+      "author": "Reece Rogers",
+      "published": "Sun, 08 Nov 2026 10:00:00 +0000",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794048997.9385438
+      "fetched_at": 1794136135.8445609
     }
   ]
 }

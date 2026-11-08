@@ -1,7 +1,7 @@
 {
-  "last_updated": 1794049119.5260704,
-  "last_updated_iso": "2026-11-07T10:58:39Z",
-  "total_records": 204,
+  "last_updated": 1794136242.967844,
+  "last_updated_iso": "2026-11-08T11:10:42Z",
+  "total_records": 206,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4373,6 +4373,48 @@
       },
       "created_at": 1794049119.5008109,
       "updated_at": 1794049119.5260353,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "4d6931a7d15cab9e",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance**\n\n<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5\" target=\"_blank\">Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth</a>&nb\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 705,
+        "word_count": 52,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794136242.942024,
+      "updated_at": 1794136242.955357,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "28ed3e7f5b102491",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
+      "status": "awaiting_approval",
+      "source_item_title": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
+      "source_item_url": "https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 67,
+        "word_count": 12,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794136242.9420295,
+      "updated_at": 1794136242.9678097,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

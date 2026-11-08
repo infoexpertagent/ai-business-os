@@ -1,41 +1,41 @@
 {
-  "generated_at": 1794049119.4944477,
-  "generated_at_iso": "2026-11-07T10:58:39Z",
+  "generated_at": 1794136242.9355497,
+  "generated_at_iso": "2026-11-08T11:10:42Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "2fd798af94b06439",
+      "id": "4d6931a7d15cab9e",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYz",
+      "source_item_title": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5\" target=\"_blank\">Goog",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Palo Alto Networks in Advanced Talks to Buy AI Agent Startup Clutch Security for $500M: Report - Security Boulevard**\n\n<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVj\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiywFBVV95cUxOMzRsUC1yQjUzeHl4ZlJQMk9LTzBQSlFROVdjb3VrVTM2RUl0akJoM0owZGljanExR3Iza2s3NGFOb29wQU5sTTFfVlpvb1hWZmdvYm8tbHUwUk5jMmg5U0FicFRYT0o1Y0RJXzYyYzc4VDVQekhIZWJCNkJNZVZmeUpaNWhVc3djMGQzVzZhdEgweHViV1NHZW5TUEU2S05HQlFSLTZyeWZzOVJ3MnFlSW1Nd0FEOEhzVjl6UWp0c1dOZFZsRTk3Z285VQ?oc=5",
+      "post_body": "**Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance**\n\n<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5\" target=\"_blank\">Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth</a>&nb\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
       "metadata": {
-        "char_count": 858,
-        "word_count": 40,
+        "char_count": 705,
+        "word_count": 52,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794049117.2246318
+      "generated_at": 1794136238.1232574
     },
     {
-      "id": "314516ea21d43478",
+      "id": "28ed3e7f5b102491",
       "content_type": "x_tweet",
       "target_platform": "x",
-      "source_item_title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "source_item_url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-      "source_item_summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
+      "source_item_title": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
+      "source_item_url": "https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/",
+      "source_item_summary": "Moving AI from text to 3D space, world models simulate real-world physics to teach robots and autonomous cars how to navigate reality.",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "post_body": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
       "metadata": {
-        "char_count": 78,
+        "char_count": 67,
         "word_count": 12,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794049119.4941025
+      "generated_at": 1794136242.9351754
     }
   ]
 }
