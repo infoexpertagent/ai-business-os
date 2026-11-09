@@ -1,7 +1,7 @@
 {
-  "last_updated": 1794136242.967844,
-  "last_updated_iso": "2026-11-08T11:10:42Z",
-  "total_records": 206,
+  "last_updated": 1794228157.3488908,
+  "last_updated_iso": "2026-11-09T12:42:37Z",
+  "total_records": 208,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4415,6 +4415,48 @@
       },
       "created_at": 1794136242.9420295,
       "updated_at": 1794136242.9678097,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "d82780c9a5cdff78",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record**\n\n<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record",
+      "source_item_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 906,
+        "word_count": 40,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794228157.32246,
+      "updated_at": 1794228157.336659,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "13705a5258f37d91",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Palo Alto Networks in Talks to Acquire Clutch Security for $500M – What’s Next for AI Security?**\n\nThe deal is still pending, but the numbers are already shaping up to be a major move in the AI security arena. Palo Alto Networks is reportedly looking at a $500 million purchase of Clutch Security, a startup that focuses on protecting AI agents and automated systems. The acquisition signals how large vendors are reacting to the growing risk surface that AI models introduce.\n\n**Why this matters**\n\n- **AI‑first security gap** – As more companies roll out autonomous agents, the attack surface shifts from traditional endpoints to AI‑driven workflows. \n- **Palo Alto’s playbook** – The company has been expanding its Cortex XDR platform to cover cloud and identity protection. Adding Clutch’s AI‑agent detection will close a clear blind spot. \n- **Valuation context** – $500 M is a steep premium for a relatively small player, suggesting investors see AI security as a high‑growth, high‑need segment. \n\n**What the acquisition could bring**\n\n- **Integrated detection** – Expect better visibility into how AI models interact with data and APIs, with automated response capabilities. \n- **Market ripple** – Smaller AI‑security firms will likely see increased scrutiny from larger vendors, pushing them toward niche differentiation or partnership routes. \n- **Competitive pressure** – Vendors like Darktrace, Snyk, and open‑source projects will need to accelerate their AI‑specific offerings to stay relevant. \n\n**Key takeaways for the community**\n\n- **Focus on agent telemetry** – Monitoring AI model behavior, tool usage, and data flows will become a baseline requirement. \n- **Risk modeling evolves** – Traditional vulnerability scanning won’t capture prompt injection or model hijacking risks. \n- **Funding trends shift** – Expect more capital to flow into AI‑security startups that can prove concrete mitigation, not just research. \n\n**What do you think will change on the ground?**\n\n- How quickly will other large security vendors respond with AI‑agent capabilities? \n- Are there specific attack vectors you think will become the next big focus for defenders? \n\nSource: https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NYczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Palo Alto Networks in Talks to Acquire AI Agent Security Startup Clutch Security for $500M - AI Insider",
+      "source_item_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 2488,
+        "word_count": 331,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794228157.3224685,
+      "updated_at": 1794228157.3488297,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"

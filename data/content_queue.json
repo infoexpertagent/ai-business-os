@@ -1,17 +1,17 @@
 {
-  "generated_at": 1794136230.379562,
-  "generated_at_iso": "2026-11-08T11:10:30Z",
-  "total_fetched": 51,
+  "generated_at": 1794228133.6582124,
+  "generated_at_iso": "2026-11-09T12:42:13Z",
+  "total_fetched": 53,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfcXI1NlVMZEtOdHpaaWdUUXY1enNPWXQ4bG1LTFdrWEliLWtjcHBQcm5MaHhkeDNOcmtmMWc1YTlETTIyLWVOSi1oY0NKdW1JcDZneFZnQVdYZjg?oc=5\" target=\"_blank\">Google DeepMind Economist Alex Imas: Even Millions of AI Agents Won't Deliver Double-Digit Growth</a>&nb",
+      "title": "Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni",
       "author": "",
-      "published": "Sat, 07 Nov 2026 20:08:00 GMT",
+      "published": "Mon, 09 Nov 2026 11:36:03 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794136138.4928842
+      "fetched_at": 1794228037.4670937
     },
     {
-      "source": "rss:https://www.wired.com/feed/rss",
-      "source_url": "https://www.wired.com/feed/rss",
-      "title": "World Models Will Soon Be Inescapable. Here’s What You Need to Know",
-      "url": "https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/",
-      "summary": "Moving AI from text to 3D space, world models simulate real-world physics to teach robots and autonomous cars how to navigate reality.",
-      "author": "Reece Rogers",
-      "published": "Sun, 08 Nov 2026 10:00:00 +0000",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Palo Alto Networks in Talks to Acquire AI Agent Security Startup Clutch Security for $500M - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2",
+      "author": "",
+      "published": "Mon, 09 Nov 2026 08:40:30 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794136135.8445609
+      "fetched_at": 1794228038.4230902
     }
   ]
 }
