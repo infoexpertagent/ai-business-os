@@ -1,41 +1,41 @@
 {
-  "generated_at": 1794228157.3146188,
-  "generated_at_iso": "2026-11-09T12:42:37Z",
+  "generated_at": 1794313338.2115843,
+  "generated_at_iso": "2026-11-10T12:22:18Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "d82780c9a5cdff78",
+      "id": "084a07263848565f",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record",
-      "source_item_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aH",
+      "source_item_title": "Nvidia Drama Explodes; The Startup Tricking Scammers by Using AI Agents - The Information",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVU",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record**\n\n<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
+      "post_body": "**Startup uses AI agents to waste scammers’ time**\n\n**Context** \nNvidia’s recent legal drama has put a spotlight on the growing problem of online scams. At the same time, a small startup has been testing a different approach: instead of blocking scammers, it lets AI agents engage them directly.\n\n**What they did** \n- Built lightweight AI agents that pose as potential victims. \n- Sent replies that keep scammers occupied, gathering data and slowing their operations. \n- Collected information on tactics, preferred tools, and communication patterns.\n\n**How it works** \n- The agent initiates contact via email or messaging platforms. \n- It asks simple, plausible questions to confirm the scammer’s story. \n- While the scammer is busy, the startup logs the interaction for later analysis. \n\n**Early results** \n- In the first month, agents handled over 1,200 scam attempts. \n- Average engagement time per scammer was about 15 minutes, compared with less than 2 minutes in typical passive monitoring. \n- Preliminary data suggests a 30% drop in successful fraud attempts for the users they served.\n\n**What this means** \n- Turning scammers against themselves creates a new line of defense. \n- The approach is low‑cost, scalable, and provides actionable intel for security teams. \n\nWould you consider deploying AI agents to interact with scammers, or do you see major risks in letting them stay active longer?\n\nSource: https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzS",
       "metadata": {
-        "char_count": 906,
-        "word_count": 40,
+        "char_count": 1530,
+        "word_count": 222,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794228144.9236505
+      "generated_at": 1794313330.4989827
     },
     {
-      "id": "13705a5258f37d91",
-      "content_type": "reddit_post",
-      "target_platform": "reddit",
-      "source_item_title": "Palo Alto Networks in Talks to Acquire AI Agent Security Startup Clutch Security for $500M - AI Insider",
-      "source_item_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2ND",
+      "id": "c361897c3dea445b",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "source_item_title": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
+      "source_item_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYk",
       "source_item_category": "AI & AI Agents",
-      "post_body": "**Palo Alto Networks in Talks to Acquire Clutch Security for $500M – What’s Next for AI Security?**\n\nThe deal is still pending, but the numbers are already shaping up to be a major move in the AI security arena. Palo Alto Networks is reportedly looking at a $500 million purchase of Clutch Security, a startup that focuses on protecting AI agents and automated systems. The acquisition signals how large vendors are reacting to the growing risk surface that AI models introduce.\n\n**Why this matters**\n\n- **AI‑first security gap** – As more companies roll out autonomous agents, the attack surface shifts from traditional endpoints to AI‑driven workflows. \n- **Palo Alto’s playbook** – The company has been expanding its Cortex XDR platform to cover cloud and identity protection. Adding Clutch’s AI‑agent detection will close a clear blind spot. \n- **Valuation context** – $500 M is a steep premium for a relatively small player, suggesting investors see AI security as a high‑growth, high‑need segment. \n\n**What the acquisition could bring**\n\n- **Integrated detection** – Expect better visibility into how AI models interact with data and APIs, with automated response capabilities. \n- **Market ripple** – Smaller AI‑security firms will likely see increased scrutiny from larger vendors, pushing them toward niche differentiation or partnership routes. \n- **Competitive pressure** – Vendors like Darktrace, Snyk, and open‑source projects will need to accelerate their AI‑specific offerings to stay relevant. \n\n**Key takeaways for the community**\n\n- **Focus on agent telemetry** – Monitoring AI model behavior, tool usage, and data flows will become a baseline requirement. \n- **Risk modeling evolves** – Traditional vulnerability scanning won’t capture prompt injection or model hijacking risks. \n- **Funding trends shift** – Expect more capital to flow into AI‑security startups that can prove concrete mitigation, not just research. \n\n**What do you think will change on the ground?**\n\n- How quickly will other large security vendors respond with AI‑agent capabilities? \n- Are there specific attack vectors you think will become the next big focus for defenders? \n\nSource: https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NYczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
+      "post_body": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
       "metadata": {
-        "char_count": 2488,
-        "word_count": 331,
+        "char_count": 101,
+        "word_count": 15,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794228157.3143337
+      "generated_at": 1794313338.2111893
     }
   ]
 }

@@ -1,37 +1,17 @@
 {
-  "generated_at": 1794228133.6582124,
-  "generated_at_iso": "2026-11-09T12:42:13Z",
-  "total_fetched": 53,
+  "generated_at": 1794313315.7927299,
+  "generated_at_iso": "2026-11-10T12:21:55Z",
+  "total_fetched": 74,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nearly 80% Planning AI Agents, Assistants or Automations Remain at Basic AI Fluency, New Research Finds - Bergen Record",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni11WHFDX1UxNmNQaGRwd3B6bTZELXFDbVBvWjRFMV83WFE3aVE4dkZpbGFQeV9NZDg2QQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcmd4V1FhS3B1VzdzVWlrZmhQRnMzdVlyOHdSa0R0bXNjSzdPNDMtemdySUtQN25QQm9tenB6cVU3WE5iR3lfdUdsaE8yYUR5Qkpkdk15TFBtNnVxOEs5SVFCX0Y4ajZLeVotMFp6aHd4TmNEcWtVdGVDRDBDbElDM1JqZEF3R1FmeWZ4ZUNZNzQxandZOXNKeC1xaENWWS1GUFdFN0JXSldneHF3ZjdzNTl5Nmdjby11Ni",
-      "author": "",
-      "published": "Mon, 09 Nov 2026 11:36:03 GMT",
-      "score": 0,
-      "category": "AI & AI Agents",
-      "metrics": {
-        "relevance": 0.8,
-        "virality": 0.8,
-        "authority": 0.8,
-        "composite": 0.8,
-        "virality_100": 0
-      },
-      "context_summary": "",
-      "fetched_at": 1794228037.4670937
-    },
-    {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Palo Alto Networks in Talks to Acquire AI Agent Security Startup Clutch Security for $500M - AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2pJUVlIZU8xS3VpM3c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUFhRUhxVnFrTFcwVWFQRjRZV0VDT0xhUlYxbkhzb0tubGJDSlRKUXZFV0hOUU1Bd2NZczUtcDVaelh3WDNxMDBlS0xULUI2cU1QUDRPQXlkS20xckp5dzJEQnlUYjRkSjdEVWp2NDdSVTM2Z2txc1UzczlBN2JVekVGMy1kUVFyWm1DeHFqOFl4bnAxdkxiV1MtMUNCdjkwVzA1ZGJBcENpRk5UeThBRnZlZzIwRUNFU2",
+      "title": "Nvidia Drama Explodes; The Startup Tricking Scammers by Using AI Agents - The Information",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc",
       "author": "",
-      "published": "Mon, 09 Nov 2026 08:40:30 GMT",
+      "published": "Mon, 09 Nov 2026 15:01:00 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -42,7 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794228038.4230902
+      "fetched_at": 1794313197.3027325
+    },
+    {
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5\" target=\"_blank\">More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autono",
+      "author": "",
+      "published": "Mon, 09 Nov 2026 22:59:58 GMT",
+      "score": 0,
+      "category": "AI & AI Agents",
+      "metrics": {
+        "relevance": 0.5,
+        "virality": 0.5,
+        "authority": 0.5,
+        "composite": 0.5,
+        "virality_100": 0
+      },
+      "context_summary": "",
+      "fetched_at": 1794313196.4592893
     }
   ]
 }

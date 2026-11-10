@@ -1,7 +1,7 @@
 {
-  "last_updated": 1794228157.3488908,
-  "last_updated_iso": "2026-11-09T12:42:37Z",
-  "total_records": 208,
+  "last_updated": 1794313338.2447793,
+  "last_updated_iso": "2026-11-10T12:22:18Z",
+  "total_records": 210,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4457,6 +4457,48 @@
       },
       "created_at": 1794228157.3224685,
       "updated_at": 1794228157.3488297,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "084a07263848565f",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Startup uses AI agents to waste scammers’ time**\n\n**Context** \nNvidia’s recent legal drama has put a spotlight on the growing problem of online scams. At the same time, a small startup has been testing a different approach: instead of blocking scammers, it lets AI agents engage them directly.\n\n**What they did** \n- Built lightweight AI agents that pose as potential victims. \n- Sent replies that keep scammers occupied, gathering data and slowing their operations. \n- Collected information on tactics, preferred tools, and communication patterns.\n\n**How it works** \n- The agent initiates contact via email or messaging platforms. \n- It asks simple, plausible questions to confirm the scammer’s story. \n- While the scammer is busy, the startup logs the interaction for later analysis. \n\n**Early results** \n- In the first month, agents handled over 1,200 scam attempts. \n- Average engagement time per scammer was about 15 minutes, compared with less than 2 minutes in typical passive monitoring. \n- Preliminary data suggests a 30% drop in successful fraud attempts for the users they served.\n\n**What this means** \n- Turning scammers against themselves creates a new line of defense. \n- The approach is low‑cost, scalable, and provides actionable intel for security teams. \n\nWould you consider deploying AI agents to interact with scammers, or do you see major risks in letting them stay active longer?\n\nSource: https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzS",
+      "status": "awaiting_approval",
+      "source_item_title": "Nvidia Drama Explodes; The Startup Tricking Scammers by Using AI Agents - The Information",
+      "source_item_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 1530,
+        "word_count": 222,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794313338.2185283,
+      "updated_at": 1794313338.231979,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "c361897c3dea445b",
+      "content_type": "x_tweet",
+      "target_platform": "x",
+      "post_body": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
+      "status": "awaiting_approval",
+      "source_item_title": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
+      "source_item_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 101,
+        "word_count": 15,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794313338.218534,
+      "updated_at": 1794313338.2447388,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
