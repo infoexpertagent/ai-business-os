@@ -1,17 +1,17 @@
 {
-  "generated_at": 1794313315.7927299,
-  "generated_at_iso": "2026-11-10T12:21:55Z",
-  "total_fetched": 74,
+  "generated_at": 1794397621.0472426,
+  "generated_at_iso": "2026-11-11T11:47:01Z",
+  "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
       "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
       "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "Nvidia Drama Explodes; The Startup Tricking Scammers by Using AI Agents - The Information",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNlQUVnUXdMWTQtTUtWSEVUcTJTSVRSRnZzcW1QN3ZmaTR0YzJRbVJ5SVJ2VmJzSmdhOTNLMzZST0o4Y1BWTTRSRV94ZXNDaUFhNzZyajRtbHdpQlB3WmhONkl3LUx6Y2QwUWhUVUlYb0NqWTBONERnZTVvT2FfaFQ5al9UU2U1b0dDcFRLbkVNUjdmaUdXSmd1VENScWVyOThjYjk4Tm1lU0lGMGtSTVEwbmsyUmc?oc",
+      "title": "This crypto firm lets AI agents take the first vote on startup deals - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOWE1TTBkLVB1d3c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOW",
       "author": "",
-      "published": "Mon, 09 Nov 2026 15:01:00 GMT",
+      "published": "Tue, 10 Nov 2026 17:57:20 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,27 +22,27 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794313197.3027325
+      "fetched_at": 1794397495.802179
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
-      "title": "More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autonomy in Its Own Operations - KoreaTechDesk",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed21LalMtVTNHT0NDdk90OXVUWVhXLWFOZkx2MzBCdXBVODVYNDdhY1l1bHFxR1pjaDZpc0FDSF9oVkZtNG9lSDJtQzI2TUlZbUNLV1lKN2VhbVE2c1BfWEE4bklHR042XzFxZzEwYkMxbTF5UTBTSWlPSQ?oc=5\" target=\"_blank\">More Tasks, Tighter Boundaries: CraftOS Tests AI Agent Autono",
+      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "UiPath Joins Google Cloud's Gemini For Healthcare As Launch Partner — Enables AI-Powered Workflow Automation - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNUhxN0RSNEJlYmUtWlF2dXM5OXFmSUROTGhCSExmUGVRcmhSSFdkcnhSU2xfclN1YXVVTVJ2c1dkLVFpczBPeW55UlpTWkg4X1dXUTd5UVJaZGN1aC1EMUpwc0NUUjFHY19YSnRjUW9oTlhnc0I5dkY0U3NxNDFveTc2VGh2dVMyX1JHbGl5aE16OUVRYzRiTVJV?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNUhxN0RSNEJlYmUtWlF2dXM5OXFmSUROTGhCSExmUGVRcmhSSFdkcnhSU2xfclN1YXVVTVJ2c1dkLVFpczBPeW55UlpTWkg4X1dXUT",
       "author": "",
-      "published": "Mon, 09 Nov 2026 22:59:58 GMT",
+      "published": "Tue, 10 Nov 2026 16:43:00 GMT",
       "score": 0,
-      "category": "AI & AI Agents",
+      "category": "Workflow Automation",
       "metrics": {
-        "relevance": 0.5,
-        "virality": 0.5,
-        "authority": 0.5,
-        "composite": 0.5,
+        "relevance": 0.8,
+        "virality": 0.8,
+        "authority": 0.8,
+        "composite": 0.8,
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794313196.4592893
+      "fetched_at": 1794397496.481961
     }
   ]
 }
