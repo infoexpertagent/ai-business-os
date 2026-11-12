@@ -1,17 +1,17 @@
 {
-  "generated_at": 1794397621.0472426,
-  "generated_at_iso": "2026-11-11T11:47:01Z",
+  "generated_at": 1794486340.6146724,
+  "generated_at_iso": "2026-11-12T12:25:40Z",
   "total_fetched": 80,
   "total_enqueued": 2,
   "items": [
     {
-      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
-      "title": "This crypto firm lets AI agents take the first vote on startup deals - TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOWE1TTBkLVB1d3c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOW",
+      "source": "rss:https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=AI+agents+automation&hl=en-US&gl=US&ceid=US:en",
+      "title": "McKinsey Warns AI Agent Spending Could Undermine Banks' Automation Profits - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5\" target=\"_blank\">McKin",
       "author": "",
-      "published": "Tue, 10 Nov 2026 17:57:20 GMT",
+      "published": "Wed, 11 Nov 2026 22:02:10 GMT",
       "score": 0,
       "category": "AI & AI Agents",
       "metrics": {
@@ -22,18 +22,18 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794397495.802179
+      "fetched_at": 1794486198.9528778
     },
     {
-      "source": "rss:https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "source_url": "https://news.google.com/rss/search?q=workflow+automation+AI&hl=en-US&gl=US&ceid=US:en",
-      "title": "UiPath Joins Google Cloud's Gemini For Healthcare As Launch Partner — Enables AI-Powered Workflow Automation - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNUhxN0RSNEJlYmUtWlF2dXM5OXFmSUROTGhCSExmUGVRcmhSSFdkcnhSU2xfclN1YXVVTVJ2c1dkLVFpczBPeW55UlpTWkg4X1dXUTd5UVJaZGN1aC1EMUpwc0NUUjFHY19YSnRjUW9oTlhnc0I5dkY0U3NxNDFveTc2VGh2dVMyX1JHbGl5aE16OUVRYzRiTVJV?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNUhxN0RSNEJlYmUtWlF2dXM5OXFmSUROTGhCSExmUGVRcmhSSFdkcnhSU2xfclN1YXVVTVJ2c1dkLVFpczBPeW55UlpTWkg4X1dXUT",
+      "source": "rss:https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "source_url": "https://news.google.com/rss/search?q=artificial+intelligence+agents+startup&hl=en-US&gl=US&ceid=US:en",
+      "title": "Nebuly raises €18.95 million to help enterprises measure the real economic value of AI agents - EU-Startups",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0xWYlBkZ2ZHY1I3bFVTZVJB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0",
       "author": "",
-      "published": "Tue, 10 Nov 2026 16:43:00 GMT",
+      "published": "Thu, 12 Nov 2026 06:47:34 GMT",
       "score": 0,
-      "category": "Workflow Automation",
+      "category": "AI & AI Agents",
       "metrics": {
         "relevance": 0.8,
         "virality": 0.8,
@@ -42,7 +42,7 @@
         "virality_100": 0
       },
       "context_summary": "",
-      "fetched_at": 1794397496.481961
+      "fetched_at": 1794486199.8792746
     }
   ]
 }

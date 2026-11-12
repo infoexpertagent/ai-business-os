@@ -1,41 +1,41 @@
 {
-  "generated_at": 1794397642.3179755,
-  "generated_at_iso": "2026-11-11T11:47:22Z",
+  "generated_at": 1794486355.9771438,
+  "generated_at_iso": "2026-11-12T12:25:55Z",
   "total_drafts": 2,
   "drafts": [
     {
-      "id": "81b182bb0eab3cf0",
+      "id": "3cf20f43b4bdbba9",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "This crypto firm lets AI agents take the first vote on startup deals - TheStreet",
-      "source_item_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOWE1TTBkLVB1d3c?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUk",
+      "source_item_title": "McKinsey Warns AI Agent Spending Could Undermine Banks' Automation Profits - Coinpaper",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm",
       "source_item_category": "AI & AI Agents",
-      "post_body": "Title: Using AI agents to filter early-stage startup deals\n\nI've been looking into how autonomous agents are moving past simple chatbots and actually performing functional tasks. A recent development in the crypto/VC space caught my eye: a firm is now letting AI agents take the first vote on startup investment deals.\n\nThis isn't about replacing human intuition. It's about solving the high-volume, low-signal problem that every early-stage investor faces.\n\n### How it works in practice\nInstead of a human analyst spending hours digging through pitch decks and raw data, the AI agent acts as a pre-screener. \n\n* **Data Aggregation:** The agent pulls from multiple sources—on-chain data, social sentiment, and founder history.\n* **Initial Scoring:** It runs the data against specific investment theses.\n* **The \"First Vote\":** The agent provides a preliminary \"yes\" or \"no\" based on hard metrics.\n\n### Why this matters for founders and investors\nThe traditional VC funnel is broken. Most deals die because an analyst didn't have the bandwidth to look at them properly. \n\nIf agents can handle the initial vetting, it creates two potential outcomes:\n1. **Better signal for VCs:** Investors spend time on high-conviction deals rather than wading through noise.\n2. **Faster feedback for founders:** If the vetting process is automated, we might see a world where \"no\" comes faster, allowing founders to move on to the next lead quickly.\n\nThe risk, of course, is \"model bias.\" If every VC uses similar agents, we might see a massive consolidation of capital into a very narrow set of \"mathematically perfect\" companies, leaving the weird, non-linear outliers without funding.\n\nWould you trust an AI's \"first pass\" on a deal, or does the lack of human nuance make it a non-starter?\n\nSource: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm9OSUZQVENLZWhrdDRuY0hWSHNDZFVBR0ZralR1R2doWkh4RW1kb1pzTFVrcjVmSGxfYlVhSUJTOGhITXFtTmR2Z2FkRFpoeVdKWGs1WUo2OTFITXlpanpDTVRtZVg2bFpBVGhwUktYOXltLUJqMVEwclg3dkd0Q05rWE5pUU5vejVWTWtqYzRPWnZmMUNlUTktVktycEl4cnVkVTQzWWhLc1BmU2hVQWlWTHZremlhOWE1TTBkLVB1d3c?oc=5",
+      "post_body": "**McKinsey Warns AI Agent Spending Could Undermine Banks' Automation Profits - Coinpaper**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5\" target=\"_blank\">McKin\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5",
       "metadata": {
-        "char_count": 2094,
-        "word_count": 285,
+        "char_count": 777,
+        "word_count": 34,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794397635.6819165
+      "generated_at": 1794486349.6413448
     },
     {
-      "id": "a15dfb602778591e",
+      "id": "e6734c4f6fa16d97",
       "content_type": "reddit_post",
       "target_platform": "reddit",
-      "source_item_title": "UiPath Joins Google Cloud's Gemini For Healthcare As Launch Partner — Enables AI-Powered Workflow Automation - Stocktwits",
-      "source_item_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNUhxN0RSNEJlYmUtWlF2dXM5OXFmSUROTGhCSExmUGVRcmhSSFdkcnhSU2xfclN1YXVVTVJ2c1dkLVFpczBPeW55UlpTWkg4X1dXUTd5UVJaZGN1aC1EMUpwc0NUUjFHY19YSnRjUW9oTlhnc0I5dkY0U3NxNDFveTc2VGh2dVMyX1JHbGl5aE16OUVRYzRiTVJV?oc=5",
-      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNdGNLQUViNHhER0RFaGRMU1lad2o4VExIRU5SWkdOSnRyb0RnZ04wRy1KNS15RjFFWXItbDFUZmNHVHNzcmEtRnFQUWxnbTlJTXRqME5MdWM0Z3BkTG5qSk5DU1lDcmlWbWR6RzZMNU",
-      "source_item_category": "Workflow Automation",
-      "post_body": "## UiPath joining Gemini for Healthcare as a launch partner is a distribution story, not a model story\n\nUiPath signed on as a launch partner for Google Cloud's Gemini for Healthcare. Easy to read as one more AI announcement. The more useful read is about who already owns the workflow.\n\n**Why this is interesting**\n\nRPA vendors are already inside hospital operations. Prior authorization, claims status, patient intake, referral routing. That plumbing exists, it's audited, and someone is already paying for it.\n\nAdding a model to an existing workflow is a much shorter sale than introducing a new AI product to a hospital system. No fresh procurement cycle. No new integration project. No security review starting from zero.\n\nHealthcare ops leaders don't buy models. They buy a process that stops breaking.\n\n**What I'd take from it as a builder**\n\n- **Distribution beats model quality in regulated verticals.** Whoever is already in the workflow has the advantage, regardless of whose model is better this quarter.\n- **Compliance is the product.** BAAs, audit trails, data residency, human-in-the-loop review. Unglamorous, slow, and the actual moat.\n- **\"Launch partner\" is cheap to be early on.** The announcement costs nothing. The integration is where the value either lands or doesn't.\n\n**What I'd watch**\n\n- Whether these turn into production deployments or stay pilot logos. Large gap",
+      "source_item_title": "Nebuly raises €18.95 million to help enterprises measure the real economic value of AI agents - EU-Startups",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0xWYlBkZ2ZHY1I3bFVTZVJB?oc=5",
+      "source_item_summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZn",
+      "source_item_category": "AI & AI Agents",
+      "post_body": "**Nebuly raises €18.95 million to help enterprises measure the real economic value of AI agents - EU-Startups**\n\n<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0xWYlBkZ2ZHY1I3bFVTZVJB?oc=5",
       "metadata": {
-        "char_count": 1391,
-        "word_count": 220,
+        "char_count": 848,
+        "word_count": 38,
         "thread_tweet_count": 1,
         "hashtags": []
       },
-      "generated_at": 1794397642.317591
+      "generated_at": 1794486355.9767876
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": 1794397642.3418677,
-  "last_updated_iso": "2026-11-11T11:47:22Z",
-  "total_records": 212,
+  "last_updated": 1794486356.0097072,
+  "last_updated_iso": "2026-11-12T12:25:56Z",
+  "total_records": 214,
   "records": [
     {
       "id": "45f2607122465ec6",
@@ -4541,6 +4541,48 @@
       },
       "created_at": 1794397642.322975,
       "updated_at": 1794397642.341832,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "3cf20f43b4bdbba9",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**McKinsey Warns AI Agent Spending Could Undermine Banks' Automation Profits - Coinpaper**\n\n<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5\" target=\"_blank\">McKin\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "McKinsey Warns AI Agent Spending Could Undermine Banks' Automation Profits - Coinpaper",
+      "source_item_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDdsUV9aY2FBNVVsY0E1N1ZpMnNpTkV4ZTBQekJoQmpyblFFOERzS2ZRYTNfWTBJMlY5NXVPUjRwbUd5MTJ3RndMb29MX1lWd1d0S1hfNlNyUUVxME15X2NOc0hHb3c5RFZEOFNLUm5vb1YwOHFNNnZ4T2xLeXNmUHl3SEdabFpKc3UxNW5WVVF1RE8wUU44am04OUE5SExtX2N0cg?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 777,
+        "word_count": 34,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794486355.9844015,
+      "updated_at": 1794486355.9975412,
+      "published_at": null,
+      "scheduled_for": null,
+      "approval_note": "Ready for review"
+    },
+    {
+      "id": "e6734c4f6fa16d97",
+      "content_type": "reddit_post",
+      "target_platform": "reddit",
+      "post_body": "**Nebuly raises €18.95 million to help enterprises measure the real economic value of AI agents - EU-Startups**\n\n<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0\n\nWhat are your thoughts on this development? Does it change anything for how you're approaching your work?\n\nSource: https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0xWYlBkZ2ZHY1I3bFVTZVJB?oc=5",
+      "status": "awaiting_approval",
+      "source_item_title": "Nebuly raises €18.95 million to help enterprises measure the real economic value of AI agents - EU-Startups",
+      "source_item_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWG4zOG1uUVF3U3ZOQ1RmeVZ5eVg0T3p1LW9rdFR0bmRsWFJKeWRRRHNJQ2M2QThXNVRlY1UwNHFyTzBjUU43anN2dXN4cnoxMjFNUm1zbEQ1aEt3LUdyeHhpdDVQQm9ubWJReWNyZnY1dXJlOEs5dkJJLW1mUThpVElOWDNBN1d0OFNoT0pfcm1kblkyNUNPWGcxOHVHWHpySTNaR0NfZnBDYVQxbWVTYldKVmNLTjRPS0xWYlBkZ2ZHY1I3bFVTZVJB?oc=5",
+      "source_item_category": "AI & AI Agents",
+      "metadata": {
+        "char_count": 848,
+        "word_count": 38,
+        "thread_tweet_count": 1,
+        "hashtags": []
+      },
+      "created_at": 1794486355.984407,
+      "updated_at": 1794486356.00966,
       "published_at": null,
       "scheduled_for": null,
       "approval_note": "Ready for review"
